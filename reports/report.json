@@ -1,10 +1,10 @@
 {
   "summary": {
-    "generated_at": "2026-12-05T18:31:31.297999+00:00",
+    "generated_at": "2026-12-05T19:17:00.501166+00:00",
     "total_files": 32477,
     "analysed": 7060,
-    "pending": 18391,
-    "errored": 7026,
+    "pending": 18339,
+    "errored": 7078,
     "accessible": 2155,
     "issues_found": 4905,
     "totally_inaccessible": 312,
@@ -98,7 +98,7 @@
     "engines": {
       "bloom": 32477
     },
-    "pages_crawled": 581
+    "pages_crawled": 0
   },
   "comparison": {
     "comparable_files": 338,
@@ -981434,7 +981434,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File too large to analyse: 231.3 MB (limit: 200 MB)"
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2012.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:26.849031+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -981447,9 +981447,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File too large to analyse: 231.3 MB (limit: 200 MB)"
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2012.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:26.849031+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T18:04:50.085485+00:00"
+          "analysed_at": "2026-12-05T18:35:22.101863+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -981468,7 +981468,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File too large to analyse: 266.6 MB (limit: 200 MB)"
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2013.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:27.398598+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -981481,9 +981481,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File too large to analyse: 266.6 MB (limit: 200 MB)"
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2013.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:27.398598+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T18:05:18.404533+00:00"
+          "analysed_at": "2026-12-05T18:36:02.160372+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -981502,7 +981502,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File too large to analyse: 257.4 MB (limit: 200 MB)"
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2014.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:27.929178+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -981515,9 +981515,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File too large to analyse: 257.4 MB (limit: 200 MB)"
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2014.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:27.929178+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T18:05:47.425450+00:00"
+          "analysed_at": "2026-12-05T18:36:42.877479+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -981732,7 +981732,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File too large to analyse: 268.4 MB (limit: 200 MB)"
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2016.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:28.868192+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -981745,9 +981745,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File too large to analyse: 268.4 MB (limit: 200 MB)"
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2016.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:28.868192+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T18:06:46.430229+00:00"
+          "analysed_at": "2026-12-05T18:37:24.439727+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -981766,7 +981766,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File too large to analyse: 259.7 MB (limit: 200 MB)"
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2017.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:29.403882+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -981779,9 +981779,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File too large to analyse: 259.7 MB (limit: 200 MB)"
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2017.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:29.403882+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T18:07:14.987849+00:00"
+          "analysed_at": "2026-12-05T18:38:05.393312+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -981800,7 +981800,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File too large to analyse: 262.0 MB (limit: 200 MB)"
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2018.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:29.944022+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -981813,9 +981813,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File too large to analyse: 262.0 MB (limit: 200 MB)"
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2018.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:29.944022+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T18:07:44.271947+00:00"
+          "analysed_at": "2026-12-05T18:38:46.308635+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -981834,7 +981834,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File too large to analyse: 244.5 MB (limit: 200 MB)"
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2019.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:30.448577+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -981847,9 +981847,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File too large to analyse: 244.5 MB (limit: 200 MB)"
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2019.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:30.448577+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T18:08:13.248030+00:00"
+          "analysed_at": "2026-12-05T18:39:27.404551+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -990695,21 +990695,31 @@
       "filename": "TheGoldBug1932-33.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:34.180501+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1932-33.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:34.180501+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1932-33.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:34.180501+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:40:08.868197+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1932-1933",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1933-34.pdf",
@@ -990719,21 +990729,31 @@
       "filename": "TheGoldBug1933-34.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:34.408219+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1933-34.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:34.408219+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1933-34.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:34.408219+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:40:49.823217+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1933-1934",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1934-35.pdf",
@@ -990743,21 +990763,31 @@
       "filename": "TheGoldBug1934-35.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:34.769664+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1934-35.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:34.769664+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1934-35.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:34.769664+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:41:31.480834+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1934-1935",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1935-36.pdf",
@@ -990767,21 +990797,31 @@
       "filename": "TheGoldBug1935-36.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:34.868664+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1935-36.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:34.868664+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1935-36.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:34.868664+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:42:12.961091+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1935-1936",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1936-37.pdf",
@@ -990791,21 +990831,31 @@
       "filename": "TheGoldBug1936-37.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:34.967302+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1936-37.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:34.967302+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1936-37.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:34.967302+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:42:54.083142+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1936-1937",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1937-38.pdf",
@@ -990815,21 +990865,31 @@
       "filename": "TheGoldBug1937-38.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:35.061546+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1937-38.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.061546+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1937-38.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.061546+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:43:35.523278+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1937-1938",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1939-40.pdf",
@@ -990839,21 +990899,31 @@
       "filename": "TheGoldBug1939-40.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:35.165882+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1939-40.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.165882+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1939-40.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.165882+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:44:16.501589+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1939-1940",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1940-41.pdf",
@@ -990863,21 +990933,31 @@
       "filename": "TheGoldBug1940-41.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:35.297586+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1940-41.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.297586+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1940-41.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.297586+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:44:58.260032+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1940-1941",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1941-42a.pdf",
@@ -990887,21 +990967,31 @@
       "filename": "TheGoldBug1941-42a.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:35.409759+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1941-42a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.409759+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1941-42a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.409759+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:45:39.651541+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1941-1942",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1942-43a.pdf",
@@ -990911,21 +991001,31 @@
       "filename": "TheGoldBug1942-43a.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:35.493252+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1942-43a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.493252+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1942-43a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.493252+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:46:21.223485+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1942-1943",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1943-44.pdf",
@@ -990935,21 +991035,31 @@
       "filename": "TheGoldBug1943-44.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:35.572915+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1943-44.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.572915+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1943-44.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.572915+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:47:02.881299+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1943-1944",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1944-45.pdf",
@@ -990959,21 +991069,31 @@
       "filename": "TheGoldBug1944-45.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:35.642441+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1944-45.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.642441+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1944-45.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.642441+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:47:44.757243+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1944-1945",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1946-47a.pdf",
@@ -990983,21 +991103,31 @@
       "filename": "TheGoldBug1946-47a.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:35.755368+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1946-47a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.755368+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1946-47a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.755368+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:48:26.389352+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1946-1947",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1947-48.pdf",
@@ -991007,21 +991137,31 @@
       "filename": "TheGoldBug1947-48.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:35.846832+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1947-48.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.846832+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1947-48.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.846832+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:49:07.475989+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1947-1948",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1948-49.pdf",
@@ -991031,21 +991171,31 @@
       "filename": "TheGoldBug1948-49.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:35.937506+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1948-49.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.937506+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1948-49.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:35.937506+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:49:48.835014+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1948-1949",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1949-50.pdf",
@@ -991055,21 +991205,31 @@
       "filename": "TheGoldBug1949-50.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:36.014518+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1949-50.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.014518+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1949-50.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.014518+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:50:29.987996+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1949-1950",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1950-51.pdf",
@@ -991079,21 +991239,31 @@
       "filename": "TheGoldBug1950-51.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:36.107812+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1950-51.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.107812+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1950-51.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.107812+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:51:11.861315+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1950-1951",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1951-52.pdf",
@@ -991103,21 +991273,31 @@
       "filename": "TheGoldBug1951-52.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:36.195940+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1951-52.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.195940+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1951-52.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.195940+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:51:53.047924+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1951-1952",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1952-53.pdf",
@@ -991127,21 +991307,31 @@
       "filename": "TheGoldBug1952-53.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:36.283185+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1952-53.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.283185+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1952-53.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.283185+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:52:34.807189+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1952-1953",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1953-54a.pdf",
@@ -991151,21 +991341,31 @@
       "filename": "TheGoldBug1953-54a.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:36.368784+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1953-54a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.368784+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1953-54a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.368784+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:53:16.567294+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1953-1954",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1954-55.pdf",
@@ -991175,21 +991375,31 @@
       "filename": "TheGoldBug1954-55.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:36.454431+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1954-55.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.454431+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1954-55.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.454431+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:53:58.555507+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1954-1955",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1955-56.pdf",
@@ -991199,21 +991409,31 @@
       "filename": "TheGoldBug1955-56.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:36.542937+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1955-56.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.542937+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1955-56.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.542937+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:54:40.263275+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1955-1956",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1956-57.pdf",
@@ -991223,21 +991443,31 @@
       "filename": "TheGoldBug1956-57.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:36.621950+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1956-57.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.621950+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1956-57.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.621950+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:55:21.242154+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1956-1957",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1957-58.pdf",
@@ -991247,21 +991477,31 @@
       "filename": "TheGoldBug1957-58.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:36.710396+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1957-58.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.710396+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1957-58.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.710396+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:56:03.229046+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1957-1958",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1958-59.pdf",
@@ -991271,21 +991511,31 @@
       "filename": "TheGoldBug1958-59.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:36.797045+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1958-59.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.797045+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1958-59.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.797045+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:56:44.276076+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1958-1959",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1959-60.pdf",
@@ -991295,21 +991545,31 @@
       "filename": "TheGoldBug1959-60.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:36.883659+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1959-60.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.883659+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1959-60.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.883659+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:57:25.844581+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1959-1960",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1960-61.pdf",
@@ -991319,21 +991579,31 @@
       "filename": "TheGoldBug1960-61.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:36.965524+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1960-61.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.965524+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1960-61.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:36.965524+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:58:06.793022+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1960-1961",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1961-62.pdf",
@@ -991343,21 +991613,31 @@
       "filename": "TheGoldBug1961-62.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:37.048488+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1961-62.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.048488+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1961-62.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.048488+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:58:47.929943+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1961-1962",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1962-63.pdf",
@@ -991367,21 +991647,31 @@
       "filename": "TheGoldBug1962-63.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:37.148995+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1962-63.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.148995+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1962-63.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.148995+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T18:59:28.887241+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1962-1963",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1963-64.pdf",
@@ -991391,21 +991681,31 @@
       "filename": "TheGoldBug1963-64.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:37.254255+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1963-64.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.254255+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1963-64.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.254255+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:00:10.237562+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1963-1964",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1964-65.pdf",
@@ -991415,21 +991715,31 @@
       "filename": "TheGoldBug1964-65.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:37.370627+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1964-65.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.370627+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1964-65.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.370627+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:00:51.576233+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1964-1965",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1965-66.pdf",
@@ -991439,21 +991749,31 @@
       "filename": "TheGoldBug1965-66.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:37.496187+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1965-66.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.496187+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1965-66.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.496187+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:01:32.426093+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1965-1966",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1966-67.pdf",
@@ -991463,21 +991783,31 @@
       "filename": "TheGoldBug1966-67.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:37.598955+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1966-67.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.598955+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1966-67.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.598955+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:02:13.892089+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1966-1967",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1967-68.pdf",
@@ -991487,21 +991817,31 @@
       "filename": "TheGoldBug1967-68.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:37.711820+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1967-68.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.711820+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1967-68.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.711820+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:02:55.127645+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1967-1968",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1968-69a.pdf",
@@ -991511,21 +991851,31 @@
       "filename": "TheGoldBug1968-69a.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:37.850286+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1968-69a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.850286+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1968-69a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.850286+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:03:36.538962+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1968-1969",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1969-70.pdf",
@@ -991535,21 +991885,31 @@
       "filename": "TheGoldBug1969-70.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:37.983688+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1969-70.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.983688+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1969-70.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:37.983688+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:04:17.565862+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1969-1970",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1970-71.pdf",
@@ -991559,21 +991919,31 @@
       "filename": "TheGoldBug1970-71.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:38.096561+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1970-71.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.096561+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1970-71.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.096561+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:04:58.738027+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1970-1971",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1971-72.pdf",
@@ -991583,21 +991953,31 @@
       "filename": "TheGoldBug1971-72.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:38.216106+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1971-72.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.216106+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1971-72.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.216106+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:05:40.100958+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1971-1972",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1972-73a.pdf",
@@ -991607,21 +991987,31 @@
       "filename": "TheGoldBug1972-73a.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:38.322200+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1972-73a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.322200+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1972-73a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.322200+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:06:21.676707+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1972-1973",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1973-74.pdf",
@@ -991631,21 +992021,31 @@
       "filename": "TheGoldBug1973-74.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:38.401503+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1973-74.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.401503+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1973-74.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.401503+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:07:02.973543+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1973-1974",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1974-Jan1975.pdf",
@@ -991655,21 +992055,31 @@
       "filename": "TheGoldBug1974-Jan1975.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:38.427443+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1974-Jan1975.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.427443+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1974-Jan1975.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.427443+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:07:43.890162+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Gold Bug, 1974-1975",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1981-82a.pdf",
@@ -991679,21 +992089,31 @@
       "filename": "ThePhoenix1981-82a.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:38.634864+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1981-82a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.634864+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1981-82a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.634864+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:08:25.339322+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Phoenix, 1981-1982",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1982-83.pdf",
@@ -991703,21 +992123,31 @@
       "filename": "ThePhoenix1982-83.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:38.740939+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1982-83.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.740939+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1982-83.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.740939+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:09:06.191004+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Phoenix, 1982-1983",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1983-84a.pdf",
@@ -991727,21 +992157,31 @@
       "filename": "ThePhoenix1983-84a.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:38.847142+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1983-84a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.847142+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1983-84a.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.847142+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:09:47.550203+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Phoenix, 1983-1984",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1984-85.pdf",
@@ -991751,21 +992191,31 @@
       "filename": "ThePhoenix1984-85.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:38.979974+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1984-85.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.979974+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1984-85.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:38.979974+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:10:28.732812+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Phoenix, 1984-1985",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1985-86.pdf",
@@ -991775,21 +992225,31 @@
       "filename": "ThePhoenix1985-86.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:39.067181+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1985-86.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:39.067181+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1985-86.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:39.067181+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:11:09.805464+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Phoenix, 1985-1986",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1986-87.pdf",
@@ -991799,21 +992259,31 @@
       "filename": "ThePhoenix1986-87.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:39.180344+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1986-87.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:39.180344+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1986-87.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:39.180344+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:11:50.938402+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Phoenix, 1986-1987",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1987-88.pdf",
@@ -991823,21 +992293,31 @@
       "filename": "ThePhoenix1987-88.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:39.269979+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1987-88.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:39.269979+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1987-88.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:39.269979+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:12:32.016610+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Phoenix, 1987-1988",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1988-89.pdf",
@@ -991847,21 +992327,31 @@
       "filename": "ThePhoenix1988-89.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:39.354410+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1988-89.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:39.354410+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1988-89.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:39.354410+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:13:13.197535+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Phoenix, 1988-1989",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1989-90.pdf",
@@ -991871,21 +992361,31 @@
       "filename": "ThePhoenix1989-90.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:39.450597+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1989-90.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:39.450597+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1989-90.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:39.450597+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:13:53.977671+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Phoenix, 1989-1990",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1990-91.pdf",
@@ -991895,21 +992395,31 @@
       "filename": "ThePhoenix1990-91.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:39.554301+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1990-91.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:39.554301+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1990-91.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:39.554301+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:14:35.433066+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Phoenix, 1990-1991",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1991-92.pdf",
@@ -991919,21 +992429,31 @@
       "filename": "ThePhoenix1991-92.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:39.655691+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1991-92.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:39.655691+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1991-92.pdf (crawled 0.0 day(s) ago at 2026-12-05T17:38:39.655691+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T19:15:16.150021+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "The Phoenix, 1991-1992",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1992-93.pdf",
