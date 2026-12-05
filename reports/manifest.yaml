@@ -51183,7 +51183,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.642142+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:25:11.580132+00:00'
+      analysed_at: '2026-12-05T12:31:16.575935+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr23.xlsx
   md5: 79931c2d63d1bd41b8e48694e4a6544b
   filename: sthistbypr23.xlsx
@@ -51203,7 +51203,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.642692+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:25:32.819071+00:00'
+      analysed_at: '2026-12-05T12:31:44.872938+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr24.xlsx
   md5: bf2dcdaf77b70235f145f44444ec47e2
   filename: sthistbypr24.xlsx
@@ -51223,7 +51223,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.643199+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:25:54.176000+00:00'
+      analysed_at: '2026-12-05T12:32:12.766370+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr80to81.pdf
   md5: e26937e66531ab5fe3ec115b4a9a3f3e
   filename: sthistbypr80to81.pdf
@@ -51243,7 +51243,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.643502+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:26:15.591955+00:00'
+      analysed_at: '2026-12-05T12:32:40.920566+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr80to81.xls
   md5: 6ea5280f8b7b81769e6da9746b8e2bf3
   filename: sthistbypr80to81.xls
@@ -51263,7 +51263,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.644059+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:26:36.785186+00:00'
+      analysed_at: '2026-12-05T12:33:09.084383+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr82to84.pdf
   md5: 7dc3c9c8f952b447266ae526fdb1a4f3
   filename: sthistbypr82to84.pdf
@@ -51283,7 +51283,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.644345+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:26:58.346186+00:00'
+      analysed_at: '2026-12-05T12:33:36.962213+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr82to84.xls
   md5: 76f2019d8af5dfcee17a37732b6dbbb8
   filename: sthistbypr82to84.xls
@@ -51303,7 +51303,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.644849+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:27:19.372174+00:00'
+      analysed_at: '2026-12-05T12:34:05.428688+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr85to87.pdf
   md5: af42fa88013770dec5b665dd695d1b23
   filename: sthistbypr85to87.pdf
@@ -51323,7 +51323,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.645381+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:27:41.042908+00:00'
+      analysed_at: '2026-12-05T12:34:33.427445+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr85to87.xls
   md5: 31da36190c87c61357357279d5903ba3
   filename: sthistbypr85to87.xls
@@ -51343,7 +51343,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.646002+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:28:02.210956+00:00'
+      analysed_at: '2026-12-05T12:35:01.479401+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr88to90.pdf
   md5: aecb598f9cb4f9ed28c7aab19c705e53
   filename: sthistbypr88to90.pdf
@@ -51363,7 +51363,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.646340+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:28:23.831974+00:00'
+      analysed_at: '2026-12-05T12:35:29.789367+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr88to90.xls
   md5: 209a425ae4bf77d29c4ad551f0bc5b60
   filename: sthistbypr88to90.xls
@@ -51383,7 +51383,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.647054+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:28:44.882222+00:00'
+      analysed_at: '2026-12-05T12:35:58.147515+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr91to93.pdf
   md5: e1099c4583bc4d9a86e32144160cb2be
   filename: sthistbypr91to93.pdf
@@ -51403,7 +51403,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.647430+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:29:06.475231+00:00'
+      analysed_at: '2026-12-05T12:36:26.279669+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr91to93.xls
   md5: 841f3299b04abf13aa72ac38263190f4
   filename: sthistbypr91to93.xls
@@ -51423,7 +51423,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.648099+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:29:27.579798+00:00'
+      analysed_at: '2026-12-05T12:36:54.325191+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr94to96.pdf
   md5: 8e86ded4f79321a2c7e889e356b7c434
   filename: sthistbypr94to96.pdf
@@ -51443,7 +51443,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.648548+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:29:49.263304+00:00'
+      analysed_at: '2026-12-05T12:37:22.752249+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr94to96.xls
   md5: b9b12e871c5ec1d7131f319f3b260635
   filename: sthistbypr94to96.xls
@@ -51463,7 +51463,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.649429+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:30:10.348129+00:00'
+      analysed_at: '2026-12-05T12:37:50.884951+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr97to99.pdf
   md5: 26e36c9bce8823c013e8829dbae1c673
   filename: sthistbypr97to99.pdf
@@ -51483,7 +51483,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.649926+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:30:31.901247+00:00'
+      analysed_at: '2026-12-05T12:38:18.608136+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbypr97to99.xls
   md5: b6257fdd0c15b633eb07d4e529a771e7
   filename: sthistbypr97to99.xls
@@ -51503,7 +51503,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.650614+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:30:53.034241+00:00'
+      analysed_at: '2026-12-05T12:38:46.360792+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst01to08.pdf
   md5: daa60062ba6d6f258538b2182bbc16e1
   filename: sthistbyst01to08.pdf
@@ -51523,7 +51523,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.651533+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:31:14.602216+00:00'
+      analysed_at: '2026-12-05T12:39:14.547907+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst01to08.xls
   md5: 4c977e13f720632debfc949af60da561
   filename: sthistbyst01to08.xls
@@ -51543,7 +51543,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.665778+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:31:35.628729+00:00'
+      analysed_at: '2026-12-05T12:39:42.210968+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst09.pdf
   md5: 2168e4435e55475537684ef00e046bec
   filename: sthistbyst09.pdf
@@ -51563,7 +51563,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.666444+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:31:57.213073+00:00'
+      analysed_at: '2026-12-05T12:40:10.026571+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst09.xls
   md5: 6e8ddd9c488210233a1a2b12bc23af2f
   filename: sthistbyst09.xls
@@ -51583,7 +51583,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.669959+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:32:18.330742+00:00'
+      analysed_at: '2026-12-05T12:40:38.295682+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst10.pdf
   md5: 8b34c6bafc295748c891aed0f494cb4d
   filename: sthistbyst10.pdf
@@ -51603,7 +51603,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.674080+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:32:39.952231+00:00'
+      analysed_at: '2026-12-05T12:41:06.551678+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst10.xls
   md5: fbffea459789428b1f993077e400e510
   filename: sthistbyst10.xls
@@ -51623,7 +51623,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.675579+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:33:01.077228+00:00'
+      analysed_at: '2026-12-05T12:41:34.434327+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst11.pdf
   md5: 5098a925fed91190d16a2b7a615aabcc
   filename: sthistbyst11.pdf
@@ -51643,7 +51643,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.677152+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:33:22.721857+00:00'
+      analysed_at: '2026-12-05T12:42:02.611942+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst11.xls
   md5: 2dcf51c3f1a9fa4e357467267fa76ca5
   filename: sthistbyst11.xls
@@ -51663,7 +51663,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.678174+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:33:43.853938+00:00'
+      analysed_at: '2026-12-05T12:42:30.688288+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst12.pdf
   md5: 2147b76870c381187d7397d20d874fc5
   filename: sthistbyst12.pdf
@@ -51683,7 +51683,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.679686+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:34:05.386384+00:00'
+      analysed_at: '2026-12-05T12:42:58.471218+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst12.xls
   md5: def8e10c8ca78654e098ffefde49d0a4
   filename: sthistbyst12.xls
@@ -51703,7 +51703,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.680725+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:34:26.482328+00:00'
+      analysed_at: '2026-12-05T12:43:26.549344+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst13.pdf
   md5: caffd4d008d0d2f4c143ecb74201115a
   filename: sthistbyst13.pdf
@@ -51723,7 +51723,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.682480+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:34:48.197208+00:00'
+      analysed_at: '2026-12-05T12:43:54.523503+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst13.xls
   md5: cfbdd4618330389d3fa4357befe3c505
   filename: sthistbyst13.xls
@@ -51743,7 +51743,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.683556+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:35:09.552878+00:00'
+      analysed_at: '2026-12-05T12:44:22.394312+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst14.pdf
   md5: 43b466c63310c4d121a88875d52ad9d1
   filename: sthistbyst14.pdf
@@ -51763,7 +51763,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.685048+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:35:31.275213+00:00'
+      analysed_at: '2026-12-05T12:44:50.127451+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst14.xls
   md5: d369f09162669c6dc07efd9660fff1c6
   filename: sthistbyst14.xls
@@ -51783,7 +51783,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.686006+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:35:52.399998+00:00'
+      analysed_at: '2026-12-05T12:45:18.149925+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst18.xlsx
   md5: a199212b2df111fc2e8c7ac37078e4bd
   filename: sthistbyst18.xlsx
@@ -51803,7 +51803,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.686901+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:36:13.834091+00:00'
+      analysed_at: '2026-12-05T12:45:45.639054+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst19.xlsx
   md5: 4f5df5770bf3356ae1b2b0a5fb28656c
   filename: sthistbyst19.xlsx
@@ -51823,7 +51823,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.687654+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:36:34.834164+00:00'
+      analysed_at: '2026-12-05T12:46:12.939447+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst20.xlsx
   md5: 872c97b02f0af8629451ff73d8df4edf
   filename: sthistbyst20.xlsx
@@ -51843,7 +51843,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.696709+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:36:56.272815+00:00'
+      analysed_at: '2026-12-05T12:46:40.085194+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst2000.pdf
   md5: 28598ffe00c27a7eaf3c7c3f730bcbad
   filename: sthistbyst2000.pdf
@@ -51863,7 +51863,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.697175+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:37:17.378053+00:00'
+      analysed_at: '2026-12-05T12:47:07.890205+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst2000.xls
   md5: 171dca4168876bfa6e9028af1eb71c3f
   filename: sthistbyst2000.xls
@@ -51883,7 +51883,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.698007+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:37:38.805059+00:00'
+      analysed_at: '2026-12-05T12:47:35.344433+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst21.xlsx
   md5: c81112c45e1f9cdf5fe592fd46a4b411
   filename: sthistbyst21.xlsx
@@ -51903,7 +51903,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.698678+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:37:59.678283+00:00'
+      analysed_at: '2026-12-05T12:48:02.965056+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst22.xlsx
   md5: 8afc291c1c4088a57e5caad55e374d12
   filename: sthistbyst22.xlsx
@@ -51923,7 +51923,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.699356+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:38:21.173037+00:00'
+      analysed_at: '2026-12-05T12:48:30.970745+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst23.xlsx
   md5: 39338c3166bd393080e34026cd905865
   filename: sthistbyst23.xlsx
@@ -51943,7 +51943,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.699975+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:38:42.154272+00:00'
+      analysed_at: '2026-12-05T12:48:58.777023+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst24.xlsx
   md5: faffc22009f2bb9c4d1f9bcaa1e70ac9
   filename: sthistbyst24.xlsx
@@ -51963,7 +51963,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.700642+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:39:03.589443+00:00'
+      analysed_at: '2026-12-05T12:49:26.555347+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst80to81.pdf
   md5: 50a53af604b49adf369732da5a96d14c
   filename: sthistbyst80to81.pdf
@@ -51983,7 +51983,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.701045+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:39:24.546173+00:00'
+      analysed_at: '2026-12-05T12:49:54.846013+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst80to81.xls
   md5: 94dc158bcd750dcd352ec6e7c3f7ee19
   filename: sthistbyst80to81.xls
@@ -52003,7 +52003,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.703206+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:39:45.935476+00:00'
+      analysed_at: '2026-12-05T12:50:22.425764+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst82to84.pdf
   md5: 261ca28cd0434fe53267d07d2bfd8d93
   filename: sthistbyst82to84.pdf
@@ -52023,7 +52023,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.704000+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:40:06.702102+00:00'
+      analysed_at: '2026-12-05T12:50:49.927531+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst82to84.xls
   md5: 39743142668db84735f0c840eefb2e53
   filename: sthistbyst82to84.xls
@@ -52043,7 +52043,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.705966+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:40:28.170109+00:00'
+      analysed_at: '2026-12-05T12:51:17.874844+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst85to87.pdf
   md5: 0737aea7ae7f1805f6f71277e07ef49a
   filename: sthistbyst85to87.pdf
@@ -52063,7 +52063,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.706418+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:40:49.081684+00:00'
+      analysed_at: '2026-12-05T12:51:45.894451+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst85to87.xls
   md5: 073c082e965ed7f01479edc531cb6634
   filename: sthistbyst85to87.xls
@@ -52083,7 +52083,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.707940+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:41:10.516266+00:00'
+      analysed_at: '2026-12-05T12:52:14.160010+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst88to90.pdf
   md5: 031f246fbd31a95e6b251001b63c3ce2
   filename: sthistbyst88to90.pdf
@@ -52103,7 +52103,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.708455+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:41:31.441955+00:00'
+      analysed_at: '2026-12-05T12:52:41.900441+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst88to90.xls
   md5: 5163329e02a190f82506a96732fb538c
   filename: sthistbyst88to90.xls
@@ -52123,7 +52123,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.710107+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:41:52.866821+00:00'
+      analysed_at: '2026-12-05T12:53:10.005857+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst91to93.pdf
   md5: 459bea22279d40839814d689155cd084
   filename: sthistbyst91to93.pdf
@@ -52143,7 +52143,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.710774+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:42:13.839669+00:00'
+      analysed_at: '2026-12-05T12:53:37.667848+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst91to93.xls
   md5: d8d84b72fc5375cedcf713ac97f6bded
   filename: sthistbyst91to93.xls
@@ -52163,7 +52163,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.711739+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:42:35.163578+00:00'
+      analysed_at: '2026-12-05T12:54:05.357330+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst94to96.pdf
   md5: 8eb6324fb6256af72c1a5e71c439d804
   filename: sthistbyst94to96.pdf
@@ -52183,7 +52183,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.712484+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:42:56.130500+00:00'
+      analysed_at: '2026-12-05T12:54:32.874571+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst94to96.xls
   md5: 48a90867080031cbe0b8d96ddaa62963
   filename: sthistbyst94to96.xls
@@ -52203,7 +52203,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.713371+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:43:17.496196+00:00'
+      analysed_at: '2026-12-05T12:55:00.448965+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst97to99.pdf
   md5: f2daecb674eb7b35196b35d9f39d8f92
   filename: sthistbyst97to99.pdf
@@ -52223,7 +52223,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.714056+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:43:38.386292+00:00'
+      analysed_at: '2026-12-05T12:55:27.766927+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/history/sthistbyst97to99.xls
   md5: ee293a621ff438f61560ef735b32ea06
   filename: sthistbyst97to99.xls
@@ -52243,7 +52243,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.715702+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:43:59.881562+00:00'
+      analysed_at: '2026-12-05T12:55:55.017203+00:00'
 - url: https://www.ed.gov/media/document/subaward-subcontract-professional-service-agreements-and-flow-through-pass-through-indirect-cost-rate-determinations-108540.pdf
   md5: 14222a94ee1c3a82e26062cb6379a76f
   filename: subaward-subcontract-professional-service-agreements-and-flow-through-pass-through-indirect-cost-rate-determinations-108540.pdf
@@ -52263,7 +52263,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.716091+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:44:20.759236+00:00'
+      analysed_at: '2026-12-05T12:56:22.488454+00:00'
 - url: https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2017/subcomitteedraft.pdf
   md5: 22facafe1ec3ea0e16f81322c4d7daa3
   filename: subcomitteedraft.pdf
@@ -52283,7 +52283,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.717217+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:44:42.271875+00:00'
+      analysed_at: '2026-12-05T12:56:50.012776+00:00'
 - url: https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2017/summarymeeting1accepted.pdf
   md5: 5b95bf2256243ac817c51269ff90bc5f
   filename: summarymeeting1accepted.pdf
@@ -52303,7 +52303,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.718018+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:45:03.177347+00:00'
+      analysed_at: '2026-12-05T12:57:17.594181+00:00'
 - url: https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2017/summarysession2.pdf
   md5: 74cf681993b86cbfe8305b65d5d4fd2e
   filename: summarysession2-0.pdf
@@ -52323,7 +52323,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.718602+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:45:24.511749+00:00'
+      analysed_at: '2026-12-05T12:57:45.094686+00:00'
 - url: https://www.ed.gov/sites/ed/files/www2.ed.gov/policy/highered/reg/hearulemaking/2017/summarysession2.pdf
   md5: 74cf681993b86cbfe8305b65d5d4fd2e
   filename: summarysession2.pdf
@@ -52343,7 +52343,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.719183+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:45:45.330123+00:00'
+      analysed_at: '2026-12-05T12:58:12.402712+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/budget20/justifications/t-chafl.pdf
   md5: 3f5667d743f6930ecffcf8150d4a6f26
   filename: t-chafl-0.pdf
@@ -52363,7 +52363,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.719753+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:46:06.690395+00:00'
+      analysed_at: '2026-12-05T12:58:39.412715+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/budget23/justifications/t-chafl.pdf
   md5: a3b2d1dea11419eda10fce1a8b21e53c
   filename: t-chafl.pdf
@@ -52383,7 +52383,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.720185+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:46:27.513770+00:00'
+      analysed_at: '2026-12-05T12:59:07.484404+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/budget24/justifications/t-fcc.pdf
   md5: b4dd1a8f46519f81bc1b71f45acc3391
   filename: t-fcc.pdf
@@ -52403,7 +52403,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.720618+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:46:48.890124+00:00'
+      analysed_at: '2026-12-05T12:59:35.237343+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/budget22/justifications/t-highered.pdf
   md5: 72464b57af6f106c74e070fd86afe743
   filename: t-highered.pdf
@@ -52423,7 +52423,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.723008+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:47:09.922643+00:00'
+      analysed_at: '2026-12-05T13:00:03.123896+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/budget21/justifications/t-howard.pdf
   md5: 8a0af098a37e5645ebf7b6fca4de3992
   filename: t-howard.pdf
@@ -52443,7 +52443,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.723637+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:47:31.175534+00:00'
+      analysed_at: '2026-12-05T13:00:30.529436+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/budget25/justifications/t-sloverview.pdf
   md5: 63f223320667c63e3e125c10c01edc34
   filename: t-sloverview.pdf
@@ -52463,7 +52463,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.724920+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:47:51.986266+00:00'
+      analysed_at: '2026-12-05T13:00:58.263924+00:00'
 - url: https://www.ed.gov/media/document/tennessee-part-c-dms-monitoring-report-september-11-2025-112405.pdf
   md5: bd3e7143d483bfd251266a4e7009cc2d
   filename: tennessee-part-c-dms-monitoring-report-september-11-2025-112405.pdf
@@ -52483,7 +52483,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.725997+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:48:13.373353+00:00'
+      analysed_at: '2026-12-05T13:01:26.084233+00:00'
 - url: https://www.ed.gov/media/document/three-rivers-ed-foundation-2020-107748.pdf
   md5: 043a4e8a9a2066a3c263c6fca8c6e5ef
   filename: three-rivers-ed-foundation-2020-107748.pdf
@@ -52503,7 +52503,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.726309+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:48:34.171514+00:00'
+      analysed_at: '2026-12-05T13:01:53.423233+00:00'
 - url: https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2017/thursdaydecember7transcript.docx
   md5: baf7367276d703cbd1ebcaf59d40d450
   filename: thursdaydecember7transcript.docx
@@ -52523,7 +52523,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.726667+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:48:55.618132+00:00'
+      analysed_at: '2026-12-05T13:02:20.430190+00:00'
 - url: https://www.ed.gov/media/document/title-i-sea-self-assessment-108184.pdf
   md5: b03612a6ab96817537bde992bf1f4fe6
   filename: title-i-sea-self-assessment-108184.pdf
@@ -52543,7 +52543,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.728034+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:49:16.607163+00:00'
+      analysed_at: '2026-12-05T13:02:47.986466+00:00'
 - url: https://www.ed.gov/sites/ed/files/fund/data/award/idea/2022partb/tn-2022b-letter.enclosures.pdf
   md5: 069847583179c2134a916b8de3acdfa8
   filename: tn-2022b-letter.enclosures.pdf
@@ -52563,7 +52563,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.729178+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:49:38.019094+00:00'
+      analysed_at: '2026-12-05T13:03:15.325637+00:00'
 - url: https://www.ed.gov/sites/ed/files/fund/data/award/idea/2022partc/tn-2022c-letter.enclosures.pdf
   md5: 7fd1bc0421fccad9a7b6fbde629eb5ef
   filename: tn-2022c-letter.enclosures.pdf
@@ -52583,7 +52583,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.730245+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:49:58.735298+00:00'
+      analysed_at: '2026-12-05T13:03:42.598676+00:00'
 - url: https://www.ed.gov/sites/ed/files/fund/data/award/idea/2023partb/tn-2023b-letter.enclosures.pdf
   md5: bef27bd47d015bcb24d3ed6d9aba1f34
   filename: tn-2023b-letter.enclosures.pdf
@@ -52603,7 +52603,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.731456+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:50:19.878797+00:00'
+      analysed_at: '2026-12-05T13:04:10.437727+00:00'
 - url: https://www.ed.gov/sites/ed/files/fund/data/award/idea/2023partc/tn-2023c-letter.enclosures.pdf
   md5: 08c1293c845a2afe370e045d319198f9
   filename: tn-2023c-letter.enclosures.pdf
@@ -52623,7 +52623,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.732705+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:50:40.504261+00:00'
+      analysed_at: '2026-12-05T13:04:38.099530+00:00'
 - url: https://www.ed.gov/sites/ed/files/2024-11/tn-2024b-letter.enclosures.pdf
   md5: 716edaf5121532d444220b8e7758ad01
   filename: tn-2024b-letter.enclosures.pdf
@@ -52643,7 +52643,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.734209+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:51:01.617504+00:00'
+      analysed_at: '2026-12-05T13:05:05.302583+00:00'
 - url: https://www.ed.gov/sites/ed/files/2024-11/tn-2024c-letter.enclosures.pdf
   md5: b04dee5ab6c3d7aa5f8a5c1d31e9bbb7
   filename: tn-2024c-letter.enclosures.pdf
@@ -52663,7 +52663,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.735628+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:51:22.394154+00:00'
+      analysed_at: '2026-12-05T13:05:32.708272+00:00'
 - url: https://www.ed.gov/sites/ed/files/policy/speced/guid/idea/monitor/sig-dispro-reports/part-b/2022/tn-sigdispro-2022.pdf
   md5: e152fafd35a3f5592b841d00252293a8
   filename: tn-sigdispro-2022.pdf
@@ -52683,7 +52683,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.740460+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:51:43.539134+00:00'
+      analysed_at: '2026-12-05T13:06:00.499132+00:00'
 - url: https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2017/toughlovejeffarthur27.pdf
   md5: e29779187dc50949c7d8f95a603a7fda
   filename: toughlovejeffarthur27.pdf
@@ -52703,7 +52703,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.747233+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:52:04.236627+00:00'
+      analysed_at: '2026-12-05T13:06:28.474213+00:00'
 - url: https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-1-am-113152.pdf
   md5: 4c2efc7cb72dc4026f3e7274c0e13355
   filename: transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-1-am-113152.pdf
@@ -52723,7 +52723,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.747985+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:52:25.397169+00:00'
+      analysed_at: '2026-12-05T13:06:56.337596+00:00'
 - url: https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-1-pm-113153.pdf
   md5: 3832bddc9ee6892d2e9860750a38793a
   filename: transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-1-pm-113153.pdf
@@ -52743,7 +52743,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.748769+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:52:46.078674+00:00'
+      analysed_at: '2026-12-05T13:07:24.076619+00:00'
 - url: https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-2-am-113154.pdf
   md5: aa35ac5098bf04a51ade5a78c2ff6b52
   filename: transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-2-am-113154.pdf
@@ -52763,7 +52763,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.749526+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:53:07.217977+00:00'
+      analysed_at: '2026-12-05T13:07:51.604662+00:00'
 - url: https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-2-pm-113155.pdf
   md5: 4c54f75af84c70c1ae623d6e732ac6f7
   filename: transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-2-pm-113155.pdf
@@ -52783,7 +52783,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.750225+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:53:28.030617+00:00'
+      analysed_at: '2026-12-05T13:08:19.106387+00:00'
 - url: https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-3-am-113156.pdf
   md5: 4b8f922a419a337f6506f9d1c9a5680a
   filename: transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-3-am-113156.pdf
@@ -52803,7 +52803,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.750952+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:53:49.301361+00:00'
+      analysed_at: '2026-12-05T13:08:47.141786+00:00'
 - url: https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-3-pm-113157.pdf
   md5: 1c3b90254ac294998fec7459b85e98b3
   filename: transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-3-pm-113157.pdf
@@ -52823,7 +52823,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.751586+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:54:10.026055+00:00'
+      analysed_at: '2026-12-05T13:09:14.765550+00:00'
 - url: https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-4-am-113158.pdf
   md5: 7d6e656e60f931eb6d7928e87016f076
   filename: transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-4-am-113158.pdf
@@ -52843,7 +52843,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.752236+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:54:31.272299+00:00'
+      analysed_at: '2026-12-05T13:09:42.106632+00:00'
 - url: https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-4-pm-113159.pdf
   md5: 3fe8d6a5c9c47a1bdc11c43bbe487849
   filename: transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-4-pm-113159.pdf
@@ -52863,7 +52863,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.752663+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:54:51.909793+00:00'
+      analysed_at: '2026-12-05T13:10:09.460171+00:00'
 - url: https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-5-am-113160.pdf
   md5: 5ceb594292b456f8332490dde10f1ea4
   filename: transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-5-am-113160.pdf
@@ -52883,7 +52883,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.753304+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:55:13.066074+00:00'
+      analysed_at: '2026-12-05T13:10:37.019671+00:00'
 - url: https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-5-pm-113161.pdf
   md5: 16187d9c94e7725e48f7eba6f1702be6
   filename: transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-5-pm-113161.pdf
@@ -52903,7 +52903,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.753776+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:55:33.722443+00:00'
+      analysed_at: '2026-12-05T13:11:04.310690+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/offices/list/ope/trio/trio50anniv-factsheet.pdf
   md5: 3dda7a65fa4991a83901557d44742c92
   filename: trio50anniv-factsheet.pdf
