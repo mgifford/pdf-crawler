@@ -932192,271 +932192,25 @@
       - 'title, tagged, fonts:/IXMNXI+AGaramondPro-BoldItalic, /GUNBVM+AGaramondPro-Regular,
         /XWZZZE+AGaramondPro-Bold, /CWIDRU+AGaramondPro-Italicuntagged-images, annotations-untagged, '
       analysed_at: '2026-11-06T17:04:11.957109+00:00'
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://www.thinkingfoundation.org/research/action_research/pdf/2005oct-AASL-actionresearch.pdf
-  md5: 3c6eb1767152b1215c3bb5aaaf2fa633
-  file_hash: 106ae9df58460848bcc86644c9310c89ae41f59550fdf91cde02cf9e3256d59f
-  file_size_bytes: 407384
+  md5: 7bbdd80e8fe44143ff46c82eb273f79c
+  file_hash: 391453ec5c857a2a6037a7c9ce56ff3767e292c4333344806337a9b21410728d
+  file_size_bytes: 399133
   filename: 2005oct-AASL-actionresearch.pdf
   site: lib.hoover.mcdaniel.edu
-  crawled_at: '2026-11-06T14:29:05.408129+00:00'
-  status: analysed
-  report:
-    Site: lib.hoover.mcdaniel.edu
-    File: 2005oct-AASL-actionresearch.pdf
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    StructTreeRootPresent: null
-    MarkedAsTagged: null
-    TaggedContentTest: null
-    UntaggedContentCount: null
-    UntaggedContentSummary: null
-    UntaggedWhitespaceContentCount: null
-    UntaggedWhitespaceContentSummary: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Form: null
-    xfa: null
-    FormFieldCount: null
-    FormFieldSummary: null
-    FormsTest: null
-    FieldsWithoutDescription: null
-    TaggedFormFieldsTest: null
-    TaggedFormFieldIssues: null
-    AnnotationsFound: null
-    AnnotationCount: null
-    AnnotationSubtypeCounts: null
-    LinkAnnotationCount: null
-    WidgetAnnotationCount: null
-    TaggedAnnotationsTest: null
-    TaggedAnnotationIssues: null
-    AnnotationSummary: null
-    LinkStructureCount: null
-    ExternalLinkAnnotationCount: null
-    InternalLinkAnnotationCount: null
-    AnnotationPagesWithLinks: null
-    HidesAnnotationTest: null
-    HidesAnnotationIssues: null
-    ImageObjectsFound: null
-    PagesWithImages: null
-    FiguresFound: null
-    FiguresWithAlt: null
-    FiguresWithEmptyAlt: null
-    FiguresWithActualTextOnly: null
-    FiguresWithoutAlt: null
-    FiguresAltTextTest: null
-    FiguresAltTextIssues: null
-    NestedAltTextTest: null
-    NestedAltTextIssues: null
-    HeadingsTest: null
-    HeadingCount: null
-    HeadingSequence: null
-    HeadingIssues: null
-    ListsTest: null
-    ListCount: null
-    InvalidListItemParents: null
-    InvalidListChildren: null
-    MalformedListNodes: null
-    TablesTest: null
-    TableCount: null
-    InvalidTRParents: null
-    InvalidCellParents: null
-    TablesWithoutHeaders: null
-    IrregularTables: null
-  errors:
-  - 'PdfError: crawled_files/lib.hoover.mcdaniel.edu/2005oct-AASL-actionresearch.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  crawled_at: '2026-12-05T17:38:23.639699+00:00'
+  status: pending
+  report: null
+  errors: []
   analyses:
     original:
-      status: analysed
-      report:
-        Site: lib.hoover.mcdaniel.edu
-        File: 2005oct-AASL-actionresearch.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        ImageAltTextTest: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        FormsTest: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        Form: null
-        xfa: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Title: null
-        Author: null
-        Subject: null
-        Keywords: null
-        Description: null
-        Pages: null
-        Words: null
-        Images: null
-        fonts: null
-        numTxtObjects: null
-      errors:
-      - 'PdfError: crawled_files/lib.hoover.mcdaniel.edu/2005oct-AASL-actionresearch.pdf:
-        unable to find trailer dictionary while recovering damaged file'
-      analysed_at: '2026-11-06T14:34:41.978432+00:00'
-    bloom:
-      status: analysed
-      report:
-        Site: lib.hoover.mcdaniel.edu
-        File: 2005oct-AASL-actionresearch.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        StructTreeRootPresent: null
-        MarkedAsTagged: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Pages: null
-        Form: null
-        xfa: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FormsTest: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        ImageObjectsFound: null
-        PagesWithImages: null
-        FiguresFound: null
-        FiguresWithAlt: null
-        FiguresWithEmptyAlt: null
-        FiguresWithActualTextOnly: null
-        FiguresWithoutAlt: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
-      errors:
-      - 'PdfError: crawled_files/lib.hoover.mcdaniel.edu/2005oct-AASL-actionresearch.pdf:
-        unable to find trailer dictionary while recovering damaged file'
-      analysed_at: '2026-11-06T17:04:47.916018+00:00'
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
   link_text: Implementing and Promoting Library Programs Through Action Research
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://hoover.mcdaniel.edu/archives/BAWHill.pdf
   md5: 55cdb1e3843f8a22fd5ab8490267359d
   file_hash: 95481784b0529f744ddd3967fbbbf835521f192605afad2b534230cd6ac2952a
@@ -932721,7 +932475,7 @@
       - 'tagged, untagged-images, '
       analysed_at: '2026-11-06T17:05:24.233232+00:00'
   link_text: Black & White - My Time on The Hill
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://cla.ca/wp-content/uploads/BOYA-past-winners.pdf
   md5: 5269ab38d4b2268765870d3e8288bae2
   file_hash: f5c56ab51c640b2e2e070989e073b8cf6cda673fa4ccbd820c95614b5e568c43
@@ -933157,7 +932911,7 @@
       analysed_at: '2026-11-06T17:06:00.461363+00:00'
   link_text: Book of the Year for Children Award (from Canadian Library Association)
     This link opens in a new window
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://hoover.mcdaniel.edu/archives/CHill.pdf
   md5: b9b8789f8de43bc39f4bbb67058ab32c
   file_hash: c20cb586bcd30ac94c0cc4b001db2eb80e1945f2cb652e4dc10a75ce0196ddbc
@@ -933422,7 +933176,7 @@
       - 'tagged, untagged-images, '
       analysed_at: '2026-11-06T17:06:36.553233+00:00'
   link_text: Color - My Time on The Hill
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://www.mammalsociety.org/uploads/committee_files/CurrentGuidelines.pdf
   md5: 9ba222908d071ffd599859f7ef3a2ae2
   file_hash: b4cb6f3a49c8a39ca059469783e70d611d5de26d04a63c05c6246ecf0b29e8c6
@@ -935364,7 +935118,7 @@
       analysed_at: '2026-11-06T17:07:13.254162+00:00'
   link_text: Guidelines of the American Society of Mammalogists for the use of wild
     mammals in research and education (2016 rev) This link opens in a new window
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://hoover.mcdaniel.edu/archives/Dorothy%20Elderdice.pdf
   md5: 32eda4435078a8ba882abf9f33c39c51
   file_hash: 4e7d144870a6e804367e2baa09072b24d897a97748f71ea34a4a78cbefe1888f
@@ -935631,7 +935385,7 @@
         Roman,Bold, /Symbol, /Times New Roman,Italic, /Arialheadings-none, '
       analysed_at: '2026-11-06T17:07:49.364069+00:00'
   link_text: Dorothy Elderdice
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://files.eric.ed.gov/fulltext/ED615895.pdf
   md5: 2fdd893acd989ab046b1ec05dbd7e74b
   file_hash: 578f79da8c6bfdec18303851ee7de2f07cdf64ae86c28da3eb80aebdcbb85998
@@ -936538,7 +936292,7 @@
       analysed_at: '2026-11-06T17:08:26.203639+00:00'
   link_text: Understanding and Promoting Student Financial Wellness This link opens
     in a new window
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://erenweb.org/wp-content/uploads/2011/07/GUIDELINES-FOR-USE-OF-LIVE-AMPHIBIANS-AND-REPTILES-IN-FIELD-RESEARCH.pdf
   md5: ab7fdfaf04c3797613aee584e98c0f25
   file_hash: f901f935ee44a44e7d70671058b678e9d67ab78e26ffa95eb925c763a73a3ad6
@@ -936809,7 +936563,7 @@
       analysed_at: '2026-11-06T17:09:02.912341+00:00'
   link_text: Guidelines for use of Live Amphibians and Reptiles in Field Research
     (2011 rev) This link opens in a new window
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://hoover.mcdaniel.edu/archives/GreenTerror.pdf
   md5: 9ae2ae6b1f3fc1840dff12bf46ec3d4c
   file_hash: 39218bb25a26e7f04a5736d4a461b4f2c8b6adb8dbfbda08f7acdb39b49a4b33
@@ -937074,7 +936828,7 @@
       - 'tagged, untagged-images, '
       analysed_at: '2026-11-06T17:09:39.787275+00:00'
   link_text: Historic Green Terror
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://hoover.mcdaniel.edu/archives/Greetings.pdf
   md5: 1e25b79f671ed26551a3f52eac72dec9
   file_hash: 3c98ae4b3294629905cf485c7f739ce5fbbcface178b2e38664b23932881f70d
@@ -937339,7 +937093,7 @@
       - 'tagged, untagged-images, '
       analysed_at: '2026-11-06T17:10:16.785431+00:00'
   link_text: Greetings Future Terrors
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill1989-90.pdf
   md5: d93b81fb353bb3d3da2bf993e22ff49d
   file_hash: 7c00d8737140dc2ae26a45fa851ffe486760791f3442279e713a12c477834b1a
@@ -937528,6 +937282,7 @@
         run.'
       analysed_at: '2026-11-06T17:10:52.864408+00:00'
   link_text: Ellen Elmes
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: http://journals.ieeeauthorcenter.ieee.org/wp-content/uploads/sites/7/IEEE-Editorial-Style-Manual-for-Authors.pdf
   md5: d08cf50876ea55514f2dc94a2dcde6e6
   file_hash: 4891f9e7ae600ddc57628d46b242f5319b8924789841aac33b847001c2bedaba
@@ -938255,7 +938010,7 @@
         /FAAAAA+TimesLTPro-Roman, /GAAAAA+TimesLTPro-Italic, /BAAAAA+TimesNewRomanPSMT,
         /DAAAAA+TimesNewRomanPS-ItalicMTuntagged-images, annotations-untagged, '
       analysed_at: '2026-11-06T17:11:29.322675+00:00'
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://cdn-files.nsba.org/s3fs-public/reports/NSBA_CPE_Early_Literacy_Layout_2015.pdf?pYhLHZ6Ya_uETATcGHqsYf7sJOXBzfp7
   md5: a8d07fe2d3282864c98765f1b20e2089
   file_hash: ae7b847c81414cc4b2ea3b2032a3ab7ab033dd5397976069131c9e44a7960cc6
@@ -938729,7 +938484,7 @@
       analysed_at: '2026-11-06T17:12:06.116232+00:00'
   link_text: 'Learning to read, reading to learn: Why third grade is a pivotal year
     for mastering literacy'
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://www.asanet.org/wp-content/uploads/savvy/documents/teaching/pdfs/Quick_Tips_for_ASA_Style.pdf
   md5: 973233636695bf645004d0d4eef69874
   file_hash: 4107c98fc13d3615a16383869c7e758282e7f1c59e8054a0a297c056b9b2540e
@@ -939018,7 +938773,7 @@
         headings-none, annotations-tagging-fail, '
       analysed_at: '2026-11-06T17:12:43.428568+00:00'
   link_text: ASA from the ASA This link opens in a new window
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: http://www.idahotc.com/Portals/45/Signed%20Reading%20Fluency%20Rubric.pdf
   md5: 0579b17b81fb1013e56a478a3d72f9fb
   file_hash: b1c687b52002f58fbf75496af05259639dea6544e2a23a156eca85c6158021ef
@@ -939285,7 +939040,7 @@
         Corsiva,Italic, /Times New Romanheadings-none, '
       analysed_at: '2026-11-06T17:13:20.409083+00:00'
   link_text: Signed reading fluency rubric for deaf children
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://hoover.mcdaniel.edu/archives/SnapshotontheHill.pdf
   md5: 9219abb5f77051a0acff0f0050ac86ec
   file_hash: 4fa9980c7ea87d437be930847ce57347bbc40ec7a85e36543bd01fe5235b8627
@@ -939550,7 +939305,7 @@
       - 'tagged, untagged-images, '
       analysed_at: '2026-11-06T17:13:58.051188+00:00'
   link_text: Snapshot on The Hill
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://www.utoledo.edu/offices/rocketwellness/docs/Tips%20on%20Improving%20Occupational%20Wellness.pdf
   md5: 943acd5324bec02d933a362c81b97b1d
   file_hash: 984169cfdaec591cf5b7a43d057f3e33c8715b869d1b4e08cf86c6597997047e
@@ -939814,7 +939569,7 @@
         unable to find trailer dictionary while recovering damaged file'
       analysed_at: '2026-11-06T17:14:34.459462+00:00'
   link_text: Tips on Improving Occupational Wellness This link opens in a new window
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://www.nal.usda.gov/sites/default/files/page-files/Worksheet_Alternatives%20Literature%20Searching.pdf
   md5: 8f352ea513c3de1c678fec9b1580561b
   file_hash: ed580833da5460a0a430e8653d03bc5951c481444e27faed2b700b8ea8129f85
@@ -940263,7 +940018,7 @@
         /AGCSDX+ArialMT, /QHYFTR+Calibri-Light, /AJWIDX+SymbolMT
       analysed_at: '2026-11-06T17:15:11.048934+00:00'
   link_text: worksheet
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1893.pdf
   md5: 4550840d94c25a8bb537ff724e3067d8
   file_hash: 2efabad516ac828aa6a88a45917ea9b6bb7339f5011d76d572894b78101ba59d
@@ -940532,7 +940287,7 @@
         /Arial-BoldItalicMT, /TimesNewRomanPSMT, /CourierNewPSMTuntagged-images, '
       analysed_at: '2026-11-06T17:15:48.115468+00:00'
   link_text: The Aloha
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://infoweb.newsbank.com/apps/news/sites/default/files/assets/aahx-help-documentation.pdf
   md5: 540a680c0fae3129683f97d095945093
   file_hash: 06799e8d8a7883a2116ffdbc021ebebecdb0695c93dec186740b28a5822476e8
@@ -942553,7 +942308,7 @@
         /BCDMEE+Calibri, /BCDFEE+Webdings, /TimesNewRomanPSMTfigures-alt, annotations-tagging-fail, '
       analysed_at: '2026-11-06T17:16:25.601918+00:00'
   link_text: This link opens in a new window
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://usa.ipums.org/usa/resources/voliii/pubdocs/2010/2010%20Census%20Briefs/c2010br-06.pdf
   md5: 9e9ff365e02cda9f8b6d324378eb771c
   file_hash: 97d2f5bfa0a30309951ab041f3c78b2d7c50772c529aa27bc8bd29c0717fae02
@@ -943093,7 +942848,7 @@
         /ArialMT, /TimesNewRomanPS-BoldMT, /TimesNewRomanPSMTuntagged-images, '
       analysed_at: '2026-11-06T17:17:43.915615+00:00'
   link_text: Ecological perspectives and wellness. This link opens in a new window
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://www.mcdaniel.edu/campus-map
   md5: 6e1e9c0a1b52eb53c20620f522640e25
   file_hash: 011919b56ff1d1d9fcb2bb5839d971b2012cef07f4d5eea30639871b606a527c
@@ -943359,7 +943114,7 @@
       - 'title, tagged, fonts:/KSUIPY+Graphik-Regular, /KSUIPY+Graphik-Semibold, /KSUIPY+MyriadPro-It,
         /KSUIPY+GraphikCond-Bold, /KSUIPY+GraphikCond-Regular, /KSUIPY+Graphik-Mediumuntagged-images, '
       analysed_at: '2026-11-06T17:18:20.665323+00:00'
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://dnr.maryland.gov/criticalarea/Documents/chesapeakenatives.pdf
   md5: 23c18434601058aec3e048d82559b74d
   file_hash: e29910e9d74bdb676080cc9c3e2cfa9a5532cf7924eef14013aba3402a6ee5aa
@@ -943629,7 +943384,7 @@
       analysed_at: '2026-11-06T17:18:57.450646+00:00'
   link_text: 'Native plants for wildlife habitat and conservation landscaping : Chesapeake
     Bay Watershed'
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: http://www.smmcta.com/uploads/9/9/4/2/9942134/common_core_toolkit_nea.pdf
   md5: a94f795ed9cb7e28d0696bd14e004099
   file_hash: 08e80925355ad8efbc8f0fa7a4f3aeb8f816ee55e6628fcdb95a94b227db9440
@@ -944266,7 +944021,7 @@
         headings-none, '
       analysed_at: '2026-11-06T17:20:11.620426+00:00'
   link_text: preamble to the World Health Organization’s 1948 constitution
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://www.apa.org/pubs/databases/training/ebsco.pdf
   md5: 8341c784dc318daf47ee7e146ae0d038
   file_hash: 3b4268edf91d71706aa326b0421a15ef38834f049b04e08af2d87d3f9423e5d5
@@ -946756,7 +946511,7 @@
         /TimesNewRomanPS-BoldMT, /LJZTEW+Calibri, /TimesNewRomanPSMTtables-fail, '
       analysed_at: '2026-11-06T17:21:41.902039+00:00'
   link_text: List of Classes This link opens in a new window
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://library.samhsa.gov:443/sites/default/files/sma16-4958.pdf
   md5: 707b240746d53f7f7c51ce5b5143b394
   file_hash: 0cff5437fcf5371db6eee0bb79377417aa60d3624000ff88c66f0e7bc47995ce
@@ -947230,7 +946985,7 @@
       analysed_at: '2026-11-06T17:22:18.854447+00:00'
   link_text: 'Creating a Healthier Life: A Step-by-Step Guide to Wellness This link
     opens in a new window'
-  notes: Full site scan
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5331.pdf
   md5: 2511503a7b0e3cac5f0592211bde095f
   file_hash: 8617230429236737704c0e0d1ded9d03a3fc20e34109fc253cf5d3cfae20861f
@@ -1012337,3 +1012092,3099 @@
       errors: []
       analysed_at: null
   link_text: City of Truth or Consequences Zoning Map
+- url: https://gothicjournal.com/130520%20GRLL%20Press%20Release.pdf
+  md5: a590b195d7129fa0fa758c43da73655a
+  file_hash: dbf465ee6df9ba4e40c3320154aa4bed47dadfc3a6082658ad75e652e5443a10
+  file_size_bytes: 63847
+  filename: 130520%20GRLL%20Press%20Release.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:23.630405+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: press release
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/BlackandWhite1924-25.pdf
+  md5: d3108fed0726344006c9872f2ce14da8
+  file_hash: 102c7fe51541a09f9282d806cabe9ee57a268cb08d054fdd11adc9f2446f0534
+  file_size_bytes: 24567955
+  filename: BlackandWhite1924-25.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:23.700501+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Black and White, 1924-1925
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/BlackandWhite1924.pdf
+  md5: 06e2676f1ff7657d1e317e303b058f70
+  file_hash: 5629e9176fd2088f0020e0a94b7e14e82c34e5ec5f78397d4013b2d53a847ffb
+  file_size_bytes: 16773055
+  filename: BlackandWhite1924.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:23.737012+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Black and White, 1924
+- url: https://hoover.mcdaniel.edu/archives/Board%20of%20Trustees%20Mtgs.pdf
+  md5: 324ccb2c0f89761e8d8c079a7778dcc0
+  file_hash: 99071ec51b63a23b315ec5b91e5b6856bf67dd035a064563d9c5e9252471692d
+  file_size_bytes: 118474
+  filename: Board%20of%20Trustees%20Mtgs.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:23.742263+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Board of Trustee Minutes
+- url: https://hoover.mcdaniel.edu/archives/FindingAids/Charles%20W%20Havens%20Papers.pdf
+  md5: 872a001945143f3df00931ecd3243d74
+  file_hash: 18d0eaf5cd2ab4381355d4eb33edfb2a2ff5e9bb38d0025121abb93b9169dae8
+  file_size_bytes: 351964
+  filename: Charles%20W%20Havens%20Papers.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:23.756527+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Charles W. Havens Papers Finding Aid
+- url: https://hoover.mcdaniel.edu/archives/FindingAids/Dorothy%20Elderdice%20Finding%20Aid.pdf
+  md5: f3ef1529245f8f11d1daf331cf0d6fc1
+  file_hash: bdc9c629c8a29c55593d3a643ee34328a348f3ea81f14e6c5a41ae8b48c4fcd7
+  file_size_bytes: 382997
+  filename: Dorothy%20Elderdice%20Finding%20Aid.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:23.761540+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Dorothy Elderdice Papers Finding Aid
+- url: https://hoover.mcdaniel.edu/archives/Schofield/FormativeYears1866-1947.pdf
+  md5: 71f8a290adbf9c33fc8728529eb9a243
+  file_hash: 73336f173e77e5ad6e82b382bfc1b665a50df869824d0b21c48ac59734c37a44
+  file_size_bytes: 20763417
+  filename: FormativeYears1866-1947.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:23.818441+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Schofield, Samuel Biggs – "The Formative Years"
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/FreePress200809.pdf
+  md5: 7dd947f6eb8a5e980b543abad5d65bbf
+  file_hash: d59c72d94443b2dc067cccee506197e5ed54bc51a1e4cef51e90b2c59c13ec33
+  file_size_bytes: 72820067
+  filename: FreePress200809.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:23.964387+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2008-2009
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/FreePress2010-11.pdf
+  md5: b68099a664f07464b1ab611e0b85cafc
+  file_hash: e011845f4c2e965f53d1670db350b717925d44ea2c85f5fc74c444268b6b4a73
+  file_size_bytes: 69131287
+  filename: FreePress2010-11.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:24.104889+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2010-2011
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/FreePress201213.pdf
+  md5: 2f0b21d9ef9ab6e2cc4b160632ca698b
+  file_hash: 230d102eddb17d70228de398f22acac2c4b04e8e1c547a66ad2c42beb1fce81c
+  file_size_bytes: 70710956
+  filename: FreePress201213.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:24.248169+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2012-2013
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/FreePress201314.pdf
+  md5: a55a4170b9f8c745b5e480cd44ded528
+  file_hash: 589def7f44043912dc48ff6e8d6c0784f08fcd36a8ed73eb3e8e7e5ecef9ba55
+  file_size_bytes: 54679607
+  filename: FreePress201314.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:24.360294+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2013-2014
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/FreePress201415.pdf
+  md5: f30605c1b78dec27bb69755835fad39a
+  file_hash: 3074db8039176a0c394a7514db4e6c9c44c12614f551293ecc3a5c32d4293fcb
+  file_size_bytes: 61326481
+  filename: FreePress201415.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:24.485265+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2014-2015
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/FreePress201516.pdf
+  md5: f6de266e2a9ee36a0a2005db48c31e1d
+  file_hash: 17e61d74a4a360a84c01705b73aefe491125849b7f9399f113fa5aa5ad4f4be3
+  file_size_bytes: 58924465
+  filename: FreePress201516.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:24.605664+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2015-2016
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/FreePress201617.pdf
+  md5: d803af3c10b46127b193a043afbd7ea0
+  file_hash: 4c52e860c9031a8322a65cf612d8e87f7a022a02d4b9b645691b5163a7e709f6
+  file_size_bytes: 92766588
+  filename: FreePress201617.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:24.791940+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2016-2017
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/FreePress20172018.pdf
+  md5: 9ac1aca18bc7c2d8b4f9301886c5a4f2
+  file_hash: 8fb7427ddbed38fa1f1b5291da3e94048838704c09e76295e42008bc0a68053c
+  file_size_bytes: 154167099
+  filename: FreePress20172018.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:25.097773+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2017-2018
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/FreePress201819.pdf
+  md5: e1b5c93dd0f0466db980a747b8ce253c
+  file_hash: 7f48006cb2cf8392445002258cc01c8965c9b0a8bee1eadf049c02a992ba6fd6
+  file_size_bytes: 116273315
+  filename: FreePress201819.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:25.329523+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2018-2019
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/FreePress20192020.pdf
+  md5: 050caebe304ec9dd07688d87482e422a
+  file_hash: 34fc263107565e9ccb1501e3dcc58a55639db36d8d37fd9e955103d4ec1faea6
+  file_size_bytes: 65978294
+  filename: FreePress20192020.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:25.463628+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2019-2020
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/FreePress202021.pdf
+  md5: 5f0e68c7fb2c8f2bc870d48385cccfc2
+  file_hash: 4c34a53831d36b0717edffd27afd5fa50a26629f0f5f472efd362d7eca1defb5
+  file_size_bytes: 76714118
+  filename: FreePress202021.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:25.618549+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2020-2021
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/FreePress202122.pdf
+  md5: 1abc686d75fcd49b8e86851aa79c3038
+  file_hash: a12bba81d1ef20992780f75595f2f3eccd62d9a2bba3fc2de509126278d3812e
+  file_size_bytes: 77002442
+  filename: FreePress202122.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:25.774072+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2021-2022
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/FreePress20222023.pdf
+  md5: 6ad642b0863c92bca3630a3fcc2f7436
+  file_hash: e4917550dc44fe78bad258c0b67d51392957504242f1d34df650ba4657ef7446
+  file_size_bytes: 25862904
+  filename: FreePress20222023.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:25.830149+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2022-2023
+- url: https://hoover.mcdaniel.edu/archives/GCatalogs/GCat2001-03.pdf
+  md5: 89ffcc546f05e08da17bd6c1bcd905e7
+  file_hash: d8249f4333e6018540e8ae708b4ebceb7764ca9ac2336d235ccf90c718de21b1
+  file_size_bytes: 36371788
+  filename: GCat2001-03.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:25.905532+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Grad. Catalog, 2001-2003
+- url: https://hoover.mcdaniel.edu/archives/GCatalogs/GCat2003-05.pdf
+  md5: b7d765b682f066c00728462594d0d055
+  file_hash: 6e0399431ec872b2ed4faed458b7559aedb04fdc7007e483de7d8b463031abe1
+  file_size_bytes: 34041309
+  filename: GCat2003-05.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:25.976997+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Grad. Catalog, 2003-2005
+- url: https://hoover.mcdaniel.edu/archives/GCatalogs/GCat2005-07.pdf
+  md5: e1420fac31fb006b5aae375becf8a5a4
+  file_hash: 6ad97865ccd79863b20bfbc2013e97f6ae8041244277c151a66bf3610dd8655d
+  file_size_bytes: 35827002
+  filename: GCat2005-07.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:26.052151+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Grad. Catalog, 2005-2007
+- url: https://hoover.mcdaniel.edu/archives/GCatalogs/GCat2007-09.pdf
+  md5: bcb990f0fe7c48b534bad4ba089d8f6b
+  file_hash: 08a9e43937e8f3c52a621df208af7774377dc06176ae4b76189a2560a1a84dd0
+  file_size_bytes: 38558385
+  filename: GCat2007-09.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:26.133072+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Grad. Catalog, 2007-2009
+- url: https://hoover.mcdaniel.edu/archives/Exhibits/GillSB.pdf
+  md5: b3d3191795d10b89caec9d8351acba52
+  file_hash: 71fb237ce16c67ea31b2f14af4a859111c26eff6afa45006d7a4cc1364878589
+  file_size_bytes: 35601779
+  filename: GillSB.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:26.211136+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Class of 1910 – Robert J. Gill
+- url: https://hoover.mcdaniel.edu/archives/H.%20L.%20Mencken.pdf
+  md5: 588a4edd00e88e073c1ef318a08bed9b
+  file_hash: 9c84785a5131a1e155935368b5d1373c967443a11dd9860e3ed8b2da203d3118
+  file_size_bytes: 71959
+  filename: H.%20L.%20Mencken.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:26.240536+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: H. L. Mencken Special Collection
+- url: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2011.pdf
+  md5: 573ded5dbb62c50b37f431215b417a6a
+  file_hash: cee457b346b8228d5eba03f167176e03e9eac676cf6caa0d165b880f66116d82
+  file_size_bytes: 35466380
+  filename: Hill2011.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:26.371802+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Hill, 2011 This link opens in a new window
+- url: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2012.pdf
+  md5: 31cefff4296495f2cd03b2ab87b93091
+  file_hash: 4f053506323f91a7dbd15581064531f25d987783292f4348400db78a15ee668a
+  file_size_bytes: 242576426
+  filename: Hill2012.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:26.849031+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Hill, 2012 This link opens in a new window
+- url: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2013.pdf
+  md5: e5712ec3dfbdf7f6236a21943f62c500
+  file_hash: 43b25dca8817d2a93ee59be5b8b79eca9acc13f183c308357aa356be312cf717
+  file_size_bytes: 279586426
+  filename: Hill2013.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:27.398598+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Hill, 2013 This link opens in a new window
+- url: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2014.pdf
+  md5: bb68b857d633572376a30602031a3f0a
+  file_hash: 2521cf10190b60ddf5f95f169c30ad00dd5d59a68d294afe61a7124c6c70b184
+  file_size_bytes: 269862745
+  filename: Hill2014.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:27.929178+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Hill, 2014 This link opens in a new window
+- url: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2015.pdf
+  md5: 3979bb86efaf41a5fe85504c3889657d
+  file_hash: b0c5ef78809f83c89aa917bfb4df61bbde0ac267f9945470836bc2385a62a148
+  file_size_bytes: 194851150
+  filename: Hill2015.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:28.314278+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Hill, 2015 This link opens in a new window
+- url: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2016.pdf
+  md5: 374239bf0bdf4ffe91625380aa49ddf6
+  file_hash: 5ee0ba649118fb4861f0a18d35da6242868bbe2ab1d6cfa6d04dc4d4373ae5c4
+  file_size_bytes: 281402812
+  filename: Hill2016.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:28.868192+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Hill, 2016 This link opens in a new window
+- url: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2017.pdf
+  md5: 5ce747b5d3aa96eac14ac913d044ad1a
+  file_hash: afb2a656f6fcbf5ccaa543c41c35034bb1c83615abb7adc1b7e9dc85210fbf47
+  file_size_bytes: 272341203
+  filename: Hill2017.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:29.403882+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Hill, 2017 This link opens in a new window
+- url: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2018.pdf
+  md5: d41737e163bbe648cb7749e01fd4d6fc
+  file_hash: ee8f24fda8a389788145ccd5502f98bd6766d736abc6b932f1e5a4f4cbfbfed1
+  file_size_bytes: 274694720
+  filename: Hill2018.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:29.944022+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Hill, 2018 This link opens in a new window
+- url: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2019.pdf
+  md5: c37b85fc4532cd668e309aa816988b74
+  file_hash: 340e54e04b412c9fa644ae1c4b6d0566d36926d6473a97c48e39fc0e26c9e6c8
+  file_size_bytes: 256369048
+  filename: Hill2019.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:30.448577+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Hill, 2019 This link opens in a new window
+- url: https://hoover.mcdaniel.edu/archives/MacCornackCollectionCirculation.pdf
+  md5: 0375e397d6d0858dcd3d73509dd31438
+  file_hash: 1667b0f8e2a8cf5eee12f7510f795d3218a2cfd913080186cdf779c9ed0aa615
+  file_size_bytes: 163529
+  filename: MacCornackCollectionCirculation.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:30.457495+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: List of Circulating MacCornack Books
+- url: https://hoover.mcdaniel.edu/archives/archives/McDaniel%20Original%20Record%20Groups.pdf
+  md5: 21b87b864455df8e9201e4d9923671dd
+  file_hash: ca7d4a048c1a480f3d34d79166e9567ef731a9ec8086f6c0ffb854b03bfa4592
+  file_size_bytes: 228268
+  filename: McDaniel%20Original%20Record%20Groups.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:30.459758+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: here
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/McDanielFreePress2005-06.pdf
+  md5: 452ad672720d0c05d5cc0dbade4f8f43
+  file_hash: df30e1e7b2999391290d19713d2e12b15bc72f611bf95a185e848b9a69b98e61
+  file_size_bytes: 57715307
+  filename: McDanielFreePress2005-06.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:30.573948+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2005-2006
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/McDanielFreePress2006-07.pdf
+  md5: 16dfce7e65974f0e5d01446d35785693
+  file_hash: 256c0e282b8fb24dbc43d956fee7765877cc847757ef4ec8786e020f0800c445
+  file_size_bytes: 77727976
+  filename: McDanielFreePress2006-07.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:30.730869+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2006-2007
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/McDanielFreePress2007-08.pdf
+  md5: 3d890d2940a72b50f0437e18f25d689f
+  file_hash: 6e58491b70271ee8a562bcb3df456b020f4e5c491ad3903e9630002b5dfdcca6
+  file_size_bytes: 69472896
+  filename: McDanielFreePress2007-08.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:30.871664+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2007-2008
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/McDanielFreePress2009-10.pdf
+  md5: f2bfe1c4324e17596e843143a2ad45c5
+  file_hash: ee4bbfbaca90c7b1ac305d7f90c4cdee48b434386a47d1f2b81d226c9c11c4cf
+  file_size_bytes: 65338547
+  filename: McDanielFreePress2009-10.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:31.004459+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2009-2010
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/McDanielFreePress2011-12.pdf
+  md5: e5beb5f4f3fbc36b19185527fa6eff35
+  file_hash: d760efed297e57cfaee12b1acb9c903fcc3567920ce60cbcb46bde8dcd64005a
+  file_size_bytes: 14124707
+  filename: McDanielFreePress2011-12.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:31.037523+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2011-2012
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/Phoenix1998-99.pdf
+  md5: d675f80ea493218e61391f4455970c93
+  file_hash: ef8e55ce66c075b91966bf916d6a853ea6338d5046c898136c2cb037a4b6bc9d
+  file_size_bytes: 97887604
+  filename: Phoenix1998-99.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:31.235365+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1998-1999
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/Phoenix1999-2000.pdf
+  md5: 844453da38f2882a8f6c4cdeb9881702
+  file_hash: fbe2c189f9e98aa53e0008ba613579c37d6a4f8f7f32c7469e8bedbfd41acc3f
+  file_size_bytes: 99387916
+  filename: Phoenix1999-2000.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:31.434412+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1999-2000
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/Phoenix2000-01.pdf
+  md5: 44eec22b0c52ea1b30426ae2cd5c82c9
+  file_hash: 4414ddd9d69f521c450d4666b44d1b266c13c5f11b346f3e912f69e067fdcfcb
+  file_size_bytes: 91757643
+  filename: Phoenix2000-01.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:31.618651+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 2000-2001
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/Phoenix2001-02.pdf
+  md5: 8a2c7ca6735f67f9a4117493d970ee89
+  file_hash: 927c0938abb71f89df22ee3c10ef60984e3639276e27ed0599a2c623dad3b2ac
+  file_size_bytes: 85830031
+  filename: Phoenix2001-02.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:31.791423+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 2001-2002
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/Phoenix2002-03.pdf
+  md5: 448fc5ed3706070fd9ab78ba944d672f
+  file_hash: 587ace39d30417da4838cc9114bf22068cc36e9908dcc696c4bc4161d7ffa51d
+  file_size_bytes: 66897125
+  filename: Phoenix2002-03.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:31.927479+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 2002-2003
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/Phoenix2003.pdf
+  md5: cd9bd9ead07d18c8126740e570672f4c
+  file_hash: 06f6facf88d7ae23a8e7d9ba2f447fe6ee7b2cca1415b14fe5ec11a1041b4660
+  file_size_bytes: 34131735
+  filename: Phoenix2003.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:31.999574+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 2003
+- url: https://hoover.mcdaniel.edu/archives/Rannels%20Collection,%201952-1960%20Finding%20Aid.pdf
+  md5: d4f796df63b4be085801116efa56cf8f
+  file_hash: 16778103054d2a46ea41b34ec804e5e825ff434fc7ecfca61d8ba15f11bd1152
+  file_size_bytes: 168233
+  filename: Rannels%20Collection,%201952-1960%20Finding%20Aid.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:32.007415+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Finding Aid for the Morris W. Rannels Papers
+- url: https://hoover.mcdaniel.edu/archives/Schofield/Schofield,%20Samuel%20Biggs.pdf
+  md5: e3e58d959937be03ebb27f36d27fb503
+  file_hash: eb507df7c6cfec92c0dc6591fae873aaf12c3427a986c889206b56550f0477b7
+  file_size_bytes: 329909
+  filename: Schofield,%20Samuel%20Biggs.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:32.009933+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: manuscript collection
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/Scrimshaw1975-76.pdf
+  md5: df178f5d481a69d7a9d0eec7b491512f
+  file_hash: e291568354aa773b118f99b1318d0017a93bdbe84106fb40d850d93a100a81c1
+  file_size_bytes: 97873953
+  filename: Scrimshaw1975-76.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:32.202432+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Scrimshaw, 1975-1976
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/Scrimshaw1975a.pdf
+  md5: 93dffa1d54c77feb4e9eb2ed81c2a030
+  file_hash: 8ac68a18cb5e5c94b4a6d0748a93ca45a36c08bafbdc00b29047828f4986719d
+  file_size_bytes: 36132190
+  filename: Scrimshaw1975a.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:32.278471+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Scrimshaw, 1975
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/Scrimshaw1976-77.pdf
+  md5: 90eaef46cb0d4176a49b7f28fec34c52
+  file_hash: 0b063e7e2e680adacb7d1cbf8eca4d6dde615d5010d6a1143faf22d302348eca
+  file_size_bytes: 91267087
+  filename: Scrimshaw1976-77.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:32.461405+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Scrimshaw, 1976-1977
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/Scrimshaw1977-78.pdf
+  md5: cb8891cc36a690c004f625522539c444
+  file_hash: 83d36047d444b194c02b8b3ad91784feceb7a53469dd8b7a1727a27dcecf6c3f
+  file_size_bytes: 92571608
+  filename: Scrimshaw1977-78.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:32.647203+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Scrimshaw, 1977-1978
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/Scrimshaw1978-79.pdf
+  md5: 111af9bb0b9c7de50867a26109fc6a10
+  file_hash: 166ba4fe690700e6be3bb776355b827b8f5d125e500903f663d7cf67fe8a64f5
+  file_size_bytes: 60099608
+  filename: Scrimshaw1978-79.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:32.769908+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Scrimshaw, 1978-1979
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/Scrimshaw1979-80.pdf
+  md5: 9b3305d05ae1e316b94fd40784509189
+  file_hash: 15ebb32a32f44e820250f2a76c8f99a580f2bb5fca5100b04b849237b0c7eb3f
+  file_size_bytes: 80350043
+  filename: Scrimshaw1979-80.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:32.931873+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Scrimshaw, 1979-1980
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/Scrimshaw1980-81.pdf
+  md5: cdbffc09ac81e3de76af2a982bdd5722
+  file_hash: 283e17abb51c9b77e47054df7f910ff8735a5970813f8981e328e82e22377f3d
+  file_size_bytes: 60475768
+  filename: Scrimshaw1980-81.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.055291+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Scrimshaw, 1980-1981
+- url: https://hoover.mcdaniel.edu/archives/SummerCatalogs/SummerCat1975additional.pdf
+  md5: 0200ca6df382124429b56bc9c615f716
+  file_hash: 7569f6aad9290b6b810b75e2d9f55dff5b24013a725d76c29d7d8e581afc586e
+  file_size_bytes: 3515373
+  filename: SummerCat1975additional.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.080621+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Summer 1975, Additional Courses
+- url: https://hoover.mcdaniel.edu/archives/SummerCatalogs/SummerCat1976.pdf
+  md5: f4f2aad2bdeae2f48497ffed79cc99da
+  file_hash: a2654fa83a3efef2e838c5e339d56a552200c8278bc2a73918f41ac506cf2336
+  file_size_bytes: 9140702
+  filename: SummerCat1976.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.100765+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Summer 1976
+- url: https://hoover.mcdaniel.edu/archives/SummerCatalogs/SummerCat1977.pdf
+  md5: 1a6cb7185032cdf0df632cb5117f0c14
+  file_hash: 4de5eeeb78b521110a0f51f01c9ff6e1ede62981014cf54ba8661d273cafa5b4
+  file_size_bytes: 1398747
+  filename: SummerCat1977.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.106015+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Summer 1977
+- url: https://hoover.mcdaniel.edu/archives/SummerCatalogs/SummerCat1978.pdf
+  md5: 7abf15a56255bcdf8a45e55048ef3143
+  file_hash: 5f9ebcb16667066dacd45216e324e1d810a82a8ab0ccea6235018b89d595f1ec
+  file_size_bytes: 4677034
+  filename: SummerCat1978.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.117055+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Summer 1978
+- url: https://hoover.mcdaniel.edu/archives/SummerCatalogs/SummerCat1978Grad.pdf
+  md5: 6e05fd209efa3adf522c9be880d0fe0c
+  file_hash: 55cf209e272083ae62e8f32da2bbe4b4d91cda0061d47d8773598e0640624c3e
+  file_size_bytes: 6778221
+  filename: SummerCat1978Grad.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.132565+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Summer 1978, Graduate Courses
+- url: https://hoover.mcdaniel.edu/archives/SummerCatalogs/SummerCat1978poster.pdf
+  md5: 5d940219faca002d127ceb2fd2f11b05
+  file_hash: 5f4e595e6f76a4ff5c5e8ddd3934d5cc321cdd815ed2b5d03169bcd577fd3235
+  file_size_bytes: 1493565
+  filename: SummerCat1978poster.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.138265+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Summer 1978, Poster
+- url: https://hoover.mcdaniel.edu/archives/SummerCatalogs/SummerCat1979.pdf
+  md5: b6fc94319315f18012e6529522ef09c6
+  file_hash: 6b6f6d7cc4fa4b49fea1e67e6630c25ff43cf07fd5da2801e2aae8ed3e73543f
+  file_size_bytes: 5760763
+  filename: SummerCat1979.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.151709+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Summer 1979
+- url: https://hoover.mcdaniel.edu/archives/SummerCatalogs/SummerCat1980.pdf
+  md5: d85c025917e06b6d4acea52acec99078
+  file_hash: 183276eaae526435f2b57814b0a9d0179e93cd0d8eb8a979f2e98c0f2b669de2
+  file_size_bytes: 8094118
+  filename: SummerCat1980.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.170171+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Summer 1980
+- url: https://hoover.mcdaniel.edu/archives/SummerCatalogs/SummerCat1988.pdf
+  md5: ba5261b3554aa9e341e9ce22b7406327
+  file_hash: 12f3086e411504986dcfd4e673a825b8b678331d616ec3d7cde4235a06f7761e
+  file_size_bytes: 1187245
+  filename: SummerCat1988.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.175484+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Summer 1988
+- url: https://hoover.mcdaniel.edu/archives/SummerCatalogs/SummerCat1989.pdf
+  md5: 4c43a1a8a4d4b31949ef06b6270878c9
+  file_hash: d7e822b403382c32fa7a5b53ef73dba56867bc86a94eafefa5b2d0ece5d05b6d
+  file_size_bytes: 1119470
+  filename: SummerCat1989.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.180123+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Summer 1989
+- url: https://hoover.mcdaniel.edu/archives/SummerCatalogs/SummerCat1996Grad.pdf
+  md5: 6f31e50c3dff9ab96f269d51325441a5
+  file_hash: 6789a4fb54a8ea7c4cd434a4ffa04f1f0306efff816667dfbabd69bcfea6f11f
+  file_size_bytes: 5355959
+  filename: SummerCat1996Grad.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.192564+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Summer 1996, Graduate Courses
+- url: https://hoover.mcdaniel.edu/archives/SummerCatalogs/SummerCat2003.pdf
+  md5: 1978ab9c6ca43c4156fba416094a6ec3
+  file_hash: f9c57572d028be43806c7466b79811f3ed5e3e73796d3d1d23c27553ccbd5e36
+  file_size_bytes: 2463467
+  filename: SummerCat2003.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.200029+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Summer 2003
+- url: https://hoover.mcdaniel.edu/archives/SummerCatalogs/SummerCat2005.pdf
+  md5: 3780bb2e1fff1dd9e021ea8b020e114e
+  file_hash: 0165aed98d297715fe91580d7aa51de5440e5b3ea2d1e8e4fdf2b215e2572e79
+  file_size_bytes: 2869190
+  filename: SummerCat2005.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.208205+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Summer 2005
+- url: https://hoover.mcdaniel.edu/archives/SummerCatalogs/SummerCat2007Grad.pdf
+  md5: a4f3824dcd395c265eb16c038e77727a
+  file_hash: 045405a4dc03ebdff21fe8e3bd71f4d9158613f8963caec2ca02f3a6cd56ea4d
+  file_size_bytes: 6962121
+  filename: SummerCat2007Grad.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.224234+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Summer 2007, Graduate Courses
+- url: https://hoover.mcdaniel.edu/archives/SummerCatalogs/SummerCat2008Grad.pdf
+  md5: 07b40f86d4f1d284ded2542fd49c3009
+  file_hash: 5de8af610625d2cf3c74378cbc5e7e062cc389c05efbaee707ed8b565091354f
+  file_size_bytes: 6391524
+  filename: SummerCat2008Grad.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.239798+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Summer 2008, Graduate Courses
+- url: https://hoover.mcdaniel.edu/archives/TK%20Harrison%20Papers.pdf
+  md5: cbedfb05c6615176e650f3b873f1fe42
+  file_hash: 4d85d61c535f9b49206b406578cb5e7b27adce288e51a2bc5dd3531f80683bc9
+  file_size_bytes: 349273
+  filename: TK%20Harrison%20Papers.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.243914+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: T. K. Harrison Papers Finding Aid
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1925-26.pdf
+  md5: 3e43a6641f84aec9403f00159845d2bc
+  file_hash: 5b0b3645843829a77892f27d7b99465f71989f4005de18f3f4360c7298f6fd47
+  file_size_bytes: 35518891
+  filename: TheGoldBug1925-26.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.315519+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1925-1926
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1926-27.pdf
+  md5: f2ef4403d52b3bbeb53968d4ec9643c1
+  file_hash: 12fec2bbe24eabecd40dc03aa68b2caf32e2dcced29139c58af3ebe924c0f806
+  file_size_bytes: 59335998
+  filename: TheGoldBug1926-27.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.436159+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1926-1927
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1927-28.pdf
+  md5: e8b227da14962f15f9d8e18b6990f19d
+  file_hash: 694ec0daacc23099ed10f7a1c6c01d4b3df99ce0a45c4f30355a5d973b84a57f
+  file_size_bytes: 52926554
+  filename: TheGoldBug1927-28.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.544955+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1927-1928
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1928-29.pdf
+  md5: 0659ef5b998a566b71f2354f1509095f
+  file_hash: 5f8b761c07df34f25bb08904336ddc91d5d212c9f6042fa3d59ec789e4335b45
+  file_size_bytes: 54430779
+  filename: TheGoldBug1928-29.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.656449+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1928-1929
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1929-30.pdf
+  md5: fee0268b73e8652ffda295298d0c4b84
+  file_hash: 0d01f48e87445fb4d3b8cdba7bdbe47ee8d95616e0b3750f37744d97b4eb7043
+  file_size_bytes: 50113784
+  filename: TheGoldBug1929-30.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.759879+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1929-1930
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1930-31.pdf
+  md5: 827a14604a06ada48c3cbfb22b7513b0
+  file_hash: 3a071d542b0bbba7aec753d62a4886a1c175789fcb2d4334809263fa497f978a
+  file_size_bytes: 46581349
+  filename: TheGoldBug1930-31.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.856148+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1930-1931
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1931-32.pdf
+  md5: 017fcf8437644cc417ced3ddb0260cf1
+  file_hash: 2dee24aa7a794517d89590ce193075683c6001696ef1d649a89d23efa3d6986d
+  file_size_bytes: 48075594
+  filename: TheGoldBug1931-32.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:33.955423+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1931-1932
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1932-33.pdf
+  md5: 98f3a6a23d64ae0c576f9ab80a439d3c
+  file_hash: 96722079128cd7ea0e188545ce906c97eeeb66539206b384e3fe99a02786a108
+  file_size_bytes: 112498333
+  filename: TheGoldBug1932-33.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:34.180501+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1932-1933
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1933-34.pdf
+  md5: cb79f5deb191c4da17d0885c1596b7f6
+  file_hash: a8b81b0e2bd549487a0f7733511e0451874c514acc823ac569060872b7aac3f0
+  file_size_bytes: 114189095
+  filename: TheGoldBug1933-34.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:34.408219+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1933-1934
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1934-35.pdf
+  md5: 0b4bcc5b047c56490d5b1500e2d0aa20
+  file_hash: 3d0a813f5bc765b9a2b422bdf3d63bec593fb1ce0895f46c85879fe803de64be
+  file_size_bytes: 182734096
+  filename: TheGoldBug1934-35.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:34.769664+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1934-1935
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1935-36.pdf
+  md5: 12c93fd274c2d48c90db99ced439ff26
+  file_hash: 0dfe10e3ab3eb5994066d0446321993f3db269986d2978ba4adbb52252e6b007
+  file_size_bytes: 47927582
+  filename: TheGoldBug1935-36.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:34.868664+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1935-1936
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1936-37.pdf
+  md5: f702f84511af0f058acb4b1b42434442
+  file_hash: 7da2e456e56c0a1da8e20cfc4d63330c94d93692ba4196144d22f8d2060e78b8
+  file_size_bytes: 47733578
+  filename: TheGoldBug1936-37.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:34.967302+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1936-1937
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1937-38.pdf
+  md5: 9887c3e499629bc869728b90f81f4137
+  file_hash: 195ffd31b43b60a61d71f5cf7cf77a4ee22de3844d892d2d29e7d3c287108405
+  file_size_bytes: 45517828
+  filename: TheGoldBug1937-38.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:35.061546+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1937-1938
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1939-40.pdf
+  md5: e2af0b0329b1bf16e52874b76b658aad
+  file_hash: 251ad6accccf1f814e4ff4fa568ed4f7235797521cd7e0af60dedbabcd6f7967
+  file_size_bytes: 50506631
+  filename: TheGoldBug1939-40.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:35.165882+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1939-1940
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1940-41.pdf
+  md5: 5378ed50171ce5c76afd538d556b2d1a
+  file_hash: 1b70efa7a150725cb751076457eff7776efd348fc2b1e48638d536889fcd64ad
+  file_size_bytes: 64790773
+  filename: TheGoldBug1940-41.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:35.297586+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1940-1941
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1941-42a.pdf
+  md5: c5e6da3c7109294649ee50ef581fbdcf
+  file_hash: dddde2e9f76d37954c6cbaa16461812894d91a31e0a52e1885ef06868f2e72eb
+  file_size_bytes: 54719423
+  filename: TheGoldBug1941-42a.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:35.409759+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1941-1942
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1942-43a.pdf
+  md5: 1ae13aa42e8c56fe979faa26631776d1
+  file_hash: 88830933e26dfff1243db3f5f420fd0135e549e512bc460d25ffa8194ca02a22
+  file_size_bytes: 40019548
+  filename: TheGoldBug1942-43a.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:35.493252+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1942-1943
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1943-44.pdf
+  md5: 43142d4574fb6a0ac156f5a16f986b18
+  file_hash: 20e8464bb0e6072a0c78298c73b6348012398d5edfaba1019004420676434bbe
+  file_size_bytes: 38007634
+  filename: TheGoldBug1943-44.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:35.572915+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1943-1944
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1944-45.pdf
+  md5: 9c5e285ab61b33565ca2ef62405d389e
+  file_hash: ae663fe27d7fb8e72a39eff977ffb6faa2542f0427de6f8869eb2213fb5d6715
+  file_size_bytes: 32862852
+  filename: TheGoldBug1944-45.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:35.642441+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1944-1945
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1946-47a.pdf
+  md5: ea9f1e2dfc25d274aa91d1e45879aec2
+  file_hash: 3f69f43b15312ff23f55b2eb5dfec8052918c1ddd4e2fe37acd4002a063ca7ee
+  file_size_bytes: 55019822
+  filename: TheGoldBug1946-47a.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:35.755368+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1946-1947
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1947-48.pdf
+  md5: ef211479c26666e9507e03e5985506db
+  file_hash: 5c4bbb2d0e1712fe6b38c7eae964e172081ddf521d662260454be08268d82d3d
+  file_size_bytes: 44028489
+  filename: TheGoldBug1947-48.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:35.846832+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1947-1948
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1948-49.pdf
+  md5: 58be7af73ef733a367dd37fbf42e3e84
+  file_hash: 0d896130c28478480d53f5df28f87e001a9e254501128ca62a540d56a0666762
+  file_size_bytes: 43681777
+  filename: TheGoldBug1948-49.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:35.937506+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1948-1949
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1949-50.pdf
+  md5: fe2659e804c4e984e4f9c89d4b1f8a69
+  file_hash: 7af5ab0df0aa10ea474f4cd059f4ad3441ec12aebff705c1b0880153e982d34c
+  file_size_bytes: 36639476
+  filename: TheGoldBug1949-50.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:36.014518+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1949-1950
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1950-51.pdf
+  md5: 9ba250d531632d8e06c372006b8dd0e0
+  file_hash: 7d6eff1767eeb50224de3a624b4b72bac12f7fc1637fdcbcd0c31e7f6c36d2a5
+  file_size_bytes: 44868728
+  filename: TheGoldBug1950-51.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:36.107812+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1950-1951
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1951-52.pdf
+  md5: 66509fc10e62dc0cf0b3e54901ccd43f
+  file_hash: 19bb65aaf14f9698e0a77ffe80ed76ec4a372beabdd5a37d8851caece0568071
+  file_size_bytes: 42308661
+  filename: TheGoldBug1951-52.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:36.195940+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1951-1952
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1952-53.pdf
+  md5: 3db7ed0970a479ef82a5e72a41c9f838
+  file_hash: 7c6d5dc4ffe110f73c94841f39718fc3b54720cb89048756b80f6f5bb0293d4a
+  file_size_bytes: 41978055
+  filename: TheGoldBug1952-53.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:36.283185+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1952-1953
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1953-54a.pdf
+  md5: 2b4a90131be6c44b59ccafcb87779fdb
+  file_hash: 0e240413306898a7d3334465d41fe8e38172d6a494eb7edb4d04e70121544337
+  file_size_bytes: 41073909
+  filename: TheGoldBug1953-54a.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:36.368784+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1953-1954
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1954-55.pdf
+  md5: d4c89cec1acc9098a66af824e5688161
+  file_hash: 065fdb4890375d1205cefd93f7588fbe4ecdeb502740f75616391903224e5885
+  file_size_bytes: 41084233
+  filename: TheGoldBug1954-55.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:36.454431+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1954-1955
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1955-56.pdf
+  md5: 2deb706707e2476ab8fcd06e8c95ca39
+  file_hash: 9daf20f52fcb6ce1c5cf8b896aca8f31ef180cd86c915d591e9b2f04a4cf9bc5
+  file_size_bytes: 42569522
+  filename: TheGoldBug1955-56.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:36.542937+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1955-1956
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1956-57.pdf
+  md5: d1580123dfe9a082ed1afa8f34937098
+  file_hash: bd0b2a38fb79910a134fc91e73a749aa9d9d4f5aac4fea86e235c022dac6fb97
+  file_size_bytes: 37698602
+  filename: TheGoldBug1956-57.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:36.621950+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1956-1957
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1957-58.pdf
+  md5: a30b9c2d2743ec9429f0e26c6b9112c6
+  file_hash: d8c831126e5c2954b06323e372c6ff9ff513e0736dcf00d81fa03485ce2495aa
+  file_size_bytes: 42478214
+  filename: TheGoldBug1957-58.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:36.710396+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1957-1958
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1958-59.pdf
+  md5: a7f85f6d5439e04bb5fb573cd8c31037
+  file_hash: d313def08292ac8bb3844c7ce6b13200b1e888c41bc2f01e89ad44a233a14141
+  file_size_bytes: 41614120
+  filename: TheGoldBug1958-59.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:36.797045+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1958-1959
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1959-60.pdf
+  md5: 3afc789d6621b1a9ca94f004f78382f4
+  file_hash: 9a7bc97fef22ec11d47e8dfe66390298197fa7d8c860ba727d52f56d9f216f80
+  file_size_bytes: 41620035
+  filename: TheGoldBug1959-60.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:36.883659+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1959-1960
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1960-61.pdf
+  md5: 547eb4c82da4b56632d9d08d4313edea
+  file_hash: ef491b20c3deb725b5884265e2bd9975d72ebe0f97164a8f51c0f9819dd2bbe2
+  file_size_bytes: 39189852
+  filename: TheGoldBug1960-61.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:36.965524+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1960-1961
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1961-62.pdf
+  md5: 4ffd037f90ade231d27ad71657d94723
+  file_hash: fe033e5f26b498e9a834fc31acb09b91ba413af840320d53a7c6dbc0a3c1a31a
+  file_size_bytes: 39746664
+  filename: TheGoldBug1961-62.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:37.048488+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1961-1962
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1962-63.pdf
+  md5: dd3f2b950c6b8016511c07e64090390b
+  file_hash: 04202c4979e696fbe4b307d51207a349b4b9194f00d96b42fadff1e160126a1a
+  file_size_bytes: 48636045
+  filename: TheGoldBug1962-63.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:37.148995+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1962-1963
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1963-64.pdf
+  md5: 359f652013047b141029a149b38cfe0e
+  file_hash: 12611133c717cba13c71b7b66d0b188539d0bdbbe5c6ac810f1a6227bbda9a95
+  file_size_bytes: 51156621
+  filename: TheGoldBug1963-64.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:37.254255+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1963-1964
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1964-65.pdf
+  md5: 3f73e30bb17d1054bc22c9ac36043ebc
+  file_hash: f46256b61be91b001771d9fb47c0e02c970eaad3e01fe54aa26519cac9468e75
+  file_size_bytes: 56879908
+  filename: TheGoldBug1964-65.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:37.370627+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1964-1965
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1965-66.pdf
+  md5: c8bfa7602f1eb9f2a486f9f77282a917
+  file_hash: 5ad743b61d1f87d84d81526c738c735b0d6ee7cac802b461ae416a584ffaa8d1
+  file_size_bytes: 61621551
+  filename: TheGoldBug1965-66.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:37.496187+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1965-1966
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1966-67.pdf
+  md5: c9f6eee25702a24d91b0d35955dca124
+  file_hash: 0cb02aa998772a185edb5407aa3efa895c4db6ceb5e8d937564ba742583f85b2
+  file_size_bytes: 49925744
+  filename: TheGoldBug1966-67.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:37.598955+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1966-1967
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1967-68.pdf
+  md5: 3f7f21d9dedb4c7970aa56f89eaa3feb
+  file_hash: 8f876f632a8312738add3563259a4da24a10c1a7b8a9193a99025cc240bfe0c1
+  file_size_bytes: 54945956
+  filename: TheGoldBug1967-68.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:37.711820+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1967-1968
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1968-69a.pdf
+  md5: d06ba5a176686fd67f086661ee07b0c5
+  file_hash: a0f49fc81447988a581deba44816b631c3d04fa9633d461d5f07c77c4016d512
+  file_size_bytes: 68255226
+  filename: TheGoldBug1968-69a.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:37.850286+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1968-1969
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1969-70.pdf
+  md5: 44293d3350ce18d11e91c88b8c020145
+  file_hash: b17676cf1ee0e8cc19ae2edd1ed4ab414e50f45f4b8daa5027716ef5dd689b38
+  file_size_bytes: 65658784
+  filename: TheGoldBug1969-70.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:37.983688+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1969-1970
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1970-71.pdf
+  md5: a348e72b0ed49124dd5244f68af70c62
+  file_hash: 774e0e802630dfeef51c904541b52034446222823a2b89be771c8754597cf550
+  file_size_bytes: 54882264
+  filename: TheGoldBug1970-71.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:38.096561+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1970-1971
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1971-72.pdf
+  md5: a65200f6a9fdb6d7c6ef4690d758d63a
+  file_hash: b13fe2b7a271a62be7b10b247134b929cf2c1331474a61ac9ae841648013d1e9
+  file_size_bytes: 58496580
+  filename: TheGoldBug1971-72.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:38.216106+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1971-1972
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1972-73a.pdf
+  md5: 69796269a22fa9c2077e15b70e0d8fe9
+  file_hash: 28677409b671110b56bb966dcae2362ed31d96b5e1a4f7f3e1721b04c648dcf6
+  file_size_bytes: 51605696
+  filename: TheGoldBug1972-73a.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:38.322200+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1972-1973
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1973-74.pdf
+  md5: 156141c41a610031b00ef4373972dc5a
+  file_hash: 3de508e4b39b26e700ec64ea8e06b67cf144312af54a7efd9c795e2ed4569b7b
+  file_size_bytes: 37829465
+  filename: TheGoldBug1973-74.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:38.401503+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1973-1974
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1974-Jan1975.pdf
+  md5: 170cfa527d3014e1a33de6c0bf0b5f1c
+  file_hash: dcad2f1ab08d809fce95dcc5384c8b636b8a759413a744f7e12645b5cd0b60ac
+  file_size_bytes: 10479288
+  filename: TheGoldBug1974-Jan1975.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:38.427443+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Gold Bug, 1974-1975
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1981-82a.pdf
+  md5: 20d404125c2f0424883a5c2add6a3006
+  file_hash: c115e509ea26581ad873a322069e2578dd669ec9571509fe0c35d008c576ba0e
+  file_size_bytes: 104025104
+  filename: ThePhoenix1981-82a.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:38.634864+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1981-1982
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1982-83.pdf
+  md5: 49f24a8c63abf4b5150406e21600686e
+  file_hash: aa59a481668ff415cc57abeda18de78b8efc276054f6916cdaf9462812dbbec9
+  file_size_bytes: 51531203
+  filename: ThePhoenix1982-83.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:38.740939+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1982-1983
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1983-84a.pdf
+  md5: 7ad410c565e227d79e9d7fd1f4d6c154
+  file_hash: 9003c56c26383b5287bfb310ee4fe97705992672438d11eb1d90551959fbc7f5
+  file_size_bytes: 51623392
+  filename: ThePhoenix1983-84a.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:38.847142+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1983-1984
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1984-85.pdf
+  md5: 84598f4a744145bc0947712a0459dadd
+  file_hash: e7958d1ba30aa18b61b573dc7cb63042076b0bc6a7933336312943a41b8bd61a
+  file_size_bytes: 65073443
+  filename: ThePhoenix1984-85.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:38.979974+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1984-1985
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1985-86.pdf
+  md5: e349fe021d985d03f3e412f92dbb34df
+  file_hash: 3b59f06bd3487f0e61c3be3303f5b6ca0cb077c8da3308f6e533295447532187
+  file_size_bytes: 41979232
+  filename: ThePhoenix1985-86.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:39.067181+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1985-1986
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1986-87.pdf
+  md5: 638de49f8f98932c79ccc2c62b747be1
+  file_hash: 4e49cc2c5f6099ee9b090ddb27eca11de56f9018c4b2be787740b84521d5f896
+  file_size_bytes: 54864172
+  filename: ThePhoenix1986-87.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:39.180344+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1986-1987
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1987-88.pdf
+  md5: 197d94dccdb19d93efb2715ba9cbeeea
+  file_hash: c0ed416f33a7abe168778c05ad348303d34b0d31da6d0136ac64c070c28b13f3
+  file_size_bytes: 43158548
+  filename: ThePhoenix1987-88.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:39.269979+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1987-1988
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1988-89.pdf
+  md5: 3466f3addd76c946e86e0e4ea94529b6
+  file_hash: 1383d6985cf067dc4a5b1a3918acb429d883f3246191b48b2cc3c7d4d54a47fc
+  file_size_bytes: 40427082
+  filename: ThePhoenix1988-89.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:39.354410+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1988-1989
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1989-90.pdf
+  md5: 7a50ca23dd19c2e7e057e20a1818f7e8
+  file_hash: b36455caf02e02f153b09a29295bb767c8747e4a3be5ce596ab2d7ab3e0fa2c9
+  file_size_bytes: 46526530
+  filename: ThePhoenix1989-90.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:39.450597+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1989-1990
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1990-91.pdf
+  md5: cb4887ccdaa75f77f3002523f2c44ac3
+  file_hash: c55fe0ac94c2770b6006070f951ce438443e3a10d5f8e70cc0aa357eff2250fb
+  file_size_bytes: 50352825
+  filename: ThePhoenix1990-91.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:39.554301+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1990-1991
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1991-92.pdf
+  md5: 64107b5191eecd4230190e2ef1713be5
+  file_hash: 27ffa436fb14e6db9671bf62e11d106934004b6f530f840ab5c29d23f36817dd
+  file_size_bytes: 49228592
+  filename: ThePhoenix1991-92.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:39.655691+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1991-1992
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1992-93.pdf
+  md5: 62a7154dcf7b34b8cb686a977639b4ef
+  file_hash: d2f47c6297075d7825694d1ede5fdc8f4d37d3d07f92c87d2ff59444309091b5
+  file_size_bytes: 68477950
+  filename: ThePhoenix1992-93.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:39.794846+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1992-1993
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1993-94.pdf
+  md5: f1a9aed903f2ba4375d6f47b00f7442b
+  file_hash: 64fd3ee76195c4a7f3c40e397f77abbff6bc4526c9d9a9c6283d96fb7baf10a6
+  file_size_bytes: 92238054
+  filename: ThePhoenix1993-94.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:39.980102+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1993-1994
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1994-95.pdf
+  md5: 6dd5ca8399e849d47acf83c1604bd006
+  file_hash: 8f7fc94508a35507c97692ea70f76d191ac536cfcb7c5e13d7ffb7fc4061146e
+  file_size_bytes: 86273020
+  filename: ThePhoenix1994-95.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:40.153879+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1994-1995
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1995-96.pdf
+  md5: bb50b4d4b306787ce063ae66362ab024
+  file_hash: ddf681eff349922b02fb183140fce6f4da4178c27924f623837d9d848e8a43f5
+  file_size_bytes: 109024908
+  filename: ThePhoenix1995-96.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:40.371701+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1995-1996
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1996-97a.pdf
+  md5: 6e0524978eb6af6f39dd0d0572d64cc0
+  file_hash: 7de30877352a323a1e707615f3bd2dd3a6326f28ea3e46f2f2422c3f3b6a3e45
+  file_size_bytes: 82335703
+  filename: ThePhoenix1996-97a.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:40.537590+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1996-1997
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1997-98.pdf
+  md5: 8f6cd8787dba7fa7960af8a15e296dfa
+  file_hash: ad3053f47d87956d610c3041b91ecbc5e84bb049e48e06c61c9537c35f7421e5
+  file_size_bytes: 84770062
+  filename: ThePhoenix1997-98.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:40.708350+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The Phoenix, 1997-1998
+- url: https://hoover.mcdaniel.edu/archives/WMCMonthly/WMCMonthlyVol7-1893-1894.pdf
+  md5: 159bb681750aad0ee01bd102659490df
+  file_hash: 99a7a2335c195f98a24f661af63b458cbb1b6ffb0439943b6ace61fad261b1e2
+  file_size_bytes: 117415326
+  filename: WMCMonthlyVol7-1893-1894.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:40.944725+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: WMC Monthly, Volume 7, 1893-1894
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1993.pdf
+  md5: b0e93c3cb9149c8dd0e9c62dbedf5992
+  file_hash: 3303831170bab938864f67d75a9dafe31b57e06365b8a08d8e763f98964a6300
+  file_size_bytes: 26966823
+  filename: YB1993.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:41.027603+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Crossroads, 1993
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1994.pdf
+  md5: b20e6f5f4ac3dcc9df77b118f92f0a67
+  file_hash: 00d3e07d113ea3ce4f804134fdf534088abfbf8fa4a9b12a53728f1796b8586f
+  file_size_bytes: 33433139
+  filename: YB1994.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:41.097257+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Crossroads, 1994
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1995.pdf
+  md5: ad135da0833ea0abfbfd708834bbff13
+  file_hash: 21d72f33e76a5755b96ba817f20020f8bd7ecf78a9e0424f21d2f771f2c2f8d0
+  file_size_bytes: 24988372
+  filename: YB1995.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:41.150961+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Crossroads, 1995
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1996.pdf
+  md5: 432289f4cda9cb88bfdbb660321f388b
+  file_hash: a6fb2a40209fb69b2486aac66b4af3266290f3f9d939efcca427874e52be05a0
+  file_size_bytes: 25696625
+  filename: YB1996.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:41.205524+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Crossroads, 1996
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1997.pdf
+  md5: bec89d0b6bcceaeb140270864fb3897e
+  file_hash: 4deaa92de62df2fd452790767202050331ca5cf758c582f142e37a3aa0d8a185
+  file_size_bytes: 19525175
+  filename: YB1997.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:41.249029+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Crossroads, 1997
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1998.pdf
+  md5: 1900da9bacb52bc9887400287f412ea0
+  file_hash: 901b40ad134de8eba13a7662413709016f0ea68d11d90284dd2c8972e45e681a
+  file_size_bytes: 19163292
+  filename: YB1998.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:41.291449+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Crossroads, 1998
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1999.pdf
+  md5: fa89beb54ec7c5a517295c38594d69cd
+  file_hash: c2c69f9c66af198b5e4eac8f5868c33f6b105d65e8866da05a1472b2e7573cd5
+  file_size_bytes: 47297709
+  filename: YB1999.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:41.388112+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Crossroads, 1999
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2000.pdf
+  md5: 32a085af77468c5ef32ec924c79bdaf6
+  file_hash: 49d5085693506d745598a66dd4b4d3234d3268a7dce9006cd494681270c232fc
+  file_size_bytes: 24702279
+  filename: YB2000.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:41.441479+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Pathways, 2000
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2001.pdf
+  md5: 1a1aa8dbd8a904a2dc40c368bfae0453
+  file_hash: 9dd49147057d59548f84328dd2f8cf15a478cb040d7901314e13331bcf056fc5
+  file_size_bytes: 27100018
+  filename: YB2001.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:41.499815+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Pathways, 2001
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2002.pdf
+  md5: b199f302244de112446f46d2a03a816c
+  file_hash: bc99c096c66fb94420c8bb852d336135e3c6ae6246a3e1eac87f1d23ffcb3b47
+  file_size_bytes: 18817487
+  filename: YB2002.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:41.541773+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Pathways, 2002
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2003.pdf
+  md5: b9c575357fbc88e8a49ffcd407235871
+  file_hash: b2a236f9e0ef4cff9e1019d749c729b422685ef40437130caca5d12ac92888bf
+  file_size_bytes: 19992591
+  filename: YB2003.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:41.585954+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Pathways, 2003
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2004.pdf
+  md5: 7398eb997789aec7e0aa3eeec0a8b635
+  file_hash: f07b268f2188be9f4ee3b2be8e4c4436719ce5e0b735b1a3f6050cd44c370915
+  file_size_bytes: 70453888
+  filename: YB2004.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:41.728477+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Pathways, 2004
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2005.pdf
+  md5: 44fb0a9d4a6aaade2f78ed5e35dfe2e0
+  file_hash: f4e828c7c84aa18258518fdd9619993913049742c4c36bc52a2511a997aa7299
+  file_size_bytes: 31264758
+  filename: YB2005.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:41.794971+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Pathways, 2005
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2006.pdf
+  md5: c0b93b4e449d5ca71c0f6d30e16ba926
+  file_hash: 5622525f30372afe322289d4c148d2444a8094d3ee2d5a8761bcdd9559139067
+  file_size_bytes: 32444265
+  filename: YB2006.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:41.862966+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Pathways, 2006
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2007.pdf
+  md5: 02ec0b0235813e06d4d133bf9ec68c27
+  file_hash: 0143db9411cb57769fac6da93137d9e5df98efc48ca89b9aa9bf6c8758e85635
+  file_size_bytes: 91277212
+  filename: YB2007.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:42.046108+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Pathways, 2007
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2008.pdf
+  md5: 149d8e6155edf3921ef0d1a2fa427542
+  file_hash: 7b5ef4a00ade9519e5cc4d027659f077023c2b9c61206d0abb2dc2581937e20f
+  file_size_bytes: 93828997
+  filename: YB2008.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:42.234530+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Pathways, 2008
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2009.pdf
+  md5: a00cb11c9375d926a969afeb67ad539b
+  file_hash: f9f6440b2230c301c4d15951ade3f6b95df45ab5bfd14a27dbf81f0944d7776c
+  file_size_bytes: 98503303
+  filename: YB2009.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:42.431815+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Pathways, 2009
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2010.pdf
+  md5: 5794f60107f039e1edd7018264f78ecd
+  file_hash: 1c0e4a97d4e97ae9538cfe1a3ed5c194651f542d00f69f2491a7164a56363ca5
+  file_size_bytes: 84577658
+  filename: YB2010.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:42.601963+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Pathways, 2010
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2011.pdf
+  md5: 4ebc944662df97f5edb7ea537b4d827c
+  file_hash: 89266ef66f5fab8328c3ab13bef8eccd5c512d72213a27d4d50770e5302cb410
+  file_size_bytes: 76832402
+  filename: YB2011.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:42.757159+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Pathways, 2011
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2012.pdf
+  md5: 9152ec8def766c6290649de0af481df6
+  file_hash: 6583f27c3eb5e2b756ed6a00bc792a2926e7decf64b80f3da03583102f9a23a9
+  file_size_bytes: 86444978
+  filename: YB2012.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:42.930989+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Pathways, 2012
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2013.pdf
+  md5: f23d8d9d2d2b2233afdec8541be41249
+  file_hash: 6ed3ab6c88f12be22389a7568309069d6d4fce824314d56af8e1e7d4884b8f06
+  file_size_bytes: 71520489
+  filename: YB2013.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:43.075907+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Pathways, 2013
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2014.pdf
+  md5: 3f650c15f1794a5343f19e0e6112e7a3
+  file_hash: 086caf4c9f4953ad8368ed5d513e2511b7fc1f596e0585e0b1366e80a7bdac76
+  file_size_bytes: 73842082
+  filename: YB2014.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:43.225363+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Pathways, 2014
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2015.pdf
+  md5: 8b0ffaa32f2571217cbd57ae38ab4ce1
+  file_hash: 6ca10afd60d40c804a929d2db249c0a18fe723d03e8d96f3d14c4cc9319896c2
+  file_size_bytes: 102065222
+  filename: YB2015.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:43.429607+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: 2015 Yearbook
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2016.pdf
+  md5: 06577583235b91f8174a70e9741f1dc6
+  file_hash: 95f824b8574c0007e4076c0c4700312de93286dbdea0c32bf404d00755de8d87
+  file_size_bytes: 69462841
+  filename: YB2016.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:43.570438+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: 2016 Yearbook
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2017.pdf
+  md5: 148199567ce6b7df2914ced39d5eb436
+  file_hash: 001fc7624194a19f1c967c7c4b8dcccf9f335598c1570751655ec384c4e01c36
+  file_size_bytes: 77009277
+  filename: YB2017.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:43.726028+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: 2017 Yearbook
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2018.pdf
+  md5: f98e5f31e6efd26ad24215ce0a8c6597
+  file_hash: 2a7eb545433b09da79ae40321d0f90a1a17135730122c9acd32784c092aa4602
+  file_size_bytes: 80801310
+  filename: YB2018.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:43.888980+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: 2018 Yearbook
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2019.pdf
+  md5: 60d05d11d0a8b338b77c0be0df8af693
+  file_hash: 926c028e05a39f6e6b228fa14ecf7e77ceeeb906ab8f7ae097ca6b74917920ad
+  file_size_bytes: 71916703
+  filename: YB2019.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:44.034547+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: 2019 Yearbook
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2020.pdf
+  md5: b2af760b7db8c63c2eb6a756f65dd0ed
+  file_hash: f668200df58a277eff86f9b40bdbb2a0dc3bbe112b6768d5989e525c6dfc18b3
+  file_size_bytes: 57692916
+  filename: YB2020.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:44.152703+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: 2020 Yearbook
+- url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2021.pdf
+  md5: 65ef395756f5db4f810be56b4eba42d9
+  file_hash: 8b4456b7cf4cb1bab12967abb3e462a7cb491c771641253f6b377b5eb2d2470a
+  file_size_bytes: 185930896
+  filename: YB2021.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:44.520145+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: 2021 Yearbook
+- url: https://hoover.mcdaniel.edu/archives/Catalog/cat2006-07.pdf
+  md5: 66e81944f8ad5d0a23eaeaa3c1884266
+  file_hash: a6199e9fd9ffeddac856c221b80f1483625f05608075d1913018d8627748531d
+  file_size_bytes: 77350487
+  filename: cat2006-07.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:44.688525+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Catalog, 2006-2007
+- url: https://hoover.mcdaniel.edu/archives/Catalog/cat2007-08.pdf
+  md5: 735139c416d7bf99c2d657742b7cc630
+  file_hash: 40bc986e238a236788d193e95422552ec9bb3ebd89c302b9e99100fa0a4606c8
+  file_size_bytes: 77998604
+  filename: cat2007-08.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:44.846092+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: Catalog, 2007-2008
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/mcdanielfreepress2004-05.pdf
+  md5: 6d74bb77c2dfb3e42e58d3b83b0a6455
+  file_hash: 32fe91d6596b401bece4bd27108acde41b7c0184868ba7e9e846fe21b3a102f3
+  file_size_bytes: 71090687
+  filename: mcdanielfreepress2004-05.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:45.009560+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2004-2005
+- url: https://hoover.mcdaniel.edu/archives/Newspapers/mcdanielfreepress2004.pdf
+  md5: 57cc8e925780d64ca18e0c7259bc1219
+  file_hash: 2ed8edb2cb3838dc111b277fd47932bdf24a774b3221ae655da607c40b1783cc
+  file_size_bytes: 34510691
+  filename: mcdanielfreepress2004.pdf
+  site: lib.hoover.mcdaniel.edu
+  crawled_at: '2026-12-05T17:38:45.082441+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  notes: 'Full site scan — re-scan for a before/after comparison with #305'
+  link_text: The McDaniel Free Press, 2004
