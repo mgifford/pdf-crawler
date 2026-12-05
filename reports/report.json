@@ -1,10 +1,10 @@
 {
   "summary": {
-    "generated_at": "2026-12-05T21:32:02.265921+00:00",
+    "generated_at": "2026-12-05T22:16:26.529268+00:00",
     "total_files": 32477,
     "analysed": 7060,
-    "pending": 18315,
-    "errored": 7102,
+    "pending": 18305,
+    "errored": 7112,
     "accessible": 2155,
     "issues_found": 4905,
     "totally_inaccessible": 312,
@@ -981434,7 +981434,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2012.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:26.849031+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2012.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:26.849031+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -981447,9 +981447,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2012.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:26.849031+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2012.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:26.849031+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:50:41.140010+00:00"
+          "analysed_at": "2026-12-05T21:35:35.024207+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -981468,7 +981468,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2013.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:27.398598+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2013.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:27.398598+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -981481,9 +981481,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2013.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:27.398598+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2013.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:27.398598+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:51:21.654543+00:00"
+          "analysed_at": "2026-12-05T21:36:00.262593+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -981502,7 +981502,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2014.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:27.929178+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2014.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:27.929178+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -981515,9 +981515,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2014.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:27.929178+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2014.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:27.929178+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:52:02.346888+00:00"
+          "analysed_at": "2026-12-05T21:36:25.922998+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -981732,7 +981732,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2016.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:28.868192+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2016.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:28.868192+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -981745,9 +981745,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2016.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:28.868192+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2016.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:28.868192+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:52:43.512148+00:00"
+          "analysed_at": "2026-12-05T21:36:51.945860+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -981766,7 +981766,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2017.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:29.403882+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2017.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:29.403882+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -981779,9 +981779,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2017.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:29.403882+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2017.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:29.403882+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:53:24.263417+00:00"
+          "analysed_at": "2026-12-05T21:37:17.783197+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -981800,7 +981800,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2018.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:29.944022+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2018.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:29.944022+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -981813,9 +981813,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2018.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:29.944022+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2018.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:29.944022+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:54:05.896290+00:00"
+          "analysed_at": "2026-12-05T21:37:44.097078+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -981834,7 +981834,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2019.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:30.448577+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2019.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:30.448577+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -981847,9 +981847,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2019.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:30.448577+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2019.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:30.448577+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:54:46.853109+00:00"
+          "analysed_at": "2026-12-05T21:38:10.115966+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -990698,7 +990698,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1932-33.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:34.180501+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1932-33.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:34.180501+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -990711,9 +990711,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1932-33.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:34.180501+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1932-33.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:34.180501+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:55:27.455764+00:00"
+          "analysed_at": "2026-12-05T21:38:35.654841+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -990732,7 +990732,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1933-34.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:34.408219+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1933-34.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:34.408219+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -990745,9 +990745,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1933-34.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:34.408219+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1933-34.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:34.408219+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:56:08.285482+00:00"
+          "analysed_at": "2026-12-05T21:39:01.638009+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -990766,7 +990766,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1934-35.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:34.769664+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1934-35.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:34.769664+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -990779,9 +990779,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1934-35.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:34.769664+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1934-35.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:34.769664+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:56:48.665029+00:00"
+          "analysed_at": "2026-12-05T21:39:27.323774+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -990800,7 +990800,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1935-36.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:34.868664+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1935-36.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:34.868664+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -990813,9 +990813,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1935-36.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:34.868664+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1935-36.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:34.868664+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:57:29.470438+00:00"
+          "analysed_at": "2026-12-05T21:39:53.454623+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -990834,7 +990834,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1936-37.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:34.967302+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1936-37.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:34.967302+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -990847,9 +990847,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1936-37.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:34.967302+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1936-37.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:34.967302+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:58:10.202256+00:00"
+          "analysed_at": "2026-12-05T21:40:19.308143+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -990868,7 +990868,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1937-38.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.061546+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1937-38.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.061546+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -990881,9 +990881,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1937-38.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.061546+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1937-38.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.061546+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:58:51.209997+00:00"
+          "analysed_at": "2026-12-05T21:40:45.021420+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -990902,7 +990902,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1939-40.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.165882+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1939-40.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.165882+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -990915,9 +990915,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1939-40.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.165882+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1939-40.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.165882+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:59:31.813322+00:00"
+          "analysed_at": "2026-12-05T21:41:10.967242+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -990936,7 +990936,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1940-41.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.297586+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1940-41.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.297586+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -990949,9 +990949,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1940-41.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.297586+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1940-41.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.297586+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:00:12.948726+00:00"
+          "analysed_at": "2026-12-05T21:41:36.743653+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -990970,7 +990970,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1941-42a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.409759+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1941-42a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.409759+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -990983,9 +990983,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1941-42a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.409759+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1941-42a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.409759+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:00:54.027999+00:00"
+          "analysed_at": "2026-12-05T21:42:02.423078+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991004,7 +991004,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1942-43a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.493252+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1942-43a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.493252+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991017,9 +991017,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1942-43a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.493252+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1942-43a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.493252+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:01:35.195932+00:00"
+          "analysed_at": "2026-12-05T21:42:28.228613+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991038,7 +991038,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1943-44.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.572915+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1943-44.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.572915+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991051,9 +991051,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1943-44.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.572915+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1943-44.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.572915+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:02:15.944498+00:00"
+          "analysed_at": "2026-12-05T21:42:53.994239+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991072,7 +991072,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1944-45.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.642441+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1944-45.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.642441+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991085,9 +991085,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1944-45.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.642441+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1944-45.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.642441+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:02:56.790319+00:00"
+          "analysed_at": "2026-12-05T21:43:19.792747+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991106,7 +991106,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1946-47a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.755368+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1946-47a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.755368+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991119,9 +991119,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1946-47a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.755368+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1946-47a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.755368+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:03:37.838126+00:00"
+          "analysed_at": "2026-12-05T21:43:45.707599+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991140,7 +991140,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1947-48.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.846832+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1947-48.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.846832+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991153,9 +991153,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1947-48.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.846832+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1947-48.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.846832+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:04:18.887905+00:00"
+          "analysed_at": "2026-12-05T21:44:11.421099+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991174,7 +991174,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1948-49.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.937506+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1948-49.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.937506+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991187,9 +991187,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1948-49.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:35.937506+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1948-49.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.937506+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:04:59.934826+00:00"
+          "analysed_at": "2026-12-05T21:44:37.177626+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991208,7 +991208,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1949-50.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.014518+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1949-50.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.014518+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991221,9 +991221,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1949-50.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.014518+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1949-50.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.014518+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:05:41.426048+00:00"
+          "analysed_at": "2026-12-05T21:45:02.916568+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991242,7 +991242,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1950-51.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.107812+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1950-51.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.107812+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991255,9 +991255,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1950-51.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.107812+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1950-51.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.107812+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:06:22.797957+00:00"
+          "analysed_at": "2026-12-05T21:45:28.805608+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991276,7 +991276,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1951-52.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.195940+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1951-52.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.195940+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991289,9 +991289,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1951-52.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.195940+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1951-52.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.195940+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:07:03.597047+00:00"
+          "analysed_at": "2026-12-05T21:45:54.637638+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991310,7 +991310,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1952-53.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.283185+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1952-53.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.283185+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991323,9 +991323,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1952-53.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.283185+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1952-53.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.283185+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:07:44.384839+00:00"
+          "analysed_at": "2026-12-05T21:46:20.487850+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991344,7 +991344,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1953-54a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.368784+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1953-54a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.368784+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991357,9 +991357,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1953-54a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.368784+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1953-54a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.368784+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:08:25.217983+00:00"
+          "analysed_at": "2026-12-05T21:46:46.428958+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991378,7 +991378,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1954-55.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.454431+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1954-55.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.454431+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991391,9 +991391,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1954-55.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.454431+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1954-55.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.454431+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:09:05.995427+00:00"
+          "analysed_at": "2026-12-05T21:47:12.380004+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991412,7 +991412,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1955-56.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.542937+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1955-56.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.542937+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991425,9 +991425,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1955-56.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.542937+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1955-56.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.542937+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:09:46.776763+00:00"
+          "analysed_at": "2026-12-05T21:47:38.358234+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991446,7 +991446,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1956-57.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.621950+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1956-57.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.621950+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991459,9 +991459,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1956-57.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.621950+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1956-57.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.621950+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:10:27.802744+00:00"
+          "analysed_at": "2026-12-05T21:48:04.182821+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991480,7 +991480,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1957-58.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.710396+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1957-58.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.710396+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991493,9 +991493,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1957-58.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.710396+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1957-58.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.710396+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:11:09.024535+00:00"
+          "analysed_at": "2026-12-05T21:48:30.104596+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991514,7 +991514,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1958-59.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.797045+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1958-59.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.797045+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991527,9 +991527,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1958-59.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.797045+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1958-59.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.797045+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:11:49.805729+00:00"
+          "analysed_at": "2026-12-05T21:48:56.033351+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991548,7 +991548,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1959-60.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.883659+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1959-60.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.883659+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991561,9 +991561,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1959-60.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.883659+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1959-60.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.883659+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:12:30.593802+00:00"
+          "analysed_at": "2026-12-05T21:49:21.875210+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991582,7 +991582,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1960-61.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.965524+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1960-61.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.965524+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991595,9 +991595,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1960-61.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:36.965524+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1960-61.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.965524+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:13:11.524319+00:00"
+          "analysed_at": "2026-12-05T21:49:47.719329+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991616,7 +991616,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1961-62.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.048488+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1961-62.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.048488+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991629,9 +991629,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1961-62.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.048488+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1961-62.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.048488+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:13:52.454242+00:00"
+          "analysed_at": "2026-12-05T21:50:13.862875+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991650,7 +991650,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1962-63.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.148995+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1962-63.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.148995+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991663,9 +991663,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1962-63.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.148995+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1962-63.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.148995+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:14:33.659803+00:00"
+          "analysed_at": "2026-12-05T21:50:39.677424+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991684,7 +991684,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1963-64.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.254255+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1963-64.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.254255+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991697,9 +991697,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1963-64.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.254255+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1963-64.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.254255+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:15:14.965011+00:00"
+          "analysed_at": "2026-12-05T21:51:05.646759+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991718,7 +991718,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1964-65.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.370627+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1964-65.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.370627+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991731,9 +991731,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1964-65.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.370627+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1964-65.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.370627+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:15:56.413288+00:00"
+          "analysed_at": "2026-12-05T21:51:31.603135+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991752,7 +991752,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1965-66.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.496187+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1965-66.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.496187+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991765,9 +991765,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1965-66.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.496187+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1965-66.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.496187+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:16:37.755351+00:00"
+          "analysed_at": "2026-12-05T21:51:57.616236+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991786,7 +991786,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1966-67.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.598955+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1966-67.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.598955+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991799,9 +991799,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1966-67.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.598955+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1966-67.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.598955+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:17:18.919309+00:00"
+          "analysed_at": "2026-12-05T21:52:23.390291+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991820,7 +991820,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1967-68.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.711820+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1967-68.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.711820+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991833,9 +991833,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1967-68.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.711820+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1967-68.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.711820+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:18:00.427175+00:00"
+          "analysed_at": "2026-12-05T21:52:49.408058+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991854,7 +991854,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1968-69a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.850286+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1968-69a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.850286+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991867,9 +991867,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1968-69a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.850286+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1968-69a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.850286+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:18:41.912286+00:00"
+          "analysed_at": "2026-12-05T21:53:15.304484+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991888,7 +991888,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1969-70.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.983688+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1969-70.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.983688+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991901,9 +991901,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1969-70.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:37.983688+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1969-70.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.983688+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:19:23.200569+00:00"
+          "analysed_at": "2026-12-05T21:53:41.320222+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991922,7 +991922,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1970-71.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.096561+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1970-71.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.096561+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991935,9 +991935,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1970-71.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.096561+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1970-71.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.096561+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:20:04.257564+00:00"
+          "analysed_at": "2026-12-05T21:54:07.229507+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991956,7 +991956,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1971-72.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.216106+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1971-72.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.216106+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -991969,9 +991969,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1971-72.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.216106+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1971-72.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.216106+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:20:45.271460+00:00"
+          "analysed_at": "2026-12-05T21:54:33.141006+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -991990,7 +991990,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1972-73a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.322200+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1972-73a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.322200+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992003,9 +992003,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1972-73a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.322200+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1972-73a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.322200+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:21:26.114344+00:00"
+          "analysed_at": "2026-12-05T21:54:59.018002+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992024,7 +992024,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1973-74.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.401503+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1973-74.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.401503+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992037,9 +992037,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1973-74.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.401503+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1973-74.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.401503+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:22:07.140018+00:00"
+          "analysed_at": "2026-12-05T21:55:24.896318+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992058,7 +992058,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1974-Jan1975.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.427443+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1974-Jan1975.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.427443+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992071,9 +992071,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1974-Jan1975.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.427443+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1974-Jan1975.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.427443+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:22:48.605276+00:00"
+          "analysed_at": "2026-12-05T21:55:50.739047+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992092,7 +992092,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1981-82a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.634864+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1981-82a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.634864+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992105,9 +992105,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1981-82a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.634864+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1981-82a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.634864+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:23:29.954814+00:00"
+          "analysed_at": "2026-12-05T21:56:16.839196+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992126,7 +992126,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1982-83.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.740939+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1982-83.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.740939+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992139,9 +992139,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1982-83.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.740939+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1982-83.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.740939+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:24:10.689814+00:00"
+          "analysed_at": "2026-12-05T21:56:42.751589+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992160,7 +992160,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1983-84a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.847142+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1983-84a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.847142+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992173,9 +992173,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1983-84a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.847142+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1983-84a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.847142+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:24:51.506398+00:00"
+          "analysed_at": "2026-12-05T21:57:08.644058+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992194,7 +992194,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1984-85.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.979974+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1984-85.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.979974+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992207,9 +992207,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1984-85.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:38.979974+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1984-85.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.979974+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:25:32.578175+00:00"
+          "analysed_at": "2026-12-05T21:57:34.628536+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992228,7 +992228,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1985-86.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.067181+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1985-86.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.067181+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992241,9 +992241,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1985-86.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.067181+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1985-86.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.067181+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:26:13.430252+00:00"
+          "analysed_at": "2026-12-05T21:58:00.582705+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992262,7 +992262,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1986-87.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.180344+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1986-87.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.180344+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992275,9 +992275,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1986-87.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.180344+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1986-87.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.180344+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:26:54.350799+00:00"
+          "analysed_at": "2026-12-05T21:58:26.538271+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992296,7 +992296,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1987-88.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.269979+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1987-88.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.269979+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992309,9 +992309,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1987-88.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.269979+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1987-88.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.269979+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:27:35.582119+00:00"
+          "analysed_at": "2026-12-05T21:58:52.464843+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992330,7 +992330,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1988-89.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.354410+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1988-89.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.354410+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992343,9 +992343,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1988-89.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.354410+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1988-89.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.354410+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:28:16.793978+00:00"
+          "analysed_at": "2026-12-05T21:59:18.509213+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992364,7 +992364,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1989-90.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.450597+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1989-90.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.450597+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992377,9 +992377,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1989-90.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.450597+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1989-90.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.450597+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:28:58.104645+00:00"
+          "analysed_at": "2026-12-05T21:59:44.612770+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992398,7 +992398,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1990-91.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.554301+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1990-91.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.554301+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992411,9 +992411,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1990-91.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.554301+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1990-91.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.554301+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:29:39.111917+00:00"
+          "analysed_at": "2026-12-05T22:00:10.493835+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992432,7 +992432,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1991-92.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.655691+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1991-92.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.655691+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992445,9 +992445,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1991-92.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.655691+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1991-92.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.655691+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T21:30:20.079777+00:00"
+          "analysed_at": "2026-12-05T22:00:36.375186+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992466,7 +992466,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1992-93.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.794846+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1992-93.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.794846+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992479,9 +992479,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1992-93.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.794846+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1992-93.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.794846+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:34:11.249480+00:00"
+          "analysed_at": "2026-12-05T22:01:02.238676+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992500,7 +992500,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1993-94.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.980102+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1993-94.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.980102+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992513,9 +992513,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1993-94.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:39.980102+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1993-94.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.980102+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:34:40.101529+00:00"
+          "analysed_at": "2026-12-05T22:01:28.186889+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992534,7 +992534,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1994-95.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:40.153879+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1994-95.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:40.153879+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992547,9 +992547,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1994-95.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:40.153879+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1994-95.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:40.153879+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:35:09.049701+00:00"
+          "analysed_at": "2026-12-05T22:01:54.125386+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992568,7 +992568,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1995-96.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:40.371701+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1995-96.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:40.371701+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992581,9 +992581,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1995-96.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:40.371701+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1995-96.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:40.371701+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:35:37.874029+00:00"
+          "analysed_at": "2026-12-05T22:02:20.095549+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992602,7 +992602,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1996-97a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:40.537590+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1996-97a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:40.537590+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992615,9 +992615,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1996-97a.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:40.537590+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1996-97a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:40.537590+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:36:07.032825+00:00"
+          "analysed_at": "2026-12-05T22:02:46.031510+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992636,7 +992636,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1997-98.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:40.708350+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1997-98.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:40.708350+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992649,9 +992649,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1997-98.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:40.708350+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1997-98.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:40.708350+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:36:36.198973+00:00"
+          "analysed_at": "2026-12-05T22:03:12.354171+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992670,7 +992670,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/WMCMonthlyVol7-1893-1894.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:40.944725+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/WMCMonthlyVol7-1893-1894.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:40.944725+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992683,9 +992683,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/WMCMonthlyVol7-1893-1894.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:40.944725+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/WMCMonthlyVol7-1893-1894.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:40.944725+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:37:05.166907+00:00"
+          "analysed_at": "2026-12-05T22:03:38.394924+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992704,7 +992704,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1993.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.027603+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1993.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.027603+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992717,9 +992717,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1993.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.027603+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1993.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.027603+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:37:34.048984+00:00"
+          "analysed_at": "2026-12-05T22:04:04.469681+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992738,7 +992738,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1994.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.097257+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1994.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.097257+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992751,9 +992751,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1994.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.097257+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1994.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.097257+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:38:02.983143+00:00"
+          "analysed_at": "2026-12-05T22:04:30.436108+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992772,7 +992772,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1995.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.150961+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1995.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.150961+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992785,9 +992785,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1995.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.150961+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1995.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.150961+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:38:31.904254+00:00"
+          "analysed_at": "2026-12-05T22:04:56.452238+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992806,7 +992806,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1996.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.205524+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1996.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.205524+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992819,9 +992819,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1996.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.205524+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1996.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.205524+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:39:00.767837+00:00"
+          "analysed_at": "2026-12-05T22:05:22.555783+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992840,7 +992840,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1997.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.249029+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1997.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.249029+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992853,9 +992853,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1997.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.249029+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1997.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.249029+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:39:29.723624+00:00"
+          "analysed_at": "2026-12-05T22:05:48.544888+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992874,7 +992874,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1998.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.291449+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1998.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.291449+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992887,9 +992887,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1998.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.291449+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1998.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.291449+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:39:58.708798+00:00"
+          "analysed_at": "2026-12-05T22:06:14.581097+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992908,7 +992908,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1999.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.388112+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1999.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.388112+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992921,9 +992921,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1999.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.388112+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1999.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.388112+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:40:27.847192+00:00"
+          "analysed_at": "2026-12-05T22:06:40.583360+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992942,7 +992942,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2000.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.441479+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2000.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.441479+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992955,9 +992955,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2000.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.441479+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2000.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.441479+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:40:56.906833+00:00"
+          "analysed_at": "2026-12-05T22:07:06.594745+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -992976,7 +992976,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2001.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.499815+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2001.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.499815+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -992989,9 +992989,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2001.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.499815+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2001.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.499815+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:41:25.918895+00:00"
+          "analysed_at": "2026-12-05T22:07:32.568039+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -993010,7 +993010,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2002.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.541773+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2002.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.541773+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -993023,9 +993023,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2002.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.541773+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2002.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.541773+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:41:54.949599+00:00"
+          "analysed_at": "2026-12-05T22:07:58.559507+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -993044,7 +993044,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2003.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.585954+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2003.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.585954+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -993057,9 +993057,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2003.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.585954+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2003.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.585954+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:42:24.015507+00:00"
+          "analysed_at": "2026-12-05T22:08:24.759679+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -993078,7 +993078,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2004.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.728477+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2004.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.728477+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -993091,9 +993091,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2004.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.728477+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2004.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.728477+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:42:53.152076+00:00"
+          "analysed_at": "2026-12-05T22:08:50.665227+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -993112,7 +993112,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2005.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.794971+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2005.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.794971+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -993125,9 +993125,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2005.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.794971+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2005.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.794971+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:43:22.151906+00:00"
+          "analysed_at": "2026-12-05T22:09:16.599647+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -993146,7 +993146,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2006.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.862966+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2006.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.862966+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -993159,9 +993159,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2006.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.862966+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2006.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.862966+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:43:51.146726+00:00"
+          "analysed_at": "2026-12-05T22:09:42.529609+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -993180,7 +993180,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2007.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:42.046108+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2007.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.046108+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -993193,9 +993193,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2007.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:42.046108+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2007.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.046108+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:44:20.252467+00:00"
+          "analysed_at": "2026-12-05T22:10:08.547710+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -993214,7 +993214,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2008.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:42.234530+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2008.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.234530+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -993227,9 +993227,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2008.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:42.234530+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2008.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.234530+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:44:49.236713+00:00"
+          "analysed_at": "2026-12-05T22:10:34.506715+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -993248,7 +993248,7 @@
       "status": "error",
       "report": null,
       "errors": [
-        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2009.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:42.431815+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2009.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.431815+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
       ],
       "analyses": {
         "original": {
@@ -993261,9 +993261,9 @@
           "status": "error",
           "report": null,
           "errors": [
-            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2009.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:42.431815+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2009.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.431815+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
           ],
-          "analysed_at": "2026-12-05T20:45:18.216899+00:00"
+          "analysed_at": "2026-12-05T22:11:00.438234+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
@@ -993279,21 +993279,31 @@
       "filename": "YB2010.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:42.601963+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2010.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.601963+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2010.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.601963+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T22:11:26.359276+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "Pathways, 2010",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Yearbooks/YB2011.pdf",
@@ -993303,21 +993313,31 @@
       "filename": "YB2011.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:42.757159+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2011.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.757159+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2011.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.757159+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T22:11:52.260690+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "Pathways, 2011",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Yearbooks/YB2012.pdf",
@@ -993327,21 +993347,31 @@
       "filename": "YB2012.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:42.930989+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2012.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.930989+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2012.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.930989+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T22:12:18.378827+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "Pathways, 2012",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Yearbooks/YB2013.pdf",
@@ -993351,21 +993381,31 @@
       "filename": "YB2013.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:43.075907+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2013.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.075907+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2013.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.075907+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T22:12:44.336626+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "Pathways, 2013",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Yearbooks/YB2014.pdf",
@@ -993375,21 +993415,31 @@
       "filename": "YB2014.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:43.225363+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2014.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.225363+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2014.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.225363+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T22:13:10.301692+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "Pathways, 2014",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Yearbooks/YB2015.pdf",
@@ -993399,21 +993449,31 @@
       "filename": "YB2015.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:43.429607+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2015.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.429607+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2015.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.429607+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T22:13:36.316041+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "2015 Yearbook",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Yearbooks/YB2016.pdf",
@@ -993423,21 +993483,31 @@
       "filename": "YB2016.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:43.570438+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2016.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.570438+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2016.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.570438+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T22:14:02.276552+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "2016 Yearbook",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Yearbooks/YB2017.pdf",
@@ -993447,21 +993517,31 @@
       "filename": "YB2017.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:43.726028+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2017.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.726028+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2017.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.726028+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T22:14:28.296972+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "2017 Yearbook",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Yearbooks/YB2018.pdf",
@@ -993471,21 +993551,31 @@
       "filename": "YB2018.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:43.888980+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2018.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.888980+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2018.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.888980+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T22:14:54.155735+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "2018\u00a0Yearbook",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Yearbooks/YB2019.pdf",
@@ -993495,21 +993585,31 @@
       "filename": "YB2019.pdf",
       "site": "lib.hoover.mcdaniel.edu",
       "crawled_at": "2026-12-05T17:38:44.034547+00:00",
-      "status": "pending",
+      "status": "error",
       "report": null,
-      "errors": [],
+      "errors": [
+        "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2019.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:44.034547+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+      ],
       "analyses": {
         "original": {
           "status": "pending",
           "report": null,
           "errors": [],
           "analysed_at": null
+        },
+        "bloom": {
+          "status": "error",
+          "report": null,
+          "errors": [
+            "File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2019.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:44.034547+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run."
+          ],
+          "analysed_at": "2026-12-05T22:15:19.992807+00:00"
         }
       },
       "notes": "Full site scan \u2014 re-scan for a before/after comparison with #305",
       "link_text": "2019 Yearbook",
       "engine": "bloom",
-      "engine_status": "pending"
+      "engine_status": "error"
     },
     {
       "url": "https://hoover.mcdaniel.edu/archives/Yearbooks/YB2020.pdf",
