@@ -1,6 +1,6 @@
 # PDF Accessibility Scan Report
 
-Generated: 2026-12-05T20:02:15.982209+00:00
+Generated: 2026-12-05T20:46:30.432319+00:00
 
 ## Summary
 
@@ -8,8 +8,8 @@ Generated: 2026-12-05T20:02:15.982209+00:00
 |--------|-------|
 | Total files tracked | 32477 |
 | Analysed | 7060 |
-| Pending analysis | 18326 |
-| Errors during analysis | 7091 |
+| Pending analysis | 18315 |
+| Errors during analysis | 7102 |
 | Accessible | 2155 |
 | Issues found | 4905 |
 | Totally inaccessible subset | 312 |
@@ -80325,3 +80325,69 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1998.pdf
 - **Status**: error
 - File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1998.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.291449+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+
+### YB1999.pdf
+
+- **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1999.pdf
+- **Status**: error
+- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1999.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.388112+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+
+### YB2000.pdf
+
+- **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2000.pdf
+- **Status**: error
+- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2000.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.441479+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+
+### YB2001.pdf
+
+- **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2001.pdf
+- **Status**: error
+- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2001.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.499815+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+
+### YB2002.pdf
+
+- **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2002.pdf
+- **Status**: error
+- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2002.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.541773+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+
+### YB2003.pdf
+
+- **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2003.pdf
+- **Status**: error
+- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2003.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.585954+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+
+### YB2004.pdf
+
+- **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2004.pdf
+- **Status**: error
+- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2004.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.728477+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+
+### YB2005.pdf
+
+- **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2005.pdf
+- **Status**: error
+- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2005.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.794971+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+
+### YB2006.pdf
+
+- **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2006.pdf
+- **Status**: error
+- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2006.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:41.862966+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+
+### YB2007.pdf
+
+- **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2007.pdf
+- **Status**: error
+- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2007.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:42.046108+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+
+### YB2008.pdf
+
+- **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2008.pdf
+- **Status**: error
+- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2008.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:42.234530+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+
+### YB2009.pdf
+
+- **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2009.pdf
+- **Status**: error
+- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2009.pdf (crawled 0.1 day(s) ago at 2026-12-05T17:38:42.431815+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
