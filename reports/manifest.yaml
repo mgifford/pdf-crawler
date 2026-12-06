@@ -52823,7 +52823,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.751586+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-12-05T13:09:14.765550+00:00'
+      analysed_at: '2026-12-06T00:23:02.898707+00:00'
 - url: https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-4-am-113158.pdf
   md5: 7d6e656e60f931eb6d7928e87016f076
   filename: transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-4-am-113158.pdf
@@ -52843,7 +52843,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.752236+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-12-05T13:09:42.106632+00:00'
+      analysed_at: '2026-12-06T00:23:24.415953+00:00'
 - url: https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-4-pm-113159.pdf
   md5: 3fe8d6a5c9c47a1bdc11c43bbe487849
   filename: transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-4-pm-113159.pdf
@@ -52863,7 +52863,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.752663+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-12-05T13:10:09.460171+00:00'
+      analysed_at: '2026-12-06T00:23:45.883151+00:00'
 - url: https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-5-am-113160.pdf
   md5: 5ceb594292b456f8332490dde10f1ea4
   filename: transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-5-am-113160.pdf
@@ -52883,7 +52883,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.753304+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-12-05T13:10:37.019671+00:00'
+      analysed_at: '2026-12-06T00:24:07.447038+00:00'
 - url: https://www.ed.gov/media/document/transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-5-pm-113161.pdf
   md5: 16187d9c94e7725e48f7eba6f1702be6
   filename: transcript-accountability-higher-education-and-access-negotiated-rulemaking-session-2-day-5-pm-113161.pdf
@@ -52903,7 +52903,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.753776+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-12-05T13:11:04.310690+00:00'
+      analysed_at: '2026-12-06T00:24:28.901739+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/offices/list/ope/trio/trio50anniv-factsheet.pdf
   md5: 3dda7a65fa4991a83901557d44742c92
   filename: trio50anniv-factsheet.pdf
@@ -52923,7 +52923,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.755075+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:55:54.828273+00:00'
+      analysed_at: '2026-12-06T00:24:50.310434+00:00'
 - url: https://www.ed.gov/sites/ed/files/rschstat/eval/highered/talentsearch-outcomes/ts-report.pdf
   md5: 5688c7cf4892f7512eb47c0778b5811b
   filename: ts-report.pdf
@@ -52943,7 +52943,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.758252+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:56:15.546390+00:00'
+      analysed_at: '2026-12-06T00:25:11.916264+00:00'
 - url: https://www.ed.gov/sites/ed/files/policy/highered/reg/hearulemaking/2017/tuesdaydecemeber5transcript.docx
   md5: 02c674c42c9b2c656aefecc075f69237
   filename: tuesdaydecemeber5transcript.docx
@@ -52963,7 +52963,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.758599+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:56:36.858405+00:00'
+      analysed_at: '2026-12-06T00:25:33.441534+00:00'
 - url: https://www.ed.gov/sites/ed/files/2024-12/tx-2022b-letter.enclosures.pdf
   md5: 428ec6afa75c03fd854b419ad325fbee
   filename: tx-2022b-letter.enclosures.pdf
@@ -52983,7 +52983,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.759828+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:56:57.574057+00:00'
+      analysed_at: '2026-12-06T00:25:54.977248+00:00'
 - url: https://www.ed.gov/sites/ed/files/fund/data/award/idea/2022partc/tx-2022c-letter.enclosures.pdf
   md5: 016b53738ef249f875f941dad13a7660
   filename: tx-2022c-letter.enclosures.pdf
@@ -53003,7 +53003,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.760963+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:57:18.916803+00:00'
+      analysed_at: '2026-12-06T00:26:16.462708+00:00'
 - url: https://www.ed.gov/sites/ed/files/fund/data/award/idea/2023partb/tx-2023b-letter.enclosures.pdf
   md5: 473b425afc9d2a0248e3c123228fdad6
   filename: tx-2023b-letter.enclosures.pdf
@@ -53023,7 +53023,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.762220+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:57:39.721783+00:00'
+      analysed_at: '2026-12-06T00:26:37.946835+00:00'
 - url: https://www.ed.gov/sites/ed/files/fund/data/award/idea/2023partc/tx-2023c-letter.enclosures.pdf
   md5: 490f152f55eb6edba8cd4de4ece38664
   filename: tx-2023c-letter.enclosures.pdf
@@ -53043,7 +53043,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.763442+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:58:00.837495+00:00'
+      analysed_at: '2026-12-06T00:26:59.431765+00:00'
 - url: https://www.ed.gov/sites/ed/files/2024-11/tx-2024b-letter.enclosures.pdf
   md5: 260dcc2338842e780cbab0eba01d4553
   filename: tx-2024b-letter.enclosures.pdf
@@ -53063,7 +53063,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.764861+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:58:21.515828+00:00'
+      analysed_at: '2026-12-06T00:27:20.914841+00:00'
 - url: https://www.ed.gov/sites/ed/files/2024-11/tx-2024c-letter.enclosures.pdf
   md5: 80896845a19b21ad2dbaa458ffb2126a
   filename: tx-2024c-letter.enclosures.pdf
@@ -53083,7 +53083,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.766429+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:58:42.661220+00:00'
+      analysed_at: '2026-12-06T00:27:42.528278+00:00'
 - url: https://www.ed.gov/sites/ed/files/policy/speced/guid/idea/monitor/tx-mfs-waiver-final-determination-04-04-2022.pdf
   md5: 9bde687109a6924570c841539ab0bc77
   filename: tx-mfs-waiver-final-determination-04-04-2022.pdf
@@ -53103,7 +53103,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.767002+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:59:03.240793+00:00'
+      analysed_at: '2026-12-06T00:28:03.960661+00:00'
 - url: https://www.ed.gov/sites/ed/files/policy/speced/guid/idea/monitor/poa-waivers/2020/tx-poa-waiver-part-b-2020.pdf
   md5: acf3d08d313f67bb175f552edc7775e4
   filename: tx-poa-waiver-part-b-2020.pdf
@@ -53123,7 +53123,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.767736+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:59:24.398947+00:00'
+      analysed_at: '2026-12-06T00:28:25.432615+00:00'
 - url: https://www.ed.gov/sites/ed/files/policy/speced/guid/idea/monitor/sig-dispro-reports/part-b/2020/tx-sigdispro-2020.pdf
   md5: 756b84328dff8c7c99cb8dbe412cd3cc
   filename: tx-sigdispro-2020.pdf
@@ -53143,7 +53143,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.772623+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T16:59:45.168674+00:00'
+      analysed_at: '2026-12-06T00:28:46.955432+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/budget21/justifications/u-chafl.pdf
   md5: 566aa5495c85577a501330a4eb92a695
   filename: u-chafl.pdf
@@ -53163,7 +53163,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.773045+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T17:00:06.334931+00:00'
+      analysed_at: '2026-12-06T00:29:08.348875+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/budget25/justifications/u-fcc.pdf
   md5: bded3f47e24496462c02b640222a7c29
   filename: u-fcc.pdf
@@ -53183,7 +53183,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.773510+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T17:00:27.089956+00:00'
+      analysed_at: '2026-12-06T00:29:29.800903+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/budget20/justifications/u-hbcu.pdf
   md5: 5aac28c517e2b233fa77e864d0a44182
   filename: u-hbcu-0.pdf
@@ -53203,7 +53203,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.774228+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T17:00:48.340335+00:00'
+      analysed_at: '2026-12-06T00:29:51.522153+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/budget23/justifications/u-hbcu.pdf
   md5: ae0e8f400f6dd47178573c3a93f84460
   filename: u-hbcu.pdf
@@ -53223,7 +53223,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.774797+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T17:01:08.996382+00:00'
+      analysed_at: '2026-12-06T00:30:13.054703+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/budget24/justifications/u-highered.pdf
   md5: a99c740dbf1f80a322a3eb46e1f2364c
   filename: u-highered.pdf
@@ -53243,7 +53243,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.777373+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T17:01:30.178130+00:00'
+      analysed_at: '2026-12-06T00:30:35.007217+00:00'
 - url: https://www.ed.gov/sites/ed/files/about/overview/budget/budget22/justifications/u-howard.pdf
   md5: 6b6b343c15ffd78b56bf7559e46f6b28
   filename: u-howard.pdf
@@ -53263,7 +53263,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.778038+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T17:01:50.909878+00:00'
+      analysed_at: '2026-12-06T00:30:56.707386+00:00'
 - url: https://www.ed.gov/media/document/univ-of-louisiana-monroe-107749.pdf
   md5: af41e00a6397e9a0d8bd6a667e564f76
   filename: univ-of-louisiana-monroe-107749.pdf
@@ -53283,7 +53283,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.778419+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T17:02:12.034092+00:00'
+      analysed_at: '2026-12-06T00:31:18.369129+00:00'
 - url: https://www.ed.gov/sites/ed/files/fund/data/award/idea/2022partb/ut-2022b-letter.enclosures.pdf
   md5: dd7687c0fd159d304846e97951384c0c
   filename: ut-2022b-letter.enclosures.pdf
@@ -53303,7 +53303,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.780158+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T17:02:32.758586+00:00'
+      analysed_at: '2026-12-06T00:31:39.931061+00:00'
 - url: https://www.ed.gov/sites/ed/files/fund/data/award/idea/2022partc/ut-2022c-letter.enclosures.pdf
   md5: 7d2b159d85dcaa6e227585a8ec7f03e0
   filename: ut-2022c-letter.enclosures.pdf
@@ -53323,7 +53323,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.783701+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T17:02:53.963291+00:00'
+      analysed_at: '2026-12-06T00:32:01.500287+00:00'
 - url: https://www.ed.gov/sites/ed/files/fund/data/award/idea/2023partb/ut-2023b-letter.enclosures.pdf
   md5: 6dc3f9da1a4f68119721bacac0f82097
   filename: ut-2023b-letter.enclosures.pdf
@@ -53343,7 +53343,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.785044+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T17:03:14.560719+00:00'
+      analysed_at: '2026-12-06T00:32:22.935024+00:00'
 - url: https://www.ed.gov/sites/ed/files/fund/data/award/idea/2023partc/ut-2023c-letter.enclosures.pdf
   md5: cc192c7e73ee5ffa6e359fed3f047847
   filename: ut-2023c-letter.enclosures.pdf
@@ -53363,7 +53363,7 @@
       - 'Stale manifest entry: file not found after 2+ days (crawled_at: 2026-03-09T23:50:10.786606+00:00).
         The file was probably downloaded in a previous run whose crawled_files directory
         is no longer available.'
-      analysed_at: '2026-08-23T17:03:35.748632+00:00'
+      analysed_at: '2026-12-06T00:32:44.776851+00:00'
 - url: https://www.ed.gov/sites/ed/files/2024-11/ut-2024b-letter.enclosures.pdf
   md5: 86bbdbeb99002c133216016296af3a1b
   filename: ut-2024b-letter.enclosures.pdf
