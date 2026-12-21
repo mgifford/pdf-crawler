@@ -186,3 +186,11 @@ When coverage metadata is present, the report HTML embeds it and renders a
 captioned “Request-scoped coverage” table in English or French.  It labels
 automated results as “no automated issues detected” rather than as a
 conformance claim.  Legacy reports without coverage simply omit this section.
+
+When generated with `--state-file`, `report.csv` appends the optional
+`report_schema_version`, `scan_id`, `engine`, `coverage_completed`, and
+`coverage_planned` columns; existing columns keep their order.  The canonical
+manifest schema is unchanged.  `report_manifest.json` is a publication
+integrity sidecar with the report ID and the path, size, and SHA-256 of every
+reported file.  The lifecycle classification verifies that manifest before
+treating a report as valid.

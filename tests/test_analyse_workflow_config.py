@@ -249,3 +249,10 @@ def test_status_comment_uses_durable_state_and_exact_report_links():
     ):
         for option in ("--state-dir", "--manifest", "--report-index", "--pages-base"):
             assert option in step["run"]
+
+
+def test_report_integrity_manifest_is_verified_before_classification():
+    text = _workflow_text()
+    assert text.count("--integrity-manifest reports/report_manifest.json") == 4
+    uploads = _workflow_text()
+    assert uploads.count("reports/report_manifest.json") >= 6

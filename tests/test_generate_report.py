@@ -1864,6 +1864,20 @@ def test_generate_main_adds_state_backed_coverage_metadata(tmp_path):
     index = json.loads((archive_dir / "index.json").read_text(encoding="utf-8"))
     assert index[0]["schema_version"] == 2
     assert index[0]["coverage"]["completed_evaluations"] == 1
+    integrity = json.loads(
+        (report_dir / "report_manifest.json").read_text(encoding="utf-8")
+    )
+    assert integrity["report_id"] == "issue-42-crawl-1"
+    assert integrity["schema_version"] == 1
+    assert integrity["file_count"] >= 4
+    assert any(
+        record["path"].endswith("report.json")
+        for record in integrity["files"]
+    )
+    csv_header = (report_dir / "report.csv").read_text(encoding="utf-8").splitlines()[0]
+    assert "report_schema_version" in csv_header
+    assert "scan_id" in csv_header
+    assert "coverage_completed" in csv_header
 
 
 def test_generate_main_archive_dir_reuses_existing_index(tmp_path):

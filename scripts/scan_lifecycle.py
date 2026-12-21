@@ -42,6 +42,7 @@ try:  # Works both when executed from scripts/ and when imported by tests.
         render_coverage_comment,
         report_links_for_scan,
     )
+    from report_integrity import load_report_integrity, verify_report_integrity
 except ImportError:  # pragma: no cover - exercised only by package imports
     from scripts.manifest import (
         get_engine_analysis,
@@ -54,6 +55,7 @@ except ImportError:  # pragma: no cover - exercised only by package imports
         render_coverage_comment,
         report_links_for_scan,
     )
+    from scripts.report_integrity import load_report_integrity, verify_report_integrity
 
 
 SCHEMA_VERSION = 1
@@ -1030,6 +1032,20 @@ def classify_command(args: argparse.Namespace) -> int:
             report_valid = validate_report_identity(_read_json(args.report), request, snapshot)
         except (OSError, ValueError):
             report_valid = False
+    if args.integrity_manifest:
+        try:
+            integrity = load_report_integrity(args.integrity_manifest)
+            integrity_errors = verify_report_integrity(
+                integrity,
+                root=args.integrity_root,
+                expected_report_id=scan_id_for_request(request),
+            )
+        except (OSError, ValueError) as exc:
+            integrity_errors = [f"could not read integrity manifest: {exc}"]
+        if integrity_errors:
+            report_valid = False
+            for error in integrity_errors:
+                print(f"::warning::Report integrity failed: {error}", file=sys.stderr)
     publication_ok = str(args.publication_status).strip().lower() == "success"
     artifact_available = str(args.artifact_available).strip().lower() == "true"
     decision = classify_scan(
@@ -1554,6 +1570,12 @@ def build_parser() -> argparse.ArgumentParser:
     classify.add_argument("--max-attempts", default=str(MAX_CONTINUE_ATTEMPTS))
     classify.add_argument("--publication-status", choices=("success", "pending"), required=True)
     classify.add_argument("--artifact-available", choices=("true", "false"), default="true")
+    classify.add_argument(
+        "--integrity-manifest",
+        default=None,
+        help="Optional report integrity manifest to verify before treating a report as valid",
+    )
+    classify.add_argument("--integrity-root", default=".")
     classify.add_argument("--output", required=True)
     classify.set_defaults(func=classify_command)
 

@@ -29,6 +29,7 @@ from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 sys.path.insert(0, str(Path(__file__).parent))
 from manifest import get_engine_analysis, load_manifest, save_manifest
 from report_coverage import build_scan_coverage
+from report_integrity import write_report_integrity
 from structured_report import build_json_report
 
 
@@ -538,22 +539,37 @@ _CSV_COLUMNS = [
 ]
 
 
-def generate_csv(entries: List[Dict[str, Any]]) -> str:
+def generate_csv(
+    entries: List[Dict[str, Any]],
+    *,
+    scan_id: Optional[str] = None,
+    engine: Optional[str] = None,
+    coverage: Optional[Dict[str, Any]] = None,
+) -> str:
     """Return a CSV string with one row per manifest entry.
 
     Columns mirror the fields shown in the Markdown file table, using plain
     true/false/Pass/Fail values so the CSV is easy to import into a
     spreadsheet or process with standard tools.
     """
+    fieldnames = list(_CSV_COLUMNS)
+    adding_metadata = scan_id is not None or coverage is not None
+    if adding_metadata:
+        fieldnames += [
+            "report_schema_version",
+            "scan_id",
+            "engine",
+            "coverage_completed",
+            "coverage_planned",
+        ]
     output = io.StringIO()
-    writer = csv.DictWriter(output, fieldnames=_CSV_COLUMNS, lineterminator="\n")
+    writer = csv.DictWriter(output, fieldnames=fieldnames, lineterminator="\n")
     writer.writeheader()
 
     for e in entries:
         r = e.get("report") or {}
         errors = e.get("errors") or []
-        writer.writerow(
-            {
+        row = {
                 "url": e.get("url", ""),
                 "filename": e.get("filename", ""),
                 "site": e.get("site", ""),
@@ -591,7 +607,18 @@ def generate_csv(entries: List[Dict[str, Any]]) -> str:
                 "images": r.get("Images", ""),
                 "errors": "; ".join(str(err) for err in errors if err),
             }
-        )
+        if adding_metadata:
+            counts = (coverage or {}).get("coverage") or {}
+            row.update(
+                {
+                    "report_schema_version": 2 if coverage is not None else 1,
+                    "scan_id": scan_id or "",
+                    "engine": e.get("engine") or engine or "",
+                    "coverage_completed": counts.get("completed_evaluations", ""),
+                    "coverage_planned": counts.get("planned_evaluations", ""),
+                }
+            )
+        writer.writerow(row)
 
     return output.getvalue()
 
@@ -2738,7 +2765,15 @@ def main(
 
     # CSV report (full, all sites)
     csv_path = out_dir / "report.csv"
-    csv_path.write_text(generate_csv(entries), encoding="utf-8")
+    csv_path.write_text(
+        generate_csv(
+            entries,
+            scan_id=scan_id,
+            engine=engine_filter,
+            coverage=coverage,
+        ),
+        encoding="utf-8",
+    )
     print(f"Written: {csv_path}")
 
     # HTML report for GitHub Pages
@@ -2911,7 +2946,15 @@ def main(
         )
 
         pages_csv = archive_bundle_dir / archive_assets["csv"]
-        pages_csv.write_text(generate_csv(archive_entries), encoding="utf-8")
+        pages_csv.write_text(
+            generate_csv(
+                archive_entries,
+                scan_id=scan_id,
+                engine=engine_filter,
+                coverage=coverage,
+            ),
+            encoding="utf-8",
+        )
         print(f"Written: {pages_csv}")
         (archive_bundle_dir / "report.csv").write_text(
           pages_csv.read_text(encoding="utf-8"),
@@ -2974,6 +3017,27 @@ def main(
         )
         Path(issue_comment_file).write_text(comment, encoding="utf-8")
         print(f"Written issue comment: {issue_comment_file}")
+
+    integrity_files = [
+        out_dir / name
+        for name in ("report.md", "report.json", "report.csv", "report_structured.json")
+        if (out_dir / name).is_file()
+    ]
+    if html_dir is not None and (Path(html_dir) / "report.html").is_file():
+        integrity_files.append(Path(html_dir) / "report.html")
+    if archive_name:
+        integrity_files.append(archive_out / archive_name)
+        integrity_files.extend(
+            sorted(path for path in archive_bundle_dir.rglob("*") if path.is_file())
+        )
+    report_id = scan_id or f"{site_filter or 'all'}:{stats['generated_at']}"
+    integrity_path = write_report_integrity(
+        out_dir / "report_manifest.json",
+        report_id,
+        stats["generated_at"],
+        integrity_files,
+    )
+    print(f"Written: {integrity_path}")
 
 
 if __name__ == "__main__":  # pragma: no cover

@@ -592,6 +592,7 @@ jobs:
             --max-attempts 5 \
             --publication-status success \
             --artifact-available true \
+            --integrity-manifest reports/report_manifest.json \
             --output scan-meta/prepublication_decision.json
           python scripts/scan_state.py apply-decision \
             --state-dir reports/scan-state \
@@ -659,6 +660,7 @@ jobs:
             --max-attempts 5 \
             --publication-status "$PUBLICATION_STATUS" \
             --artifact-available true \
+            --integrity-manifest reports/report_manifest.json \
             --output scan-meta/lifecycle_decision.json
 
       - name: Apply lifecycle decision to the issue
@@ -699,6 +701,7 @@ jobs:
             reports/report.json
             reports/report.csv
             reports/report_structured.json
+            reports/report_manifest.json
             reports/crawled_urls.csv
             reports/manifest.yaml
             reports/scan-state/
@@ -967,6 +970,7 @@ jobs:
               --max-attempts 5 \
               --publication-status success \
               --artifact-available true \
+              --integrity-manifest reports/report_manifest.json \
               --output scan-meta/prepublication_decision.json
             python scripts/scan_state.py apply-decision \
               --state-dir reports/scan-state \
@@ -1027,6 +1031,7 @@ jobs:
             --max-attempts 5 \
             --publication-status "$PUBLICATION_STATUS" \
             --artifact-available true \
+            --integrity-manifest reports/report_manifest.json \
             --output scan-meta/lifecycle_decision.json
 
       - name: Apply lifecycle decision after publication retry
@@ -1070,6 +1075,7 @@ jobs:
             reports/report.json
             reports/report.csv
             reports/report_structured.json
+            reports/report_manifest.json
             reports/crawled_urls.csv
             reports/manifest.yaml
             reports/scan-state/
