@@ -1124,6 +1124,7 @@ def main(
                 url,
                 [f"Not a PDF file: {ext}"],
                 crawler_version=crawler_version,
+                error_kind="unsupported_file_type",
             )
             save_manifest(entries, manifest_path)
             if not keep_files:
@@ -1147,6 +1148,7 @@ def main(
                 url,
                 [f"File too large to analyse: {file_size_mb:.1f} MB (limit: {max_file_size_mb:.0f} MB)"],
                 crawler_version=crawler_version,
+                error_kind="oversized_file",
             )
             save_manifest(entries, manifest_path)
             if not keep_files:
@@ -1246,12 +1248,24 @@ def main(
             print(f"    → {status}")
         except TimeoutError as exc:
             elapsed = time.monotonic() - t_start
-            entries = mark_error(entries, url, [str(exc)], crawler_version=crawler_version)
+            entries = mark_error(
+                entries,
+                url,
+                [str(exc)],
+                crawler_version=crawler_version,
+                error_kind="timeout",
+            )
             print(f"    → TIMEOUT after {elapsed:.1f}s: {exc}")
             error_count += 1
         except Exception as exc:
             elapsed = time.monotonic() - t_start
-            entries = mark_error(entries, url, [str(exc)], crawler_version=crawler_version)
+            entries = mark_error(
+                entries,
+                url,
+                [str(exc)],
+                crawler_version=crawler_version,
+                error_kind="analysis_exception",
+            )
             print(f"    → ERROR after {elapsed:.1f}s: {exc}")
             error_count += 1
 

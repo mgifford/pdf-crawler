@@ -767,7 +767,11 @@ jobs:
           set +e
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add reports/ docs/report.html docs/reports.html docs/reports/
+          if ! git add reports/ docs/report.html docs/reports.html docs/reports/; then
+            echo "::warning::Could not stage reports; publication is pending."
+            echo "published=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           PUBLISHED=false
           if git diff --cached --quiet; then
             echo "No report changes to commit."

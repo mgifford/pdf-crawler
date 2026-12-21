@@ -27,7 +27,7 @@ from typing import Any, Dict, List, Optional
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 sys.path.insert(0, str(Path(__file__).parent))
-from manifest import load_manifest, save_manifest
+from manifest import get_engine_analysis, load_manifest, save_manifest
 from structured_report import build_json_report
 
 
@@ -53,16 +53,10 @@ _EXPANDED_CHECKS: List[tuple[str, str]] = [
 
 def _entry_for_engine(entry: Dict[str, Any], engine: str) -> Dict[str, Any]:
     """Return a report-ready entry view for a specific engine result."""
-    analyses = entry.get("analyses") if isinstance(entry.get("analyses"), dict) else {}
-    engine_data = analyses.get(engine) if isinstance(analyses, dict) else None
-    if not isinstance(engine_data, dict):
-        status = entry.get("status")
-        report = entry.get("report")
-        errors = entry.get("errors")
-    else:
-        status = engine_data.get("status")
-        report = engine_data.get("report")
-        errors = engine_data.get("errors")
+    engine_data = get_engine_analysis(entry, engine)
+    status = engine_data.get("status")
+    report = engine_data.get("report")
+    errors = engine_data.get("errors")
 
     return {
         **entry,
@@ -2726,6 +2720,11 @@ def main(
             }
             if scan_id:
                 index_entry["scan_id"] = scan_id
+                report_index = [
+                    entry
+                    for entry in report_index
+                    if entry.get("scan_id") != scan_id
+                ]
             report_index.insert(0, index_entry)
             index_path.write_text(
                 json.dumps(report_index, indent=2, default=str), encoding="utf-8"

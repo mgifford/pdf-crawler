@@ -120,6 +120,11 @@ For ML-powered classification, see
 This allows the same unchanged PDF to be skipped for an engine that has already
 analysed it, while still allowing analysis by another engine for comparison.
 
+Legacy entries without an `analyses` map keep their top-level result for the
+`original` engine.  A missing engine result is reported as pending and never
+borrows another engine's report.  Entries that have an `analyses` map are read
+only from the requested engine's entry.
+
 ### Scan identity in JSON and archive metadata
 
 Reports generated for a GitHub issue use a stable scan ID such as

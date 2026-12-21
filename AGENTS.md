@@ -152,6 +152,11 @@ patterns in `tests/`.
   committed and pushed successfully.  Pending inputs, analysis errors, missing
   artifacts, mismatched reports, failed publication, and unreachable discovery
   are not completion.  See the issue lifecycle table in `README.md`.
+- **Publication retry:** When an analysis run leaves
+  `scan-publication-pending`, manually dispatch `analyse.yml` with
+  `publication_retry_run_id` set to that run's ID.  The retry restores the
+  uploaded `accessibility-report` artifact, merges this scan's engine results
+  into the latest manifest, and republishes without reanalysis.
 - **Debugging a stuck scan:** Inspect the lifecycle step output and
   `scan-meta/lifecycle_decision.json` (also in the accessibility-report
   artifact).  Check `scan-meta/request.json` for the original `crawl_run_id`,

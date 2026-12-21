@@ -21,6 +21,7 @@ from __future__ import annotations
 # pylint: disable=too-many-return-statements,too-many-boolean-expressions
 
 import argparse
+import copy
 import hashlib
 import json
 import os
@@ -35,9 +36,14 @@ from pathlib import Path
 from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
 
 try:  # Works both when executed from scripts/ and when imported by tests.
-    from manifest import load_manifest, pending_entries
+    from manifest import get_engine_analysis, load_manifest, pending_entries, save_manifest
 except ImportError:  # pragma: no cover - exercised only by package imports
-    from scripts.manifest import load_manifest, pending_entries
+    from scripts.manifest import (
+        get_engine_analysis,
+        load_manifest,
+        pending_entries,
+        save_manifest,
+    )
 
 
 SCHEMA_VERSION = 1
@@ -66,6 +72,8 @@ OUTCOME_LABELS: Dict[str, str] = {
     "failed": "scan-failed",
     "cancelled": "scan-cancelled",
 }
+
+TERMINAL_ERROR_KINDS = frozenset({"unsupported_file_type", "oversized_file"})
 
 LABEL_DEFINITIONS: Dict[str, Dict[str, str]] = {
     "scan-publication-pending": {
@@ -399,6 +407,7 @@ def build_work_snapshot(
         filename = entry.get("filename")
         if not isinstance(url, str) or not url:
             raise LifecycleError("manifest entry has no usable URL")
+        site_for_url(url)
         filename = _safe_filename(filename if isinstance(filename, str) else "")
         if url in seen:
             raise LifecycleError(f"duplicate manifest URL in scan scope: {url}")
@@ -454,6 +463,7 @@ def validate_work_snapshot(
     for item in items:
         if not isinstance(item, dict) or not isinstance(item.get("url"), str):
             raise LifecycleError("work snapshot contains an invalid item")
+        site_for_url(item["url"])
         if item["url"] in seen:
             raise LifecycleError("work snapshot contains a duplicate URL")
         seen.add(item["url"])
@@ -501,26 +511,11 @@ def validate_work_command(args: argparse.Namespace) -> int:
 
 def engine_status(entry: Dict[str, Any], engine: str) -> str:
     """Return completed, error, or pending for the requested engine."""
-    analyses = entry.get("analyses")
-    if isinstance(analyses, dict):
-        data = analyses.get(engine)
-        if isinstance(data, dict):
-            status = data.get("status")
-            if status == "analysed":
-                return "completed"
-            if status == "error":
-                return "error"
-            if engine == "original" and entry.get("status") == "analysed":
-                return "completed"
-            return "pending"
-        if engine == "original" and entry.get("status") == "analysed":
-            return "completed"
-        return "pending"
-    if engine == "original":
-        if entry.get("status") == "analysed":
-            return "completed"
-        if entry.get("status") == "error":
-            return "error"
+    status = get_engine_analysis(entry, engine).get("status")
+    if status == "analysed":
+        return "completed"
+    if status == "error":
+        return "error"
     return "pending"
 
 
@@ -541,6 +536,8 @@ def count_work_progress(
         "completed": 0,
         "pending": 0,
         "errors": 0,
+        "retryable_errors": 0,
+        "terminal_exclusions": 0,
         "missing_from_manifest": 0,
         "missing_inputs": 0,
     }
@@ -556,6 +553,11 @@ def count_work_progress(
             counts["completed"] += 1
         elif status == "error":
             counts["errors"] += 1
+            error_kind = get_engine_analysis(candidates[0], engine).get("error_kind")
+            if error_kind in TERMINAL_ERROR_KINDS:
+                counts["terminal_exclusions"] += 1
+            else:
+                counts["retryable_errors"] += 1
         else:
             counts["pending"] += 1
     return counts
@@ -586,6 +588,99 @@ def count_missing_inputs(
         if not (root / filename).is_file():
             missing += 1
     return missing
+
+
+def merge_engine_results(
+    current_entries: Sequence[Dict[str, Any]],
+    artifact_entries: Sequence[Dict[str, Any]],
+    snapshot: Dict[str, Any],
+    request: Dict[str, Any],
+) -> List[Dict[str, Any]]:
+    """Apply this scan's engine results to a newer manifest without clobbering it.
+
+    A publication retry can run after another crawl has advanced the shared
+    manifest.  Only the requested engine's result for URLs in this scan's
+    frozen work list is copied from the saved analysis artifact.  All other
+    entries, engine results, and metadata from the current manifest survive.
+    """
+    request = validate_request(request)
+    snapshot = validate_work_snapshot(snapshot, request)
+    engine = request["crawler_version"]
+    site = request["site"]
+    pipeline_entries = [copy.deepcopy(entry) for entry in current_entries]
+    by_key: Dict[tuple[str, str], Dict[str, Any]] = {}
+    for entry in pipeline_entries:
+        key = (str(entry.get("site", "")), str(entry.get("url", "")))
+        by_key[key] = entry
+
+    artifact_by_key: Dict[tuple[str, str], Dict[str, Any]] = {}
+    for entry in artifact_entries:
+        key = (str(entry.get("site", "")), str(entry.get("url", "")))
+        artifact_by_key[key] = entry
+
+    for item in snapshot["items"]:
+        key = (site, item["url"])
+        artifact_entry = artifact_by_key.get(key)
+        if artifact_entry is None:
+            raise LifecycleError(
+                f"analysis artifact has no manifest entry for work item {item['url']}"
+            )
+        target = by_key.get(key)
+        if target is None:
+            target = copy.deepcopy(artifact_entry)
+            pipeline_entries.append(target)
+            by_key[key] = target
+        else:
+            common_hash_keys = [
+                name
+                for name in ("file_hash", "md5")
+                if artifact_entry.get(name) and target.get(name)
+            ]
+            if not common_hash_keys or any(
+                artifact_entry.get(name) != target.get(name)
+                for name in common_hash_keys
+            ):
+                raise LifecycleError(
+                    "current manifest content identity does not match the saved "
+                    f"analysis artifact for {item['url']}; start a fresh scan"
+                )
+
+        artifact_analyses = artifact_entry.get("analyses")
+        if isinstance(artifact_analyses, dict) and isinstance(
+            artifact_analyses.get(engine), dict
+        ):
+            engine_record = copy.deepcopy(artifact_analyses[engine])
+        else:
+            engine_record = get_engine_analysis(artifact_entry, engine)
+        analyses = target.get("analyses")
+        if not isinstance(analyses, dict):
+            analyses = {}
+            target["analyses"] = analyses
+        analyses[engine] = engine_record
+
+        # Keep the top-level legacy fields useful when this was the original
+        # engine, without replacing another engine's newer top-level result.
+        if engine == "original":
+            target["status"] = engine_record.get("status")
+            target["report"] = engine_record.get("report")
+            target["errors"] = engine_record.get("errors") or []
+    return pipeline_entries
+
+
+def merge_results_command(args: argparse.Namespace) -> int:
+    request = validate_request(_read_json(args.request))
+    snapshot = validate_work_snapshot(_read_json(args.work), request)
+    current_entries = load_manifest(args.current)
+    artifact_entries = load_manifest(args.artifact)
+    merged = merge_engine_results(
+        current_entries, artifact_entries, snapshot, request
+    )
+    save_manifest(merged, args.output)
+    print(
+        f"Merged {request['crawler_version']} results for {len(snapshot['items'])} "
+        f"work item(s) into the current manifest ({len(current_entries)} existing entries)."
+    )
+    return 0
 
 
 def validate_report_identity(
@@ -740,7 +835,9 @@ def classify_scan(
                 reason="publication_pending",
                 message=(
                     "Reports were generated but not published. Treat this scan as "
-                    "unfinished and retry publication; do not claim completion."
+                    "unfinished. Retry publication with the analyse workflow's "
+                    "publication_retry_run_id option (this run's ID); do not claim "
+                    "completion or rerun the analysis."
                 ),
                 **common,
             )
@@ -797,7 +894,8 @@ def classify_scan(
             reason="publication_pending",
             message=(
                 "Reports were generated but not published. Treat this scan as "
-                "unfinished; report publication must be retried. The analysis "
+                "unfinished. Retry publication with the analyse workflow's "
+                "publication_retry_run_id option (this run's ID); the analysis "
                 "should not need to run again."
             ),
             **common,
@@ -810,6 +908,24 @@ def classify_scan(
             message=(
                 f"All {total} PDF record(s) in the frozen work list completed "
                 "analysis. The verified report has been published."
+            ),
+            **common,
+        )
+    if (
+        counts["pending"] == 0
+        and counts["retryable_errors"] == 0
+        and counts["terminal_exclusions"] > 0
+    ):
+        return _decision(
+            request,
+            outcome="incomplete",
+            reason="terminal_exclusions",
+            message=(
+                f"{counts['terminal_exclusions']} record(s) are excluded from "
+                "automated analysis (unsupported file type or over the size "
+                "limit). They are not accessibility failures and will not be "
+                "retried automatically. Review them manually or start a fresh "
+                "request with different limits."
             ),
             **common,
         )
@@ -837,7 +953,11 @@ def classify_scan(
             **common,
         )
     if attempt >= max_attempts:
-        reason = "analysis_errors_remaining" if counts["errors"] else "retry_budget_exhausted"
+        reason = (
+            "analysis_errors_remaining"
+            if counts["retryable_errors"]
+            else "retry_budget_exhausted"
+        )
         remaining = counts["pending"] + counts["errors"]
         if max_attempts == 0:
             message = (
@@ -851,10 +971,15 @@ def classify_scan(
                 "continuation attempt(s); no automatic retry is queued. The partial "
                 "report is not a completed scan."
             )
-        if counts["errors"]:
+        if counts["retryable_errors"]:
             message += (
-                f" {counts['errors']} record(s) are recorded as analysis errors, "
-                "not accessibility failures."
+                f" {counts['retryable_errors']} record(s) are recorded as retryable "
+                "analysis errors, not accessibility failures."
+            )
+        if counts["terminal_exclusions"]:
+            message += (
+                f" {counts['terminal_exclusions']} record(s) are terminal "
+                "exclusions (unsupported or oversized files)."
             )
         message += " Submit a fresh scan request when ready."
         return _decision(
@@ -865,7 +990,11 @@ def classify_scan(
             **common,
         )
     remaining = counts["pending"] + counts["errors"]
-    reason = "analysis_errors_remaining" if counts["errors"] and not counts["pending"] else "work_remaining"
+    reason = (
+        "analysis_errors_remaining"
+        if counts["retryable_errors"] and not counts["pending"]
+        else "work_remaining"
+    )
     return _decision(
         request,
         outcome="retry_scheduled",
@@ -970,7 +1099,11 @@ def render_status_comment(
     ]
     if run_url:
         lines += ["", f"[View workflow run]({run_url})"]
-    if base_comment and decision["reason"] not in ("report_invalid", "artifact_missing"):
+    if base_comment and decision["reason"] not in (
+        "report_invalid",
+        "artifact_missing",
+        "publication_pending",
+    ):
         lines += ["", "---", "", base_comment.rstrip()]
     return "\n".join(lines).rstrip() + "\n"
 
@@ -1351,6 +1484,16 @@ def build_parser() -> argparse.ArgumentParser:
     work.add_argument("--crawled-dir", default=None)
     work.add_argument("--spot-check", default=None)
     work.set_defaults(func=build_work_command)
+
+    merge = subparsers.add_parser(
+        "merge-results", help="Merge this scan's engine results into a newer manifest"
+    )
+    merge.add_argument("--request", required=True)
+    merge.add_argument("--work", required=True)
+    merge.add_argument("--current", required=True)
+    merge.add_argument("--artifact", required=True)
+    merge.add_argument("--output", required=True)
+    merge.set_defaults(func=merge_results_command)
 
     validate_work = subparsers.add_parser(
         "validate-work", help="Validate a frozen scan work snapshot"

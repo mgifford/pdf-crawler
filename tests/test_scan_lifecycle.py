@@ -70,8 +70,13 @@ def _pending_engine() -> Dict[str, Any]:
     return {"status": "pending", "report": None, "errors": []}
 
 
-def _error_engine(message: str = "failed to parse") -> Dict[str, Any]:
-    return {"status": "error", "report": None, "errors": [message]}
+def _error_engine(
+    message: str = "failed to parse", error_kind: str | None = None
+) -> Dict[str, Any]:
+    value = {"status": "error", "report": None, "errors": [message]}
+    if error_kind:
+        value["error_kind"] = error_kind
+    return value
 
 
 def _snapshot(
@@ -261,6 +266,17 @@ def test_progress_counts_errors_pending_and_completed_separately(tmp_path):
     assert counts["total"] == 3
 
 
+def test_engine_status_does_not_borrow_a_missing_engine_report():
+    entry = _entry(
+        "https://example.test/a.pdf",
+        analyses={"bloom": _analysed_engine()},
+    )
+    entry["status"] = "analysed"
+    entry["report"] = {"Accessible": True}
+    assert lifecycle.engine_status(entry, "bloom") == "completed"
+    assert lifecycle.engine_status(entry, "original") == "pending"
+
+
 # ---------------------------------------------------------------------------
 # Closure decision matrix
 # ---------------------------------------------------------------------------
@@ -340,6 +356,34 @@ def test_remaining_analysis_errors_are_not_accessibility_failures(tmp_path):
     assert decision["outcome"] == "incomplete"
     assert decision["reason"] == "analysis_errors_remaining"
     assert decision["counts"]["errors"] == 1
+    assert "not accessibility failures" in decision["message"]
+
+
+def test_terminal_exclusions_are_not_retried_or_reported_as_failures(tmp_path):
+    request = _request()
+    snapshot = _work_snapshot(
+        ["https://example.test/a.pdf", "https://example.test/table.xlsx"],
+        request,
+        tmp_path,
+    )
+    entries = [
+        _entry("https://example.test/a.pdf", analyses={"original": _analysed_engine()}),
+        _entry(
+            "https://example.test/table.xlsx",
+            analyses={"original": _error_engine(
+                "Not a PDF file: .xlsx", error_kind="unsupported_file_type"
+            )},
+        ),
+    ]
+    decision = lifecycle.classify_scan(
+        request, snapshot, entries, attempt=0, max_attempts=5, report_valid=True
+    )
+    assert decision["outcome"] == "incomplete"
+    assert decision["reason"] == "terminal_exclusions"
+    assert decision["should_dispatch"] is False
+    assert decision["should_close"] is False
+    assert decision["counts"]["terminal_exclusions"] == 1
+    assert decision["counts"]["retryable_errors"] == 0
     assert "not accessibility failures" in decision["message"]
 
 
@@ -537,6 +581,74 @@ def test_multi_batch_scan_resumes_on_a_clean_runner_with_same_identity(tmp_path)
     )
     assert second["outcome"] == "complete"
     assert second["counts"]["completed"] == 3
+
+
+def test_publication_retry_merge_preserves_newer_manifest_and_other_engines(tmp_path):
+    request = _request(crawler_version="original")
+    snapshot = _work_snapshot(
+        ["https://example.test/a.pdf", "https://example.test/b.pdf"],
+        request,
+        tmp_path,
+    )
+    current = [
+        _entry(
+            "https://example.test/a.pdf",
+            analyses={
+                "original": _pending_engine(),
+                "bloom": _analysed_engine(),
+            },
+        ),
+        _entry(
+            "https://example.test/new-other-worker.pdf",
+            analyses={"original": _analysed_engine()},
+        ),
+    ]
+    current[0]["notes"] = "newer metadata from another worker"
+    artifact = [
+        _entry(
+            "https://example.test/a.pdf",
+            analyses={
+                "original": _analysed_engine(),
+                "bloom": _pending_engine(),
+            },
+        ),
+        _entry(
+            "https://example.test/b.pdf",
+            analyses={"original": _analysed_engine()},
+        ),
+    ]
+    for entry in current + artifact:
+        entry["file_hash"] = "samehash-" + entry["url"]
+        entry["md5"] = "same-md5"
+
+    merged = lifecycle.merge_engine_results(current, artifact, snapshot, request)
+    by_url = {entry["url"]: entry for entry in merged}
+    assert set(by_url) == {
+        "https://example.test/a.pdf",
+        "https://example.test/b.pdf",
+        "https://example.test/new-other-worker.pdf",
+    }
+    assert by_url["https://example.test/a.pdf"]["notes"] == "newer metadata from another worker"
+    assert by_url["https://example.test/a.pdf"]["analyses"]["original"]["status"] == "analysed"
+    assert by_url["https://example.test/a.pdf"]["analyses"]["bloom"]["status"] == "analysed"
+    assert by_url["https://example.test/b.pdf"]["analyses"]["original"]["status"] == "analysed"
+
+
+def test_publication_retry_refuses_to_attach_old_results_to_changed_content(tmp_path):
+    request = _request()
+    snapshot = _work_snapshot(["https://example.test/a.pdf"], request, tmp_path)
+    current = [
+        _entry("https://example.test/a.pdf", analyses={"original": _pending_engine()})
+    ]
+    current[0]["file_hash"] = "new-content"
+    current[0]["md5"] = "new-md5"
+    artifact = [
+        _entry("https://example.test/a.pdf", analyses={"original": _analysed_engine()})
+    ]
+    artifact[0]["file_hash"] = "old-content"
+    artifact[0]["md5"] = "old-md5"
+    with pytest.raises(lifecycle.LifecycleError, match="content identity"):
+        lifecycle.merge_engine_results(current, artifact, snapshot, request)
 
 
 # ---------------------------------------------------------------------------
@@ -737,6 +849,24 @@ def test_apply_close_failure_leaves_issue_open_and_retry_is_idempotent(tmp_path)
     assert sum(call[0] == "update_comment" for call in fake.calls) == 1
 
 
+def test_apply_comment_failure_never_reaches_closure(tmp_path):
+    request = _request()
+    snapshot = _work_snapshot(["https://example.test/a.pdf"], request, tmp_path)
+    entries = [_entry("https://example.test/a.pdf", analyses={"original": _analysed_engine()})]
+    decision = _decision_for(entries, request, snapshot)
+
+    class FailingCommentGitHub(FakeGitHub):
+        def create_comment(self, issue_number, body):
+            self.calls.append(("create_comment_failed", issue_number))
+            raise lifecycle.GitHubAPIError("comment API unavailable", 503)
+
+    fake = FailingCommentGitHub(comments=_generation_comments())
+    with pytest.raises(lifecycle.GitHubAPIError):
+        lifecycle.apply_decision(decision, request, fake, base_comment="report body")
+    assert fake.issue["state"] == "open"
+    assert not any(call[0] in {"add_labels", "update_issue"} for call in fake.calls)
+
+
 def test_generation_and_status_markers_only_trust_the_actions_bot():
     comments = [
         {"body": lifecycle.generation_marker("1"), "user": {"login": "person"}},
@@ -762,6 +892,20 @@ def test_render_status_comment_contains_stable_marker_and_hides_invalid_report_l
     assert "not complete" in body
     assert "DO NOT SHOW BROKEN REPORT LINK" not in body
     assert "https://example.test/run" in body
+
+
+def test_render_status_comment_hides_links_until_publication_succeeds():
+    decision = {
+        "scan_id": "issue-42-crawl-1001",
+        "outcome": "publication_pending",
+        "reason": "publication_pending",
+        "message": "not published",
+    }
+    body = lifecycle.render_status_comment(
+        decision, base_comment="UNPUBLISHED REPORT LINK"
+    )
+    assert "not published" in body
+    assert "UNPUBLISHED REPORT LINK" not in body
 
 
 def test_github_client_retries_transient_failures_with_backoff():
