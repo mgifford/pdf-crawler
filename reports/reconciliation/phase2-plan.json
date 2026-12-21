@@ -1,0 +1,1083 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-21T11:24:23.189762+00:00",
+  "summary": {
+    "open_recognised_requests": 9,
+    "by_classification": {
+      "stranded_partial": 9
+    },
+    "pilot_issue": 309,
+    "pilot_present": true,
+    "reported_pending_estimate_sum": 7142,
+    "manifest_pending_bytes_estimate_sum": 11738586386,
+    "inventory_snapshot_available_count": 8,
+    "dry_run_only": true,
+    "live_remediation_available": false
+  },
+  "execution_budget": {
+    "analysis_job_timeout_minutes": 60,
+    "analysis_soft_timeout_seconds": 2400,
+    "crawl_job_timeout_minutes": 75,
+    "manual_queue_job_timeout_minutes": 90,
+    "note": "GitHub hosted CPU is not a paid budget for this repository; bounded wall-clock timeout is the operating constraint. No per-request runtime estimate is claimed without observed timings."
+  },
+  "overlap_groups": [
+    {
+      "kind": "same_request_parameters",
+      "members": [
+        "issue-286",
+        "issue-297"
+      ],
+      "scope_fingerprint": "199b6d719c0e0c29b5dae0b84aaf049f4b89f208a2b095f7567483b668abb093",
+      "identical_content_inventory": false,
+      "note": "Same request parameters, but identical archived content has not been established."
+    }
+  ],
+  "excluded_issues": [
+    "PRs and non-SCAN:/PDF-CRAWL: issues are out of scope",
+    "#277 and #308 are not one-time scan requests",
+    "closed #287/#87 are consistency evidence only and are not reopened"
+  ],
+  "approval_gate": "Read-only plan. There is no live remediation entry point in this helper or a workflow. Any future issue/label/report change needs separate maintainer approval.",
+  "cases": [
+    {
+      "case_id": "issue-33",
+      "issue_number": 33,
+      "issue": {
+        "number": 33,
+        "title": "SCAN: nsf.gov",
+        "state": "open",
+        "labels": [
+          "scan-partial"
+        ],
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/33",
+        "created_at": "2026-03-10T01:05:37Z",
+        "updated_at": "2026-07-31T23:22:40Z"
+      },
+      "scope": {
+        "seed_url": "https://nsf.gov",
+        "canonical_seed_url": "https://nsf.gov/",
+        "site": "nsf.gov",
+        "crawler": "original",
+        "run_verapdf": false,
+        "language": null,
+        "limits": {
+          "max_pages": 2000,
+          "max_pdfs": 200
+        },
+        "limits_source": {
+          "max_pages": "issue-body",
+          "max_pdfs": "default"
+        },
+        "scope_fingerprint": "554c04b6767a89d2c52230609b244acafae32e1e9e6a87ce947ade3e686b1ca7"
+      },
+      "latest_status": {
+        "created_at": "2026-07-31T23:22:40Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/33#issuecomment-5148280405",
+        "author": "github-actions[bot]",
+        "kind": "paused",
+        "counts": {
+          "pending": 525
+        },
+        "run_id": "30670609033"
+      },
+      "latest_summary": {
+        "created_at": "2026-07-31T23:22:38Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/33#issuecomment-5148280285",
+        "author": "github-actions[bot]",
+        "kind": "reported_complete",
+        "counts": {
+          "total": 1972,
+          "analysed": 266,
+          "accessible": 220,
+          "issues_found": 46,
+          "pending": 525,
+          "errors": 1181
+        },
+        "run_id": "30670609033"
+      },
+      "manifest_snapshot": {
+        "engine": "original",
+        "counts": {
+          "total": 1972,
+          "analysed": 266,
+          "pending": 525,
+          "errors": 1181
+        },
+        "error_classes": {
+          "missing_input": 1180,
+          "unsupported_file_type": 1
+        },
+        "pending_bytes_estimate": 202823129,
+        "pending_unique_content_hashes": 521
+      },
+      "archive": {
+        "match": "exact_issue_comment_link",
+        "date": "2026-07-31T19:42:47.847444+00:00",
+        "archive_file": "2026-07-31_19-42-47-847_nsf.gov.html",
+        "issue_url": "https://github.com/mgifford/pdf-crawler/issues/33#issuecomment-5146812208",
+        "total": 1972,
+        "analysed": 266,
+        "archive_exists": true,
+        "report_json_readable": true,
+        "archive_inventory_count": 1972,
+        "archive_url_set_matches_current": true,
+        "summary_matches_latest": null,
+        "content_fingerprint": "43c14166e51e95ce4972814255263c12c4f2aaa8e9c780b7792793d98ffd0ce0",
+        "archive_summary": {
+          "total_files": 1972,
+          "analysed": 266,
+          "pending": 543,
+          "errored": 1163,
+          "accessible": 220
+        }
+      },
+      "durable_state": null,
+      "latest_run": {
+        "id": 30670609033,
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-07-31T22:39:02Z",
+        "updated_at": "2026-12-12T20:20:08Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/actions/runs/30670609033",
+        "event": "workflow_dispatch",
+        "display_title": "2 - Analyse PDFs for Accessibility"
+      },
+      "run_artifacts": [],
+      "classification": "stranded_partial",
+      "inventory_snapshot_available": true,
+      "archive_total_matches_latest_report": true,
+      "archive_progress_matches_latest_report": false,
+      "referenced_issues": [],
+      "planned_action": "review_inventory_then_targeted_recovery",
+      "next_step": "Review the matching archived inventory before targeted recovery.",
+      "risk_flags": [
+        "archive_progress_differs_from_latest_report",
+        "missing_input_errors_present"
+      ]
+    },
+    {
+      "case_id": "issue-113",
+      "issue_number": 113,
+      "issue": {
+        "number": 113,
+        "title": "SCAN: https://www.pa.gov/",
+        "state": "open",
+        "labels": [
+          "scan-partial"
+        ],
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/113",
+        "created_at": "2026-03-16T16:29:24Z",
+        "updated_at": "2026-07-15T19:18:39Z"
+      },
+      "scope": {
+        "seed_url": "https://www.pa.gov/",
+        "canonical_seed_url": "https://www.pa.gov/",
+        "site": "pa.gov",
+        "crawler": "original",
+        "run_verapdf": false,
+        "language": null,
+        "limits": {
+          "max_pages": 250,
+          "max_pdfs": 200
+        },
+        "limits_source": {
+          "max_pages": "issue-body",
+          "max_pdfs": "default"
+        },
+        "scope_fingerprint": "f71c6e137a066cea7dafca162644293b8d04718093e2c4315509ffc21f3c837b"
+      },
+      "latest_status": {
+        "created_at": "2026-07-15T19:18:39Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/113#issuecomment-4984420623",
+        "author": "github-actions[bot]",
+        "kind": "paused",
+        "counts": {
+          "pending": 335
+        },
+        "run_id": "29441103977"
+      },
+      "latest_summary": {
+        "created_at": "2026-07-15T19:18:36Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/113#issuecomment-4984420353",
+        "author": "github-actions[bot]",
+        "kind": "reported_complete",
+        "counts": {
+          "total": 736,
+          "analysed": 272,
+          "accessible": 54,
+          "issues_found": 218,
+          "pending": 335,
+          "errors": 129
+        },
+        "run_id": "29441103977"
+      },
+      "manifest_snapshot": {
+        "engine": "original",
+        "counts": {
+          "total": 736,
+          "analysed": 272,
+          "pending": 335,
+          "errors": 129
+        },
+        "error_classes": {
+          "missing_input": 129
+        },
+        "pending_bytes_estimate": 390459396,
+        "pending_unique_content_hashes": 329
+      },
+      "archive": {
+        "match": "exact_issue_comment_link",
+        "date": "2026-03-16T17:12:25.251691+00:00",
+        "archive_file": "2026-03-16_17-12-25-251_pa.gov.html",
+        "issue_url": "https://github.com/mgifford/pdf-crawler/issues/113#issuecomment-4069260457",
+        "total": 212,
+        "analysed": 200,
+        "archive_exists": true,
+        "report_json_readable": false,
+        "archive_inventory_count": null,
+        "archive_url_set_matches_current": null,
+        "summary_matches_latest": null
+      },
+      "durable_state": null,
+      "latest_run": {
+        "id": 29441103977,
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-07-15T18:34:35Z",
+        "updated_at": "2026-12-09T07:30:52Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/actions/runs/29441103977",
+        "event": "workflow_dispatch",
+        "display_title": "2 - Analyse PDFs for Accessibility"
+      },
+      "run_artifacts": [],
+      "classification": "stranded_partial",
+      "inventory_snapshot_available": false,
+      "archive_total_matches_latest_report": false,
+      "archive_progress_matches_latest_report": null,
+      "referenced_issues": [],
+      "planned_action": "collect_inventory_evidence_before_recovery",
+      "next_step": "Do not invent an inventory from the cumulative manifest; collect or approve a historical snapshot first.",
+      "risk_flags": [
+        "archive_total_differs_from_latest_report",
+        "missing_input_errors_present",
+        "original_inventory_not_verified"
+      ]
+    },
+    {
+      "case_id": "issue-261",
+      "issue_number": 261,
+      "issue": {
+        "number": 261,
+        "title": "SCAN: https://www.energy.gov BLOOM",
+        "state": "open",
+        "labels": [
+          "scan-partial"
+        ],
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/261",
+        "created_at": "2026-07-06T12:10:05Z",
+        "updated_at": "2026-07-23T17:03:55Z"
+      },
+      "scope": {
+        "seed_url": "https://www.energy.gov",
+        "canonical_seed_url": "https://www.energy.gov/",
+        "site": "energy.gov",
+        "crawler": "bloom",
+        "run_verapdf": false,
+        "language": null,
+        "limits": {
+          "max_pages": 250,
+          "max_pdfs": 200
+        },
+        "limits_source": {
+          "max_pages": "issue-body",
+          "max_pdfs": "default"
+        },
+        "scope_fingerprint": "79d5ce49700b7a86ed0761c7bf62ed1cfa32ced8b9c1342df573bcc246dd13d3"
+      },
+      "latest_status": {
+        "created_at": "2026-07-23T17:03:54Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/261#issuecomment-5061181634",
+        "author": "github-actions[bot]",
+        "kind": "paused",
+        "counts": {
+          "pending": 3685
+        },
+        "run_id": "30024642779"
+      },
+      "latest_summary": {
+        "created_at": "2026-07-23T17:03:52Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/261#issuecomment-5061181278",
+        "author": "github-actions[bot]",
+        "kind": "reported_complete",
+        "counts": {
+          "total": 4655,
+          "analysed": 729,
+          "accessible": 197,
+          "issues_found": 532,
+          "pending": 3685,
+          "errors": 241
+        },
+        "run_id": "30024642779"
+      },
+      "manifest_snapshot": {
+        "engine": "bloom",
+        "counts": {
+          "total": 4655,
+          "analysed": 143,
+          "pending": 4398,
+          "errors": 114
+        },
+        "error_classes": {
+          "missing_input": 114
+        },
+        "pending_bytes_estimate": 2730785595,
+        "pending_unique_content_hashes": 4364
+      },
+      "archive": {
+        "match": "exact_issue_comment_link",
+        "date": "2026-07-15T16:10:58.474410+00:00",
+        "archive_file": "2026-07-15_16-10-58-474_energy.gov.html",
+        "issue_url": "https://github.com/mgifford/pdf-crawler/issues/261#issuecomment-4982776703",
+        "total": 4642,
+        "analysed": 729,
+        "archive_exists": true,
+        "report_json_readable": true,
+        "archive_inventory_count": 4642,
+        "archive_url_set_matches_current": false,
+        "summary_matches_latest": null,
+        "content_fingerprint": "9d808b2a691c3af4b6be67f6b79f764d0e9269895898340246554d7fd61b2a63",
+        "archive_summary": {
+          "total_files": 4642,
+          "analysed": 729,
+          "pending": 3672,
+          "errored": 241,
+          "accessible": 197
+        }
+      },
+      "durable_state": null,
+      "latest_run": {
+        "id": 30024642779,
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-07-23T16:20:06Z",
+        "updated_at": "2026-12-11T13:06:19Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/actions/runs/30024642779",
+        "event": "workflow_dispatch",
+        "display_title": "2 - Analyse PDFs for Accessibility"
+      },
+      "run_artifacts": [],
+      "classification": "stranded_partial",
+      "inventory_snapshot_available": true,
+      "archive_total_matches_latest_report": false,
+      "archive_progress_matches_latest_report": false,
+      "referenced_issues": [],
+      "planned_action": "review_inventory_then_targeted_recovery",
+      "next_step": "Review the matching archived inventory before targeted recovery.",
+      "risk_flags": [
+        "archive_progress_differs_from_latest_report",
+        "archive_total_differs_from_latest_report",
+        "missing_input_errors_present"
+      ]
+    },
+    {
+      "case_id": "issue-268",
+      "issue_number": 268,
+      "issue": {
+        "number": 268,
+        "title": "SCAN: https://www.cc-coeurdegaronne.fr BLOOM",
+        "state": "open",
+        "labels": [
+          "scan-partial"
+        ],
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/268",
+        "created_at": "2026-07-09T09:59:12Z",
+        "updated_at": "2026-07-23T17:17:58Z"
+      },
+      "scope": {
+        "seed_url": "https://www.cc-coeurdegaronne.fr",
+        "canonical_seed_url": "https://www.cc-coeurdegaronne.fr/",
+        "site": "cc-coeurdegaronne.fr",
+        "crawler": "bloom",
+        "run_verapdf": false,
+        "language": null,
+        "limits": {
+          "max_pages": 250,
+          "max_pdfs": 200
+        },
+        "limits_source": {
+          "max_pages": "issue-body",
+          "max_pdfs": "default"
+        },
+        "scope_fingerprint": "df0931a867a6e538bce7fb3881c4e68cbb95977f1610e8e5a018224fe5c6061d"
+      },
+      "latest_status": {
+        "created_at": "2026-07-23T17:17:58Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/268#issuecomment-5061307975",
+        "author": "github-actions[bot]",
+        "kind": "paused",
+        "counts": {
+          "pending": 325
+        },
+        "run_id": "30025702431"
+      },
+      "latest_summary": {
+        "created_at": "2026-07-23T17:17:56Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/268#issuecomment-5061307582",
+        "author": "github-actions[bot]",
+        "kind": "reported_complete",
+        "counts": {
+          "total": 562,
+          "analysed": 89,
+          "accessible": 0,
+          "issues_found": 89,
+          "pending": 325,
+          "errors": 148
+        },
+        "run_id": "30025702431"
+      },
+      "manifest_snapshot": {
+        "engine": "bloom",
+        "counts": {
+          "total": 562,
+          "analysed": 89,
+          "pending": 325,
+          "errors": 148
+        },
+        "error_classes": {
+          "missing_input": 148
+        },
+        "pending_bytes_estimate": 584253744,
+        "pending_unique_content_hashes": 322
+      },
+      "archive": {
+        "match": "exact_issue_comment_link",
+        "date": "2026-07-23T13:38:15.014014+00:00",
+        "archive_file": "2026-07-23_13-38-15-014_cc-coeurdegaronne.fr.html",
+        "issue_url": "https://github.com/mgifford/pdf-crawler/issues/268#issuecomment-5059076311",
+        "total": 562,
+        "analysed": 89,
+        "archive_exists": true,
+        "report_json_readable": true,
+        "archive_inventory_count": 562,
+        "archive_url_set_matches_current": true,
+        "summary_matches_latest": null,
+        "content_fingerprint": "0277c98d708f7c64fbe9adb80d56a196b5249544cc82d3ca434a194e6adc21f0",
+        "archive_summary": {
+          "total_files": 562,
+          "analysed": 89,
+          "pending": 325,
+          "errored": 148,
+          "accessible": 0
+        }
+      },
+      "durable_state": null,
+      "latest_run": {
+        "id": 30025702431,
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-07-23T16:34:34Z",
+        "updated_at": "2026-12-11T13:13:05Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/actions/runs/30025702431",
+        "event": "workflow_dispatch",
+        "display_title": "2 - Analyse PDFs for Accessibility"
+      },
+      "run_artifacts": [],
+      "classification": "stranded_partial",
+      "inventory_snapshot_available": true,
+      "archive_total_matches_latest_report": true,
+      "archive_progress_matches_latest_report": true,
+      "referenced_issues": [],
+      "planned_action": "review_inventory_then_targeted_recovery",
+      "next_step": "Review the matching archived inventory before targeted recovery.",
+      "risk_flags": [
+        "missing_input_errors_present"
+      ]
+    },
+    {
+      "case_id": "issue-282",
+      "issue_number": 282,
+      "issue": {
+        "number": 282,
+        "title": "SCAN: https://www.rijksoverheid.nl",
+        "state": "open",
+        "labels": [
+          "scan-partial"
+        ],
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/282",
+        "created_at": "2026-09-25T20:07:59Z",
+        "updated_at": "2026-09-26T01:01:23Z"
+      },
+      "scope": {
+        "seed_url": "https://www.rijksoverheid.nl",
+        "canonical_seed_url": "https://www.rijksoverheid.nl/",
+        "site": "rijksoverheid.nl",
+        "crawler": "original",
+        "run_verapdf": false,
+        "language": null,
+        "limits": {
+          "max_pages": 2500,
+          "max_pdfs": 200
+        },
+        "limits_source": {
+          "max_pages": "default",
+          "max_pdfs": "default"
+        },
+        "scope_fingerprint": "b6f42e0fc8df987063a0d114032b0ec5f834a560323e96ad1c89e9bf7b84c2bf"
+      },
+      "latest_status": {
+        "created_at": "2026-09-26T01:01:23Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/282#issuecomment-5841761196",
+        "author": "github-actions[bot]",
+        "kind": "paused",
+        "counts": {
+          "pending": 95
+        },
+        "run_id": "36204312602"
+      },
+      "latest_summary": {
+        "created_at": "2026-09-26T01:01:21Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/282#issuecomment-5841760919",
+        "author": "github-actions[bot]",
+        "kind": "reported_complete",
+        "counts": {
+          "total": 301,
+          "analysed": 91,
+          "accessible": 14,
+          "issues_found": 77,
+          "pending": 95,
+          "errors": 115
+        },
+        "run_id": "36204312602"
+      },
+      "manifest_snapshot": {
+        "engine": "original",
+        "counts": {
+          "total": 301,
+          "analysed": 91,
+          "pending": 95,
+          "errors": 115
+        },
+        "error_classes": {
+          "missing_input": 115
+        },
+        "pending_bytes_estimate": 269050629,
+        "pending_unique_content_hashes": 95
+      },
+      "archive": {
+        "match": "exact_issue_comment_link",
+        "date": "2026-09-25T21:20:32.057278+00:00",
+        "archive_file": "2026-09-25_21-20-32-057_rijksoverheid.nl.html",
+        "issue_url": "https://github.com/mgifford/pdf-crawler/issues/282#issuecomment-5839798275",
+        "total": 301,
+        "analysed": 91,
+        "archive_exists": true,
+        "report_json_readable": true,
+        "archive_inventory_count": 301,
+        "archive_url_set_matches_current": true,
+        "summary_matches_latest": null,
+        "content_fingerprint": "b91d1a8454de1d17b3cc273c0f34316340858bc1cd6ea504b63271a6cc5fca6e",
+        "archive_summary": {
+          "total_files": 301,
+          "analysed": 91,
+          "pending": 209,
+          "errored": 1,
+          "accessible": 14
+        }
+      },
+      "durable_state": null,
+      "latest_run": {
+        "id": 36204312602,
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-09-26T00:17:47Z",
+        "updated_at": "2026-09-26T01:01:28Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/actions/runs/36204312602",
+        "event": "workflow_dispatch",
+        "display_title": "2 - Analyse PDFs for Accessibility"
+      },
+      "run_artifacts": [],
+      "classification": "stranded_partial",
+      "inventory_snapshot_available": true,
+      "archive_total_matches_latest_report": true,
+      "archive_progress_matches_latest_report": false,
+      "referenced_issues": [],
+      "planned_action": "review_inventory_then_targeted_recovery",
+      "next_step": "Review the matching archived inventory before targeted recovery.",
+      "risk_flags": [
+        "archive_progress_differs_from_latest_report",
+        "missing_input_errors_present"
+      ]
+    },
+    {
+      "case_id": "issue-286",
+      "issue_number": 286,
+      "issue": {
+        "number": 286,
+        "title": "SCAN: https://www.luton.gov.uk/",
+        "state": "open",
+        "labels": [
+          "scan-partial"
+        ],
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/286",
+        "created_at": "2026-10-01T10:08:10Z",
+        "updated_at": "2026-10-01T15:12:11Z"
+      },
+      "scope": {
+        "seed_url": "https://www.luton.gov.uk/",
+        "canonical_seed_url": "https://www.luton.gov.uk/",
+        "site": "luton.gov.uk",
+        "crawler": "original",
+        "run_verapdf": false,
+        "language": null,
+        "limits": {
+          "max_pages": 2500,
+          "max_pdfs": 200
+        },
+        "limits_source": {
+          "max_pages": "default",
+          "max_pdfs": "default"
+        },
+        "scope_fingerprint": "199b6d719c0e0c29b5dae0b84aaf049f4b89f208a2b095f7567483b668abb093"
+      },
+      "latest_status": {
+        "created_at": "2026-10-01T15:12:11Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/286#issuecomment-5934329781",
+        "author": "github-actions[bot]",
+        "kind": "paused",
+        "counts": {
+          "pending": 769
+        },
+        "run_id": "36876628107"
+      },
+      "latest_summary": {
+        "created_at": "2026-10-01T15:12:08Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/286#issuecomment-5934328799",
+        "author": "github-actions[bot]",
+        "kind": "reported_complete",
+        "counts": {
+          "total": 976,
+          "analysed": 97,
+          "accessible": 67,
+          "issues_found": 30,
+          "pending": 769,
+          "errors": 110
+        },
+        "run_id": "36876628107"
+      },
+      "manifest_snapshot": {
+        "engine": "original",
+        "counts": {
+          "total": 1073,
+          "analysed": 102,
+          "pending": 858,
+          "errors": 113
+        },
+        "error_classes": {
+          "missing_input": 113
+        },
+        "pending_bytes_estimate": 1264474597,
+        "pending_unique_content_hashes": 853
+      },
+      "archive": {
+        "match": "exact_issue_comment_link",
+        "date": "2026-10-01T11:30:57.766233+00:00",
+        "archive_file": "2026-10-01_11-30-57-766_luton.gov.uk.html",
+        "issue_url": "https://github.com/mgifford/pdf-crawler/issues/286#issuecomment-5930426098",
+        "total": 568,
+        "analysed": 67,
+        "archive_exists": true,
+        "report_json_readable": true,
+        "archive_inventory_count": 568,
+        "archive_url_set_matches_current": false,
+        "summary_matches_latest": null,
+        "content_fingerprint": "e3d3813d9e797349e35b889ad85a010d1333571c713746aa841d7110a23ae6d5",
+        "archive_summary": {
+          "total_files": 568,
+          "analysed": 67,
+          "pending": 499,
+          "errored": 2,
+          "accessible": 50
+        }
+      },
+      "durable_state": null,
+      "latest_run": {
+        "id": 36876628107,
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-10-01T14:28:40Z",
+        "updated_at": "2026-10-01T15:12:15Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/actions/runs/36876628107",
+        "event": "workflow_dispatch",
+        "display_title": "2 - Analyse PDFs for Accessibility"
+      },
+      "run_artifacts": [],
+      "classification": "stranded_partial",
+      "inventory_snapshot_available": true,
+      "archive_total_matches_latest_report": false,
+      "archive_progress_matches_latest_report": false,
+      "referenced_issues": [],
+      "planned_action": "review_inventory_then_targeted_recovery",
+      "next_step": "Review the matching archived inventory before targeted recovery.",
+      "risk_flags": [
+        "archive_progress_differs_from_latest_report",
+        "archive_total_differs_from_latest_report",
+        "missing_input_errors_present"
+      ]
+    },
+    {
+      "case_id": "issue-297",
+      "issue_number": 297,
+      "issue": {
+        "number": 297,
+        "title": "SCAN: https://www.luton.gov.uk",
+        "state": "open",
+        "labels": [
+          "scan-partial"
+        ],
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/297",
+        "created_at": "2026-10-30T10:28:51Z",
+        "updated_at": "2026-10-30T15:21:18Z"
+      },
+      "scope": {
+        "seed_url": "https://www.luton.gov.uk",
+        "canonical_seed_url": "https://www.luton.gov.uk/",
+        "site": "luton.gov.uk",
+        "crawler": "original",
+        "run_verapdf": false,
+        "language": null,
+        "limits": {
+          "max_pages": 2500,
+          "max_pdfs": 200
+        },
+        "limits_source": {
+          "max_pages": "default",
+          "max_pdfs": "default"
+        },
+        "scope_fingerprint": "199b6d719c0e0c29b5dae0b84aaf049f4b89f208a2b095f7567483b668abb093"
+      },
+      "latest_status": {
+        "created_at": "2026-10-30T15:21:18Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/297#issuecomment-6526338937",
+        "author": "github-actions[bot]",
+        "kind": "paused",
+        "counts": {
+          "pending": 858
+        },
+        "run_id": "41073221646"
+      },
+      "latest_summary": {
+        "created_at": "2026-10-30T15:21:15Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/297#issuecomment-6526337668",
+        "author": "github-actions[bot]",
+        "kind": "reported_complete",
+        "counts": {
+          "total": 1073,
+          "analysed": 102,
+          "accessible": 72,
+          "issues_found": 30,
+          "pending": 858,
+          "errors": 113
+        },
+        "run_id": "41073221646"
+      },
+      "manifest_snapshot": {
+        "engine": "original",
+        "counts": {
+          "total": 1073,
+          "analysed": 102,
+          "pending": 858,
+          "errors": 113
+        },
+        "error_classes": {
+          "missing_input": 113
+        },
+        "pending_bytes_estimate": 1264474597,
+        "pending_unique_content_hashes": 853
+      },
+      "archive": {
+        "match": "exact_issue_comment_link",
+        "date": "2026-10-30T11:40:34.722721+00:00",
+        "archive_file": "2026-10-30_11-40-34-722_luton.gov.uk.html",
+        "issue_url": "https://github.com/mgifford/pdf-crawler/issues/297#issuecomment-6521767486",
+        "total": 1073,
+        "analysed": 102,
+        "archive_exists": true,
+        "report_json_readable": true,
+        "archive_inventory_count": 1073,
+        "archive_url_set_matches_current": true,
+        "summary_matches_latest": null,
+        "content_fingerprint": "8d2294041d4445b9d369adff73232c0969c5d18644b24ec5515843a63a5f2a20",
+        "archive_summary": {
+          "total_files": 1073,
+          "analysed": 102,
+          "pending": 904,
+          "errored": 67,
+          "accessible": 72
+        }
+      },
+      "durable_state": null,
+      "latest_run": {
+        "id": 41073221646,
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-10-30T14:37:20Z",
+        "updated_at": "2026-10-30T15:21:24Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/actions/runs/41073221646",
+        "event": "workflow_dispatch",
+        "display_title": "2 - Analyse PDFs for Accessibility"
+      },
+      "run_artifacts": [],
+      "classification": "stranded_partial",
+      "inventory_snapshot_available": true,
+      "archive_total_matches_latest_report": true,
+      "archive_progress_matches_latest_report": false,
+      "referenced_issues": [],
+      "planned_action": "review_inventory_then_targeted_recovery",
+      "next_step": "Review the matching archived inventory before targeted recovery.",
+      "risk_flags": [
+        "archive_progress_differs_from_latest_report",
+        "missing_input_errors_present"
+      ]
+    },
+    {
+      "case_id": "issue-307",
+      "issue_number": 307,
+      "issue": {
+        "number": 307,
+        "title": "SCAN: https://www.torcnm.gov BLOOM",
+        "state": "open",
+        "labels": [
+          "scan-partial"
+        ],
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/307",
+        "created_at": "2026-11-19T20:02:12Z",
+        "updated_at": "2026-11-21T00:06:27Z"
+      },
+      "scope": {
+        "seed_url": "https://www.torcnm.gov",
+        "canonical_seed_url": "https://www.torcnm.gov/",
+        "site": "torcnm.gov",
+        "crawler": "bloom",
+        "run_verapdf": false,
+        "language": null,
+        "limits": {
+          "max_pages": 2500,
+          "max_pdfs": 200
+        },
+        "limits_source": {
+          "max_pages": "default",
+          "max_pdfs": "default"
+        },
+        "scope_fingerprint": "c1a0913cb42488eab86abdd6530c1f7ce47e5928672da1019e9d654194e214f1"
+      },
+      "latest_status": {
+        "created_at": "2026-11-21T00:06:27Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/307#issuecomment-7053780618",
+        "author": "github-actions[bot]",
+        "kind": "paused",
+        "counts": {
+          "pending": 544
+        },
+        "run_id": "44836403350"
+      },
+      "latest_summary": {
+        "created_at": "2026-11-21T00:06:23Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/307#issuecomment-7053779785",
+        "author": "github-actions[bot]",
+        "kind": "reported_complete",
+        "counts": {
+          "total": 845,
+          "analysed": 189,
+          "accessible": 5,
+          "issues_found": 184,
+          "pending": 544,
+          "errors": 112
+        },
+        "run_id": "44836403350"
+      },
+      "manifest_snapshot": {
+        "engine": "bloom",
+        "counts": {
+          "total": 845,
+          "analysed": 189,
+          "pending": 544,
+          "errors": 112
+        },
+        "error_classes": {
+          "missing_input": 112
+        },
+        "pending_bytes_estimate": 4527690418,
+        "pending_unique_content_hashes": 539
+      },
+      "archive": {
+        "match": "exact_issue_comment_link",
+        "date": "2026-11-20T20:24:11.094378+00:00",
+        "archive_file": "2026-11-20_20-24-11-094_torcnm.gov.html",
+        "issue_url": "https://github.com/mgifford/pdf-crawler/issues/307#issuecomment-7049794884",
+        "total": 845,
+        "analysed": 189,
+        "archive_exists": true,
+        "report_json_readable": true,
+        "archive_inventory_count": 845,
+        "archive_url_set_matches_current": true,
+        "summary_matches_latest": null,
+        "content_fingerprint": "b23d9bbb5da3d29b3c58418ab8adc64b673fec9fb87e6cc0a1428e885ed7a6ff",
+        "archive_summary": {
+          "total_files": 845,
+          "analysed": 189,
+          "pending": 639,
+          "errored": 17,
+          "accessible": 5
+        }
+      },
+      "durable_state": null,
+      "latest_run": {
+        "id": 44836403350,
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-20T23:23:10Z",
+        "updated_at": "2026-11-21T00:06:30Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/actions/runs/44836403350",
+        "event": "workflow_dispatch",
+        "display_title": "2 - Analyse PDFs for Accessibility"
+      },
+      "run_artifacts": [],
+      "classification": "stranded_partial",
+      "inventory_snapshot_available": true,
+      "archive_total_matches_latest_report": true,
+      "archive_progress_matches_latest_report": false,
+      "referenced_issues": [],
+      "planned_action": "review_inventory_then_targeted_recovery",
+      "next_step": "Review the matching archived inventory before targeted recovery.",
+      "risk_flags": [
+        "archive_progress_differs_from_latest_report",
+        "missing_input_errors_present"
+      ]
+    },
+    {
+      "case_id": "issue-309",
+      "issue_number": 309,
+      "issue": {
+        "number": 309,
+        "title": "SCAN: https://lib.hoover.mcdaniel.edu BLOOM",
+        "state": "open",
+        "labels": [
+          "scan-partial"
+        ],
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/309",
+        "created_at": "2026-12-05T17:16:03Z",
+        "updated_at": "2026-12-05T22:16:59Z"
+      },
+      "scope": {
+        "seed_url": "https://lib.hoover.mcdaniel.edu",
+        "canonical_seed_url": "https://lib.hoover.mcdaniel.edu/",
+        "site": "lib.hoover.mcdaniel.edu",
+        "crawler": "bloom",
+        "run_verapdf": false,
+        "language": null,
+        "limits": {
+          "max_pages": 2500,
+          "max_pdfs": 200
+        },
+        "limits_source": {
+          "max_pages": "default",
+          "max_pdfs": "default"
+        },
+        "scope_fingerprint": "7cbf8fec95cb99b082ff21406dda9f4b13986f533290de6a377b25b5d7a88d74"
+      },
+      "latest_status": {
+        "created_at": "2026-12-05T22:16:59Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/309#issuecomment-7446537319",
+        "author": "github-actions[bot]",
+        "kind": "paused",
+        "counts": {
+          "pending": 6
+        },
+        "run_id": "47571782832"
+      },
+      "latest_summary": {
+        "created_at": "2026-12-05T22:16:56Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/issues/309#issuecomment-7446536474",
+        "author": "github-actions[bot]",
+        "kind": "reported_complete",
+        "counts": {
+          "total": 207,
+          "analysed": 108,
+          "accessible": 2,
+          "issues_found": 106,
+          "pending": 6,
+          "errors": 93
+        },
+        "run_id": "47571782832"
+      },
+      "manifest_snapshot": {
+        "engine": "bloom",
+        "counts": {
+          "total": 207,
+          "analysed": 108,
+          "pending": 6,
+          "errors": 93
+        },
+        "error_classes": {
+          "missing_input": 93
+        },
+        "pending_bytes_estimate": 504574281,
+        "pending_unique_content_hashes": 6
+      },
+      "archive": {
+        "match": "exact_issue_comment_link",
+        "date": "2026-12-05T18:31:31.297999+00:00",
+        "archive_file": "2026-12-05_18-31-31-297_lib.hoover.mcdaniel.edu.html",
+        "issue_url": "https://github.com/mgifford/pdf-crawler/issues/309#issuecomment-7443208691",
+        "total": 207,
+        "analysed": 108,
+        "archive_exists": true,
+        "report_json_readable": true,
+        "archive_inventory_count": 207,
+        "archive_url_set_matches_current": true,
+        "summary_matches_latest": null,
+        "content_fingerprint": "ac499cf2fff3dafbbc6138cd84857a78396dd248f29323f4f419b925526a7b7d",
+        "archive_summary": {
+          "total_files": 207,
+          "analysed": 108,
+          "pending": 92,
+          "errored": 7,
+          "accessible": 2
+        }
+      },
+      "durable_state": null,
+      "latest_run": {
+        "id": 47571782832,
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-12-05T21:32:40Z",
+        "updated_at": "2026-12-05T22:17:04Z",
+        "html_url": "https://github.com/mgifford/pdf-crawler/actions/runs/47571782832",
+        "event": "workflow_dispatch",
+        "display_title": "2 - Analyse PDFs for Accessibility"
+      },
+      "run_artifacts": [
+        {
+          "name": "accessibility-report",
+          "expired": false,
+          "size_in_bytes": 12110484,
+          "created_at": "2026-12-05T22:16:55Z"
+        }
+      ],
+      "classification": "stranded_partial",
+      "inventory_snapshot_available": true,
+      "archive_total_matches_latest_report": true,
+      "archive_progress_matches_latest_report": false,
+      "referenced_issues": [
+        305
+      ],
+      "planned_action": "pilot_recovery_after_approval",
+      "next_step": "Approved pilot scope; collect exact inventory evidence and recover only bounded missing inputs.",
+      "risk_flags": [
+        "archive_progress_differs_from_latest_report",
+        "missing_input_errors_present"
+      ]
+    }
+  ]
+}

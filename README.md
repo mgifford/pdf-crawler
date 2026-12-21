@@ -281,6 +281,14 @@ takeover being rejected, lease-expiry takeover by another worker, the old
 worker being fenced, the remaining batch being selected, and completion with
 no duplicate successful evaluation.
 
+#### Historical reconciliation
+
+`uv run python scripts/reconcile_scans.py --use-gh-auth` builds a read-only
+Markdown/JSON inventory of open one-time scan requests from issue comments,
+archived reports, workflow runs/artifacts, the manifest snapshot, and durable
+state where present. It is dry-run only and has no write/apply mode. See
+[`reports/reconciliation/README.md`](reports/reconciliation/README.md).
+
 #### Issue lifecycle
 
 | Lifecycle outcome | Label | Issue state | Next action |
