@@ -2,6 +2,13 @@
 
 This directory stores the outputs produced by the crawl and analysis workflows.
 
+The issue queue is the long-term record of outcomes and execution errors.
+Downloaded PDF inputs and per-scan archived report copies are temporary:
+crawl inputs are retained for one day and analysis recovery artifacts for
+seven days.  `scripts/prune_scan_data.py` removes dated archive paths and
+their `docs/reports/index.json` entries after the seven-day window.  It leaves
+the manifest and current reports untouched and defaults to a dry run.
+
 | File | Description |
 |------|-------------|
 | `manifest.yaml` | YAML tracking file – one entry per discovered PDF with URL, hashes, crawl timestamp, and engine-specific accessibility results |

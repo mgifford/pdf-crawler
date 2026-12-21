@@ -698,7 +698,8 @@ jobs:
             reports/manifest.yaml
             reports/scan-state/
             scan-meta/
-          retention-days: 30
+          # Recovery input only; the issue trail is the long-term record.
+          retention-days: 7
 
       - name: Write workflow summary
         if: always()
@@ -1063,4 +1064,5 @@ jobs:
             reports/manifest.yaml
             reports/scan-state/
             scan-meta/
-          retention-days: 30
+          # Recovery input only; the issue trail is the long-term record.
+          retention-days: 7
