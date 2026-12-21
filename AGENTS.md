@@ -175,6 +175,11 @@ patterns in `tests/`.
   archive, manifest, workflow-run, and state evidence. It has no write/apply
   mode; any live remediation needs explicit maintainer approval for a named
   scope. See `reports/reconciliation/README.md`.
+- **Retention:** the issue queue is the long-term outcome record. Crawl inputs
+  are retained for one day and analysis recovery artifacts for seven days.
+  `scripts/prune_scan_data.py` is a dry-run-first archive sweep for dated
+  per-scan report paths older than seven days; it never edits manifest,
+  current reports, issues, or Git history.
 - **Debugging a stuck scan:** Inspect the lifecycle step output and
   `scan-meta/lifecycle_decision.json` (also in the accessibility-report
   artifact).  Check `scan-meta/request.json` for the original `crawl_run_id`,

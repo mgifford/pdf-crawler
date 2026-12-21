@@ -220,3 +220,14 @@ def test_publication_retry_restores_and_updates_durable_state():
     assert "reports/scan-state/${SCAN_ID}.json" in steps["Prepare durable state for publication retry"]["run"]
     assert "Keep publication-pending state with the retry artifact" in steps
     assert "reports/scan-state/" in steps["Upload refreshed accessibility report artifact"]["with"]["path"]
+
+
+def test_analysis_recovery_artifacts_follow_seven_day_retention():
+    steps = _steps("analyse")
+    assert steps["Upload accessibility report as artifact"]["with"]["retention-days"] == 7
+    retry_steps = {
+        step["name"]: step
+        for step in _workflow()["jobs"]["publish_retry"]["steps"]
+        if "name" in step
+    }
+    assert retry_steps["Upload refreshed accessibility report artifact"]["with"]["retention-days"] == 7

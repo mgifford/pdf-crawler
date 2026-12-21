@@ -213,7 +213,7 @@ closing and reopening the issue.
 
 If a report was generated but its commit or push did not finish, the scan is
 labelled `scan-publication-pending` and stays open.  The generated reports are
-kept in the analysis run's `accessibility-report` artifact for 30 days.
+kept in the analysis run's `accessibility-report` artifact for 7 days.
 
 To retry without reanalysis, open **Actions → 2 – Analyse PDFs for
 Accessibility → Run workflow** and enter the failed analysis run's ID in
@@ -288,6 +288,24 @@ Markdown/JSON inventory of open one-time scan requests from issue comments,
 archived reports, workflow runs/artifacts, the manifest snapshot, and durable
 state where present. It is dry-run only and has no write/apply mode. See
 [`reports/reconciliation/README.md`](reports/reconciliation/README.md).
+
+#### Retention
+
+The issue queue is the long-term record of scan outcomes. Downloaded PDF
+inputs, archived per-scan HTML/JSON copies, and recovery artifacts are
+temporary. Crawl inputs expire after one day and the analysis report artifact
+expires after seven days. Run the dry-run-first archive pruner to remove
+per-scan archive paths older than seven days:
+
+```bash
+uv run python scripts/prune_scan_data.py
+uv run python scripts/prune_scan_data.py --apply
+```
+
+The pruner never modifies the manifest, current reports, issues, workflows,
+or Git history. The current report and index remain generated views; only
+expired dated archive paths and their index entries are removed. GitHub
+Pages artifacts use the action's one-day default retention.
 
 #### Issue lifecycle
 
