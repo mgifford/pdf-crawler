@@ -1800,6 +1800,86 @@ def test_generate_main_with_archive_dir(tmp_path):
     assert len(html_files) == 1
 
 
+def test_generate_main_adds_state_backed_coverage_metadata(tmp_path):
+    """Coverage metadata is attached to JSON, structured JSON and archive index."""
+    from manifest import save_manifest
+
+    entries = [_make_entry("https://example.com/doc.pdf", site="example.com")]
+    manifest_path = tmp_path / "manifest.yaml"
+    save_manifest(entries, manifest_path)
+    state = {
+        "scan_id": "issue-42-crawl-1",
+        "issue_number": 42,
+        "status": "incomplete",
+        "revision": 2,
+        "attempt": 1,
+        "created_at": "2026-12-20T00:00:00+00:00",
+        "updated_at": "2026-12-20T00:10:00+00:00",
+        "profile": {"engine": "original", "fingerprint": "abc123", "rules_sha256": "r",
+                    "run_verapdf": False},
+        "discovery": {"pages_crawled": 4, "status": "pages_visited"},
+        "request": {
+            "crawl_url": "https://example.com", "site": "example.com",
+            "crawler_version": "original", "scan_language": "en",
+            "max_pages": 25, "max_pdfs": 10, "run_verapdf": False,
+        },
+        "work": {
+            "total": 1,
+            "counts": {"total": 1, "completed": 1, "pending": 0, "reused": 0,
+                       "retryable_errors": 0, "terminal_errors": 0, "excluded": 0,
+                       "missing_from_manifest": 0},
+            "items": {
+                "a": {
+                    "url": "https://example.com/doc.pdf",
+                    "state": "completed",
+                    "content": {"sha256": "a" * 64},
+                }
+            },
+        },
+        "publication": {"status": "pending"},
+    }
+    state_path = tmp_path / "state.json"
+    state_path.write_text(json.dumps(state), encoding="utf-8")
+    report_dir = tmp_path / "reports"
+    html_dir = tmp_path / "docs"
+    archive_dir = html_dir / "reports"
+    generate_main(
+        manifest_path=str(manifest_path),
+        report_dir=str(report_dir),
+        site_filter="example.com",
+        html_dir=str(html_dir),
+        archive_dir=str(archive_dir),
+        scan_id="issue-42-crawl-1",
+        state_file=str(state_path),
+    )
+    report = json.loads((report_dir / "report.json").read_text(encoding="utf-8"))
+    assert report["schema_version"] == 2
+    assert report["coverage"]["coverage"]["unique_pdf_urls"] == 1
+    assert report["coverage"]["outcomes"]["no_automated_issues_detected"] == 1
+    structured = json.loads(
+        (report_dir / "report_structured.json").read_text(encoding="utf-8")
+    )
+    assert structured["scan"]["id"] == "issue-42-crawl-1"
+    assert structured["coverage"]["schema_version"] == 1
+    index = json.loads((archive_dir / "index.json").read_text(encoding="utf-8"))
+    assert index[0]["schema_version"] == 2
+    assert index[0]["coverage"]["completed_evaluations"] == 1
+    integrity = json.loads(
+        (report_dir / "report_manifest.json").read_text(encoding="utf-8")
+    )
+    assert integrity["report_id"] == "issue-42-crawl-1"
+    assert integrity["schema_version"] == 1
+    assert integrity["file_count"] >= 4
+    assert any(
+        record["path"].endswith("report.json")
+        for record in integrity["files"]
+    )
+    csv_header = (report_dir / "report.csv").read_text(encoding="utf-8").splitlines()[0]
+    assert "report_schema_version" in csv_header
+    assert "scan_id" in csv_header
+    assert "coverage_completed" in csv_header
+
+
 def test_generate_main_archive_dir_reuses_existing_index(tmp_path):
     """main() must append to an existing index.json without adding duplicates."""
     from manifest import save_manifest
@@ -2284,6 +2364,37 @@ def test_generate_html_metadata_col_defs_pushed_when_present():
     assert "key: 'author'" in html
 
 
+def test_generate_html_embeds_optional_request_coverage():
+    entry = _make_entry("https://example.com/doc.pdf")
+    stats = _summary_stats([entry])
+    coverage = {
+        "schema_version": 1,
+        "coverage": {
+            "planned_evaluations": 1,
+            "completed_evaluations": 1,
+            "reused_evaluations": 0,
+            "pending_evaluations": 0,
+            "retryable_errors": 0,
+            "terminal_errors": 0,
+            "excluded_evaluations": 0,
+            "unique_content_identities": 1,
+            "evaluated": 1,
+            "not_evaluated": 0,
+            "coverage_ratio": 1.0,
+        },
+        "outcomes": {
+            "no_automated_issues_detected": 1,
+            "automated_issues_detected": 0,
+        },
+    }
+    html = generate_html([entry], stats, coverage=coverage)
+    assert '"coverage": {' in html
+    assert "var coverage = data.coverage" in html
+    assert "coverage-heading" in html
+    assert "No automated issues detected" in html
+    assert "not a WCAG or PDF/UA conformance claim" in html
+
+
 # ---------------------------------------------------------------------------
 # Inline scripts must parse: one unescaped apostrophe blanks the whole page
 # ---------------------------------------------------------------------------
@@ -2314,6 +2425,13 @@ def test_generate_html_translation_strings_escape_apostrophes():
 
 def test_generate_reports_index_html_translation_strings_escape_apostrophes():
     assert not _unescaped_quote_lines(generate_reports_index_html([]))
+
+
+def test_generate_reports_index_shows_optional_coverage_only_when_present():
+    html = generate_reports_index_html([])
+    assert "colCoverage" in html
+    assert "r.coverage.coverage_ratio" in html
+    assert "hasCoverage" in html
 
 
 @pytest.mark.skipif(shutil.which("node") is None, reason="needs node to parse the inline scripts")

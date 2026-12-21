@@ -574,6 +574,7 @@ jobs:
             --run-url "$RUN_URL" \
             --crawl-url "$CRAWL_URL" \
             --scan-id "$SCAN_ID" \
+            --state-file "reports/scan-state/${SCAN_ID}.json" \
             --issue-url "$ISSUE_URL" \
             --default-lang "$SCAN_LANGUAGE"
 
@@ -591,6 +592,7 @@ jobs:
             --max-attempts 5 \
             --publication-status success \
             --artifact-available true \
+            --integrity-manifest reports/report_manifest.json \
             --output scan-meta/prepublication_decision.json
           python scripts/scan_state.py apply-decision \
             --state-dir reports/scan-state \
@@ -658,6 +660,7 @@ jobs:
             --max-attempts 5 \
             --publication-status "$PUBLICATION_STATUS" \
             --artifact-available true \
+            --integrity-manifest reports/report_manifest.json \
             --output scan-meta/lifecycle_decision.json
 
       - name: Apply lifecycle decision to the issue
@@ -671,6 +674,10 @@ jobs:
             --decision scan-meta/lifecycle_decision.json \
             --request scan-meta/request.json \
             --comment-file scan-meta/issue_comment.md \
+            --state-dir reports/scan-state \
+            --manifest reports/manifest.yaml \
+            --report-index docs/reports/index.json \
+            --pages-base "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" \
             --run-url "$RUN_URL" \
             --ref "$GIT_BRANCH" \
             --repository "$GITHUB_REPOSITORY" \
@@ -694,6 +701,7 @@ jobs:
             reports/report.json
             reports/report.csv
             reports/report_structured.json
+            reports/report_manifest.json
             reports/crawled_urls.csv
             reports/manifest.yaml
             reports/scan-state/
@@ -939,6 +947,7 @@ jobs:
             $ENGINE_FLAG \
             --crawl-url "$CRAWL_URL" \
             --scan-id "$SCAN_ID" \
+            --state-file "reports/scan-state/${SCAN_ID}.json" \
             --issue-url "$ISSUE_URL" \
             --default-lang "$SCAN_LANGUAGE" \
             --pages-base "$PAGES_BASE" \
@@ -961,6 +970,7 @@ jobs:
               --max-attempts 5 \
               --publication-status success \
               --artifact-available true \
+              --integrity-manifest reports/report_manifest.json \
               --output scan-meta/prepublication_decision.json
             python scripts/scan_state.py apply-decision \
               --state-dir reports/scan-state \
@@ -1021,6 +1031,7 @@ jobs:
             --max-attempts 5 \
             --publication-status "$PUBLICATION_STATUS" \
             --artifact-available true \
+            --integrity-manifest reports/report_manifest.json \
             --output scan-meta/lifecycle_decision.json
 
       - name: Apply lifecycle decision after publication retry
@@ -1033,6 +1044,10 @@ jobs:
             --decision scan-meta/lifecycle_decision.json \
             --request scan-meta/request.json \
             --comment-file scan-meta/issue_comment.md \
+            --state-dir reports/scan-state \
+            --manifest reports/manifest.yaml \
+            --report-index docs/reports/index.json \
+            --pages-base "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" \
             --run-url "$RUN_URL" \
             --ref "$GIT_BRANCH" \
             --repository "$GITHUB_REPOSITORY" \
@@ -1060,6 +1075,7 @@ jobs:
             reports/report.json
             reports/report.csv
             reports/report_structured.json
+            reports/report_manifest.json
             reports/crawled_urls.csv
             reports/manifest.yaml
             reports/scan-state/

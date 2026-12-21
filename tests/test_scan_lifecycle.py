@@ -938,6 +938,32 @@ def test_render_status_comment_hides_links_until_publication_succeeds():
     assert "UNPUBLISHED REPORT LINK" not in body
 
 
+def test_apply_decision_accepts_concise_coverage_status_body(tmp_path):
+    request = _request()
+    snapshot = _work_snapshot(["https://example.test/a.pdf"], request, tmp_path)
+    entries = [_entry("https://example.test/a.pdf", analyses={"original": _analysed_engine()})]
+    decision = _decision_for(entries, request, snapshot)
+    fake = FakeGitHub(comments=_generation_comments())
+    concise = (
+        lifecycle.status_marker(decision["scan_id"])
+        + "\n## Scan status: complete\n\nConcise body\n"
+    )
+    lifecycle.apply_decision(
+        decision,
+        request,
+        fake,
+        base_comment="HUGE LEGACY PDF TABLE",
+        status_body=concise,
+    )
+    status = next(
+        comment["body"]
+        for comment in fake.comments
+        if lifecycle.status_marker(decision["scan_id"]) in comment["body"]
+    )
+    assert status == concise
+    assert "HUGE LEGACY PDF TABLE" not in status
+
+
 def test_github_client_retries_transient_failures_with_backoff():
     responses = [(502, {"message": "bad gateway"}), (200, {"ok": True})]
     slept: List[float] = []

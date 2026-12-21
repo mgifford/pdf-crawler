@@ -28,6 +28,8 @@ from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 sys.path.insert(0, str(Path(__file__).parent))
 from manifest import get_engine_analysis, load_manifest, save_manifest
+from report_coverage import build_scan_coverage
+from report_integrity import write_report_integrity
 from structured_report import build_json_report
 
 
@@ -138,7 +140,13 @@ def _engine_comparison(entries: List[Dict[str, Any]]) -> Dict[str, Any]:
     }
 
 
-def generate_structured_json(entries: List[Dict[str, Any]], stats: Dict[str, Any]) -> Dict[str, Any]:
+def generate_structured_json(
+    entries: List[Dict[str, Any]],
+    stats: Dict[str, Any],
+    *,
+    scan: Optional[Dict[str, Any]] = None,
+    coverage: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
     """Return structured-report JSON for analysed manifest entries.
 
     Args:
@@ -182,7 +190,7 @@ def generate_structured_json(entries: List[Dict[str, Any]], stats: Dict[str, Any
             }
         )
 
-    return {
+    result = {
         "generated_at": stats.get("generated_at"),
         "summary": {
             "total_files": stats.get("total_files", 0),
@@ -191,6 +199,12 @@ def generate_structured_json(entries: List[Dict[str, Any]], stats: Dict[str, Any
         },
         "files": files,
     }
+    if scan is not None:
+        result["scan"] = scan
+    if coverage is not None:
+        result["schema_version"] = 2
+        result["coverage"] = coverage
+    return result
 
 
 def _fmt(value) -> str:
@@ -525,22 +539,37 @@ _CSV_COLUMNS = [
 ]
 
 
-def generate_csv(entries: List[Dict[str, Any]]) -> str:
+def generate_csv(
+    entries: List[Dict[str, Any]],
+    *,
+    scan_id: Optional[str] = None,
+    engine: Optional[str] = None,
+    coverage: Optional[Dict[str, Any]] = None,
+) -> str:
     """Return a CSV string with one row per manifest entry.
 
     Columns mirror the fields shown in the Markdown file table, using plain
     true/false/Pass/Fail values so the CSV is easy to import into a
     spreadsheet or process with standard tools.
     """
+    fieldnames = list(_CSV_COLUMNS)
+    adding_metadata = scan_id is not None or coverage is not None
+    if adding_metadata:
+        fieldnames += [
+            "report_schema_version",
+            "scan_id",
+            "engine",
+            "coverage_completed",
+            "coverage_planned",
+        ]
     output = io.StringIO()
-    writer = csv.DictWriter(output, fieldnames=_CSV_COLUMNS, lineterminator="\n")
+    writer = csv.DictWriter(output, fieldnames=fieldnames, lineterminator="\n")
     writer.writeheader()
 
     for e in entries:
         r = e.get("report") or {}
         errors = e.get("errors") or []
-        writer.writerow(
-            {
+        row = {
                 "url": e.get("url", ""),
                 "filename": e.get("filename", ""),
                 "site": e.get("site", ""),
@@ -578,7 +607,18 @@ def generate_csv(entries: List[Dict[str, Any]]) -> str:
                 "images": r.get("Images", ""),
                 "errors": "; ".join(str(err) for err in errors if err),
             }
-        )
+        if adding_metadata:
+            counts = (coverage or {}).get("coverage") or {}
+            row.update(
+                {
+                    "report_schema_version": 2 if coverage is not None else 1,
+                    "scan_id": scan_id or "",
+                    "engine": e.get("engine") or engine or "",
+                    "coverage_completed": counts.get("completed_evaluations", ""),
+                    "coverage_planned": counts.get("planned_evaluations", ""),
+                }
+            )
+        writer.writerow(row)
 
     return output.getvalue()
 
@@ -1092,10 +1132,28 @@ _HTML_TEMPLATE = """\
           summary: 'Summary',
           totalPdfs: 'Total PDFs',
           analysed: 'Analysed',
-          accessible: '✅ Accessible',
-          issuesFound: '❌ Issues Found',
+          accessible: 'No automated issues detected',
+          issuesFound: 'Automated issues detected',
           pending: '⏳ Pending',
           errors: '⚠️ Errors',
+          coverageHeading: 'Request-scoped coverage',
+          coverageCaption: 'Coverage comes from durable scan state for this request; cumulative site totals may include other scans.',
+          coverageMeasure: 'Measure',
+          coverageCount: 'Count',
+          coveragePlanned: 'Planned evaluations',
+          coverageCompleted: 'Completed evaluations',
+          coverageReused: 'Reused results',
+          coveragePending: 'Pending',
+          coverageRetryable: 'Retryable errors',
+          coverageTerminal: 'Terminal errors',
+          coverageExcluded: 'Excluded records',
+          coverageContent: 'Distinct content identities',
+          coverageAnalysis: 'Analysis coverage',
+          coverageNoIssues: 'No automated issues detected',
+          coverageIssues: 'Automated issues detected',
+          coverageNotEvaluated: 'Not evaluated',
+          coverageUnavailable: 'unavailable',
+          coverageNote: 'Automated checks cover a subset of accessibility requirements. No automated issues detected is not a WCAG or PDF/UA conformance claim.',
           sitesScanned: 'Sites Scanned',
           site: 'Site',
           pdfs: 'PDFs',
@@ -1146,10 +1204,28 @@ _HTML_TEMPLATE = """\
           summary: 'Résumé',
           totalPdfs: 'Total des PDF',
           analysed: 'Analysés',
-          accessible: '✅ Accessibles',
-          issuesFound: '❌ Problèmes détectés',
+          accessible: 'Aucun problème détecté automatiquement',
+          issuesFound: 'Problèmes détectés automatiquement',
           pending: '⏳ En attente',
           errors: '⚠️ Erreurs',
+          coverageHeading: 'Couverture propre à cette demande',
+          coverageCaption: 'La couverture provient de l’état durable de cette demande; les totaux cumulés du site peuvent inclure d’autres analyses.',
+          coverageMeasure: 'Mesure',
+          coverageCount: 'Nombre',
+          coveragePlanned: 'Évaluations prévues',
+          coverageCompleted: 'Évaluations terminées',
+          coverageReused: 'Résultats réutilisés',
+          coveragePending: 'En attente',
+          coverageRetryable: 'Erreurs réessayables',
+          coverageTerminal: 'Erreurs terminales',
+          coverageExcluded: 'Enregistrements exclus',
+          coverageContent: 'Identités de contenu distinctes',
+          coverageAnalysis: 'Couverture de l’analyse',
+          coverageNoIssues: 'Aucun problème détecté automatiquement',
+          coverageIssues: 'Problèmes détectés automatiquement',
+          coverageNotEvaluated: 'Non évalués',
+          coverageUnavailable: 'non disponible',
+          coverageNote: 'Les contrôles automatisés couvrent une partie des exigences d’accessibilité. L’absence de problème détecté automatiquement ne constitue pas une déclaration de conformité WCAG ou PDF/UA.',
           sitesScanned: 'Sites analysés',
           site: 'Site',
           pdfs: 'PDF',
@@ -1296,6 +1372,45 @@ _HTML_TEMPLATE = """\
                 '</div><div class="label">' + c.label + '</div></div>';
       }});
       html += '</div>';
+
+      // --- Request-scoped coverage from durable scan state ---
+      var coverage = data.coverage || null;
+      if (coverage && coverage.coverage) {{
+        var cov = coverage.coverage;
+        var outcomes = coverage.outcomes || {{}};
+        var covPct = cov.coverage_ratio == null
+          ? t('coverageUnavailable')
+          : (Math.round(cov.coverage_ratio * 1000) / 10) + '%';
+        html += '<section aria-labelledby="coverage-heading"><h2 id="coverage-heading">' +
+          esc(t('coverageHeading')) + '</h2><table><caption>' +
+          esc(t('coverageCaption')) + '</caption><thead><tr><th scope="col">' +
+          esc(t('coverageMeasure')) + '</th><th scope="col">' + esc(t('coverageCount')) +
+          '</th></tr></thead><tbody>';
+        var covRows = [
+          [t('coveragePlanned'), cov.planned_evaluations],
+          [t('coverageCompleted'), cov.completed_evaluations],
+          [t('coverageReused'), cov.reused_evaluations],
+          [t('coveragePending'), cov.pending_evaluations],
+          [t('coverageRetryable'), cov.retryable_errors],
+          [t('coverageTerminal'), cov.terminal_errors],
+          [t('coverageExcluded'), cov.excluded_evaluations],
+          [t('coverageContent'), cov.unique_content_identities],
+        ];
+        covRows.forEach(function (row) {{
+          html += '<tr><th scope="row">' + esc(row[0]) + '</th><td>' +
+            (Number(row[1]) || 0) + '</td></tr>';
+        }});
+        html += '</tbody></table><p>' + esc(t('coverageAnalysis')) + ': ' + covPct +
+          ' (' + (Number(cov.evaluated) || 0) + '/' +
+          (Number(cov.planned_evaluations) || 0) + ')</p><ul>' +
+          '<li>' + esc(t('coverageNoIssues')) + ': ' +
+          (Number(outcomes.no_automated_issues_detected) || 0) + '</li>' +
+          '<li>' + esc(t('coverageIssues')) + ': ' +
+          (Number(outcomes.automated_issues_detected) || 0) + '</li>' +
+          '<li>' + esc(t('coverageNotEvaluated')) + ': ' +
+          (Number(cov.not_evaluated) || 0) + '</li></ul><p>' +
+          esc(t('coverageNote')) + '</p></section>';
+      }}
 
       // --- Sites table ---
       var sites = summary.sites || {{}};
@@ -1757,9 +1872,13 @@ def generate_html(
   download_zip_href: Optional[str] = None,
   download_zip_name: str = "",
   current_view_name_base: str = "report-current-view",
+  coverage: Optional[Dict[str, Any]] = None,
 ) -> str:
     """Return a standalone HTML page with scan results embedded as JSON."""
-    json_data = json.dumps({"summary": stats, "files": entries}, indent=2, default=str)
+    embedded = {"summary": stats, "files": entries}
+    if coverage is not None:
+        embedded["coverage"] = coverage
+    json_data = json.dumps(embedded, indent=2, default=str)
     return _HTML_TEMPLATE.format(
         json_data=json_data,
         back_url=back_url,
@@ -2063,6 +2182,7 @@ _REPORTS_INDEX_TEMPLATE = """\
           colAccessible: '✅ Accessible',
           colIssues: '❌ Issues',
           colPctAccessible: '% Accessible',
+          colCoverage: 'Coverage',
           colReport: 'Report',
           viewReport: 'View report',
           runLabel: 'Run',
@@ -2100,6 +2220,7 @@ _REPORTS_INDEX_TEMPLATE = """\
           colAccessible: '✅ Accessibles',
           colIssues: '❌ Problèmes',
           colPctAccessible: '% Accessible',
+          colCoverage: 'Couverture',
           colReport: 'Rapport',
           viewReport: 'Voir le rapport',
           runLabel: 'Exécution',
@@ -2263,6 +2384,7 @@ _REPORTS_INDEX_TEMPLATE = """\
           case 'accessible': return accessible;
           case 'issues': return issues;
           case 'pct': return pct;
+          case 'coverage': return r.coverage && r.coverage.coverage_ratio != null ? r.coverage.coverage_ratio : -1;
           default: return '';
         }}
       }}
@@ -2327,6 +2449,7 @@ _REPORTS_INDEX_TEMPLATE = """\
         var hasVeraPDF = reports.some(function (r) {{ return r.verapdf || (r.vp_checked_files || 0) > 0; }});
         var hasVPFail = hasVeraPDF && reports.some(function (r) {{ return r.vp_fail_files != null; }});
         var hasVPError = hasVeraPDF && reports.some(function (r) {{ return r.vp_error_files != null; }});
+        var hasCoverage = reports.some(function (r) {{ return r.coverage && r.coverage.coverage_ratio != null; }});
         var html = '<table id="reports-table"><thead><tr>' +
           '<th class="sortable" data-col="date" data-label="' + esc(t('colDate')) + '" aria-sort="none" tabindex="0"><span class="sort-label">' + esc(t('colDate')) + '</span></th>' +
           '<th class="sortable" data-col="site" data-label="' + esc(t('colSite')) + '" aria-sort="none" tabindex="0"><span class="sort-label">' + esc(t('colSite')) + '</span></th>' +
@@ -2340,6 +2463,7 @@ _REPORTS_INDEX_TEMPLATE = """\
           '<th class="sortable" data-col="accessible" data-label="' + esc(t('colAccessible')) + '" aria-sort="none" tabindex="0"><span class="sort-label">' + esc(t('colAccessible')) + '</span></th>' +
           '<th class="sortable" data-col="issues" data-label="' + esc(t('colIssues')) + '" aria-sort="none" tabindex="0"><span class="sort-label">' + esc(t('colIssues')) + '</span></th>' +
           '<th class="sortable" data-col="pct" data-label="' + esc(t('colPctAccessible')) + '" aria-sort="none" tabindex="0"><span class="sort-label">' + esc(t('colPctAccessible')) + '</span></th>' +
+          (hasCoverage ? '<th class="sortable" data-col="coverage" data-label="' + esc(t('colCoverage')) + '" aria-sort="none" tabindex="0"><span class="sort-label">' + esc(t('colCoverage')) + '</span></th>' : '') +
           '<th>' + esc(t('colReport')) + '</th>' +
           '</tr></thead><tbody>';
 
@@ -2360,6 +2484,9 @@ _REPORTS_INDEX_TEMPLATE = """\
             ? '<a href="' + esc(r.crawl_url) + '" target="_blank" rel="noopener">' + esc(r.site) + '</a>'
             : esc(r.site || '');
           var reportLink = '<a href="reports/' + esc(r.archive_file) + '">' + esc(t('viewReport')) + '</a>';
+          var coverageLabel = r.coverage && r.coverage.coverage_ratio != null
+            ? (Math.round(r.coverage.coverage_ratio * 1000) / 10) + '%'
+            : '&#x2014;';
           html += '<tr>' +
             '<td>' + esc(dateStr) + '</td>' +
             '<td>' + siteCell + '</td>' +
@@ -2373,6 +2500,7 @@ _REPORTS_INDEX_TEMPLATE = """\
             '<td>' + (r.accessible || 0) + '</td>' +
             '<td>' + issues + '</td>' +
             '<td>' + pctBar(r.accessible || 0, r.analysed || 0) + '</td>' +
+            (hasCoverage ? '<td>' + coverageLabel + '</td>' : '') +
             '<td>' + reportLink + '</td>' +
             '</tr>';
         }});
@@ -2556,12 +2684,28 @@ def main(
     engine_filter: Optional[str] = None,
     default_lang: Optional[str] = None,
     scan_id: Optional[str] = None,
+    state_file: Optional[str] = None,
 ) -> None:
     raw_entries = load_manifest(manifest_path)
     entries = _entries_for_reporting(raw_entries, engine_filter=engine_filter)
     stats = _summary_stats(entries)
     comparison = _engine_comparison(raw_entries)
     capabilities = _scan_capabilities(raw_entries, site_filter=site_filter)
+    coverage: Optional[Dict[str, Any]] = None
+    if state_file:
+        try:
+            state = json.loads(Path(state_file).read_text(encoding="utf-8"))
+            if scan_id and state.get("scan_id") != scan_id:
+                print(
+                    "Warning: state_file scan_id does not match --scan-id; "
+                    "coverage metadata will be omitted."
+                )
+            else:
+                coverage = build_scan_coverage(
+                    state.get("request") or {}, state, raw_entries
+                )
+        except (OSError, ValueError, TypeError) as exc:
+            print(f"Warning: could not read scan state for coverage: {exc}")
 
     # Compute per-site stats for the archive index entry so that values in
     # index.json (Total PDFs, Analysed, Accessible) reflect only the current
@@ -2600,6 +2744,9 @@ def main(
 
     # JSON report (full, all sites)
     json_data = {"summary": stats, "comparison": comparison, "files": entries}
+    if coverage is not None:
+        json_data["schema_version"] = 2
+        json_data["coverage"] = coverage
     if scan_id:
         json_data["scan"] = {
             "id": scan_id,
@@ -2614,7 +2761,12 @@ def main(
 
     # Structured JSON report (all analysed files)
     structured_json_path = out_dir / "report_structured.json"
-    structured_data = generate_structured_json(entries, stats)
+    structured_data = generate_structured_json(
+        entries,
+        stats,
+        scan=json_data.get("scan"),
+        coverage=coverage,
+    )
     structured_json_path.write_text(
         json.dumps(structured_data, indent=2, default=str), encoding="utf-8"
     )
@@ -2622,7 +2774,15 @@ def main(
 
     # CSV report (full, all sites)
     csv_path = out_dir / "report.csv"
-    csv_path.write_text(generate_csv(entries), encoding="utf-8")
+    csv_path.write_text(
+        generate_csv(
+            entries,
+            scan_id=scan_id,
+            engine=engine_filter,
+            coverage=coverage,
+        ),
+        encoding="utf-8",
+    )
     print(f"Written: {csv_path}")
 
     # HTML report for GitHub Pages
@@ -2631,7 +2791,12 @@ def main(
         html_out_dir.mkdir(parents=True, exist_ok=True)
         html_path = html_out_dir / "report.html"
         html_path.write_text(
-            generate_html(entries, stats, report_assets_base="reports"),
+            generate_html(
+                entries,
+                stats,
+                report_assets_base="reports",
+                coverage=coverage,
+            ),
             encoding="utf-8",
         )
         print(f"Written: {html_path}")
@@ -2686,6 +2851,7 @@ def main(
             download_zip_href=f"./{archive_stem}/{archive_assets['zip']}",
             download_zip_name=archive_assets["zip"],
             current_view_name_base=archive_assets["current_view_base"],
+            coverage=coverage,
             ),
             encoding="utf-8",
         )
@@ -2725,6 +2891,9 @@ def main(
                     for entry in report_index
                     if entry.get("scan_id") != scan_id
                 ]
+            if coverage is not None:
+                index_entry["schema_version"] = 2
+                index_entry["coverage"] = coverage["coverage"]
             report_index.insert(0, index_entry)
             index_path.write_text(
                 json.dumps(report_index, indent=2, default=str), encoding="utf-8"
@@ -2746,6 +2915,9 @@ def main(
           "comparison": archive_comparison,
           "files": archive_entries,
         }
+        if coverage is not None:
+            archive_json_data["schema_version"] = 2
+            archive_json_data["coverage"] = coverage
         if scan_id:
             archive_json_data["scan"] = {
                 "id": scan_id,
@@ -2765,7 +2937,12 @@ def main(
         pages_structured_json = archive_bundle_dir / archive_assets["structured"]
         pages_structured_json.write_text(
           json.dumps(
-            generate_structured_json(archive_entries, archive_stats),
+            generate_structured_json(
+                archive_entries,
+                archive_stats,
+                scan=archive_json_data.get("scan"),
+                coverage=coverage,
+            ),
             indent=2,
             default=str,
           ),
@@ -2778,7 +2955,15 @@ def main(
         )
 
         pages_csv = archive_bundle_dir / archive_assets["csv"]
-        pages_csv.write_text(generate_csv(archive_entries), encoding="utf-8")
+        pages_csv.write_text(
+            generate_csv(
+                archive_entries,
+                scan_id=scan_id,
+                engine=engine_filter,
+                coverage=coverage,
+            ),
+            encoding="utf-8",
+        )
         print(f"Written: {pages_csv}")
         (archive_bundle_dir / "report.csv").write_text(
           pages_csv.read_text(encoding="utf-8"),
@@ -2841,6 +3026,27 @@ def main(
         )
         Path(issue_comment_file).write_text(comment, encoding="utf-8")
         print(f"Written issue comment: {issue_comment_file}")
+
+    integrity_files = [
+        out_dir / name
+        for name in ("report.md", "report.json", "report.csv", "report_structured.json")
+        if (out_dir / name).is_file()
+    ]
+    if html_dir is not None and (Path(html_dir) / "report.html").is_file():
+        integrity_files.append(Path(html_dir) / "report.html")
+    if archive_name:
+        integrity_files.append(archive_out / archive_name)
+        integrity_files.extend(
+            sorted(path for path in archive_bundle_dir.rglob("*") if path.is_file())
+        )
+    report_id = scan_id or f"{site_filter or 'all'}:{stats['generated_at']}"
+    integrity_path = write_report_integrity(
+        out_dir / "report_manifest.json",
+        report_id,
+        stats["generated_at"],
+        integrity_files,
+    )
+    print(f"Written: {integrity_path}")
 
 
 if __name__ == "__main__":  # pragma: no cover
@@ -2949,6 +3155,14 @@ if __name__ == "__main__":  # pragma: no cover
             "Used to verify that a report belongs to the request being closed."
         ),
     )
+    parser.add_argument(
+        "--state-file",
+        default=None,
+        help=(
+            "Optional durable scan-state JSON. When present, adds request-scoped "
+            "coverage metadata to report JSON and archived reports."
+        ),
+    )
     args = parser.parse_args()
     main(
         manifest_path=args.manifest,
@@ -2966,4 +3180,5 @@ if __name__ == "__main__":  # pragma: no cover
         engine_filter=args.engine,
         default_lang=args.default_lang,
         scan_id=args.scan_id,
+        state_file=args.state_file,
     )

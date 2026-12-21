@@ -37,6 +37,12 @@ from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
 
 try:  # Works both when executed from scripts/ and when imported by tests.
     from manifest import get_engine_analysis, load_manifest, pending_entries, save_manifest
+    from report_coverage import (
+        build_scan_coverage,
+        render_coverage_comment,
+        report_links_for_scan,
+    )
+    from report_integrity import load_report_integrity, verify_report_integrity
 except ImportError:  # pragma: no cover - exercised only by package imports
     from scripts.manifest import (
         get_engine_analysis,
@@ -44,6 +50,12 @@ except ImportError:  # pragma: no cover - exercised only by package imports
         pending_entries,
         save_manifest,
     )
+    from scripts.report_coverage import (
+        build_scan_coverage,
+        render_coverage_comment,
+        report_links_for_scan,
+    )
+    from scripts.report_integrity import load_report_integrity, verify_report_integrity
 
 
 SCHEMA_VERSION = 1
@@ -1020,6 +1032,20 @@ def classify_command(args: argparse.Namespace) -> int:
             report_valid = validate_report_identity(_read_json(args.report), request, snapshot)
         except (OSError, ValueError):
             report_valid = False
+    if args.integrity_manifest:
+        try:
+            integrity = load_report_integrity(args.integrity_manifest)
+            integrity_errors = verify_report_integrity(
+                integrity,
+                root=args.integrity_root,
+                expected_report_id=scan_id_for_request(request),
+            )
+        except (OSError, ValueError) as exc:
+            integrity_errors = [f"could not read integrity manifest: {exc}"]
+        if integrity_errors:
+            report_valid = False
+            for error in integrity_errors:
+                print(f"::warning::Report integrity failed: {error}", file=sys.stderr)
     publication_ok = str(args.publication_status).strip().lower() == "success"
     artifact_available = str(args.artifact_available).strip().lower() == "true"
     decision = classify_scan(
@@ -1349,6 +1375,7 @@ def apply_decision(
     base_comment: Optional[str] = None,
     run_url: Optional[str] = None,
     ref: str = "main",
+    status_body: Optional[str] = None,
 ) -> Dict[str, Any]:
     """Apply one lifecycle decision to the originating open issue.
 
@@ -1383,7 +1410,7 @@ def apply_decision(
             print(f"Continuation dispatch failed: {exc}", file=sys.stderr)
             _mark_dispatch_failure(decision)
 
-    body = render_status_comment(
+    body = status_body or render_status_comment(
         decision, base_comment=base_comment, run_url=run_url
     )
     existing = find_status_comment(comments, decision["scan_id"])
@@ -1420,6 +1447,34 @@ def apply_command(args: argparse.Namespace) -> int:
             base_comment = Path(args.comment_file).read_text(encoding="utf-8")
         except OSError:
             base_comment = None
+    status_body = None
+    if args.state_dir and args.manifest:
+        try:
+            try:
+                from scan_state import StateError, load_state
+            except ImportError:  # pragma: no cover - package imports
+                from scripts.scan_state import StateError, load_state
+
+            state = load_state(args.state_dir, decision["scan_id"])
+            coverage = build_scan_coverage(
+                request, state, load_manifest(args.manifest)
+            )
+            links = None
+            if args.report_index and args.pages_base and decision.get("publication_ok"):
+                report_index = json.loads(
+                    Path(args.report_index).read_text(encoding="utf-8")
+                )
+                links = report_links_for_scan(
+                    report_index, decision["scan_id"], args.pages_base
+                )
+            status_body = render_coverage_comment(
+                decision,
+                coverage,
+                report_links=links,
+                run_url=args.run_url or None,
+            )
+        except (StateError, OSError, ValueError):
+            status_body = None
     token = args.token or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
     repository = args.repository or os.environ.get("GITHUB_REPOSITORY") or ""
     if not token or not repository:
@@ -1436,6 +1491,7 @@ def apply_command(args: argparse.Namespace) -> int:
         base_comment=base_comment,
         run_url=args.run_url or None,
         ref=args.ref or "main",
+        status_body=status_body,
     )
     if args.decision_output:
         _write_json(args.decision_output, decision)
@@ -1514,6 +1570,12 @@ def build_parser() -> argparse.ArgumentParser:
     classify.add_argument("--max-attempts", default=str(MAX_CONTINUE_ATTEMPTS))
     classify.add_argument("--publication-status", choices=("success", "pending"), required=True)
     classify.add_argument("--artifact-available", choices=("true", "false"), default="true")
+    classify.add_argument(
+        "--integrity-manifest",
+        default=None,
+        help="Optional report integrity manifest to verify before treating a report as valid",
+    )
+    classify.add_argument("--integrity-root", default=".")
     classify.add_argument("--output", required=True)
     classify.set_defaults(func=classify_command)
 
@@ -1521,6 +1583,10 @@ def build_parser() -> argparse.ArgumentParser:
     apply.add_argument("--decision", required=True)
     apply.add_argument("--request", required=True)
     apply.add_argument("--comment-file", default=None)
+    apply.add_argument("--state-dir", default=None)
+    apply.add_argument("--manifest", default=None)
+    apply.add_argument("--report-index", default=None)
+    apply.add_argument("--pages-base", default="")
     apply.add_argument("--run-url", default="")
     apply.add_argument("--ref", default="main")
     apply.add_argument("--repository", default="")
