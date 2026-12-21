@@ -1034470,15 +1034470,185 @@
   filename: YB2020.pdf
   site: lib.hoover.mcdaniel.edu
   crawled_at: '2026-12-05T17:38:44.152703+00:00'
-  status: pending
-  report: null
-  errors: []
+  status: analysed
+  report:
+    Site: lib.hoover.mcdaniel.edu
+    File: YB2020.pdf
+    Accessible: false
+    TotallyInaccessible: false
+    BrokenFile: null
+    TaggedTest: Fail
+    StructTreeRootPresent: false
+    MarkedAsTagged: false
+    TaggedContentTest: Fail
+    UntaggedContentCount: 0
+    UntaggedContentSummary: ''
+    UntaggedWhitespaceContentCount: 0
+    UntaggedWhitespaceContentSummary: ''
+    EmptyTextTest: Pass
+    ProtectedTest: Pass
+    TitleTest: Fail
+    LanguageTest: Fail
+    BookmarksTest: Pass
+    Exempt: false
+    Date: '2025-06-02 19:03:26+00:00'
+    hasTitle: false
+    hasDisplayDocTitle: null
+    hasLang: false
+    InvalidLang: null
+    hasBookmarks: true
+    hasXmp: true
+    PDFVersion: '1.7'
+    Creator: Adobe Acrobat 25.1
+    Producer: Adobe Acrobat (64-bit) 25 Paper Capture Plug-in
+    Pages: 144
+    Form: null
+    xfa: null
+    FormFieldCount: 0
+    FormFieldSummary: null
+    FormsTest: NotApplicable
+    FieldsWithoutDescription: ''
+    TaggedFormFieldsTest: NotApplicable
+    TaggedFormFieldIssues: ''
+    AnnotationsFound: false
+    AnnotationCount: 0
+    AnnotationSubtypeCounts: ''
+    LinkAnnotationCount: 0
+    WidgetAnnotationCount: 0
+    TaggedAnnotationsTest: NotApplicable
+    TaggedAnnotationIssues: ''
+    AnnotationSummary: ''
+    LinkStructureCount: 0
+    ExternalLinkAnnotationCount: 0
+    InternalLinkAnnotationCount: 0
+    AnnotationPagesWithLinks: 0
+    HidesAnnotationTest: NotApplicable
+    HidesAnnotationIssues: ''
+    ImageObjectsFound: 144
+    PagesWithImages: 144
+    FiguresFound: 0
+    FiguresWithAlt: 0
+    FiguresWithEmptyAlt: 0
+    FiguresWithActualTextOnly: 0
+    FiguresWithoutAlt: 0
+    FiguresAltTextTest: Fail
+    FiguresAltTextIssues: ''
+    NestedAltTextTest: NotApplicable
+    NestedAltTextIssues: ''
+    HeadingsTest: NotApplicable
+    HeadingCount: 0
+    HeadingSequence: ''
+    HeadingIssues: ''
+    ListsTest: NotApplicable
+    ListCount: 0
+    InvalidListItemParents: ''
+    InvalidListChildren: ''
+    MalformedListNodes: ''
+    TablesTest: NotApplicable
+    TableCount: 0
+    InvalidTRParents: ''
+    InvalidCellParents: ''
+    TablesWithoutHeaders: ''
+    IrregularTables: ''
+    fonts: 9
+    numTxtObjects: 1153
+  errors:
+  - 'title, tagged, lang, fonts:/Helvetica-Oblique, /Helvetica-BoldOblique, /HiddenHorzOCR,
+    /Times-Italic, /Times-BoldItalic, /Times-Roman, /Helvetica, /Times-Bold, /Helvetica-Bolduntagged-images, '
   analyses:
     original:
       status: pending
       report: null
       errors: []
       analysed_at: null
+    bloom:
+      status: analysed
+      report:
+        Site: lib.hoover.mcdaniel.edu
+        File: YB2020.pdf
+        Accessible: false
+        TotallyInaccessible: false
+        BrokenFile: null
+        TaggedTest: Fail
+        StructTreeRootPresent: false
+        MarkedAsTagged: false
+        TaggedContentTest: Fail
+        UntaggedContentCount: 0
+        UntaggedContentSummary: ''
+        UntaggedWhitespaceContentCount: 0
+        UntaggedWhitespaceContentSummary: ''
+        EmptyTextTest: Pass
+        ProtectedTest: Pass
+        TitleTest: Fail
+        LanguageTest: Fail
+        BookmarksTest: Pass
+        Exempt: false
+        Date: '2025-06-02 19:03:26+00:00'
+        hasTitle: false
+        hasDisplayDocTitle: null
+        hasLang: false
+        InvalidLang: null
+        hasBookmarks: true
+        hasXmp: true
+        PDFVersion: '1.7'
+        Creator: Adobe Acrobat 25.1
+        Producer: Adobe Acrobat (64-bit) 25 Paper Capture Plug-in
+        Pages: 144
+        Form: null
+        xfa: null
+        FormFieldCount: 0
+        FormFieldSummary: null
+        FormsTest: NotApplicable
+        FieldsWithoutDescription: ''
+        TaggedFormFieldsTest: NotApplicable
+        TaggedFormFieldIssues: ''
+        AnnotationsFound: false
+        AnnotationCount: 0
+        AnnotationSubtypeCounts: ''
+        LinkAnnotationCount: 0
+        WidgetAnnotationCount: 0
+        TaggedAnnotationsTest: NotApplicable
+        TaggedAnnotationIssues: ''
+        AnnotationSummary: ''
+        LinkStructureCount: 0
+        ExternalLinkAnnotationCount: 0
+        InternalLinkAnnotationCount: 0
+        AnnotationPagesWithLinks: 0
+        HidesAnnotationTest: NotApplicable
+        HidesAnnotationIssues: ''
+        ImageObjectsFound: 144
+        PagesWithImages: 144
+        FiguresFound: 0
+        FiguresWithAlt: 0
+        FiguresWithEmptyAlt: 0
+        FiguresWithActualTextOnly: 0
+        FiguresWithoutAlt: 0
+        FiguresAltTextTest: Fail
+        FiguresAltTextIssues: ''
+        NestedAltTextTest: NotApplicable
+        NestedAltTextIssues: ''
+        HeadingsTest: NotApplicable
+        HeadingCount: 0
+        HeadingSequence: ''
+        HeadingIssues: ''
+        ListsTest: NotApplicable
+        ListCount: 0
+        InvalidListItemParents: ''
+        InvalidListChildren: ''
+        MalformedListNodes: ''
+        TablesTest: NotApplicable
+        TableCount: 0
+        InvalidTRParents: ''
+        InvalidCellParents: ''
+        TablesWithoutHeaders: ''
+        IrregularTables: ''
+        fonts: 9
+        numTxtObjects: 1153
+      errors:
+      - 'title, tagged, lang, fonts:/Helvetica-Oblique, /Helvetica-BoldOblique, /HiddenHorzOCR,
+        /Times-Italic, /Times-BoldItalic, /Times-Roman, /Helvetica, /Times-Bold, /Helvetica-Bolduntagged-images, '
+      analysed_at: '2026-12-21T11:51:47.060629+00:00'
+      profile_fingerprint: d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d
   notes: 'Full site scan — re-scan for a before/after comparison with #305'
   link_text: 2020 Yearbook
 - url: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2021.pdf
@@ -1034488,15 +1034658,187 @@
   filename: YB2021.pdf
   site: lib.hoover.mcdaniel.edu
   crawled_at: '2026-12-05T17:38:44.520145+00:00'
-  status: pending
-  report: null
-  errors: []
+  status: analysed
+  report:
+    Site: lib.hoover.mcdaniel.edu
+    File: YB2021.pdf
+    Accessible: false
+    TotallyInaccessible: false
+    BrokenFile: null
+    TaggedTest: Fail
+    StructTreeRootPresent: false
+    MarkedAsTagged: false
+    TaggedContentTest: Fail
+    UntaggedContentCount: 0
+    UntaggedContentSummary: ''
+    UntaggedWhitespaceContentCount: 0
+    UntaggedWhitespaceContentSummary: ''
+    EmptyTextTest: Pass
+    ProtectedTest: Pass
+    TitleTest: Fail
+    LanguageTest: Fail
+    BookmarksTest: Fail
+    Exempt: false
+    Date: '2026-04-22 14:54:48+00:00'
+    hasTitle: false
+    hasDisplayDocTitle: null
+    hasLang: false
+    InvalidLang: null
+    hasBookmarks: false
+    hasXmp: true
+    PDFVersion: '1.7'
+    Creator: Adobe Acrobat 26.1
+    Producer: Adobe Acrobat (64-bit) 26 Paper Capture Plug-in
+    Pages: 144
+    Form: null
+    xfa: null
+    FormFieldCount: 0
+    FormFieldSummary: null
+    FormsTest: NotApplicable
+    FieldsWithoutDescription: ''
+    TaggedFormFieldsTest: NotApplicable
+    TaggedFormFieldIssues: ''
+    AnnotationsFound: false
+    AnnotationCount: 0
+    AnnotationSubtypeCounts: ''
+    LinkAnnotationCount: 0
+    WidgetAnnotationCount: 0
+    TaggedAnnotationsTest: NotApplicable
+    TaggedAnnotationIssues: ''
+    AnnotationSummary: ''
+    LinkStructureCount: 0
+    ExternalLinkAnnotationCount: 0
+    InternalLinkAnnotationCount: 0
+    AnnotationPagesWithLinks: 0
+    HidesAnnotationTest: NotApplicable
+    HidesAnnotationIssues: ''
+    ImageObjectsFound: 144
+    PagesWithImages: 144
+    FiguresFound: 0
+    FiguresWithAlt: 0
+    FiguresWithEmptyAlt: 0
+    FiguresWithActualTextOnly: 0
+    FiguresWithoutAlt: 0
+    FiguresAltTextTest: Fail
+    FiguresAltTextIssues: ''
+    NestedAltTextTest: NotApplicable
+    NestedAltTextIssues: ''
+    HeadingsTest: NotApplicable
+    HeadingCount: 0
+    HeadingSequence: ''
+    HeadingIssues: ''
+    ListsTest: NotApplicable
+    ListCount: 0
+    InvalidListItemParents: ''
+    InvalidListChildren: ''
+    MalformedListNodes: ''
+    TablesTest: NotApplicable
+    TableCount: 0
+    InvalidTRParents: ''
+    InvalidCellParents: ''
+    TablesWithoutHeaders: ''
+    IrregularTables: ''
+    fonts: 9
+    numTxtObjects: 993
+  errors:
+  - 'title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helvetica-Oblique,
+    /Helvetica-BoldOblique, /HiddenHorzOCR, /Times-Italic, /Times-BoldItalic, /Times-Roman,
+    /Helvetica, /Times-Bold, /Helvetica-Bolduntagged-images, '
   analyses:
     original:
       status: pending
       report: null
       errors: []
       analysed_at: null
+    bloom:
+      status: analysed
+      report:
+        Site: lib.hoover.mcdaniel.edu
+        File: YB2021.pdf
+        Accessible: false
+        TotallyInaccessible: false
+        BrokenFile: null
+        TaggedTest: Fail
+        StructTreeRootPresent: false
+        MarkedAsTagged: false
+        TaggedContentTest: Fail
+        UntaggedContentCount: 0
+        UntaggedContentSummary: ''
+        UntaggedWhitespaceContentCount: 0
+        UntaggedWhitespaceContentSummary: ''
+        EmptyTextTest: Pass
+        ProtectedTest: Pass
+        TitleTest: Fail
+        LanguageTest: Fail
+        BookmarksTest: Fail
+        Exempt: false
+        Date: '2026-04-22 14:54:48+00:00'
+        hasTitle: false
+        hasDisplayDocTitle: null
+        hasLang: false
+        InvalidLang: null
+        hasBookmarks: false
+        hasXmp: true
+        PDFVersion: '1.7'
+        Creator: Adobe Acrobat 26.1
+        Producer: Adobe Acrobat (64-bit) 26 Paper Capture Plug-in
+        Pages: 144
+        Form: null
+        xfa: null
+        FormFieldCount: 0
+        FormFieldSummary: null
+        FormsTest: NotApplicable
+        FieldsWithoutDescription: ''
+        TaggedFormFieldsTest: NotApplicable
+        TaggedFormFieldIssues: ''
+        AnnotationsFound: false
+        AnnotationCount: 0
+        AnnotationSubtypeCounts: ''
+        LinkAnnotationCount: 0
+        WidgetAnnotationCount: 0
+        TaggedAnnotationsTest: NotApplicable
+        TaggedAnnotationIssues: ''
+        AnnotationSummary: ''
+        LinkStructureCount: 0
+        ExternalLinkAnnotationCount: 0
+        InternalLinkAnnotationCount: 0
+        AnnotationPagesWithLinks: 0
+        HidesAnnotationTest: NotApplicable
+        HidesAnnotationIssues: ''
+        ImageObjectsFound: 144
+        PagesWithImages: 144
+        FiguresFound: 0
+        FiguresWithAlt: 0
+        FiguresWithEmptyAlt: 0
+        FiguresWithActualTextOnly: 0
+        FiguresWithoutAlt: 0
+        FiguresAltTextTest: Fail
+        FiguresAltTextIssues: ''
+        NestedAltTextTest: NotApplicable
+        NestedAltTextIssues: ''
+        HeadingsTest: NotApplicable
+        HeadingCount: 0
+        HeadingSequence: ''
+        HeadingIssues: ''
+        ListsTest: NotApplicable
+        ListCount: 0
+        InvalidListItemParents: ''
+        InvalidListChildren: ''
+        MalformedListNodes: ''
+        TablesTest: NotApplicable
+        TableCount: 0
+        InvalidTRParents: ''
+        InvalidCellParents: ''
+        TablesWithoutHeaders: ''
+        IrregularTables: ''
+        fonts: 9
+        numTxtObjects: 993
+      errors:
+      - 'title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helvetica-Oblique,
+        /Helvetica-BoldOblique, /HiddenHorzOCR, /Times-Italic, /Times-BoldItalic,
+        /Times-Roman, /Helvetica, /Times-Bold, /Helvetica-Bolduntagged-images, '
+      analysed_at: '2026-12-21T11:52:06.942151+00:00'
+      profile_fingerprint: d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d
   notes: 'Full site scan — re-scan for a before/after comparison with #305'
   link_text: 2021 Yearbook
 - url: https://hoover.mcdaniel.edu/archives/Catalog/cat2006-07.pdf
@@ -1034506,15 +1034848,261 @@
   filename: cat2006-07.pdf
   site: lib.hoover.mcdaniel.edu
   crawled_at: '2026-12-05T17:38:44.688525+00:00'
-  status: pending
-  report: null
-  errors: []
+  status: analysed
+  report:
+    Site: lib.hoover.mcdaniel.edu
+    File: cat2006-07.pdf
+    Accessible: false
+    TotallyInaccessible: false
+    BrokenFile: null
+    TaggedTest: Fail
+    StructTreeRootPresent: false
+    MarkedAsTagged: false
+    TaggedContentTest: Fail
+    UntaggedContentCount: 0
+    UntaggedContentSummary: ''
+    UntaggedWhitespaceContentCount: 0
+    UntaggedWhitespaceContentSummary: ''
+    EmptyTextTest: Pass
+    ProtectedTest: Pass
+    TitleTest: Fail
+    LanguageTest: Fail
+    BookmarksTest: Fail
+    Exempt: true
+    Date: '2013-03-18 12:25:58-04:00'
+    hasTitle: false
+    hasDisplayDocTitle: null
+    hasLang: false
+    InvalidLang: null
+    hasBookmarks: false
+    hasXmp: true
+    PDFVersion: '1.7'
+    Creator: null
+    Producer: null
+    Pages: 260
+    Form: null
+    xfa: null
+    FormFieldCount: 0
+    FormFieldSummary: null
+    FormsTest: NotApplicable
+    FieldsWithoutDescription: ''
+    TaggedFormFieldsTest: NotApplicable
+    TaggedFormFieldIssues: ''
+    AnnotationsFound: true
+    AnnotationCount: 18
+    AnnotationSubtypeCounts: Link=18
+    LinkAnnotationCount: 18
+    WidgetAnnotationCount: 0
+    TaggedAnnotationsTest: Fail
+    TaggedAnnotationIssues: ''
+    AnnotationSummary: '(86, 0): page=14 subtype=Link flags=None rect=[124.0, 324.0,
+      191.0, 316.0] action=''/URI'' dest=''http://www.mcdaniel.edu.'' widget=False
+      field=None struct_parent=None | (87, 0): page=14 subtype=Link flags=None rect=[99.0,
+      289.0, 189.0, 281.0] action=''/URI'' dest=''mailto:admissions@mcdaniel.edu''
+      widget=False field=None struct_parent=None | (88, 0): page=14 subtype=Link flags=None
+      rect=[44.0, 219.0, 109.0, 211.0] action=''/URI'' dest=''http://www.mcdaniel.edu''
+      widget=False field=None struct_parent=None | (93, 0): page=15 subtype=Link flags=None
+      rect=[251.0, 162.0, 329.0, 156.0] action=''/URI'' dest=''http://www.commonapp.org.''
+      widget=False field=None struct_parent=None | (102, 0): page=17 subtype=Link
+      flags=None rect=[67.0, 310.0, 145.0, 303.0] action=''/URI'' dest=''mailto:honors@mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (111, 0): page=19 subtype=Link
+      flags=None rect=[169.0, 507.0, 229.0, 498.0] action=''/URI'' dest=''http://www.fafsa.ed.gov.''
+      widget=False field=None struct_parent=None | (112, 0): page=19 subtype=Link
+      flags=None rect=[265.0, 462.0, 354.0, 455.0] action=''/URI'' dest=''http://www.mcdaniel.edu/finaid.''
+      widget=False field=None struct_parent=None | (113, 0): page=19 subtype=Link
+      flags=None rect=[125.0, 235.0, 215.0, 228.0] action=''/URI'' dest=''http://www.mcdaniel.edu/finaid.''
+      widget=False field=None struct_parent=None | (130, 0): page=23 subtype=Link
+      flags=None rect=[26.0, 363.0, 84.0, 356.0] action=''/URI'' dest=''http://www.afford.com.''
+      widget=False field=None struct_parent=None | (147, 0): page=27 subtype=Link
+      flags=None rect=[28.0, 89.0, 106.0, 81.0] action=''/URI'' dest=''mailto:honors@mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (208, 0): page=42 subtype=Link
+      flags=None rect=[132.0, 394.0, 324.0, 383.0] action=''/URI'' dest=''http://www2.mcdaniel.edu/Poli_Sci/prelaw/prelaw.htm.''
+      widget=False field=None struct_parent=None | (213, 0): page=43 subtype=Link
+      flags=None rect=[29.0, 85.0, 96.0, 77.0] action=''/URI'' dest=''http://www.mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (218, 0): page=44 subtype=Link
+      flags=None rect=[81.0, 492.0, 176.0, 482.0] action=''/URI'' dest=''http://hoover.mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (227, 0): page=46 subtype=Link
+      flags=None rect=[27.0, 561.0, 139.0, 552.0] action=''/URI'' dest=''http://www.mcdaniel.edu/studyabroad.''
+      widget=False field=None struct_parent=None | (228, 0): page=46 subtype=Link
+      flags=None rect=[111.0, 368.0, 212.0, 359.0] action=''/URI'' dest=''http://www.mcdaniel.edu/budapest.''
+      widget=False field=None struct_parent=None | (1057, 0): page=253 subtype=Link
+      flags=None rect=[80.0, 554.0, 165.0, 545.0] action=''/URI'' dest=''http://www.mcdaniel.edu''
+      widget=False field=None struct_parent=None | (1078, 0): page=258 subtype=Link
+      flags=None rect=[79.0, 488.0, 173.0, 480.0] action=''/URI'' dest=''mailto:admissions@mcdaniel.edu''
+      widget=False field=None struct_parent=None | (1079, 0): page=258 subtype=Link
+      flags=None rect=[86.0, 477.0, 178.0, 466.0] action=''/URI'' dest=''http://www.mcdaniel.edu''
+      widget=False field=None struct_parent=None'
+    LinkStructureCount: 0
+    ExternalLinkAnnotationCount: 18
+    InternalLinkAnnotationCount: 0
+    AnnotationPagesWithLinks: 12
+    HidesAnnotationTest: NotApplicable
+    HidesAnnotationIssues: ''
+    ImageObjectsFound: 260
+    PagesWithImages: 260
+    FiguresFound: 0
+    FiguresWithAlt: 0
+    FiguresWithEmptyAlt: 0
+    FiguresWithActualTextOnly: 0
+    FiguresWithoutAlt: 0
+    FiguresAltTextTest: Fail
+    FiguresAltTextIssues: ''
+    NestedAltTextTest: NotApplicable
+    NestedAltTextIssues: ''
+    HeadingsTest: NotApplicable
+    HeadingCount: 0
+    HeadingSequence: ''
+    HeadingIssues: ''
+    ListsTest: NotApplicable
+    ListCount: 0
+    InvalidListItemParents: ''
+    InvalidListChildren: ''
+    MalformedListNodes: ''
+    TablesTest: NotApplicable
+    TableCount: 0
+    InvalidTRParents: ''
+    InvalidCellParents: ''
+    TablesWithoutHeaders: ''
+    IrregularTables: ''
+    fonts: 9
+    numTxtObjects: 9140
+  errors:
+  - 'title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT,
+    /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPSMT, /Arial-BoldItalicMT,
+    /Arial-BoldMT, /CourierNewPS-BoldMT, /ArialMT, /TimesNewRomanPSMTuntagged-images,
+    annotations-untagged, '
   analyses:
     original:
       status: pending
       report: null
       errors: []
       analysed_at: null
+    bloom:
+      status: analysed
+      report:
+        Site: lib.hoover.mcdaniel.edu
+        File: cat2006-07.pdf
+        Accessible: false
+        TotallyInaccessible: false
+        BrokenFile: null
+        TaggedTest: Fail
+        StructTreeRootPresent: false
+        MarkedAsTagged: false
+        TaggedContentTest: Fail
+        UntaggedContentCount: 0
+        UntaggedContentSummary: ''
+        UntaggedWhitespaceContentCount: 0
+        UntaggedWhitespaceContentSummary: ''
+        EmptyTextTest: Pass
+        ProtectedTest: Pass
+        TitleTest: Fail
+        LanguageTest: Fail
+        BookmarksTest: Fail
+        Exempt: true
+        Date: '2013-03-18 12:25:58-04:00'
+        hasTitle: false
+        hasDisplayDocTitle: null
+        hasLang: false
+        InvalidLang: null
+        hasBookmarks: false
+        hasXmp: true
+        PDFVersion: '1.7'
+        Creator: null
+        Producer: null
+        Pages: 260
+        Form: null
+        xfa: null
+        FormFieldCount: 0
+        FormFieldSummary: null
+        FormsTest: NotApplicable
+        FieldsWithoutDescription: ''
+        TaggedFormFieldsTest: NotApplicable
+        TaggedFormFieldIssues: ''
+        AnnotationsFound: true
+        AnnotationCount: 18
+        AnnotationSubtypeCounts: Link=18
+        LinkAnnotationCount: 18
+        WidgetAnnotationCount: 0
+        TaggedAnnotationsTest: Fail
+        TaggedAnnotationIssues: ''
+        AnnotationSummary: '(86, 0): page=14 subtype=Link flags=None rect=[124.0,
+          324.0, 191.0, 316.0] action=''/URI'' dest=''http://www.mcdaniel.edu.'' widget=False
+          field=None struct_parent=None | (87, 0): page=14 subtype=Link flags=None
+          rect=[99.0, 289.0, 189.0, 281.0] action=''/URI'' dest=''mailto:admissions@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (88, 0): page=14 subtype=Link
+          flags=None rect=[44.0, 219.0, 109.0, 211.0] action=''/URI'' dest=''http://www.mcdaniel.edu''
+          widget=False field=None struct_parent=None | (93, 0): page=15 subtype=Link
+          flags=None rect=[251.0, 162.0, 329.0, 156.0] action=''/URI'' dest=''http://www.commonapp.org.''
+          widget=False field=None struct_parent=None | (102, 0): page=17 subtype=Link
+          flags=None rect=[67.0, 310.0, 145.0, 303.0] action=''/URI'' dest=''mailto:honors@mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (111, 0): page=19 subtype=Link
+          flags=None rect=[169.0, 507.0, 229.0, 498.0] action=''/URI'' dest=''http://www.fafsa.ed.gov.''
+          widget=False field=None struct_parent=None | (112, 0): page=19 subtype=Link
+          flags=None rect=[265.0, 462.0, 354.0, 455.0] action=''/URI'' dest=''http://www.mcdaniel.edu/finaid.''
+          widget=False field=None struct_parent=None | (113, 0): page=19 subtype=Link
+          flags=None rect=[125.0, 235.0, 215.0, 228.0] action=''/URI'' dest=''http://www.mcdaniel.edu/finaid.''
+          widget=False field=None struct_parent=None | (130, 0): page=23 subtype=Link
+          flags=None rect=[26.0, 363.0, 84.0, 356.0] action=''/URI'' dest=''http://www.afford.com.''
+          widget=False field=None struct_parent=None | (147, 0): page=27 subtype=Link
+          flags=None rect=[28.0, 89.0, 106.0, 81.0] action=''/URI'' dest=''mailto:honors@mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (208, 0): page=42 subtype=Link
+          flags=None rect=[132.0, 394.0, 324.0, 383.0] action=''/URI'' dest=''http://www2.mcdaniel.edu/Poli_Sci/prelaw/prelaw.htm.''
+          widget=False field=None struct_parent=None | (213, 0): page=43 subtype=Link
+          flags=None rect=[29.0, 85.0, 96.0, 77.0] action=''/URI'' dest=''http://www.mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (218, 0): page=44 subtype=Link
+          flags=None rect=[81.0, 492.0, 176.0, 482.0] action=''/URI'' dest=''http://hoover.mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (227, 0): page=46 subtype=Link
+          flags=None rect=[27.0, 561.0, 139.0, 552.0] action=''/URI'' dest=''http://www.mcdaniel.edu/studyabroad.''
+          widget=False field=None struct_parent=None | (228, 0): page=46 subtype=Link
+          flags=None rect=[111.0, 368.0, 212.0, 359.0] action=''/URI'' dest=''http://www.mcdaniel.edu/budapest.''
+          widget=False field=None struct_parent=None | (1057, 0): page=253 subtype=Link
+          flags=None rect=[80.0, 554.0, 165.0, 545.0] action=''/URI'' dest=''http://www.mcdaniel.edu''
+          widget=False field=None struct_parent=None | (1078, 0): page=258 subtype=Link
+          flags=None rect=[79.0, 488.0, 173.0, 480.0] action=''/URI'' dest=''mailto:admissions@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (1079, 0): page=258 subtype=Link
+          flags=None rect=[86.0, 477.0, 178.0, 466.0] action=''/URI'' dest=''http://www.mcdaniel.edu''
+          widget=False field=None struct_parent=None'
+        LinkStructureCount: 0
+        ExternalLinkAnnotationCount: 18
+        InternalLinkAnnotationCount: 0
+        AnnotationPagesWithLinks: 12
+        HidesAnnotationTest: NotApplicable
+        HidesAnnotationIssues: ''
+        ImageObjectsFound: 260
+        PagesWithImages: 260
+        FiguresFound: 0
+        FiguresWithAlt: 0
+        FiguresWithEmptyAlt: 0
+        FiguresWithActualTextOnly: 0
+        FiguresWithoutAlt: 0
+        FiguresAltTextTest: Fail
+        FiguresAltTextIssues: ''
+        NestedAltTextTest: NotApplicable
+        NestedAltTextIssues: ''
+        HeadingsTest: NotApplicable
+        HeadingCount: 0
+        HeadingSequence: ''
+        HeadingIssues: ''
+        ListsTest: NotApplicable
+        ListCount: 0
+        InvalidListItemParents: ''
+        InvalidListChildren: ''
+        MalformedListNodes: ''
+        TablesTest: NotApplicable
+        TableCount: 0
+        InvalidTRParents: ''
+        InvalidCellParents: ''
+        TablesWithoutHeaders: ''
+        IrregularTables: ''
+        fonts: 9
+        numTxtObjects: 9140
+      errors:
+      - 'title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT,
+        /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPSMT, /Arial-BoldItalicMT,
+        /Arial-BoldMT, /CourierNewPS-BoldMT, /ArialMT, /TimesNewRomanPSMTuntagged-images,
+        annotations-untagged, '
+      analysed_at: '2026-12-21T11:52:29.659322+00:00'
+      profile_fingerprint: d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d
   notes: 'Full site scan — re-scan for a before/after comparison with #305'
   link_text: Catalog, 2006-2007
 - url: https://hoover.mcdaniel.edu/archives/Catalog/cat2007-08.pdf
@@ -1034524,15 +1035112,267 @@
   filename: cat2007-08.pdf
   site: lib.hoover.mcdaniel.edu
   crawled_at: '2026-12-05T17:38:44.846092+00:00'
-  status: pending
-  report: null
-  errors: []
+  status: analysed
+  report:
+    Site: lib.hoover.mcdaniel.edu
+    File: cat2007-08.pdf
+    Accessible: false
+    TotallyInaccessible: false
+    BrokenFile: null
+    TaggedTest: Fail
+    StructTreeRootPresent: false
+    MarkedAsTagged: false
+    TaggedContentTest: Fail
+    UntaggedContentCount: 0
+    UntaggedContentSummary: ''
+    UntaggedWhitespaceContentCount: 0
+    UntaggedWhitespaceContentSummary: ''
+    EmptyTextTest: Pass
+    ProtectedTest: Pass
+    TitleTest: Fail
+    LanguageTest: Fail
+    BookmarksTest: Fail
+    Exempt: true
+    Date: '2013-03-15 13:05:57-04:00'
+    hasTitle: false
+    hasDisplayDocTitle: null
+    hasLang: false
+    InvalidLang: null
+    hasBookmarks: false
+    hasXmp: true
+    PDFVersion: '1.7'
+    Creator: null
+    Producer: null
+    Pages: 260
+    Form: null
+    xfa: null
+    FormFieldCount: 0
+    FormFieldSummary: null
+    FormsTest: NotApplicable
+    FieldsWithoutDescription: ''
+    TaggedFormFieldsTest: NotApplicable
+    TaggedFormFieldIssues: ''
+    AnnotationsFound: true
+    AnnotationCount: 20
+    AnnotationSubtypeCounts: Link=20
+    LinkAnnotationCount: 20
+    WidgetAnnotationCount: 0
+    TaggedAnnotationsTest: Fail
+    TaggedAnnotationIssues: ''
+    AnnotationSummary: '(71, 0): page=11 subtype=Link flags=None rect=[26.0, 200.0,
+      138.0, 191.0] action=''/URI'' dest=''http://www.BaltimoreCollegetown.org.''
+      widget=False field=None struct_parent=None | (88, 0): page=15 subtype=Link flags=None
+      rect=[142.0, 611.0, 210.0, 605.0] action=''/URI'' dest=''http://www.mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (89, 0): page=15 subtype=Link flags=None
+      rect=[89.0, 577.0, 180.0, 570.0] action=''/URI'' dest=''mailto:admissions@mcdaniel.edu''
+      widget=False field=None struct_parent=None | (90, 0): page=15 subtype=Link flags=None
+      rect=[33.0, 508.0, 99.0, 501.0] action=''/URI'' dest=''http://www.mcdaniel.edu''
+      widget=False field=None struct_parent=None | (95, 0): page=16 subtype=Link flags=None
+      rect=[113.0, 580.0, 191.0, 573.0] action=''/URI'' dest=''http://www.commonapp.org.''
+      widget=False field=None struct_parent=None | (100, 0): page=17 subtype=Link
+      flags=None rect=[285.0, 219.0, 362.0, 212.0] action=''/URI'' dest=''mailto:honors@mcdaniel.edu''
+      widget=False field=None struct_parent=None | (109, 0): page=19 subtype=Link
+      flags=None rect=[174.0, 512.0, 233.0, 503.0] action=''/URI'' dest=''http://www.fafsa.ed.gov.''
+      widget=False field=None struct_parent=None | (110, 0): page=19 subtype=Link
+      flags=None rect=[24.0, 455.0, 115.0, 448.0] action=''/URI'' dest=''http://www.mcdaniel.edu/finaid.''
+      widget=False field=None struct_parent=None | (111, 0): page=19 subtype=Link
+      flags=None rect=[134.0, 229.0, 224.0, 222.0] action=''/URI'' dest=''http://www.mcdaniel.edu/finaid.''
+      widget=False field=None struct_parent=None | (116, 0): page=20 subtype=Link
+      flags=None rect=[135.0, 121.0, 226.0, 113.0] action=''/URI'' dest=''http://www.mcdaniel.edu/finaid.''
+      widget=False field=None struct_parent=None | (121, 0): page=21 subtype=Link
+      flags=None rect=[110.0, 313.0, 198.0, 306.0] action=''/URI'' dest=''http://www.mcdaniel.edu/finaid''
+      widget=False field=None struct_parent=None | (130, 0): page=23 subtype=Link
+      flags=None rect=[59.0, 329.0, 117.0, 322.0] action=''/URI'' dest=''http://www.afford.com.''
+      widget=False field=None struct_parent=None | (199, 0): page=40 subtype=Link
+      flags=None rect=[150.0, 117.0, 248.0, 108.0] action=''/URI'' dest=''http://www.mcdaniel.edu/janterm.''
+      widget=False field=None struct_parent=None | (204, 0): page=41 subtype=Link
+      flags=None rect=[124.0, 47.0, 236.0, 38.0] action=''/URI'' dest=''http://www.mcdaniel.edu/studyabroad.''
+      widget=False field=None struct_parent=None | (209, 0): page=42 subtype=Link
+      flags=None rect=[112.0, 465.0, 213.0, 456.0] action=''/URI'' dest=''http://www.mcdaniel.edu/budapest.''
+      widget=False field=None struct_parent=None | (214, 0): page=43 subtype=Link
+      flags=None rect=[127.0, 119.0, 321.0, 109.0] action=''/URI'' dest=''http://www2.mcdaniel.edu/Poli_Sci/prelaw/prelaw.htm.''
+      widget=False field=None struct_parent=None | (219, 0): page=44 subtype=Link
+      flags=None rect=[28.0, 42.0, 95.0, 34.0] action=''/URI'' dest=''http://www.mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (1056, 0): page=253 subtype=Link
+      flags=None rect=[53.0, 530.0, 132.0, 521.0] action=''/URI'' dest=''http://www.mcdaniel.edu''
+      widget=False field=None struct_parent=None | (1069, 0): page=256 subtype=Link
+      flags=None rect=[256.0, 440.0, 350.0, 432.0] action=''/URI'' dest=''mailto:admissions@mcdaniel.edu''
+      widget=False field=None struct_parent=None | (1070, 0): page=256 subtype=Link
+      flags=None rect=[263.0, 428.0, 355.0, 419.0] action=''/URI'' dest=''http://www.mcdaniel.edu''
+      widget=False field=None struct_parent=None'
+    LinkStructureCount: 0
+    ExternalLinkAnnotationCount: 20
+    InternalLinkAnnotationCount: 0
+    AnnotationPagesWithLinks: 15
+    HidesAnnotationTest: NotApplicable
+    HidesAnnotationIssues: ''
+    ImageObjectsFound: 260
+    PagesWithImages: 260
+    FiguresFound: 0
+    FiguresWithAlt: 0
+    FiguresWithEmptyAlt: 0
+    FiguresWithActualTextOnly: 0
+    FiguresWithoutAlt: 0
+    FiguresAltTextTest: Fail
+    FiguresAltTextIssues: ''
+    NestedAltTextTest: NotApplicable
+    NestedAltTextIssues: ''
+    HeadingsTest: NotApplicable
+    HeadingCount: 0
+    HeadingSequence: ''
+    HeadingIssues: ''
+    ListsTest: NotApplicable
+    ListCount: 0
+    InvalidListItemParents: ''
+    InvalidListChildren: ''
+    MalformedListNodes: ''
+    TablesTest: NotApplicable
+    TableCount: 0
+    InvalidTRParents: ''
+    InvalidCellParents: ''
+    TablesWithoutHeaders: ''
+    IrregularTables: ''
+    fonts: 8
+    numTxtObjects: 8084
+  errors:
+  - 'title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT,
+    /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPSMT, /Arial-BoldMT,
+    /CourierNewPS-BoldMT, /ArialMT, /TimesNewRomanPSMTuntagged-images, annotations-untagged, '
   analyses:
     original:
       status: pending
       report: null
       errors: []
       analysed_at: null
+    bloom:
+      status: analysed
+      report:
+        Site: lib.hoover.mcdaniel.edu
+        File: cat2007-08.pdf
+        Accessible: false
+        TotallyInaccessible: false
+        BrokenFile: null
+        TaggedTest: Fail
+        StructTreeRootPresent: false
+        MarkedAsTagged: false
+        TaggedContentTest: Fail
+        UntaggedContentCount: 0
+        UntaggedContentSummary: ''
+        UntaggedWhitespaceContentCount: 0
+        UntaggedWhitespaceContentSummary: ''
+        EmptyTextTest: Pass
+        ProtectedTest: Pass
+        TitleTest: Fail
+        LanguageTest: Fail
+        BookmarksTest: Fail
+        Exempt: true
+        Date: '2013-03-15 13:05:57-04:00'
+        hasTitle: false
+        hasDisplayDocTitle: null
+        hasLang: false
+        InvalidLang: null
+        hasBookmarks: false
+        hasXmp: true
+        PDFVersion: '1.7'
+        Creator: null
+        Producer: null
+        Pages: 260
+        Form: null
+        xfa: null
+        FormFieldCount: 0
+        FormFieldSummary: null
+        FormsTest: NotApplicable
+        FieldsWithoutDescription: ''
+        TaggedFormFieldsTest: NotApplicable
+        TaggedFormFieldIssues: ''
+        AnnotationsFound: true
+        AnnotationCount: 20
+        AnnotationSubtypeCounts: Link=20
+        LinkAnnotationCount: 20
+        WidgetAnnotationCount: 0
+        TaggedAnnotationsTest: Fail
+        TaggedAnnotationIssues: ''
+        AnnotationSummary: '(71, 0): page=11 subtype=Link flags=None rect=[26.0, 200.0,
+          138.0, 191.0] action=''/URI'' dest=''http://www.BaltimoreCollegetown.org.''
+          widget=False field=None struct_parent=None | (88, 0): page=15 subtype=Link
+          flags=None rect=[142.0, 611.0, 210.0, 605.0] action=''/URI'' dest=''http://www.mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (89, 0): page=15 subtype=Link
+          flags=None rect=[89.0, 577.0, 180.0, 570.0] action=''/URI'' dest=''mailto:admissions@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (90, 0): page=15 subtype=Link
+          flags=None rect=[33.0, 508.0, 99.0, 501.0] action=''/URI'' dest=''http://www.mcdaniel.edu''
+          widget=False field=None struct_parent=None | (95, 0): page=16 subtype=Link
+          flags=None rect=[113.0, 580.0, 191.0, 573.0] action=''/URI'' dest=''http://www.commonapp.org.''
+          widget=False field=None struct_parent=None | (100, 0): page=17 subtype=Link
+          flags=None rect=[285.0, 219.0, 362.0, 212.0] action=''/URI'' dest=''mailto:honors@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (109, 0): page=19 subtype=Link
+          flags=None rect=[174.0, 512.0, 233.0, 503.0] action=''/URI'' dest=''http://www.fafsa.ed.gov.''
+          widget=False field=None struct_parent=None | (110, 0): page=19 subtype=Link
+          flags=None rect=[24.0, 455.0, 115.0, 448.0] action=''/URI'' dest=''http://www.mcdaniel.edu/finaid.''
+          widget=False field=None struct_parent=None | (111, 0): page=19 subtype=Link
+          flags=None rect=[134.0, 229.0, 224.0, 222.0] action=''/URI'' dest=''http://www.mcdaniel.edu/finaid.''
+          widget=False field=None struct_parent=None | (116, 0): page=20 subtype=Link
+          flags=None rect=[135.0, 121.0, 226.0, 113.0] action=''/URI'' dest=''http://www.mcdaniel.edu/finaid.''
+          widget=False field=None struct_parent=None | (121, 0): page=21 subtype=Link
+          flags=None rect=[110.0, 313.0, 198.0, 306.0] action=''/URI'' dest=''http://www.mcdaniel.edu/finaid''
+          widget=False field=None struct_parent=None | (130, 0): page=23 subtype=Link
+          flags=None rect=[59.0, 329.0, 117.0, 322.0] action=''/URI'' dest=''http://www.afford.com.''
+          widget=False field=None struct_parent=None | (199, 0): page=40 subtype=Link
+          flags=None rect=[150.0, 117.0, 248.0, 108.0] action=''/URI'' dest=''http://www.mcdaniel.edu/janterm.''
+          widget=False field=None struct_parent=None | (204, 0): page=41 subtype=Link
+          flags=None rect=[124.0, 47.0, 236.0, 38.0] action=''/URI'' dest=''http://www.mcdaniel.edu/studyabroad.''
+          widget=False field=None struct_parent=None | (209, 0): page=42 subtype=Link
+          flags=None rect=[112.0, 465.0, 213.0, 456.0] action=''/URI'' dest=''http://www.mcdaniel.edu/budapest.''
+          widget=False field=None struct_parent=None | (214, 0): page=43 subtype=Link
+          flags=None rect=[127.0, 119.0, 321.0, 109.0] action=''/URI'' dest=''http://www2.mcdaniel.edu/Poli_Sci/prelaw/prelaw.htm.''
+          widget=False field=None struct_parent=None | (219, 0): page=44 subtype=Link
+          flags=None rect=[28.0, 42.0, 95.0, 34.0] action=''/URI'' dest=''http://www.mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (1056, 0): page=253 subtype=Link
+          flags=None rect=[53.0, 530.0, 132.0, 521.0] action=''/URI'' dest=''http://www.mcdaniel.edu''
+          widget=False field=None struct_parent=None | (1069, 0): page=256 subtype=Link
+          flags=None rect=[256.0, 440.0, 350.0, 432.0] action=''/URI'' dest=''mailto:admissions@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (1070, 0): page=256 subtype=Link
+          flags=None rect=[263.0, 428.0, 355.0, 419.0] action=''/URI'' dest=''http://www.mcdaniel.edu''
+          widget=False field=None struct_parent=None'
+        LinkStructureCount: 0
+        ExternalLinkAnnotationCount: 20
+        InternalLinkAnnotationCount: 0
+        AnnotationPagesWithLinks: 15
+        HidesAnnotationTest: NotApplicable
+        HidesAnnotationIssues: ''
+        ImageObjectsFound: 260
+        PagesWithImages: 260
+        FiguresFound: 0
+        FiguresWithAlt: 0
+        FiguresWithEmptyAlt: 0
+        FiguresWithActualTextOnly: 0
+        FiguresWithoutAlt: 0
+        FiguresAltTextTest: Fail
+        FiguresAltTextIssues: ''
+        NestedAltTextTest: NotApplicable
+        NestedAltTextIssues: ''
+        HeadingsTest: NotApplicable
+        HeadingCount: 0
+        HeadingSequence: ''
+        HeadingIssues: ''
+        ListsTest: NotApplicable
+        ListCount: 0
+        InvalidListItemParents: ''
+        InvalidListChildren: ''
+        MalformedListNodes: ''
+        TablesTest: NotApplicable
+        TableCount: 0
+        InvalidTRParents: ''
+        InvalidCellParents: ''
+        TablesWithoutHeaders: ''
+        IrregularTables: ''
+        fonts: 8
+        numTxtObjects: 8084
+      errors:
+      - 'title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT,
+        /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPSMT, /Arial-BoldMT,
+        /CourierNewPS-BoldMT, /ArialMT, /TimesNewRomanPSMTuntagged-images, annotations-untagged, '
+      analysed_at: '2026-12-21T11:52:49.260722+00:00'
+      profile_fingerprint: d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d
   notes: 'Full site scan — re-scan for a before/after comparison with #305'
   link_text: Catalog, 2007-2008
 - url: https://hoover.mcdaniel.edu/archives/Newspapers/mcdanielfreepress2004-05.pdf
@@ -1034542,15 +1035382,291 @@
   filename: mcdanielfreepress2004-05.pdf
   site: lib.hoover.mcdaniel.edu
   crawled_at: '2026-12-05T17:38:45.009560+00:00'
-  status: pending
-  report: null
-  errors: []
+  status: analysed
+  report:
+    Site: lib.hoover.mcdaniel.edu
+    File: mcdanielfreepress2004-05.pdf
+    Accessible: false
+    TotallyInaccessible: false
+    BrokenFile: null
+    TaggedTest: Fail
+    StructTreeRootPresent: false
+    MarkedAsTagged: false
+    TaggedContentTest: Fail
+    UntaggedContentCount: 0
+    UntaggedContentSummary: ''
+    UntaggedWhitespaceContentCount: 0
+    UntaggedWhitespaceContentSummary: ''
+    EmptyTextTest: Pass
+    ProtectedTest: Pass
+    TitleTest: Fail
+    LanguageTest: Fail
+    BookmarksTest: Fail
+    Exempt: false
+    Date: '2018-10-16 15:09:22+00:00'
+    hasTitle: false
+    hasDisplayDocTitle: null
+    hasLang: false
+    InvalidLang: null
+    hasBookmarks: false
+    hasXmp: true
+    PDFVersion: '1.7'
+    Creator: null
+    Producer: null
+    Pages: 144
+    Form: null
+    xfa: null
+    FormFieldCount: 0
+    FormFieldSummary: null
+    FormsTest: NotApplicable
+    FieldsWithoutDescription: ''
+    TaggedFormFieldsTest: NotApplicable
+    TaggedFormFieldIssues: ''
+    AnnotationsFound: true
+    AnnotationCount: 25
+    AnnotationSubtypeCounts: Link=25
+    LinkAnnotationCount: 25
+    WidgetAnnotationCount: 0
+    TaggedAnnotationsTest: Fail
+    TaggedAnnotationIssues: ''
+    AnnotationSummary: '(776, 0): page=1 subtype=Link flags=None rect=[113.227, 26.263,
+      166.264, 31.677] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu'' widget=False
+      field=None struct_parent=None | (579, 0): page=2 subtype=Link flags=None rect=[86.0,
+      28.0, 127.0, 23.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu'' widget=False
+      field=None struct_parent=None | (585, 0): page=7 subtype=Link flags=None rect=[240.0,
+      326.0, 288.0, 321.0] action=''/URI'' dest=''http://www.votergasm.com.'' widget=False
+      field=None struct_parent=None | (589, 0): page=10 subtype=Link flags=None rect=[348.0,
+      201.0, 394.0, 196.0] action=''/URI'' dest=''http://ccpl.carr.org/'' widget=False
+      field=None struct_parent=None | (592, 0): page=12 subtype=Link flags=None rect=[127.0,
+      101.0, 169.0, 97.0] action=''/URI'' dest=''mailto:freepress@rncdm.iel.edu.''
+      widget=False field=None struct_parent=None | (603, 0): page=22 subtype=Link
+      flags=None rect=[46.0, 256.0, 88.0, 251.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (604, 0): page=22 subtype=Link
+      flags=None rect=[79.0, 185.0, 134.0, 180.0] action=''/URI'' dest=''mailto:E-Mail;freepress@mcdaniel.edu''
+      widget=False field=None struct_parent=None | (607, 0): page=24 subtype=Link
+      flags=None rect=[326.0, 438.0, 380.0, 433.0] action=''/URI'' dest=''http://www.keepmeflying.com.''
+      widget=False field=None struct_parent=None | (618, 0): page=34 subtype=Link
+      flags=None rect=[96.0, 32.0, 145.0, 26.0] action=''/URI'' dest=''mailto:freepress@mccianiei.edu''
+      widget=False field=None struct_parent=None | (621, 0): page=36 subtype=Link
+      flags=None rect=[107.0, 178.0, 162.0, 173.0] action=''/URI'' dest=''http://www.chicoryjacobs.com.''
+      widget=False field=None struct_parent=None | (630, 0): page=44 subtype=Link
+      flags=None rect=[49.0, 145.0, 100.0, 140.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (631, 0): page=44 subtype=Link
+      flags=None rect=[87.0, 32.0, 137.0, 26.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu''
+      widget=False field=None struct_parent=None | (632, 0): page=44 subtype=Link
+      flags=None rect=[259.0, 30.0, 355.0, 20.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (647, 0): page=58 subtype=Link
+      flags=None rect=[75.0, 134.0, 126.0, 126.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (660, 0): page=70 subtype=Link
+      flags=None rect=[83.0, 131.0, 139.0, 126.0] action=''/URI'' dest=''mailto:freepress@mcdanie1.edu''
+      widget=False field=None struct_parent=None | (665, 0): page=74 subtype=Link
+      flags=None rect=[112.0, 321.0, 260.0, 312.0] action=''/URI'' dest=''http://www.semesteratsea.com/voyages/spring2005''
+      widget=False field=None struct_parent=None | (674, 0): page=82 subtype=Link
+      flags=None rect=[47.0, 151.0, 104.0, 146.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (675, 0): page=82 subtype=Link
+      flags=None rect=[303.0, 20.0, 357.0, 12.0] action=''/URI'' dest=''mailto:freepreSs@rncdaniel.edu''
+      widget=False field=None struct_parent=None | (687, 0): page=93 subtype=Link
+      flags=None rect=[228.0, 25.0, 305.0, 17.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (689, 0): page=94 subtype=Link
+      flags=None rect=[47.0, 156.0, 104.0, 150.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (690, 0): page=94 subtype=Link
+      flags=None rect=[213.0, 51.0, 348.0, 37.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (702, 0): page=105 subtype=Link
+      flags=None rect=[267.0, 65.0, 366.0, 55.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (704, 0): page=106 subtype=Link
+      flags=None rect=[34.0, 130.0, 91.0, 124.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (715, 0): page=116 subtype=Link
+      flags=None rect=[78.0, 31.0, 135.0, 26.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu''
+      widget=False field=None struct_parent=None | (721, 0): page=121 subtype=Link
+      flags=None rect=[155.0, 57.0, 220.0, 51.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu''
+      widget=False field=None struct_parent=None'
+    LinkStructureCount: 0
+    ExternalLinkAnnotationCount: 25
+    InternalLinkAnnotationCount: 0
+    AnnotationPagesWithLinks: 20
+    HidesAnnotationTest: NotApplicable
+    HidesAnnotationIssues: ''
+    ImageObjectsFound: 144
+    PagesWithImages: 144
+    FiguresFound: 0
+    FiguresWithAlt: 0
+    FiguresWithEmptyAlt: 0
+    FiguresWithActualTextOnly: 0
+    FiguresWithoutAlt: 0
+    FiguresAltTextTest: Fail
+    FiguresAltTextIssues: ''
+    NestedAltTextTest: NotApplicable
+    NestedAltTextIssues: ''
+    HeadingsTest: NotApplicable
+    HeadingCount: 0
+    HeadingSequence: ''
+    HeadingIssues: ''
+    ListsTest: NotApplicable
+    ListCount: 0
+    InvalidListItemParents: ''
+    InvalidListChildren: ''
+    MalformedListNodes: ''
+    TablesTest: NotApplicable
+    TableCount: 0
+    InvalidTRParents: ''
+    InvalidCellParents: ''
+    TablesWithoutHeaders: ''
+    IrregularTables: ''
+    fonts: 10
+    numTxtObjects: 9643
+    DocCategory: Press
+  errors:
+  - 'title, tagged, lang, no bookmarks and more than 20 pages, fonts:/TimesNewRomanPS-BoldMT,
+    /CourierNewPSMT, /TimesNewRomanPS-BoldItalicMT, /CourierNewPS-BoldMT, /ArialMT,
+    /Arial-BoldItalicMT, /Arial-ItalicMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT,
+    /TimesNewRomanPSMTuntagged-images, annotations-untagged, '
   analyses:
     original:
       status: pending
       report: null
       errors: []
       analysed_at: null
+    bloom:
+      status: analysed
+      report:
+        Site: lib.hoover.mcdaniel.edu
+        File: mcdanielfreepress2004-05.pdf
+        Accessible: false
+        TotallyInaccessible: false
+        BrokenFile: null
+        TaggedTest: Fail
+        StructTreeRootPresent: false
+        MarkedAsTagged: false
+        TaggedContentTest: Fail
+        UntaggedContentCount: 0
+        UntaggedContentSummary: ''
+        UntaggedWhitespaceContentCount: 0
+        UntaggedWhitespaceContentSummary: ''
+        EmptyTextTest: Pass
+        ProtectedTest: Pass
+        TitleTest: Fail
+        LanguageTest: Fail
+        BookmarksTest: Fail
+        Exempt: false
+        Date: '2018-10-16 15:09:22+00:00'
+        hasTitle: false
+        hasDisplayDocTitle: null
+        hasLang: false
+        InvalidLang: null
+        hasBookmarks: false
+        hasXmp: true
+        PDFVersion: '1.7'
+        Creator: null
+        Producer: null
+        Pages: 144
+        Form: null
+        xfa: null
+        FormFieldCount: 0
+        FormFieldSummary: null
+        FormsTest: NotApplicable
+        FieldsWithoutDescription: ''
+        TaggedFormFieldsTest: NotApplicable
+        TaggedFormFieldIssues: ''
+        AnnotationsFound: true
+        AnnotationCount: 25
+        AnnotationSubtypeCounts: Link=25
+        LinkAnnotationCount: 25
+        WidgetAnnotationCount: 0
+        TaggedAnnotationsTest: Fail
+        TaggedAnnotationIssues: ''
+        AnnotationSummary: '(776, 0): page=1 subtype=Link flags=None rect=[113.227,
+          26.263, 166.264, 31.677] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (579, 0): page=2 subtype=Link
+          flags=None rect=[86.0, 28.0, 127.0, 23.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (585, 0): page=7 subtype=Link
+          flags=None rect=[240.0, 326.0, 288.0, 321.0] action=''/URI'' dest=''http://www.votergasm.com.''
+          widget=False field=None struct_parent=None | (589, 0): page=10 subtype=Link
+          flags=None rect=[348.0, 201.0, 394.0, 196.0] action=''/URI'' dest=''http://ccpl.carr.org/''
+          widget=False field=None struct_parent=None | (592, 0): page=12 subtype=Link
+          flags=None rect=[127.0, 101.0, 169.0, 97.0] action=''/URI'' dest=''mailto:freepress@rncdm.iel.edu.''
+          widget=False field=None struct_parent=None | (603, 0): page=22 subtype=Link
+          flags=None rect=[46.0, 256.0, 88.0, 251.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (604, 0): page=22 subtype=Link
+          flags=None rect=[79.0, 185.0, 134.0, 180.0] action=''/URI'' dest=''mailto:E-Mail;freepress@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (607, 0): page=24 subtype=Link
+          flags=None rect=[326.0, 438.0, 380.0, 433.0] action=''/URI'' dest=''http://www.keepmeflying.com.''
+          widget=False field=None struct_parent=None | (618, 0): page=34 subtype=Link
+          flags=None rect=[96.0, 32.0, 145.0, 26.0] action=''/URI'' dest=''mailto:freepress@mccianiei.edu''
+          widget=False field=None struct_parent=None | (621, 0): page=36 subtype=Link
+          flags=None rect=[107.0, 178.0, 162.0, 173.0] action=''/URI'' dest=''http://www.chicoryjacobs.com.''
+          widget=False field=None struct_parent=None | (630, 0): page=44 subtype=Link
+          flags=None rect=[49.0, 145.0, 100.0, 140.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (631, 0): page=44 subtype=Link
+          flags=None rect=[87.0, 32.0, 137.0, 26.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (632, 0): page=44 subtype=Link
+          flags=None rect=[259.0, 30.0, 355.0, 20.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (647, 0): page=58 subtype=Link
+          flags=None rect=[75.0, 134.0, 126.0, 126.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (660, 0): page=70 subtype=Link
+          flags=None rect=[83.0, 131.0, 139.0, 126.0] action=''/URI'' dest=''mailto:freepress@mcdanie1.edu''
+          widget=False field=None struct_parent=None | (665, 0): page=74 subtype=Link
+          flags=None rect=[112.0, 321.0, 260.0, 312.0] action=''/URI'' dest=''http://www.semesteratsea.com/voyages/spring2005''
+          widget=False field=None struct_parent=None | (674, 0): page=82 subtype=Link
+          flags=None rect=[47.0, 151.0, 104.0, 146.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (675, 0): page=82 subtype=Link
+          flags=None rect=[303.0, 20.0, 357.0, 12.0] action=''/URI'' dest=''mailto:freepreSs@rncdaniel.edu''
+          widget=False field=None struct_parent=None | (687, 0): page=93 subtype=Link
+          flags=None rect=[228.0, 25.0, 305.0, 17.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (689, 0): page=94 subtype=Link
+          flags=None rect=[47.0, 156.0, 104.0, 150.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (690, 0): page=94 subtype=Link
+          flags=None rect=[213.0, 51.0, 348.0, 37.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (702, 0): page=105 subtype=Link
+          flags=None rect=[267.0, 65.0, 366.0, 55.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (704, 0): page=106 subtype=Link
+          flags=None rect=[34.0, 130.0, 91.0, 124.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (715, 0): page=116 subtype=Link
+          flags=None rect=[78.0, 31.0, 135.0, 26.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (721, 0): page=121 subtype=Link
+          flags=None rect=[155.0, 57.0, 220.0, 51.0] action=''/URI'' dest=''mailto:freepress@mcdaniel.edu''
+          widget=False field=None struct_parent=None'
+        LinkStructureCount: 0
+        ExternalLinkAnnotationCount: 25
+        InternalLinkAnnotationCount: 0
+        AnnotationPagesWithLinks: 20
+        HidesAnnotationTest: NotApplicable
+        HidesAnnotationIssues: ''
+        ImageObjectsFound: 144
+        PagesWithImages: 144
+        FiguresFound: 0
+        FiguresWithAlt: 0
+        FiguresWithEmptyAlt: 0
+        FiguresWithActualTextOnly: 0
+        FiguresWithoutAlt: 0
+        FiguresAltTextTest: Fail
+        FiguresAltTextIssues: ''
+        NestedAltTextTest: NotApplicable
+        NestedAltTextIssues: ''
+        HeadingsTest: NotApplicable
+        HeadingCount: 0
+        HeadingSequence: ''
+        HeadingIssues: ''
+        ListsTest: NotApplicable
+        ListCount: 0
+        InvalidListItemParents: ''
+        InvalidListChildren: ''
+        MalformedListNodes: ''
+        TablesTest: NotApplicable
+        TableCount: 0
+        InvalidTRParents: ''
+        InvalidCellParents: ''
+        TablesWithoutHeaders: ''
+        IrregularTables: ''
+        fonts: 10
+        numTxtObjects: 9643
+        DocCategory: Press
+      errors:
+      - 'title, tagged, lang, no bookmarks and more than 20 pages, fonts:/TimesNewRomanPS-BoldMT,
+        /CourierNewPSMT, /TimesNewRomanPS-BoldItalicMT, /CourierNewPS-BoldMT, /ArialMT,
+        /Arial-BoldItalicMT, /Arial-ItalicMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT,
+        /TimesNewRomanPSMTuntagged-images, annotations-untagged, '
+      analysed_at: '2026-12-21T11:53:10.933995+00:00'
+      profile_fingerprint: d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d
   notes: 'Full site scan — re-scan for a before/after comparison with #305'
   link_text: The McDaniel Free Press, 2004-2005
 - url: https://hoover.mcdaniel.edu/archives/Newspapers/mcdanielfreepress2004.pdf
@@ -1034560,14 +1035676,262 @@
   filename: mcdanielfreepress2004.pdf
   site: lib.hoover.mcdaniel.edu
   crawled_at: '2026-12-05T17:38:45.082441+00:00'
-  status: pending
-  report: null
-  errors: []
+  status: analysed
+  report:
+    Site: lib.hoover.mcdaniel.edu
+    File: mcdanielfreepress2004.pdf
+    Accessible: false
+    TotallyInaccessible: false
+    BrokenFile: null
+    TaggedTest: Fail
+    StructTreeRootPresent: false
+    MarkedAsTagged: false
+    TaggedContentTest: Fail
+    UntaggedContentCount: 0
+    UntaggedContentSummary: ''
+    UntaggedWhitespaceContentCount: 0
+    UntaggedWhitespaceContentSummary: ''
+    EmptyTextTest: Pass
+    ProtectedTest: Pass
+    TitleTest: Fail
+    LanguageTest: Fail
+    BookmarksTest: Fail
+    Exempt: false
+    Date: '2018-10-16 14:59:16+00:00'
+    hasTitle: false
+    hasDisplayDocTitle: null
+    hasLang: false
+    InvalidLang: null
+    hasBookmarks: false
+    hasXmp: true
+    PDFVersion: '1.7'
+    Creator: null
+    Producer: null
+    Pages: 70
+    Form: null
+    xfa: null
+    FormFieldCount: 0
+    FormFieldSummary: null
+    FormsTest: NotApplicable
+    FieldsWithoutDescription: ''
+    TaggedFormFieldsTest: NotApplicable
+    TaggedFormFieldIssues: ''
+    AnnotationsFound: true
+    AnnotationCount: 18
+    AnnotationSubtypeCounts: Link=18
+    LinkAnnotationCount: 18
+    WidgetAnnotationCount: 0
+    TaggedAnnotationsTest: Fail
+    TaggedAnnotationIssues: ''
+    AnnotationSummary: '(284, 0): page=3 subtype=Link flags=None rect=[87.0, 71.0,
+      150.0, 67.0] action=''/URI'' dest=''http://www.micuaconnection.com'' widget=False
+      field=None struct_parent=None | (290, 0): page=8 subtype=Link flags=None rect=[113.0,
+      117.0, 153.0, 113.0] action=''/URI'' dest=''mailto:phoenix@mcdanie1.edu'' widget=False
+      field=None struct_parent=None | (291, 0): page=8 subtype=Link flags=None rect=[67.0,
+      25.0, 120.0, 21.0] action=''/URI'' dest=''mailto:E-Mail:phoenix@mcdaniel.edu''
+      widget=False field=None struct_parent=None | (293, 0): page=9 subtype=Link flags=None
+      rect=[313.0, 30.0, 365.0, 25.0] action=''/URI'' dest=''mailto:phoenix@mcdaniel.edu''
+      widget=False field=None struct_parent=None | (296, 0): page=11 subtype=Link
+      flags=None rect=[233.0, 395.0, 280.0, 390.0] action=''/URI'' dest=''mailto:Iprimm@mcdaniei.edu.''
+      widget=False field=None struct_parent=None | (305, 0): page=19 subtype=Link
+      flags=None rect=[240.0, 545.0, 297.0, 540.0] action=''/URI'' dest=''mailto:pilOenix@mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (313, 0): page=26 subtype=Link
+      flags=None rect=[201.0, 169.0, 311.0, 163.0] action=''/URI'' dest=''http://www2.mcdaniel.edu/foodservices/html!''
+      widget=False field=None struct_parent=None | (316, 0): page=28 subtype=Link
+      flags=None rect=[289.0, 327.0, 367.0, 318.0] action=''/URI'' dest=''mailto:Phoenix@mcdaniel.edu''
+      widget=False field=None struct_parent=None | (319, 0): page=30 subtype=Link
+      flags=None rect=[122.0, 265.0, 161.0, 261.0] action=''/URI'' dest=''mailto:phoenix@mcdaniel.edu''
+      widget=False field=None struct_parent=None | (320, 0): page=30 subtype=Link
+      flags=None rect=[87.0, 179.0, 127.0, 174.0] action=''/URI'' dest=''mailto:phoenix@mcdaniel.edu''
+      widget=False field=None struct_parent=None | (332, 0): page=41 subtype=Link
+      flags=None rect=[87.0, 24.0, 138.0, 18.0] action=''/URI'' dest=''mailto:phoenix@mcdaniel.edu''
+      widget=False field=None struct_parent=None | (334, 0): page=42 subtype=Link
+      flags=None rect=[120.0, 261.0, 160.0, 257.0] action=''/URI'' dest=''mailto:phoenix@mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (335, 0): page=42 subtype=Link
+      flags=None rect=[85.0, 174.0, 125.0, 169.0] action=''/URI'' dest=''mailto:phoenix@mcdaniel.edu''
+      widget=False field=None struct_parent=None | (344, 0): page=50 subtype=Link
+      flags=None rect=[176.0, 422.0, 233.0, 417.0] action=''/URI'' dest=''http://www.girlsfightback.com.''
+      widget=False field=None struct_parent=None | (346, 0): page=51 subtype=Link
+      flags=None rect=[261.0, 35.0, 303.0, 31.0] action=''/URI'' dest=''http://www.rnrreone.com''
+      widget=False field=None struct_parent=None | (349, 0): page=53 subtype=Link
+      flags=None rect=[306.0, 24.0, 363.0, 20.0] action=''/URI'' dest=''http://www.TownMallofWestminsler.com''
+      widget=False field=None struct_parent=None | (353, 0): page=56 subtype=Link
+      flags=None rect=[118.0, 253.0, 159.0, 249.0] action=''/URI'' dest=''mailto:phoenix@mcdaniel.edu.''
+      widget=False field=None struct_parent=None | (354, 0): page=56 subtype=Link
+      flags=None rect=[71.0, 166.0, 124.0, 161.0] action=''/URI'' dest=''mailto:E-Mail:phoenix@mcdaniel.edu''
+      widget=False field=None struct_parent=None'
+    LinkStructureCount: 0
+    ExternalLinkAnnotationCount: 18
+    InternalLinkAnnotationCount: 0
+    AnnotationPagesWithLinks: 14
+    HidesAnnotationTest: NotApplicable
+    HidesAnnotationIssues: ''
+    ImageObjectsFound: 70
+    PagesWithImages: 70
+    FiguresFound: 0
+    FiguresWithAlt: 0
+    FiguresWithEmptyAlt: 0
+    FiguresWithActualTextOnly: 0
+    FiguresWithoutAlt: 0
+    FiguresAltTextTest: Fail
+    FiguresAltTextIssues: ''
+    NestedAltTextTest: NotApplicable
+    NestedAltTextIssues: ''
+    HeadingsTest: NotApplicable
+    HeadingCount: 0
+    HeadingSequence: ''
+    HeadingIssues: ''
+    ListsTest: NotApplicable
+    ListCount: 0
+    InvalidListItemParents: ''
+    InvalidListChildren: ''
+    MalformedListNodes: ''
+    TablesTest: NotApplicable
+    TableCount: 0
+    InvalidTRParents: ''
+    InvalidCellParents: ''
+    TablesWithoutHeaders: ''
+    IrregularTables: ''
+    fonts: 10
+    numTxtObjects: 4930
+    DocCategory: Press
+  errors:
+  - 'title, tagged, lang, no bookmarks and more than 20 pages, fonts:/TimesNewRomanPS-BoldMT,
+    /CourierNewPSMT, /TimesNewRomanPS-BoldItalicMT, /CourierNewPS-BoldMT, /ArialMT,
+    /Arial-BoldItalicMT, /Arial-ItalicMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT,
+    /TimesNewRomanPSMTuntagged-images, annotations-untagged, '
   analyses:
     original:
       status: pending
       report: null
       errors: []
       analysed_at: null
+    bloom:
+      status: analysed
+      report:
+        Site: lib.hoover.mcdaniel.edu
+        File: mcdanielfreepress2004.pdf
+        Accessible: false
+        TotallyInaccessible: false
+        BrokenFile: null
+        TaggedTest: Fail
+        StructTreeRootPresent: false
+        MarkedAsTagged: false
+        TaggedContentTest: Fail
+        UntaggedContentCount: 0
+        UntaggedContentSummary: ''
+        UntaggedWhitespaceContentCount: 0
+        UntaggedWhitespaceContentSummary: ''
+        EmptyTextTest: Pass
+        ProtectedTest: Pass
+        TitleTest: Fail
+        LanguageTest: Fail
+        BookmarksTest: Fail
+        Exempt: false
+        Date: '2018-10-16 14:59:16+00:00'
+        hasTitle: false
+        hasDisplayDocTitle: null
+        hasLang: false
+        InvalidLang: null
+        hasBookmarks: false
+        hasXmp: true
+        PDFVersion: '1.7'
+        Creator: null
+        Producer: null
+        Pages: 70
+        Form: null
+        xfa: null
+        FormFieldCount: 0
+        FormFieldSummary: null
+        FormsTest: NotApplicable
+        FieldsWithoutDescription: ''
+        TaggedFormFieldsTest: NotApplicable
+        TaggedFormFieldIssues: ''
+        AnnotationsFound: true
+        AnnotationCount: 18
+        AnnotationSubtypeCounts: Link=18
+        LinkAnnotationCount: 18
+        WidgetAnnotationCount: 0
+        TaggedAnnotationsTest: Fail
+        TaggedAnnotationIssues: ''
+        AnnotationSummary: '(284, 0): page=3 subtype=Link flags=None rect=[87.0, 71.0,
+          150.0, 67.0] action=''/URI'' dest=''http://www.micuaconnection.com'' widget=False
+          field=None struct_parent=None | (290, 0): page=8 subtype=Link flags=None
+          rect=[113.0, 117.0, 153.0, 113.0] action=''/URI'' dest=''mailto:phoenix@mcdanie1.edu''
+          widget=False field=None struct_parent=None | (291, 0): page=8 subtype=Link
+          flags=None rect=[67.0, 25.0, 120.0, 21.0] action=''/URI'' dest=''mailto:E-Mail:phoenix@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (293, 0): page=9 subtype=Link
+          flags=None rect=[313.0, 30.0, 365.0, 25.0] action=''/URI'' dest=''mailto:phoenix@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (296, 0): page=11 subtype=Link
+          flags=None rect=[233.0, 395.0, 280.0, 390.0] action=''/URI'' dest=''mailto:Iprimm@mcdaniei.edu.''
+          widget=False field=None struct_parent=None | (305, 0): page=19 subtype=Link
+          flags=None rect=[240.0, 545.0, 297.0, 540.0] action=''/URI'' dest=''mailto:pilOenix@mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (313, 0): page=26 subtype=Link
+          flags=None rect=[201.0, 169.0, 311.0, 163.0] action=''/URI'' dest=''http://www2.mcdaniel.edu/foodservices/html!''
+          widget=False field=None struct_parent=None | (316, 0): page=28 subtype=Link
+          flags=None rect=[289.0, 327.0, 367.0, 318.0] action=''/URI'' dest=''mailto:Phoenix@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (319, 0): page=30 subtype=Link
+          flags=None rect=[122.0, 265.0, 161.0, 261.0] action=''/URI'' dest=''mailto:phoenix@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (320, 0): page=30 subtype=Link
+          flags=None rect=[87.0, 179.0, 127.0, 174.0] action=''/URI'' dest=''mailto:phoenix@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (332, 0): page=41 subtype=Link
+          flags=None rect=[87.0, 24.0, 138.0, 18.0] action=''/URI'' dest=''mailto:phoenix@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (334, 0): page=42 subtype=Link
+          flags=None rect=[120.0, 261.0, 160.0, 257.0] action=''/URI'' dest=''mailto:phoenix@mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (335, 0): page=42 subtype=Link
+          flags=None rect=[85.0, 174.0, 125.0, 169.0] action=''/URI'' dest=''mailto:phoenix@mcdaniel.edu''
+          widget=False field=None struct_parent=None | (344, 0): page=50 subtype=Link
+          flags=None rect=[176.0, 422.0, 233.0, 417.0] action=''/URI'' dest=''http://www.girlsfightback.com.''
+          widget=False field=None struct_parent=None | (346, 0): page=51 subtype=Link
+          flags=None rect=[261.0, 35.0, 303.0, 31.0] action=''/URI'' dest=''http://www.rnrreone.com''
+          widget=False field=None struct_parent=None | (349, 0): page=53 subtype=Link
+          flags=None rect=[306.0, 24.0, 363.0, 20.0] action=''/URI'' dest=''http://www.TownMallofWestminsler.com''
+          widget=False field=None struct_parent=None | (353, 0): page=56 subtype=Link
+          flags=None rect=[118.0, 253.0, 159.0, 249.0] action=''/URI'' dest=''mailto:phoenix@mcdaniel.edu.''
+          widget=False field=None struct_parent=None | (354, 0): page=56 subtype=Link
+          flags=None rect=[71.0, 166.0, 124.0, 161.0] action=''/URI'' dest=''mailto:E-Mail:phoenix@mcdaniel.edu''
+          widget=False field=None struct_parent=None'
+        LinkStructureCount: 0
+        ExternalLinkAnnotationCount: 18
+        InternalLinkAnnotationCount: 0
+        AnnotationPagesWithLinks: 14
+        HidesAnnotationTest: NotApplicable
+        HidesAnnotationIssues: ''
+        ImageObjectsFound: 70
+        PagesWithImages: 70
+        FiguresFound: 0
+        FiguresWithAlt: 0
+        FiguresWithEmptyAlt: 0
+        FiguresWithActualTextOnly: 0
+        FiguresWithoutAlt: 0
+        FiguresAltTextTest: Fail
+        FiguresAltTextIssues: ''
+        NestedAltTextTest: NotApplicable
+        NestedAltTextIssues: ''
+        HeadingsTest: NotApplicable
+        HeadingCount: 0
+        HeadingSequence: ''
+        HeadingIssues: ''
+        ListsTest: NotApplicable
+        ListCount: 0
+        InvalidListItemParents: ''
+        InvalidListChildren: ''
+        MalformedListNodes: ''
+        TablesTest: NotApplicable
+        TableCount: 0
+        InvalidTRParents: ''
+        InvalidCellParents: ''
+        TablesWithoutHeaders: ''
+        IrregularTables: ''
+        fonts: 10
+        numTxtObjects: 4930
+        DocCategory: Press
+      errors:
+      - 'title, tagged, lang, no bookmarks and more than 20 pages, fonts:/TimesNewRomanPS-BoldMT,
+        /CourierNewPSMT, /TimesNewRomanPS-BoldItalicMT, /CourierNewPS-BoldMT, /ArialMT,
+        /Arial-BoldItalicMT, /Arial-ItalicMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT,
+        /TimesNewRomanPSMTuntagged-images, annotations-untagged, '
+      analysed_at: '2026-12-21T11:53:31.017805+00:00'
+      profile_fingerprint: d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d
   notes: 'Full site scan — re-scan for a before/after comparison with #305'
   link_text: The McDaniel Free Press, 2004

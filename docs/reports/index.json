@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-21T11:56:24.342937+00:00",
+    "site": "lib.hoover.mcdaniel.edu",
+    "crawl_url": "https://lib.hoover.mcdaniel.edu",
+    "run_url": "",
+    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/309",
+    "archive_file": "2026-12-21_11-56-24-342_lib.hoover.mcdaniel.edu.html",
+    "total": 207,
+    "analysed": 114,
+    "accessible": 2,
+    "analysis_engines": [
+      "bloom",
+      "original"
+    ],
+    "verapdf": false,
+    "vp_checked_files": 0,
+    "vp_pass_files": 0,
+    "vp_fail_files": 0,
+    "vp_error_files": 0,
+    "scan_id": "issue-309-crawl-47546828572"
+  },
+  {
     "date": "2026-12-06T00:36:11.880427+00:00",
     "site": "all",
     "crawl_url": "",
