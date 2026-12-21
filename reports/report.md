@@ -1,20 +1,20 @@
 # PDF Accessibility Scan Report
 
-Generated: 2026-12-21T11:56:24.342937+00:00
+Generated: 2026-12-21T13:24:18.978531+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
 | Total files tracked | 32477 |
-| Analysed | 690 |
+| Analysed | 777 |
 | Pending analysis | 30214 |
-| Errors during analysis | 1573 |
+| Errors during analysis | 1486 |
 | Accessible | 71 |
-| Issues found | 619 |
+| Issues found | 706 |
 | Totally inaccessible subset | 49 |
 | Broken / unreadable | 6 |
-| Exempt (pre-2018) | 124 |
+| Exempt (pre-2018) | 136 |
 
 ## Files per Site
 
@@ -745,7 +745,9 @@ Generated: 2026-12-21T11:56:24.342937+00:00
 | [GillSB.pdf](https://hoover.mcdaniel.edu/archives/Exhibits/GillSB.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2012-10-17 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 144 | 34.0 MB | — | — |
 | [H.%20L.%20Mencken.pdf](https://hoover.mcdaniel.edu/archives/H.%20L.%20Mencken.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2010-10-06 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ✅ Pass | 2 | 70.3 KB | — | — |
 | [Hill2011.pdf](https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2011.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2012-10-05 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 178 | 33.8 MB | — | — |
+| [Hill2014.pdf](https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2014.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2026-11-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 180 | 257.4 MB | — | — |
 | [Hill2015.pdf](https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2015.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2026-10-21 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 180 | 185.8 MB | — | — |
+| [Hill2017.pdf](https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2017.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2026-11-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 180 | 259.7 MB | — | — |
 | [MacCornackCollectionCirculation.pdf](https://hoover.mcdaniel.edu/archives/MacCornackCollectionCirculation.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2025-08-28 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ❌ Fail | 22 | 159.7 KB | — | — |
 | [McDaniel%20Original%20Record%20Groups.pdf](https://hoover.mcdaniel.edu/archives/archives/McDaniel%20Original%20Record%20Groups.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2021-03-15 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 5 | 222.9 KB | — | — |
 | [McDanielFreePress2005-06.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/McDanielFreePress2005-06.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 132 | 55.0 MB | — | — |
@@ -791,6 +793,91 @@ Generated: 2026-12-21T11:56:24.342937+00:00
 | [TheGoldBug1929-30.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1929-30.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 92 | 47.8 MB | — | — |
 | [TheGoldBug1930-31.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1930-31.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 86 | 44.4 MB | — | — |
 | [TheGoldBug1931-32.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1931-32.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 83 | 45.8 MB | — | — |
+| [TheGoldBug1932-33.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1932-33.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 64 | 107.3 MB | — | — |
+| [TheGoldBug1933-34.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1933-34.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 58 | 108.9 MB | — | — |
+| [TheGoldBug1934-35.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1934-35.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 62 | 174.3 MB | — | — |
+| [TheGoldBug1935-36.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1935-36.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 68 | 45.7 MB | — | — |
+| [TheGoldBug1936-37.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1936-37.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 66 | 45.5 MB | — | — |
+| [TheGoldBug1937-38.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1937-38.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 62 | 43.4 MB | — | — |
+| [TheGoldBug1939-40.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1939-40.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 68 | 48.2 MB | — | — |
+| [TheGoldBug1940-41.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1940-41.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 86 | 61.8 MB | — | — |
+| [TheGoldBug1941-42a.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1941-42a.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 74 | 52.2 MB | — | — |
+| [TheGoldBug1942-43a.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1942-43a.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 54 | 38.2 MB | — | — |
+| [TheGoldBug1943-44.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1943-44.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 52 | 36.2 MB | — | — |
+| [TheGoldBug1944-45.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1944-45.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 46 | 31.3 MB | — | — |
+| [TheGoldBug1946-47a.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1946-47a.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 76 | 52.5 MB | — | — |
+| [TheGoldBug1947-48.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1947-48.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 60 | 42.0 MB | — | — |
+| [TheGoldBug1948-49.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1948-49.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 58 | 41.7 MB | — | — |
+| [TheGoldBug1949-50.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1949-50.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 50 | 34.9 MB | — | — |
+| [TheGoldBug1950-51.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1950-51.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 61 | 42.8 MB | — | — |
+| [TheGoldBug1951-52.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1951-52.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 58 | 40.3 MB | — | — |
+| [TheGoldBug1952-53.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1952-53.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 56 | 40.0 MB | — | — |
+| [TheGoldBug1953-54a.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1953-54a.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 56 | 39.2 MB | — | — |
+| [TheGoldBug1954-55.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1954-55.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 56 | 39.2 MB | — | — |
+| [TheGoldBug1955-56.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1955-56.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 56 | 40.6 MB | — | — |
+| [TheGoldBug1956-57.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1956-57.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 50 | 36.0 MB | — | — |
+| [TheGoldBug1957-58.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1957-58.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 58 | 40.5 MB | — | — |
+| [TheGoldBug1958-59.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1958-59.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 54 | 39.7 MB | — | — |
+| [TheGoldBug1959-60.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1959-60.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 54 | 39.7 MB | — | — |
+| [TheGoldBug1960-61.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1960-61.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 48 | 37.4 MB | — | — |
+| [TheGoldBug1961-62.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1961-62.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 50 | 37.9 MB | — | — |
+| [TheGoldBug1962-63.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1962-63.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 60 | 46.4 MB | — | — |
+| [TheGoldBug1963-64.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1963-64.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 66 | 48.8 MB | — | — |
+| [TheGoldBug1964-65.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1964-65.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 72 | 54.2 MB | — | — |
+| [TheGoldBug1965-66.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1965-66.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 80 | 58.8 MB | — | — |
+| [TheGoldBug1966-67.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1966-67.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 64 | 47.6 MB | — | — |
+| [TheGoldBug1967-68.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1967-68.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 98 | 52.4 MB | — | — |
+| [TheGoldBug1968-69a.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1968-69a.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 120 | 65.1 MB | — | — |
+| [TheGoldBug1969-70.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1969-70.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 119 | 62.6 MB | — | — |
+| [TheGoldBug1970-71.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1970-71.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 107 | 52.3 MB | — | — |
+| [TheGoldBug1971-72.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1971-72.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 119 | 55.8 MB | — | — |
+| [TheGoldBug1972-73a.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1972-73a.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 96 | 49.2 MB | — | — |
+| [TheGoldBug1973-74.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1973-74.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 84 | 36.1 MB | — | — |
+| [TheGoldBug1974-Jan1975.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1974-Jan1975.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 19 | 10.0 MB | — | — |
+| [ThePhoenix1981-82a.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1981-82a.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 203 | 99.2 MB | — | — |
+| [ThePhoenix1982-83.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1982-83.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 106 | 49.1 MB | — | — |
+| [ThePhoenix1983-84a.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1983-84a.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 96 | 49.2 MB | — | — |
+| [ThePhoenix1984-85.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1984-85.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 126 | 62.1 MB | — | — |
+| [ThePhoenix1985-86.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1985-86.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 102 | 40.0 MB | — | — |
+| [ThePhoenix1986-87.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1986-87.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 129 | 52.3 MB | — | — |
+| [ThePhoenix1987-88.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1987-88.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 92 | 41.2 MB | — | — |
+| [ThePhoenix1988-89.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1988-89.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 88 | 38.6 MB | — | — |
+| [ThePhoenix1989-90.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1989-90.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 108 | 44.4 MB | — | — |
+| [ThePhoenix1990-91.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1990-91.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 106 | 48.0 MB | — | — |
+| [ThePhoenix1991-92.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1991-92.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 104 | 46.9 MB | — | — |
+| [ThePhoenix1992-93.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1992-93.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 152 | 65.3 MB | — | — |
+| [ThePhoenix1993-94.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1993-94.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 188 | 88.0 MB | — | — |
+| [ThePhoenix1994-95.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1994-95.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 180 | 82.3 MB | — | — |
+| [ThePhoenix1995-96.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1995-96.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 212 | 104.0 MB | — | — |
+| [ThePhoenix1996-97a.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1996-97a.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 170 | 78.5 MB | — | — |
+| [ThePhoenix1997-98.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1997-98.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 191 | 80.8 MB | — | — |
+| [WMCMonthlyVol7-1893-1894.pdf](https://hoover.mcdaniel.edu/archives/WMCMonthly/WMCMonthlyVol7-1893-1894.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-11-08 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 238 | 112.0 MB | — | — |
+| [YB1993.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB1993.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 212 | 25.7 MB | — | — |
+| [YB1995.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB1995.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 152 | 23.8 MB | — | — |
+| [YB1996.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB1996.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 152 | 24.5 MB | — | — |
+| [YB1997.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB1997.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 154 | 18.6 MB | — | — |
+| [YB1998.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB1998.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 148 | 18.3 MB | — | — |
+| [YB1999.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB1999.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 150 | 45.1 MB | — | — |
+| [YB2000.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2000.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 152 | 23.6 MB | — | — |
+| [YB2001.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2001.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 168 | 25.8 MB | — | — |
+| [YB2002.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2002.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 152 | 17.9 MB | — | — |
+| [YB2003.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2003.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 146 | 19.1 MB | — | — |
+| [YB2004.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2004.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 160 | 67.2 MB | — | — |
+| [YB2005.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2005.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 160 | 29.8 MB | — | — |
+| [YB2006.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2006.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2019-10-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 174 | 30.9 MB | — | — |
+| [YB2007.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2007.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2019-10-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 174 | 87.0 MB | — | — |
+| [YB2008.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2008.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2019-10-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 176 | 89.5 MB | — | — |
+| [YB2009.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2009.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2019-10-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 184 | 93.9 MB | — | — |
+| [YB2010.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2010.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2019-10-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 167 | 80.7 MB | — | — |
+| [YB2011.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2011.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2019-10-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 152 | 73.3 MB | — | — |
+| [YB2012.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2012.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2019-10-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 152 | 82.4 MB | — | — |
+| [YB2013.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2013.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2019-10-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 152 | 68.2 MB | — | — |
+| [YB2014.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2014.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2019-10-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 151 | 70.4 MB | — | — |
+| [YB2015.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2015.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2020-09-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 151 | 97.3 MB | — | — |
+| [YB2016.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2016.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2021-08-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 151 | 66.2 MB | — | — |
+| [YB2017.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2017.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2022-05-27 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 151 | 73.4 MB | — | — |
+| [YB2018.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2018.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2023-05-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 151 | 77.1 MB | — | — |
+| [YB2019.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2019.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2024-05-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 154 | 68.6 MB | — | — |
 | [YB2020.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2020.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2025-06-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 144 | 55.0 MB | — | — |
 | [YB2021.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB2021.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2026-04-22 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 144 | 177.3 MB | — | — |
 | [cat2006-07.pdf](https://hoover.mcdaniel.edu/archives/Catalog/cat2006-07.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2013-03-18 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 260 | 73.8 MB | — | — |
@@ -13512,19 +13599,19 @@ Generated: 2026-12-21T11:56:24.342937+00:00
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2012.pdf
 - **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2012.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:26.849031+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- Content changed on re-fetch: expected sha256 4f053506323f91a7dbd15581064531f25d987783292f4348400db78a15ee668a, observed 0778e4599c0d9da9682ed77bd6dcfc3d5ead7be17ff19c3780e1d66c542fa673. The original work item was not overwritten; a fresh crawl is required.
 
 ### Hill2013.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2013.pdf
 - **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2013.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:27.398598+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- Content changed on re-fetch: expected sha256 43b25dca8817d2a93ee59be5b8b79eca9acc13f183c308357aa356be312cf717, observed f7756b25a213d9282b7f1bb2b2357d9bb1a2d5ba5532c0acbff1563a1a4d6f64. The original work item was not overwritten; a fresh crawl is required.
 
 ### Hill2014.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2014.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2014.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:27.929178+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Times-Bold, /Times-BoldItalic, /Helvetica-Oblique, /Times-Roman, /Helvetica-Bold, /Helvetica, /HiddenHorzOCR, /Helvetica-BoldOblique, /Times-Italicuntagged-images, 
 
 ### Hill2015.pdf
 
@@ -13536,25 +13623,25 @@ Generated: 2026-12-21T11:56:24.342937+00:00
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2016.pdf
 - **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2016.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:28.868192+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- Content changed on re-fetch: expected sha256 5ee0ba649118fb4861f0a18d35da6242868bbe2ab1d6cfa6d04dc4d4373ae5c4, observed 3e33b78c4369fa8d113a828e74790853b906c31ee30d31cb609d2c70ef301068. The original work item was not overwritten; a fresh crawl is required.
 
 ### Hill2017.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2017.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2017.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:29.403882+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Times-Bold, /Times-BoldItalic, /Helvetica-Oblique, /Times-Roman, /Helvetica-Bold, /Helvetica, /HiddenHorzOCR, /Helvetica-BoldOblique, /Times-Italicuntagged-images, 
 
 ### Hill2018.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2018.pdf
 - **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2018.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:29.944022+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- Content changed on re-fetch: expected sha256 ee8f24fda8a389788145ccd5502f98bd6766d736abc6b932f1e5a4f4cbfbfed1, observed 462cad02203f53ef09cf85f6cb885dd50c339980e3ba949d380f141e3eaf29c2. The original work item was not overwritten; a fresh crawl is required.
 
 ### Hill2019.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2019.pdf
 - **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/Hill2019.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:30.448577+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- Content changed on re-fetch: expected sha256 340e54e04b412c9fa644ae1c4b6d0566d36926d6473a97c48e39fc0e26c9e6c8, observed a8baba44d6ff79b9c87ab738ab4d73b485665ae3cebdd8b79fb472053b3fec1b. The original work item was not overwritten; a fresh crawl is required.
 
 ### MacCornackCollectionCirculation.pdf
 
@@ -13829,518 +13916,518 @@ Generated: 2026-12-21T11:56:24.342937+00:00
 ### TheGoldBug1932-33.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1932-33.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1932-33.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:34.180501+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1933-34.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1933-34.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1933-34.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:34.408219+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1934-35.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1934-35.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1934-35.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:34.769664+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1935-36.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1935-36.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1935-36.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:34.868664+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1936-37.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1936-37.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1936-37.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:34.967302+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1937-38.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1937-38.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1937-38.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.061546+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1939-40.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1939-40.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1939-40.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.165882+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1940-41.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1940-41.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1940-41.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.297586+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1941-42a.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1941-42a.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1941-42a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.409759+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1942-43a.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1942-43a.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1942-43a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.493252+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1943-44.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1943-44.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1943-44.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.572915+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, annotations-untagged, 
 
 ### TheGoldBug1944-45.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1944-45.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1944-45.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.642441+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMTuntagged-images, 
 
 ### TheGoldBug1946-47a.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1946-47a.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1946-47a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.755368+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1947-48.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1947-48.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1947-48.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.846832+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMTuntagged-images, 
 
 ### TheGoldBug1948-49.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1948-49.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1948-49.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:35.937506+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1949-50.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1949-50.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1949-50.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.014518+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMTuntagged-images, 
 
 ### TheGoldBug1950-51.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1950-51.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1950-51.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.107812+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1951-52.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1951-52.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1951-52.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.195940+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldItalicMTuntagged-images, 
 
 ### TheGoldBug1952-53.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1952-53.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1952-53.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.283185+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1953-54a.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1953-54a.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1953-54a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.368784+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1954-55.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1954-55.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1954-55.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.454431+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1955-56.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1955-56.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1955-56.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.542937+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMTuntagged-images, 
 
 ### TheGoldBug1956-57.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1956-57.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1956-57.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.621950+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1957-58.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1957-58.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1957-58.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.710396+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1958-59.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1958-59.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1958-59.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.797045+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1959-60.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1959-60.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1959-60.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.883659+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1960-61.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1960-61.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1960-61.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:36.965524+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1961-62.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1961-62.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1961-62.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.048488+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1962-63.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1962-63.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1962-63.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.148995+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1963-64.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1963-64.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1963-64.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.254255+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1964-65.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1964-65.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1964-65.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.370627+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1965-66.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1965-66.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1965-66.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.496187+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldItalicMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1966-67.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1966-67.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1966-67.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.598955+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1967-68.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1967-68.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1967-68.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.711820+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldItalicMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1968-69a.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1968-69a.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1968-69a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.850286+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1969-70.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1969-70.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1969-70.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:37.983688+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1970-71.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1970-71.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1970-71.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.096561+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1971-72.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1971-72.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1971-72.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.216106+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1972-73a.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1972-73a.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1972-73a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.322200+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1973-74.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1973-74.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1973-74.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.401503+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### TheGoldBug1974-Jan1975.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/TheGoldBug1974-Jan1975.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/TheGoldBug1974-Jan1975.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.427443+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMTuntagged-images, 
 
 ### ThePhoenix1981-82a.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1981-82a.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1981-82a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.634864+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### ThePhoenix1982-83.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1982-83.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1982-83.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.740939+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldItalicMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### ThePhoenix1983-84a.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1983-84a.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1983-84a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.847142+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### ThePhoenix1984-85.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1984-85.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1984-85.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:38.979974+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### ThePhoenix1985-86.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1985-86.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1985-86.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.067181+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldItalicMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### ThePhoenix1986-87.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1986-87.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1986-87.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.180344+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### ThePhoenix1987-88.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1987-88.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1987-88.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.269979+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldItalicMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### ThePhoenix1988-89.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1988-89.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1988-89.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.354410+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldItalicMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### ThePhoenix1989-90.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1989-90.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1989-90.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.450597+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldItalicMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### ThePhoenix1990-91.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1990-91.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1990-91.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.554301+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### ThePhoenix1991-92.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1991-92.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1991-92.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.655691+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### ThePhoenix1992-93.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1992-93.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1992-93.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.794846+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldItalicMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### ThePhoenix1993-94.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1993-94.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1993-94.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:39.980102+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### ThePhoenix1994-95.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1994-95.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1994-95.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:40.153879+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### ThePhoenix1995-96.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1995-96.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1995-96.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:40.371701+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldItalicMT, /CourierNewPS-BoldMTuntagged-images, annotations-untagged, 
 
 ### ThePhoenix1996-97a.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1996-97a.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1996-97a.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:40.537590+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldItalicMT, /CourierNewPS-BoldMTuntagged-images, annotations-untagged, 
 
 ### ThePhoenix1997-98.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Newspapers/ThePhoenix1997-98.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/ThePhoenix1997-98.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:40.708350+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, annotations-untagged, 
 
 ### WMCMonthlyVol7-1893-1894.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/WMCMonthly/WMCMonthlyVol7-1893-1894.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/WMCMonthlyVol7-1893-1894.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:40.944725+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### YB1993.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1993.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1993.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.027603+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### YB1994.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1994.pdf
 - **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1994.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.097257+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- Content changed on re-fetch: expected sha256 00d3e07d113ea3ce4f804134fdf534088abfbf8fa4a9b12a53728f1796b8586f, observed 771312955936d55d5d48cc4de0b1de0c62fc43d8910b7283fd1a49df6ba2e447. The original work item was not overwritten; a fresh crawl is required.
 
 ### YB1995.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1995.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1995.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.150961+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### YB1996.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1996.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1996.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.205524+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### YB1997.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1997.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1997.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.249029+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldItalicMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### YB1998.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1998.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1998.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.291449+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldItalicMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### YB1999.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB1999.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB1999.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.388112+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### YB2000.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2000.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2000.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.441479+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### YB2001.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2001.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2001.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.499815+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### YB2002.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2002.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2002.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.541773+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldItalicMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### YB2003.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2003.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2003.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.585954+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-ItalicMT, /CourierNewPSMT, /ArialMT, /TimesNewRomanPSMT, /TimesNewRomanPS-BoldItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldMT, /CourierNewPS-BoldMTuntagged-images, 
 
 ### YB2004.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2004.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2004.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.728477+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/CourierNewPS-BoldMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT, /CourierNewPS-ItalicMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPS-BoldMT, /Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPS-BoldItalicMT, /CourierNewPSMTuntagged-images, 
 
 ### YB2005.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2005.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2005.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.794971+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/CourierNewPS-BoldMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPS-BoldMT, /Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMTuntagged-images, 
 
 ### YB2006.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2006.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2006.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:41.862966+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT, /CourierNewPSMT, /Arial-BoldItalicMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPS-BoldMT, /Arial-ItalicMTuntagged-images, 
 
 ### YB2007.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2007.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2007.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.046108+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/CourierNewPS-BoldMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT, /CourierNewPS-ItalicMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPS-BoldMT, /Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMTuntagged-images, 
 
 ### YB2008.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2008.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2008.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.234530+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/CourierNewPS-BoldMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPS-BoldMT, /Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMTuntagged-images, 
 
 ### YB2009.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2009.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2009.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.431815+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/CourierNewPS-BoldMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT, /CourierNewPS-ItalicMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPS-BoldMT, /Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMTuntagged-images, annotations-untagged, 
 
 ### YB2010.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2010.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2010.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.601963+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/CourierNewPS-BoldMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT, /CourierNewPS-ItalicMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPS-BoldMT, /Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMTuntagged-images, annotations-untagged, 
 
 ### YB2011.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2011.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2011.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.757159+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT, /TimesNewRomanPS-BoldMT, /Arial-BoldItalicMT, /TimesNewRomanPS-BoldItalicMT, /Arial-ItalicMT, /CourierNewPSMTuntagged-images, annotations-untagged, 
 
 ### YB2012.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2012.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2012.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:42.930989+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/CourierNewPS-BoldMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPS-BoldMT, /Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMTuntagged-images, annotations-untagged, 
 
 ### YB2013.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2013.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2013.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.075907+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT, /CourierNewPS-ItalicMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPS-BoldMT, /Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMTuntagged-images, annotations-untagged, 
 
 ### YB2014.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2014.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2014.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.225363+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/CourierNewPS-BoldMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPS-BoldMT, /Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMTuntagged-images, annotations-untagged, 
 
 ### YB2015.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2015.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2015.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.429607+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/CourierNewPS-BoldMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPS-BoldMT, /Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMTuntagged-images, annotations-untagged, 
 
 ### YB2016.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2016.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2016.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.570438+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT, /Arial-BoldItalicMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPS-BoldMT, /Arial-ItalicMT, /CourierNewPSMTuntagged-images, annotations-untagged, 
 
 ### YB2017.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2017.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2017.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.726028+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/CourierNewPS-BoldMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-ItalicMT, /CourierNewPS-ItalicMT, /Arial-BoldMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPS-BoldMT, /Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMTuntagged-images, annotations-untagged, 
 
 ### YB2018.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2018.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2018.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:43.888980+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/CourierNewPS-BoldMT, /TimesNewRomanPSMT, /ArialMT, /TimesNewRomanPS-ItalicMT, /Arial-BoldMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPS-BoldMT, /Arial-ItalicMT, /Arial-BoldItalicMT, /CourierNewPSMTuntagged-images, annotations-untagged, 
 
 ### YB2019.pdf
 
 - **URL**: https://hoover.mcdaniel.edu/archives/Yearbooks/YB2019.pdf
-- **Status**: error
-- File not found: crawled_files/lib.hoover.mcdaniel.edu/YB2019.pdf (crawled 0.2 day(s) ago at 2026-12-05T17:38:44.034547+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, lang, fonts:/Helvetica, /Times-Roman, /Helvetica-Oblique, /Times-Bold, /Times-Italic, /HiddenHorzOCR, /Times-BoldItalic, /Helvetica-Bold, /Helvetica-BoldObliqueuntagged-images, 
 
 ### YB2020.pdf
 

@@ -387,6 +387,36 @@ def test_terminal_exclusions_are_not_retried_or_reported_as_failures(tmp_path):
     assert "not accessibility failures" in decision["message"]
 
 
+def test_changed_content_requires_a_fresh_request_instead_of_retrying_old_hash(tmp_path):
+    request = _request()
+    snapshot = _work_snapshot(
+        ["https://example.test/a.pdf", "https://example.test/changed.pdf"],
+        request,
+        tmp_path,
+    )
+    entries = [
+        _entry("https://example.test/a.pdf", analyses={"original": _analysed_engine()}),
+        _entry(
+            "https://example.test/changed.pdf",
+            analyses={
+                "original": _error_engine(
+                    "Content changed on re-fetch; fresh crawl required",
+                    error_kind="content_changed",
+                )
+            },
+        ),
+    ]
+    decision = lifecycle.classify_scan(
+        request, snapshot, entries, attempt=0, max_attempts=5, report_valid=True
+    )
+    assert decision["outcome"] == "incomplete"
+    assert decision["reason"] == "terminal_exclusions"
+    assert decision["should_dispatch"] is False
+    assert decision["counts"]["terminal_exclusions"] == 1
+    assert decision["counts"]["retryable_errors"] == 0
+    assert "content changed" in decision["message"]
+
+
 def test_failed_publication_leaves_issue_open_in_publication_pending(tmp_path):
     request = _request()
     snapshot = _work_snapshot(["https://example.test/a.pdf"], request, tmp_path)
