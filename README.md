@@ -250,6 +250,37 @@ metadata artifact is unavailable.  PDF bytes still need a bounded worker
 input; the state file never commits PDF binaries and missing inputs remain
 explicit rather than becoming results.
 
+Before analysis, the worker attempts a targeted refetch of missing pending
+URLs from the frozen inventory.  It is sequential, bounded by the batch limit,
+checks robots.txt, enforces timeout and 200 MB size limits, rejects HTML error
+pages, and verifies the original content hashes.  Changed bytes are recorded as
+an explicit content observation and are not substituted into an old result; a
+fresh crawl is needed.
+
+Compatible results can be reused across URLs/sites when the content hash and
+the checker profile match.  The profile fingerprint covers engine (original /
+BLOOM), veraPDF, and a hash of the rule source.  SHA-256 is preferred; an
+MD5-only legacy item is explicitly labelled.  Legacy analyses without a
+profile fingerprint remain readable but are not treated as reusable cache hits.
+New analysis records include the profile fingerprint.
+
+The **6 – Dispatch Actionable Scans** workflow runs as a six-hour fallback.
+It reads durable state and actual active Actions runs, skips closed, cancelled,
+leased, already-active, and no-work requests, and dispatches at most one
+eligible attempt per run.  Normal completion-driven continuation remains the
+primary path.  Manual dispatch is a dry run by default.
+
+The offline cancellation recovery experiment is reproducible with:
+
+```bash
+python scripts/scan_state_experiment.py
+```
+
+It simulates a cancelled worker after a durable partial checkpoint, an early
+takeover being rejected, lease-expiry takeover by another worker, the old
+worker being fenced, the remaining batch being selected, and completion with
+no duplicate successful evaluation.
+
 #### Issue lifecycle
 
 | Lifecycle outcome | Label | Issue state | Next action |

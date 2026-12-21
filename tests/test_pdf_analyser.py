@@ -146,6 +146,7 @@ def test_non_pdf_file_is_skipped(tmp_path, capsys):
             entries[0]["analyses"]["original"].get("error_kind")
             == "unsupported_file_type"
         )
+        assert len(entries[0]["analyses"]["original"]["profile_fingerprint"]) == 64
 
     out = capsys.readouterr().out
     assert "SKIP" in out, "Output should contain SKIP for non-PDF files"
