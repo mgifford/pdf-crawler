@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-21T14:03:13.337542+00:00",
+  "before": {
+    "label": "#305 snapshot — 2026-11-06",
+    "scan_id": null,
+    "declared_site": null,
+    "declared_engine": null,
+    "sites": [
+      "lib.hoover.mcdaniel.edu"
+    ],
+    "engines": [
+      "bloom"
+    ],
+    "generated_at": "2026-11-06T17:26:56.283856+00:00",
+    "files_observed": 35,
+    "analysed": 34,
+    "not_analysed": 1,
+    "profile_fingerprints": [],
+    "source_sha256": "5fb53ac47028f5f3bbe9bee2448cc77dd12f02d92fdb9ca7df511b61f68f1bc8"
+  },
+  "after": {
+    "label": "#309 final — 2026-12-21",
+    "scan_id": "issue-309-crawl-47546828572",
+    "declared_site": "lib.hoover.mcdaniel.edu",
+    "declared_engine": "bloom",
+    "sites": [
+      "lib.hoover.mcdaniel.edu"
+    ],
+    "engines": [
+      "bloom"
+    ],
+    "generated_at": "2026-12-21T13:24:18.991261+00:00",
+    "files_observed": 207,
+    "analysed": 201,
+    "not_analysed": 6,
+    "profile_fingerprints": [
+      "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d"
+    ],
+    "source_sha256": "1c821b94be0e661afa69c202b96fb9a530ab2feaa6de04f70f2514017800231f"
+  },
+  "discovery": {
+    "observed_before": 35,
+    "observed_after": 207,
+    "common_urls": 35,
+    "newly_observed": 172,
+    "no_longer_observed": 0,
+    "observed_again": null,
+    "observed_again_note": "Requires an intermediate snapshot; not inferred from two reports.",
+    "newly_observed_sample": [
+      "https://gothicjournal.com/130520%20GRLL%20Press%20Release.pdf",
+      "https://hoover.mcdaniel.edu/archives/Board%20of%20Trustees%20Mtgs.pdf",
+      "https://hoover.mcdaniel.edu/archives/Catalog/cat2006-07.pdf",
+      "https://hoover.mcdaniel.edu/archives/Catalog/cat2007-08.pdf",
+      "https://hoover.mcdaniel.edu/archives/Exhibits/GillSB.pdf",
+      "https://hoover.mcdaniel.edu/archives/FindingAids/Charles%20W%20Havens%20Papers.pdf",
+      "https://hoover.mcdaniel.edu/archives/FindingAids/Dorothy%20Elderdice%20Finding%20Aid.pdf",
+      "https://hoover.mcdaniel.edu/archives/GCatalogs/GCat2001-03.pdf",
+      "https://hoover.mcdaniel.edu/archives/GCatalogs/GCat2003-05.pdf",
+      "https://hoover.mcdaniel.edu/archives/GCatalogs/GCat2005-07.pdf",
+      "https://hoover.mcdaniel.edu/archives/GCatalogs/GCat2007-09.pdf",
+      "https://hoover.mcdaniel.edu/archives/H.%20L.%20Mencken.pdf",
+      "https://hoover.mcdaniel.edu/archives/MacCornackCollectionCirculation.pdf",
+      "https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2011.pdf",
+      "https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2012.pdf",
+      "https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2013.pdf",
+      "https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2014.pdf",
+      "https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2015.pdf",
+      "https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2016.pdf",
+      "https://hoover.mcdaniel.edu/archives/Newsmagazines/Hill2017.pdf"
+    ],
+    "no_longer_observed_sample": []
+  },
+  "content": {
+    "common_urls": 35,
+    "unchanged": 34,
+    "changed": 1,
+    "changed_legacy_md5": 0,
+    "unchanged_legacy_md5": 0,
+    "unknown": 0,
+    "changes": [
+      {
+        "url": "https://www.thinkingfoundation.org/research/action_research/pdf/2005oct-AASL-actionresearch.pdf",
+        "before_sha256": "106ae9df58460848bcc86644c9310c89ae41f59550fdf91cde02cf9e3256d59f",
+        "after_sha256": "391453ec5c857a2a6037a7c9ce56ff3767e292c4333344806337a9b21410728d"
+      }
+    ]
+  },
+  "accessibility": {
+    "comparable_pairs": 0,
+    "not_comparable_reasons": {
+      "content_not_same": 1,
+      "profile_unknown": 34
+    },
+    "transitions": {},
+    "not_evaluated_after": 6,
+    "not_evaluated_before": 1,
+    "note": "Only matched URLs with same content, the same engine, identical known profile fingerprints, and readable results contribute to outcome transitions. Error/not-evaluated to finding is newly verified, never called a regression."
+  },
+  "warnings": [
+    "At least one report has no scan ID; generation identity is incomplete, so this is an offline observation comparison.",
+    "Discovery differences describe observation coverage only: absence is not proof of deletion and presence is not proof of publication.",
+    "Accessibility comparison is limited: matched legacy records have no profile fingerprints, so compatible checks cannot be established.",
+    "Matched URLs with changed or unknown content were excluded from accessibility comparisons.",
+    "No comparable accessibility pairs were available."
+  ]
+}

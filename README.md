@@ -290,6 +290,12 @@ archived reports, workflow runs/artifacts, the manifest snapshot, and durable
 state where present. It is dry-run only and has no write/apply mode. See
 [`reports/reconciliation/README.md`](reports/reconciliation/README.md).
 
+`uv run python scripts/compare_scan_history.py --before old.json --after new.json ...`
+compares two saved reports and keeps discovery, content and comparable
+accessibility outcomes separate. See
+[`reports/comparison/README.md`](reports/comparison/README.md) for the offline
+#305/#309 pilot and its explicit compatibility limits.
+
 #### Retention
 
 The issue queue is the long-term record of scan outcomes. Downloaded PDF
