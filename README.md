@@ -395,6 +395,7 @@ Repeat this process until the crawl completes within the time limit.
 | Analyse PDFs for Accessibility | `.github/workflows/analyse.yml` | After a recognised scan crawl succeeds, or manual dispatch with the original `crawl_run_id` |
 | Process Scan Queue | `.github/workflows/process_scan_queue.yml` | Manual dispatch |
 | Rescue Abandoned Scans | `.github/workflows/rescue_abandoned_scans.yml` | Manual dispatch (dry-run by default; scheduled trigger currently disabled) |
+| Dispatch Actionable Scans | `.github/workflows/dispatch_actionable_scans.yml` | Every 6 hours, or manual dispatch (dry-run by default) |
 
 ---
 

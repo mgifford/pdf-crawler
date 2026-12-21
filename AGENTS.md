@@ -131,6 +131,7 @@ patterns in `tests/`.
 | Deploy GitHub Pages | `pages.yml` | After analysis, or manual dispatch |
 | Process Scan Queue | `process_scan_queue.yml` | Manual dispatch |
 | Rescue Abandoned Scans | `rescue_abandoned_scans.yml` | Manual dispatch (dry-run by default; scheduled trigger currently disabled) |
+| Dispatch Actionable Scans | `dispatch_actionable_scans.yml` | Every 6 hours, or manual dispatch (dry-run by default) |
 
 ### Key workflow details
 
