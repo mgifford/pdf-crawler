@@ -226,6 +226,30 @@ publication.  It refuses artifacts that are not in the
 If the artifact is gone, or the saved state is not publication-pending, start a
 fresh scan request.  A failed retry keeps the issue open and publication-pending.
 
+#### Durable scan state
+
+Each crawl generation also writes a compact committed state record under
+[`reports/scan-state/`](reports/scan-state/README.md).  It records the stable
+scan ID, validated request and profile, frozen PDF inventory, per-document
+progress, attempt, lease/fencing revision, publication identity, and checkpoint
+ledger.  The global manifest remains the document/result cache; the state file
+is the queue of record.
+
+State writes are atomic and retain the previous valid revision.  A trailing
+corrupt checkpoint line is ignored and can be repaired with
+`python scripts/scan_state.py repair`; a corrupt non-tail line fails closed.
+Operators can inspect state with:
+
+```bash
+python scripts/scan_state.py list
+python scripts/scan_state.py plan --scan-id issue-309-crawl-1234567
+```
+
+The request/work scope can be reconstructed from durable state if the original
+metadata artifact is unavailable.  PDF bytes still need a bounded worker
+input; the state file never commits PDF binaries and missing inputs remain
+explicit rather than becoming results.
+
 #### Issue lifecycle
 
 | Lifecycle outcome | Label | Issue state | Next action |

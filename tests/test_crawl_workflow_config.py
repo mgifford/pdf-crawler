@@ -91,3 +91,15 @@ def test_crawl_artifacts_are_retained_for_a_bounded_window():
     for name in ("Upload crawled files as artifact", "Upload scan metadata as artifact"):
         assert steps[name]["with"]["retention-days"] == 1
         assert steps[name].get("if") == "always()"
+
+
+def test_crawl_creates_and_publishes_durable_scan_state():
+    steps = _steps()
+    create = steps["Create durable scan state"]
+    assert "scripts/scan_state.py create" in create["run"]
+    assert "--state-dir reports/scan-state" in create["run"]
+    commit = steps["Commit durable scan state"]
+    assert "git add reports/scan-state/" in commit["run"]
+    assert "git commit" in commit["run"]
+    assert "git push" in commit["run"]
+    assert "Could not publish the durable scan state" in commit["run"]

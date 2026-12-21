@@ -70,6 +70,14 @@ def test_request_metadata_is_validated_against_trigger_identity():
     assert "must not be closed" in step["run"]
 
 
+def test_analyse_restores_scope_from_durable_state_before_validation():
+    steps = _steps("analyse")
+    assert "Restore durable scan scope when the artifact is absent" in steps
+    restore = steps["Restore durable scan scope when the artifact is absent"]
+    assert "scripts/scan_state.py restore-artifacts" in restore["run"]
+    assert "--crawl-run-id" in restore["run"]
+
+
 def test_frozen_work_list_is_validated_before_analysis():
     steps = _steps("analyse")
     assert "Validate frozen scan work list" in steps
@@ -166,3 +174,27 @@ def test_concurrency_serializes_initial_and_continued_analysis_by_crawl_run():
     assert "github.event.inputs.crawl_run_id" in group
     assert "github.event.workflow_run.id" in group
     assert "github.event.inputs.site" not in group
+
+
+def test_analyse_acquires_syncs_and_publishes_durable_scan_state():
+    steps = _steps("analyse")
+    lease = steps["Acquire durable scan-state lease"]
+    assert "scripts/scan_state.py acquire" in lease["run"]
+    assert "steps.meta.outputs.scan_id" in lease["run"]
+    sync = steps["Sync durable scan progress"]
+    assert "scripts/scan_state.py sync" in sync["run"]
+    assert "steps.state_lease.outputs.revision" in sync["run"]
+    prep = steps["Prepare durable lifecycle state for publication"]
+    assert "prepublication_decision.json" in prep["run"]
+    assert "scripts/scan_state.py apply-decision" in prep["run"]
+    assert "Keep publication-pending state with the recovery artifact" in steps
+    assert "reports/scan-state/" in steps["Upload accessibility report as artifact"]["with"]["path"]
+
+
+def test_publication_retry_restores_and_updates_durable_state():
+    data = _workflow()
+    steps = {step["name"]: step for step in data["jobs"]["publish_retry"]["steps"] if "name" in step}
+    assert "Prepare durable state for publication retry" in steps
+    assert "reports/scan-state/${SCAN_ID}.json" in steps["Prepare durable state for publication retry"]["run"]
+    assert "Keep publication-pending state with the retry artifact" in steps
+    assert "reports/scan-state/" in steps["Upload refreshed accessibility report artifact"]["with"]["path"]

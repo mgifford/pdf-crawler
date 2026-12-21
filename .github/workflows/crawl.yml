@@ -564,6 +564,42 @@ jobs:
             --spot-check scan-meta/spot_check.json \
             --output scan-meta/work_items.json
 
+      - name: Create durable scan state
+        run: |
+          python scripts/scan_state.py create \
+            --request scan-meta/request.json \
+            --work scan-meta/work_items.json \
+            --state-dir reports/scan-state
+
+      - name: Commit durable scan state
+        env:
+          GIT_BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add reports/scan-state/
+          if git diff --cached --quiet; then
+            echo "No durable scan-state changes to commit."
+          else
+            git commit -m "chore: record durable scan state"
+            PUSHED=false
+            for attempt in 1 2 3; do
+              if git push; then
+                PUSHED=true
+                break
+              fi
+              git fetch origin "$GIT_BRANCH"
+              if ! git rebase "origin/$GIT_BRANCH"; then
+                git rebase --abort 2>/dev/null || true
+                break
+              fi
+            done
+            if [ "$PUSHED" != "true" ]; then
+              echo "::error::Could not publish the durable scan state. Analysis must not start without it."
+              exit 1
+            fi
+          fi
+
       - name: Upload crawled files as artifact
         if: always()
         uses: actions/upload-artifact@v7
