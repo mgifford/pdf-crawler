@@ -170,6 +170,11 @@ patterns in `tests/`.
   hash and engine/veraPDF/rules profile fingerprints match. The scheduled
   `6 - Dispatch Actionable Scans` workflow is a manual-dry-run-by-default
   fallback to completion-triggered continuation.
+- **Historical reconciliation:** `scripts/reconcile_scans.py` is a local,
+  read-only dry-run helper that inventories open one-time scans from issue,
+  archive, manifest, workflow-run, and state evidence. It has no write/apply
+  mode; any live remediation needs explicit maintainer approval for a named
+  scope. See `reports/reconciliation/README.md`.
 - **Debugging a stuck scan:** Inspect the lifecycle step output and
   `scan-meta/lifecycle_decision.json` (also in the accessibility-report
   artifact).  Check `scan-meta/request.json` for the original `crawl_run_id`,
