@@ -73,7 +73,9 @@ OUTCOME_LABELS: Dict[str, str] = {
     "cancelled": "scan-cancelled",
 }
 
-TERMINAL_ERROR_KINDS = frozenset({"unsupported_file_type", "oversized_file"})
+TERMINAL_ERROR_KINDS = frozenset(
+    {"unsupported_file_type", "oversized_file", "content_changed"}
+)
 
 LABEL_DEFINITIONS: Dict[str, Dict[str, str]] = {
     "scan-publication-pending": {
@@ -922,10 +924,10 @@ def classify_scan(
             reason="terminal_exclusions",
             message=(
                 f"{counts['terminal_exclusions']} record(s) are excluded from "
-                "automated analysis (unsupported file type or over the size "
-                "limit). They are not accessibility failures and will not be "
-                "retried automatically. Review them manually or start a fresh "
-                "request with different limits."
+                "automated analysis (unsupported file type, over the size "
+                "limit, or content changed since the frozen inventory). They "
+                "are not accessibility failures and will not be retried "
+                "automatically. Review them manually or start a fresh request."
             ),
             **common,
         )
@@ -979,7 +981,7 @@ def classify_scan(
         if counts["terminal_exclusions"]:
             message += (
                 f" {counts['terminal_exclusions']} record(s) are terminal "
-                "exclusions (unsupported or oversized files)."
+                "exclusions (unsupported or oversized files, or changed content)."
             )
         message += " Submit a fresh scan request when ready."
         return _decision(

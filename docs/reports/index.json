@@ -1,13 +1,13 @@
 [
   {
-    "date": "2026-12-21T11:56:24.342937+00:00",
+    "date": "2026-12-21T13:24:18.978531+00:00",
     "site": "lib.hoover.mcdaniel.edu",
     "crawl_url": "https://lib.hoover.mcdaniel.edu",
     "run_url": "",
     "issue_url": "https://github.com/mgifford/pdf-crawler/issues/309",
-    "archive_file": "2026-12-21_11-56-24-342_lib.hoover.mcdaniel.edu.html",
+    "archive_file": "2026-12-21_13-24-18-978_lib.hoover.mcdaniel.edu.html",
     "total": 207,
-    "analysed": 114,
+    "analysed": 201,
     "accessible": 2,
     "analysis_engines": [
       "bloom",

@@ -197,7 +197,8 @@ the issue keeps the `scan-partial` label and stays open.  It becomes
 `scan-complete` and is closed only after every work item is analysed and the
 matching report has been published successfully.
 
-Non-PDF files and files over the analysis size limit are recorded as terminal
+Non-PDF files, files over the analysis size limit, and records whose content
+changed after the frozen work inventory was captured are recorded as terminal
 exclusions with a machine-readable error kind.  They are not presented as
 accessibility failures and are not retried automatically; review them manually
 or start a fresh request with different limits.
