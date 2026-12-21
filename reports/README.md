@@ -181,3 +181,8 @@ The issue status comment uses the same model and the stable
 `<!-- pdf-crawler-scan-status: <scan_id> -->` marker.  It is updated in
 place across retries rather than appending another full PDF table.  Full
 detail remains in the downloadable reports.
+
+When coverage metadata is present, the report HTML embeds it and renders a
+captioned “Request-scoped coverage” table in English or French.  It labels
+automated results as “no automated issues detected” rather than as a
+conformance claim.  Legacy reports without coverage simply omit this section.

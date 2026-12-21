@@ -2350,6 +2350,37 @@ def test_generate_html_metadata_col_defs_pushed_when_present():
     assert "key: 'author'" in html
 
 
+def test_generate_html_embeds_optional_request_coverage():
+    entry = _make_entry("https://example.com/doc.pdf")
+    stats = _summary_stats([entry])
+    coverage = {
+        "schema_version": 1,
+        "coverage": {
+            "planned_evaluations": 1,
+            "completed_evaluations": 1,
+            "reused_evaluations": 0,
+            "pending_evaluations": 0,
+            "retryable_errors": 0,
+            "terminal_errors": 0,
+            "excluded_evaluations": 0,
+            "unique_content_identities": 1,
+            "evaluated": 1,
+            "not_evaluated": 0,
+            "coverage_ratio": 1.0,
+        },
+        "outcomes": {
+            "no_automated_issues_detected": 1,
+            "automated_issues_detected": 0,
+        },
+    }
+    html = generate_html([entry], stats, coverage=coverage)
+    assert '"coverage": {' in html
+    assert "var coverage = data.coverage" in html
+    assert "coverage-heading" in html
+    assert "No automated issues detected" in html
+    assert "not a WCAG or PDF/UA conformance claim" in html
+
+
 # ---------------------------------------------------------------------------
 # Inline scripts must parse: one unescaped apostrophe blanks the whole page
 # ---------------------------------------------------------------------------

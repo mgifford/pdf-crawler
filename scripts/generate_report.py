@@ -1105,10 +1105,28 @@ _HTML_TEMPLATE = """\
           summary: 'Summary',
           totalPdfs: 'Total PDFs',
           analysed: 'Analysed',
-          accessible: '✅ Accessible',
-          issuesFound: '❌ Issues Found',
+          accessible: 'No automated issues detected',
+          issuesFound: 'Automated issues detected',
           pending: '⏳ Pending',
           errors: '⚠️ Errors',
+          coverageHeading: 'Request-scoped coverage',
+          coverageCaption: 'Coverage comes from durable scan state for this request; cumulative site totals may include other scans.',
+          coverageMeasure: 'Measure',
+          coverageCount: 'Count',
+          coveragePlanned: 'Planned evaluations',
+          coverageCompleted: 'Completed evaluations',
+          coverageReused: 'Reused results',
+          coveragePending: 'Pending',
+          coverageRetryable: 'Retryable errors',
+          coverageTerminal: 'Terminal errors',
+          coverageExcluded: 'Excluded records',
+          coverageContent: 'Distinct content identities',
+          coverageAnalysis: 'Analysis coverage',
+          coverageNoIssues: 'No automated issues detected',
+          coverageIssues: 'Automated issues detected',
+          coverageNotEvaluated: 'Not evaluated',
+          coverageUnavailable: 'unavailable',
+          coverageNote: 'Automated checks cover a subset of accessibility requirements. No automated issues detected is not a WCAG or PDF/UA conformance claim.',
           sitesScanned: 'Sites Scanned',
           site: 'Site',
           pdfs: 'PDFs',
@@ -1159,10 +1177,28 @@ _HTML_TEMPLATE = """\
           summary: 'Résumé',
           totalPdfs: 'Total des PDF',
           analysed: 'Analysés',
-          accessible: '✅ Accessibles',
-          issuesFound: '❌ Problèmes détectés',
+          accessible: 'Aucun problème détecté automatiquement',
+          issuesFound: 'Problèmes détectés automatiquement',
           pending: '⏳ En attente',
           errors: '⚠️ Erreurs',
+          coverageHeading: 'Couverture propre à cette demande',
+          coverageCaption: 'La couverture provient de l’état durable de cette demande; les totaux cumulés du site peuvent inclure d’autres analyses.',
+          coverageMeasure: 'Mesure',
+          coverageCount: 'Nombre',
+          coveragePlanned: 'Évaluations prévues',
+          coverageCompleted: 'Évaluations terminées',
+          coverageReused: 'Résultats réutilisés',
+          coveragePending: 'En attente',
+          coverageRetryable: 'Erreurs réessayables',
+          coverageTerminal: 'Erreurs terminales',
+          coverageExcluded: 'Enregistrements exclus',
+          coverageContent: 'Identités de contenu distinctes',
+          coverageAnalysis: 'Couverture de l’analyse',
+          coverageNoIssues: 'Aucun problème détecté automatiquement',
+          coverageIssues: 'Problèmes détectés automatiquement',
+          coverageNotEvaluated: 'Non évalués',
+          coverageUnavailable: 'non disponible',
+          coverageNote: 'Les contrôles automatisés couvrent une partie des exigences d’accessibilité. L’absence de problème détecté automatiquement ne constitue pas une déclaration de conformité WCAG ou PDF/UA.',
           sitesScanned: 'Sites analysés',
           site: 'Site',
           pdfs: 'PDF',
@@ -1309,6 +1345,45 @@ _HTML_TEMPLATE = """\
                 '</div><div class="label">' + c.label + '</div></div>';
       }});
       html += '</div>';
+
+      // --- Request-scoped coverage from durable scan state ---
+      var coverage = data.coverage || null;
+      if (coverage && coverage.coverage) {{
+        var cov = coverage.coverage;
+        var outcomes = coverage.outcomes || {{}};
+        var covPct = cov.coverage_ratio == null
+          ? t('coverageUnavailable')
+          : (Math.round(cov.coverage_ratio * 1000) / 10) + '%';
+        html += '<section aria-labelledby="coverage-heading"><h2 id="coverage-heading">' +
+          esc(t('coverageHeading')) + '</h2><table><caption>' +
+          esc(t('coverageCaption')) + '</caption><thead><tr><th scope="col">' +
+          esc(t('coverageMeasure')) + '</th><th scope="col">' + esc(t('coverageCount')) +
+          '</th></tr></thead><tbody>';
+        var covRows = [
+          [t('coveragePlanned'), cov.planned_evaluations],
+          [t('coverageCompleted'), cov.completed_evaluations],
+          [t('coverageReused'), cov.reused_evaluations],
+          [t('coveragePending'), cov.pending_evaluations],
+          [t('coverageRetryable'), cov.retryable_errors],
+          [t('coverageTerminal'), cov.terminal_errors],
+          [t('coverageExcluded'), cov.excluded_evaluations],
+          [t('coverageContent'), cov.unique_content_identities],
+        ];
+        covRows.forEach(function (row) {{
+          html += '<tr><th scope="row">' + esc(row[0]) + '</th><td>' +
+            (Number(row[1]) || 0) + '</td></tr>';
+        }});
+        html += '</tbody></table><p>' + esc(t('coverageAnalysis')) + ': ' + covPct +
+          ' (' + (Number(cov.evaluated) || 0) + '/' +
+          (Number(cov.planned_evaluations) || 0) + ')</p><ul>' +
+          '<li>' + esc(t('coverageNoIssues')) + ': ' +
+          (Number(outcomes.no_automated_issues_detected) || 0) + '</li>' +
+          '<li>' + esc(t('coverageIssues')) + ': ' +
+          (Number(outcomes.automated_issues_detected) || 0) + '</li>' +
+          '<li>' + esc(t('coverageNotEvaluated')) + ': ' +
+          (Number(cov.not_evaluated) || 0) + '</li></ul><p>' +
+          esc(t('coverageNote')) + '</p></section>';
+      }}
 
       // --- Sites table ---
       var sites = summary.sites || {{}};
@@ -1770,9 +1845,13 @@ def generate_html(
   download_zip_href: Optional[str] = None,
   download_zip_name: str = "",
   current_view_name_base: str = "report-current-view",
+  coverage: Optional[Dict[str, Any]] = None,
 ) -> str:
     """Return a standalone HTML page with scan results embedded as JSON."""
-    json_data = json.dumps({"summary": stats, "files": entries}, indent=2, default=str)
+    embedded = {"summary": stats, "files": entries}
+    if coverage is not None:
+        embedded["coverage"] = coverage
+    json_data = json.dumps(embedded, indent=2, default=str)
     return _HTML_TEMPLATE.format(
         json_data=json_data,
         back_url=back_url,
@@ -2668,7 +2747,12 @@ def main(
         html_out_dir.mkdir(parents=True, exist_ok=True)
         html_path = html_out_dir / "report.html"
         html_path.write_text(
-            generate_html(entries, stats, report_assets_base="reports"),
+            generate_html(
+                entries,
+                stats,
+                report_assets_base="reports",
+                coverage=coverage,
+            ),
             encoding="utf-8",
         )
         print(f"Written: {html_path}")
@@ -2723,6 +2807,7 @@ def main(
             download_zip_href=f"./{archive_stem}/{archive_assets['zip']}",
             download_zip_name=archive_assets["zip"],
             current_view_name_base=archive_assets["current_view_base"],
+            coverage=coverage,
             ),
             encoding="utf-8",
         )
