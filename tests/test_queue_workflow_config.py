@@ -87,3 +87,14 @@ def test_queue_records_generation_and_cancels_without_completion_claim():
     assert starting["env"]["GENERATION_ID"] == "${{ github.run_id }}"
     assert "Handle analysis cancellation" in steps
     assert "scan-cancelled" in steps["Handle analysis cancellation"]["with"]["script"]
+
+
+def test_queue_uses_durable_state_lease_and_progress_sync():
+    steps = _steps()
+    assert "scripts/scan_state.py create" in steps["Save queue scan request and frozen work list"]["run"]
+    assert "Acquire queue scan-state lease" in steps
+    assert "scripts/scan_state.py acquire" in steps["Acquire queue scan-state lease"]["run"]
+    assert "Sync queue scan progress" in steps
+    assert "steps.state_lease.outputs.revision" in steps["Sync queue scan progress"]["run"]
+    assert "Prepare queue durable state for publication" in steps
+    assert "Keep queue publication-pending state for recovery" in steps

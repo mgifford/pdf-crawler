@@ -348,6 +348,14 @@ jobs:
             echo "::warning::Scan metadata artifact 'scan-meta-${{ steps.source.outputs.crawl_run_id }}' was not found."
           fi
 
+      - name: Restore durable scan scope when the artifact is absent
+        if: steps.source.outputs.crawl_run_id != ''
+        run: |
+          python scripts/scan_state.py restore-artifacts \
+            --state-dir reports/scan-state \
+            --crawl-run-id "${{ steps.source.outputs.crawl_run_id }}" \
+            --scan-meta-dir scan-meta
+
       - name: Validate scan request metadata
         id: meta
         env:
@@ -369,6 +377,22 @@ jobs:
       - name: Pull latest manifest
         run: |
           git pull --rebase origin "${{ github.ref_name }}" || true
+
+      - name: Acquire durable scan-state lease
+        id: state_lease
+        env:
+          WORKER_RUN_ID: ${{ github.run_id }}
+          ATTEMPT: ${{ steps.meta.outputs.continue_attempt }}
+        run: |
+          python scripts/scan_state.py acquire \
+            --request scan-meta/request.json \
+            --work scan-meta/work_items.json \
+            --state-dir reports/scan-state \
+            --scan-id "${{ steps.meta.outputs.scan_id }}" \
+            --worker-run-id "$WORKER_RUN_ID" \
+            --attempt "$ATTEMPT" \
+            --ttl-minutes 70 \
+            --github-output "$GITHUB_OUTPUT"
 
       - name: Install Bloom Works crawler
         if: steps.meta.outputs.crawler_version == 'bloom'
@@ -455,6 +479,19 @@ jobs:
             $CRAWLER_VERSION_FLAG \
             $KEEP_FLAG
 
+      - name: Sync durable scan progress
+        env:
+          WORKER_RUN_ID: ${{ github.run_id }}
+          ATTEMPT: ${{ steps.meta.outputs.continue_attempt }}
+        run: |
+          python scripts/scan_state.py sync \
+            --state-dir reports/scan-state \
+            --scan-id "${{ steps.meta.outputs.scan_id }}" \
+            --manifest reports/manifest.yaml \
+            --worker-run-id "$WORKER_RUN_ID" \
+            --attempt "$ATTEMPT" \
+            --expected-revision "${{ steps.state_lease.outputs.revision }}"
+
       - name: Generate accessibility reports
         env:
           CRAWL_URL: ${{ steps.meta.outputs.crawl_url }}
@@ -509,6 +546,27 @@ jobs:
             --scan-id "$SCAN_ID" \
             --issue-url "$ISSUE_URL" \
             --default-lang "$SCAN_LANGUAGE"
+
+      - name: Prepare durable lifecycle state for publication
+        env:
+          ATTEMPT: ${{ steps.meta.outputs.continue_attempt }}
+          ARTIFACT_AVAILABLE: ${{ steps.download_pdfs.outcome == 'success' }}
+        run: |
+          python scripts/scan_lifecycle.py classify \
+            --request scan-meta/request.json \
+            --work scan-meta/work_items.json \
+            --manifest reports/manifest.yaml \
+            --report reports/report.json \
+            --crawled-dir crawled_files \
+            --attempt "$ATTEMPT" \
+            --max-attempts 5 \
+            --publication-status success \
+            --artifact-available "$ARTIFACT_AVAILABLE" \
+            --output scan-meta/prepublication_decision.json
+          python scripts/scan_state.py apply-decision \
+            --state-dir reports/scan-state \
+            --scan-id "${{ steps.meta.outputs.scan_id }}" \
+            --decision scan-meta/prepublication_decision.json
 
       - name: Commit updated manifest and reports
         id: publish_reports
@@ -590,6 +648,14 @@ jobs:
             --repository "$GITHUB_REPOSITORY" \
             --decision-output scan-meta/lifecycle_decision.json
 
+      - name: Keep publication-pending state with the recovery artifact
+        if: steps.publish_reports.outputs.published != 'true'
+        run: |
+          python scripts/scan_state.py apply-decision \
+            --state-dir reports/scan-state \
+            --scan-id "${{ steps.meta.outputs.scan_id }}" \
+            --decision scan-meta/lifecycle_decision.json
+
       - name: Upload accessibility report as artifact
         if: always()
         uses: actions/upload-artifact@v7
@@ -602,6 +668,7 @@ jobs:
             reports/report_structured.json
             reports/crawled_urls.csv
             reports/manifest.yaml
+            reports/scan-state/
             scan-meta/
           retention-days: 30
 
@@ -850,6 +917,28 @@ jobs:
             --html-dir docs \
             --archive-dir docs/reports
 
+      - name: Prepare durable state for publication retry
+        env:
+          SCAN_ID: ${{ steps.retry_meta.outputs.scan_id }}
+          ATTEMPT: ${{ steps.retry_meta.outputs.continue_attempt }}
+        run: |
+          if [ -f "reports/scan-state/${SCAN_ID}.json" ]; then
+            python scripts/scan_lifecycle.py classify \
+              --request scan-meta/request.json \
+              --work scan-meta/work_items.json \
+              --manifest reports/manifest.yaml \
+              --report reports/report.json \
+              --attempt "$ATTEMPT" \
+              --max-attempts 5 \
+              --publication-status success \
+              --artifact-available true \
+              --output scan-meta/prepublication_decision.json
+            python scripts/scan_state.py apply-decision \
+              --state-dir reports/scan-state \
+              --scan-id "$SCAN_ID" \
+              --decision scan-meta/prepublication_decision.json
+          fi
+
       - name: Publish regenerated reports
         id: publish_reports
         env:
@@ -920,6 +1009,18 @@ jobs:
             --repository "$GITHUB_REPOSITORY" \
             --decision-output scan-meta/lifecycle_decision.json
 
+      - name: Keep publication-pending state with the retry artifact
+        if: steps.publish_reports.outputs.published != 'true'
+        env:
+          SCAN_ID: ${{ steps.retry_meta.outputs.scan_id }}
+        run: |
+          if [ -f "reports/scan-state/${SCAN_ID}.json" ]; then
+            python scripts/scan_state.py apply-decision \
+              --state-dir reports/scan-state \
+              --scan-id "$SCAN_ID" \
+              --decision scan-meta/lifecycle_decision.json
+          fi
+
       - name: Upload refreshed accessibility report artifact
         if: always()
         uses: actions/upload-artifact@v7
@@ -932,5 +1033,6 @@ jobs:
             reports/report_structured.json
             reports/crawled_urls.csv
             reports/manifest.yaml
+            reports/scan-state/
             scan-meta/
           retention-days: 30

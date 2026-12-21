@@ -605,11 +605,33 @@ jobs:
             --crawled-dir crawled_files \
             --spot-check scan-meta/spot_check.json \
             --output scan-meta/work_items.json
+          python scripts/scan_state.py create \
+            --request scan-meta/request.json \
+            --work scan-meta/work_items.json \
+            --state-dir reports/scan-state
           python scripts/scan_lifecycle.py validate-request \
             --request scan-meta/request.json \
             --expected-crawl-run-id "$GITHUB_RUN_ID" \
             --expected-issue-number "$ISSUE_NUMBER" \
             --attempt 0 \
+            --github-output "$GITHUB_OUTPUT"
+
+      - name: Acquire queue scan-state lease
+        id: state_lease
+        if: >-
+          steps.issue.outputs.state == 'open' &&
+          steps.params.outputs.skip == 'false'
+        env:
+          WORKER_RUN_ID: ${{ github.run_id }}
+        run: |
+          python scripts/scan_state.py acquire \
+            --request scan-meta/request.json \
+            --work scan-meta/work_items.json \
+            --state-dir reports/scan-state \
+            --scan-id "${{ steps.queue_meta.outputs.scan_id }}" \
+            --worker-run-id "$WORKER_RUN_ID" \
+            --attempt 0 \
+            --ttl-minutes 70 \
             --github-output "$GITHUB_OUTPUT"
 
       - name: Install Bloom Works crawler
@@ -700,6 +722,21 @@ jobs:
             $VERAPDF_FLAG \
             $SITE_FLAG
 
+      - name: Sync queue scan progress
+        if: >-
+          steps.issue.outputs.state == 'open' &&
+          steps.params.outputs.skip == 'false'
+        env:
+          WORKER_RUN_ID: ${{ github.run_id }}
+        run: |
+          python scripts/scan_state.py sync \
+            --state-dir reports/scan-state \
+            --scan-id "${{ steps.queue_meta.outputs.scan_id }}" \
+            --manifest reports/manifest.yaml \
+            --worker-run-id "$WORKER_RUN_ID" \
+            --attempt 0 \
+            --expected-revision "${{ steps.state_lease.outputs.revision }}"
+
       # -----------------------------------------------------------------------
       # 13. Generate accessibility reports
       # -----------------------------------------------------------------------
@@ -752,6 +789,27 @@ jobs:
             --scan-id "$SCAN_ID" \
             --issue-url "$ISSUE_URL" \
             --default-lang "$SCAN_LANGUAGE"
+
+      - name: Prepare queue durable state for publication
+        if: >-
+          steps.issue.outputs.state == 'open' &&
+          steps.params.outputs.skip == 'false'
+        run: |
+          python scripts/scan_lifecycle.py classify \
+            --request scan-meta/request.json \
+            --work scan-meta/work_items.json \
+            --manifest reports/manifest.yaml \
+            --report reports/report.json \
+            --crawled-dir crawled_files \
+            --attempt 0 \
+            --max-attempts 0 \
+            --publication-status success \
+            --artifact-available true \
+            --output scan-meta/prepublication_decision.json
+          python scripts/scan_state.py apply-decision \
+            --state-dir reports/scan-state \
+            --scan-id "${{ steps.queue_meta.outputs.scan_id }}" \
+            --decision scan-meta/prepublication_decision.json
 
       # -----------------------------------------------------------------------
       # 14. Commit updated reports
@@ -838,6 +896,17 @@ jobs:
             --ref "$GIT_BRANCH" \
             --repository "$GITHUB_REPOSITORY" \
             --decision-output scan-meta/lifecycle_decision.json
+
+      - name: Keep queue publication-pending state for recovery
+        if: >-
+          steps.issue.outputs.state == 'open' &&
+          steps.params.outputs.skip == 'false' &&
+          steps.publish_reports.outputs.published != 'true'
+        run: |
+          python scripts/scan_state.py apply-decision \
+            --state-dir reports/scan-state \
+            --scan-id "${{ steps.queue_meta.outputs.scan_id }}" \
+            --decision scan-meta/lifecycle_decision.json
 
       - name: Handle analysis cancellation
         if: cancelled() && steps.issue.outputs.state == 'open'

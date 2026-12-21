@@ -157,6 +157,12 @@ patterns in `tests/`.
   `publication_retry_run_id` set to that run's ID.  The retry restores the
   uploaded `accessibility-report` artifact, merges this scan's engine results
   into the latest manifest, and republishes without reanalysis.
+- **Durable scan state:** Crawl commits a versioned state record under
+  `reports/scan-state/` for the logical scan (issue + original crawl run).
+  Analysis acquires a revision/attempt lease, syncs per-document progress from
+  the manifest, and records the shared lifecycle outcome in the same commit as
+  the reports.  See `reports/scan-state/README.md`; the manifest stays the
+  global result/cache inventory, not the queue of record.
 - **Debugging a stuck scan:** Inspect the lifecycle step output and
   `scan-meta/lifecycle_decision.json` (also in the accessibility-report
   artifact).  Check `scan-meta/request.json` for the original `crawl_run_id`,
