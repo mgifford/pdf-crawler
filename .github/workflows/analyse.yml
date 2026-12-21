@@ -8,6 +8,11 @@ on:
         required: false
         default: "false"
         type: string
+      crawl_run_id:
+        description: "Original crawl run ID whose metadata and PDF artifacts must be restored (required for manual and continued runs)."
+        required: false
+        default: ""
+        type: string
       site:
         description: "Site/domain to restrict analysis to (e.g. example.com). Leave blank to process all pending entries."
         required: false
@@ -216,7 +221,10 @@ jobs:
     if: >-
       github.event_name == 'workflow_dispatch' ||
       (github.event_name == 'workflow_run' &&
-       github.event.workflow_run.conclusion == 'success')
+       github.event.workflow_run.conclusion == 'success' &&
+       (github.event.workflow_run.event == 'workflow_dispatch' ||
+        startsWith(github.event.workflow_run.display_title, 'SCAN:') ||
+        startsWith(github.event.workflow_run.display_title, 'PDF-CRAWL:')))
     runs-on: ubuntu-latest
     timeout-minutes: 60
 
@@ -234,9 +242,7 @@ jobs:
           echo "Head SHA:              ${{ github.event.workflow_run.head_sha }}"
           echo "This run ID:           ${{ github.run_id }}"
           echo "Ref:                   ${{ github.ref_name }}"
-          echo "Artifact names expected:"
-          echo "  crawled-pdfs-${{ github.event.workflow_run.id }}"
-          echo "  scan-meta-${{ github.event.workflow_run.id }}"
+          echo "Artifact names are resolved from the original crawl run ID after setup."
           echo ""
           echo "=== Job visibility note ==="
           echo "The 'note_crawl_skipped' job runs ONLY when the crawl was skipped (non-SCAN issue)."
@@ -262,32 +268,51 @@ jobs:
           uv sync --frozen
           echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
 
+      - name: Resolve original crawl run ID
+        id: source
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          WORKFLOW_RUN_ID: ${{ github.event.workflow_run.id }}
+          DISPATCH_CRAWL_RUN_ID: ${{ github.event.inputs.crawl_run_id }}
+        run: |
+          SOURCE_RUN_ID=""
+          if [ "$EVENT_NAME" = "workflow_run" ]; then
+            SOURCE_RUN_ID="$WORKFLOW_RUN_ID"
+          else
+            SOURCE_RUN_ID=$(printf '%s' "$DISPATCH_CRAWL_RUN_ID" | tr -d '[:space:]')
+          fi
+          if ! printf '%s' "$SOURCE_RUN_ID" | grep -Eq '^[1-9][0-9]*$'; then
+            SOURCE_RUN_ID=""
+          fi
+          echo "crawl_run_id=$SOURCE_RUN_ID" >> "$GITHUB_OUTPUT"
+          echo "Original crawl run ID for this analysis: ${SOURCE_RUN_ID:-missing}"
+
       # DEPRECATION FIX: Upgraded to official v4 (Node 20 compatible)
       - name: Download crawled PDFs artifact
         id: download_pdfs
-        if: github.event_name == 'workflow_run'
+        if: steps.source.outputs.crawl_run_id != ''
         continue-on-error: true
         uses: actions/download-artifact@v8
         with:
-          name: crawled-pdfs-${{ github.event.workflow_run.id }}
+          name: crawled-pdfs-${{ steps.source.outputs.crawl_run_id }}
           path: crawled_files/
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          run-id: ${{ github.event.workflow_run.id }}
+          run-id: ${{ steps.source.outputs.crawl_run_id }}
 
       # DEPRECATION FIX: Upgraded to official v4 (Node 20 compatible)
       - name: Download scan metadata artifact
         id: download_meta
-        if: github.event_name == 'workflow_run'
+        if: steps.source.outputs.crawl_run_id != ''
         continue-on-error: true
         uses: actions/download-artifact@v8
         with:
-          name: scan-meta-${{ github.event.workflow_run.id }}
+          name: scan-meta-${{ steps.source.outputs.crawl_run_id }}
           path: scan-meta/
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          run-id: ${{ github.event.workflow_run.id }}
+          run-id: ${{ steps.source.outputs.crawl_run_id }}
 
       - name: Debug – check downloaded artifacts
-        if: github.event_name == 'workflow_run'
+        if: steps.source.outputs.crawl_run_id != ''
         run: |
           echo "=== PDF artifact download outcome: ${{ steps.download_pdfs.outcome }} ==="
           echo "=== Metadata artifact download outcome: ${{ steps.download_meta.outcome }} ==="
@@ -310,112 +335,30 @@ jobs:
           fi
           echo ""
           if [ "${{ steps.download_pdfs.outcome }}" = "failure" ]; then
-            echo "::warning::PDF artifact 'crawled-pdfs-${{ github.event.workflow_run.id }}' was not found."
+            echo "::warning::PDF artifact 'crawled-pdfs-${{ steps.source.outputs.crawl_run_id }}' was not found."
             echo "::warning::This may mean the crawl produced no PDF files, the artifact expired, or the crawl run ID is mismatched."
           fi
           if [ "${{ steps.download_meta.outcome }}" = "failure" ]; then
-            echo "::warning::Scan metadata artifact 'scan-meta-${{ github.event.workflow_run.id }}' was not found."
+            echo "::warning::Scan metadata artifact 'scan-meta-${{ steps.source.outputs.crawl_run_id }}' was not found."
           fi
 
-      - name: Read scan metadata
+      - name: Validate scan request metadata
         id: meta
         env:
-          DISPATCH_SITE: ${{ github.event.inputs.site }}
-          DISPATCH_ISSUE_NUMBER: ${{ github.event.inputs.issue_number }}
-          DISPATCH_CRAWL_URL: ${{ github.event.inputs.crawl_url }}
-          DISPATCH_MAX_PAGES: ${{ github.event.inputs.max_pages }}
-          DISPATCH_MAX_PDFS: ${{ github.event.inputs.max_pdfs }}
-          DISPATCH_RUN_VERAPDF: ${{ github.event.inputs.run_verapdf }}
-          DISPATCH_CRAWLER_VERSION: ${{ github.event.inputs.crawler_version }}
-          DISPATCH_SCAN_LANGUAGE: ${{ github.event.inputs.scan_language }}
+          EXPECTED_CRAWL_RUN_ID: ${{ steps.source.outputs.crawl_run_id }}
+          EXPECTED_ISSUE_NUMBER: ${{ github.event.inputs.issue_number }}
           DISPATCH_CONTINUE_ATTEMPT: ${{ github.event.inputs.continue_attempt }}
         run: |
-          ISSUE_NUMBER=""
-          CRAWL_URL=""
-          CRAWL_SITE=""
-          MAX_PAGES="500"
-          MAX_PDFS="200"
-          RUN_VERAPDF="false"
-          CRAWLER_VERSION="original"
-          SCAN_LANGUAGE="en"
-          CONTINUE_ATTEMPT="0"
-          if [ "${{ github.event_name }}" = "workflow_run" ]; then
-            # workflow_run: read metadata from the scan-meta artifact left by the crawl.
-            if [ -f scan-meta/issue_number.txt ]; then
-              ISSUE_NUMBER=$(cat scan-meta/issue_number.txt | tr -d '[:space:]')
-            fi
-            if [ -f scan-meta/crawl_url.txt ]; then
-              CRAWL_URL=$(cat scan-meta/crawl_url.txt | tr -d '[:space:]')
-            fi
-            if [ -f scan-meta/crawl_site.txt ]; then
-              CRAWL_SITE=$(cat scan-meta/crawl_site.txt | tr -d '[:space:]')
-            fi
-            if [ -f scan-meta/max_pages.txt ]; then
-              PARSED=$(cat scan-meta/max_pages.txt | tr -d '[:space:]')
-              if echo "$PARSED" | grep -Eq '^[0-9]+$'; then
-                MAX_PAGES="$PARSED"
-              fi
-            fi
-            if [ -f scan-meta/max_pdfs.txt ]; then
-              PARSED=$(cat scan-meta/max_pdfs.txt | tr -d '[:space:]')
-              if echo "$PARSED" | grep -Eq '^[0-9]+$'; then
-                MAX_PDFS="$PARSED"
-              fi
-            fi
-            if [ -f scan-meta/verapdf.txt ]; then
-              PARSED=$(cat scan-meta/verapdf.txt | tr -d '[:space:]' | tr '[:upper:]' '[:lower:]')
-              if [ "$PARSED" = "true" ]; then
-                RUN_VERAPDF="true"
-              fi
-            fi
-            if [ -f scan-meta/crawler_version.txt ]; then
-              CRAWLER_VERSION=$(cat scan-meta/crawler_version.txt | tr -d '[:space:]')
-            fi
-            if [ -f scan-meta/language.txt ]; then
-              PARSED_LANG=$(cat scan-meta/language.txt | tr -d '[:space:]' | tr '[:upper:]' '[:lower:]')
-              if [ "$PARSED_LANG" = "fr" ] || [ "$PARSED_LANG" = "en" ]; then
-                SCAN_LANGUAGE="$PARSED_LANG"
-              fi
-            fi
-          else
-            # workflow_dispatch: read the optional site input directly.
-            CRAWL_SITE=$(echo "$DISPATCH_SITE" | tr -d '[:space:]')
-            ISSUE_NUMBER=$(echo "$DISPATCH_ISSUE_NUMBER" | tr -d '[:space:]')
-            CRAWL_URL=$(echo "$DISPATCH_CRAWL_URL" | tr -d '[:space:]')
-            PARSED=$(echo "$DISPATCH_MAX_PAGES" | tr -d '[:space:]')
-            if echo "$PARSED" | grep -Eq '^[0-9]+$'; then
-              MAX_PAGES="$PARSED"
-            fi
-            PARSED=$(echo "$DISPATCH_MAX_PDFS" | tr -d '[:space:]')
-            if echo "$PARSED" | grep -Eq '^[0-9]+$'; then
-              MAX_PDFS="$PARSED"
-            fi
-            PARSED=$(echo "$DISPATCH_RUN_VERAPDF" | tr -d '[:space:]' | tr '[:upper:]' '[:lower:]')
-            if [ "$PARSED" = "true" ]; then
-              RUN_VERAPDF="true"
-            fi
-            PARSED=$(echo "$DISPATCH_CRAWLER_VERSION" | tr -d '[:space:]' | tr '[:upper:]' '[:lower:]')
-            if [ "$PARSED" = "bloom" ] || [ "$PARSED" = "original" ]; then
-              CRAWLER_VERSION="$PARSED"
-            fi
-            PARSED_LANG=$(echo "$DISPATCH_SCAN_LANGUAGE" | tr -d '[:space:]' | tr '[:upper:]' '[:lower:]')
-            if [ "$PARSED_LANG" = "fr" ] || [ "$PARSED_LANG" = "en" ]; then
-              SCAN_LANGUAGE="$PARSED_LANG"
-            fi
-            PARSED=$(echo "$DISPATCH_CONTINUE_ATTEMPT" | tr -d '[:space:]')
-            if echo "$PARSED" | grep -Eq '^[0-9]+$'; then
-              CONTINUE_ATTEMPT="$PARSED"
-            fi
+          if [ ! -f scan-meta/request.json ]; then
+            echo "::error::Validated scan request metadata is missing. Restore the original crawl artifact; the issue must not be closed."
+            exit 1
           fi
-          echo "issue_number=$ISSUE_NUMBER" >> "$GITHUB_OUTPUT"
-          echo "crawl_url=$CRAWL_URL"       >> "$GITHUB_OUTPUT"
-          echo "crawl_site=$CRAWL_SITE"     >> "$GITHUB_OUTPUT"
-          echo "max_pages=$MAX_PAGES"       >> "$GITHUB_OUTPUT"
-          echo "max_pdfs=$MAX_PDFS"         >> "$GITHUB_OUTPUT"
-          echo "run_verapdf=$RUN_VERAPDF"   >> "$GITHUB_OUTPUT"
-          echo "crawler_version=$CRAWLER_VERSION" >> "$GITHUB_OUTPUT"
-          echo "scan_language=$SCAN_LANGUAGE" >> "$GITHUB_OUTPUT"
-          echo "continue_attempt=$CONTINUE_ATTEMPT" >> "$GITHUB_OUTPUT"
+          python scripts/scan_lifecycle.py validate-request \
+            --request scan-meta/request.json \
+            --expected-crawl-run-id "$EXPECTED_CRAWL_RUN_ID" \
+            --expected-issue-number "$EXPECTED_ISSUE_NUMBER" \
+            --attempt "${DISPATCH_CONTINUE_ATTEMPT:-0}" \
+            --github-output "$GITHUB_OUTPUT"
 
       - name: Pull latest manifest
         run: |
@@ -461,6 +404,12 @@ jobs:
           echo "veraPDF configuration active"
           /tmp/verapdf-install/verapdf --version || true
 
+      - name: Validate frozen scan work list
+        run: |
+          python scripts/scan_lifecycle.py validate-work \
+            --request scan-meta/request.json \
+            --work scan-meta/work_items.json
+
       - name: Analyse PDFs for accessibility issues
         env:
           CRAWL_SITE:      ${{ steps.meta.outputs.crawl_site }}
@@ -500,41 +449,14 @@ jobs:
             $CRAWLER_VERSION_FLAG \
             $KEEP_FLAG
 
-      - name: Check stale entries from previous crawls
-        id: stale_check
-        env:
-          CRAWL_URL:    ${{ steps.meta.outputs.crawl_url }}
-          CRAWL_SITE:   ${{ steps.meta.outputs.crawl_site }}
-        run: |
-          STALE_COUNT=$(cat /tmp/pdf_analyser_stale.txt 2>/dev/null || echo "0")
-          if ! echo "$STALE_COUNT" | grep -Eq '^[0-9]+$'; then
-            STALE_COUNT="0"
-          fi
-          echo "stale_count=$STALE_COUNT" >> "$GITHUB_OUTPUT"
-          NEEDS_RECRAWL="false"
-          if [ "$STALE_COUNT" -gt 1 ] && [ -n "$CRAWL_SITE" ]; then
-            NEEDS_RECRAWL="true"
-          fi
-          echo "needs_recrawl=$NEEDS_RECRAWL" >> "$GITHUB_OUTPUT"
-          echo "Stale entries: $STALE_COUNT, needs_recrawl: $NEEDS_RECRAWL"
-          echo ""
-          echo "=== Stale entry explanation ==="
-          echo "Stale entries are manifest entries that were recorded as 'pending' in a"
-          echo "previous crawl run, but whose downloaded PDF files are no longer available."
-          echo "This happens when the GitHub Actions artifact from the previous crawl has"
-          echo "expired (default retention: 90 days) or when the crawl was interrupted."
-          echo "Stale entries do NOT indicate a failure of the current scan — the current"
-          echo "scan ran successfully. To analyse the remaining PDFs, re-crawl the site."
-          if [ "$STALE_COUNT" -gt 0 ]; then
-            echo "::notice::$STALE_COUNT stale manifest entries were skipped (no local file). Re-crawl $CRAWL_SITE to analyse them."
-          fi
-
       - name: Generate accessibility reports
         env:
           CRAWL_URL: ${{ steps.meta.outputs.crawl_url }}
           CRAWL_SITE: ${{ steps.meta.outputs.crawl_site }}
           CRAWLER_VERSION: ${{ steps.meta.outputs.crawler_version }}
           SCAN_LANGUAGE: ${{ steps.meta.outputs.scan_language }}
+          SCAN_ID: ${{ steps.meta.outputs.scan_id }}
+          ISSUE_NUMBER: ${{ steps.meta.outputs.issue_number }}
           REPO_OWNER: ${{ github.repository_owner }}
           REPO_NAME: ${{ github.event.repository.name }}
           RUN_ID: ${{ github.run_id }}
@@ -545,7 +467,7 @@ jobs:
           COMMENT_FLAG=""
           if [ -n "$CRAWL_SITE" ]; then
             SITE_FLAG="--site $CRAWL_SITE"
-            COMMENT_FLAG="--issue-comment-file /tmp/issue_comment.md"
+            COMMENT_FLAG="--issue-comment-file scan-meta/issue_comment.md"
           fi
           CRAWLED_DIR_FLAG=""
           if [ -d crawled_files ]; then
@@ -561,6 +483,10 @@ jobs:
           else
             ENGINE_FLAG="--engine original"
           fi
+          ISSUE_URL=""
+          if [ -n "$ISSUE_NUMBER" ]; then
+            ISSUE_URL="https://github.com/${REPO_OWNER}/${REPO_NAME}/issues/${ISSUE_NUMBER}"
+          fi
           python scripts/generate_report.py \
             --manifest reports/manifest.yaml \
             --report-dir reports \
@@ -574,67 +500,88 @@ jobs:
             --pages-base "$PAGES_BASE" \
             --run-url "$RUN_URL" \
             --crawl-url "$CRAWL_URL" \
+            --scan-id "$SCAN_ID" \
+            --issue-url "$ISSUE_URL" \
             --default-lang "$SCAN_LANGUAGE"
 
-      - name: Compute site pending count
-        id: site_pending
-        env:
-          CRAWL_SITE: ${{ steps.meta.outputs.crawl_site }}
-        run: |
-          python3 - << 'PYEOF'
-          import json
-          import os
-          from pathlib import Path
-
-          site = (os.environ.get('CRAWL_SITE') or '').strip()
-          report_path = Path('reports/report.json')
-          pending = 0
-          total = 0
-          if report_path.exists():
-              data = json.loads(report_path.read_text(encoding='utf-8'))
-              files = data.get('files') or []
-              for f in files:
-                  if site and f.get('site') != site:
-                      continue
-                  total += 1
-                  if f.get('status') == 'pending':
-                      pending += 1
-          out_path = Path(os.environ['GITHUB_OUTPUT'])
-          with out_path.open('a', encoding='utf-8') as fh:
-              fh.write(f"pending={pending}\n")
-              fh.write(f"total={total}\n")
-          print(f"Site scope: {site or 'all'} | total={total} | pending={pending}")
-          PYEOF
-
       - name: Commit updated manifest and reports
+        id: publish_reports
+        env:
+          GIT_BRANCH: ${{ github.ref_name }}
         run: |
+          set +e
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           if [ -f reports/crawled_urls.csv ]; then
             cp reports/crawled_urls.csv docs/reports/crawled_urls.csv
           fi
           git add reports/ docs/report.html docs/reports.html docs/reports/
+          PUBLISHED=false
           if git diff --cached --quiet; then
             echo "No report changes to commit."
+            PUBLISHED=true
+          elif ! git commit -m "chore: update accessibility reports"; then
+            echo "::warning::Could not commit generated reports; publication is pending."
           else
-            git commit -m "chore: update accessibility reports"
-            PUSH_DONE=false
             for attempt in 1 2 3; do
               if git push; then
-                PUSH_DONE=true
+                PUBLISHED=true
                 break
               fi
-              echo "Push attempt $attempt failed – fetching and merging (ours) then retrying…"
-              git fetch origin "${{ github.ref_name }}"
-              git merge --no-edit -X ours FETCH_HEAD || { echo "::warning::Merge failed on attempt $attempt; aborting."; git merge --abort 2>/dev/null || true; }
+              echo "Push attempt $attempt failed; integrating the remote branch without discarding either side..."
+              if ! git fetch origin "$GIT_BRANCH"; then
+                echo "::warning::Could not fetch the remote branch; publication is pending."
+                break
+              fi
+              if ! git rebase "origin/$GIT_BRANCH"; then
+                echo "::warning::Rebase conflict while publishing reports; preserving local work and leaving publication pending."
+                git rebase --abort 2>/dev/null || true
+                break
+              fi
             done
-            if [ "$PUSH_DONE" = "false" ]; then
-              git push || echo "::warning::All push attempts exhausted; reports saved as workflow artifact."
-            fi
           fi
+          echo "published=$PUBLISHED" >> "$GITHUB_OUTPUT"
+          if [ "$PUBLISHED" != "true" ]; then
+            echo "::warning::Report publication did not complete; the lifecycle decision will not claim completion."
+          fi
+          exit 0
 
-      # DEPRECATION FIX: Upgraded to official v4 (Node 20 compatible)
+      - name: Classify scan lifecycle
+        env:
+          ATTEMPT: ${{ steps.meta.outputs.continue_attempt }}
+          PUBLICATION_STATUS: ${{ steps.publish_reports.outputs.published == 'true' && 'success' || 'pending' }}
+          ARTIFACT_AVAILABLE: ${{ steps.download_pdfs.outcome == 'success' }}
+        run: |
+          python scripts/scan_lifecycle.py classify \
+            --request scan-meta/request.json \
+            --work scan-meta/work_items.json \
+            --manifest reports/manifest.yaml \
+            --report reports/report.json \
+            --crawled-dir crawled_files \
+            --attempt "$ATTEMPT" \
+            --max-attempts 5 \
+            --publication-status "$PUBLICATION_STATUS" \
+            --artifact-available "$ARTIFACT_AVAILABLE" \
+            --output scan-meta/lifecycle_decision.json
+
+      - name: Apply lifecycle decision to the issue
+        if: steps.meta.outputs.issue_number != ''
+        env:
+          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          GIT_BRANCH: ${{ github.ref_name }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/scan_lifecycle.py apply \
+            --decision scan-meta/lifecycle_decision.json \
+            --request scan-meta/request.json \
+            --comment-file scan-meta/issue_comment.md \
+            --run-url "$RUN_URL" \
+            --ref "$GIT_BRANCH" \
+            --repository "$GITHUB_REPOSITORY" \
+            --decision-output scan-meta/lifecycle_decision.json
+
       - name: Upload accessibility report as artifact
+        if: always()
         uses: actions/upload-artifact@v7
         with:
           name: accessibility-report
@@ -642,230 +589,11 @@ jobs:
             reports/report.md
             reports/report.json
             reports/report.csv
+            reports/report_structured.json
             reports/crawled_urls.csv
             reports/manifest.yaml
+            scan-meta/
           retention-days: 30
-
-      # DEPRECATION FIX: Upgraded to official v7 (Node 20 compatible)
-      - name: Comment analysis results on issue
-        id: comment
-        if: steps.meta.outputs.issue_number != ''
-        uses: actions/github-script@v9
-        env:
-          ISSUE_NUMBER: ${{ steps.meta.outputs.issue_number }}
-          CRAWL_URL: ${{ steps.meta.outputs.crawl_url }}
-          REPO_OWNER: ${{ github.repository_owner }}
-          REPO_NAME: ${{ github.event.repository.name }}
-          RUN_ID: ${{ github.run_id }}
-          SITE_PENDING: ${{ steps.site_pending.outputs.pending }}
-        with:
-          script: |
-            const issueNumber = parseInt(process.env.ISSUE_NUMBER, 10);
-            if (!Number.isInteger(issueNumber) || issueNumber <= 0) {
-              core.warning(`Skipping issue comment: invalid issue number '${process.env.ISSUE_NUMBER}'.`);
-              return;
-            }
-            const crawlUrl  = process.env.CRAWL_URL;
-            const repoOwner = process.env.REPO_OWNER;
-            const repoName  = process.env.REPO_NAME;
-            const runId     = process.env.RUN_ID;
-
-            const reportsBase = `https://${repoOwner}.github.io/${repoName}`;
-            const actionsUrl  = `https://github.com/${repoOwner}/${repoName}/actions/runs/${runId}`;
-
-            let body;
-            try {
-              const fs = require('fs');
-              body = fs.readFileSync('/tmp/issue_comment.md', 'utf8');
-            } catch (_) {
-              body = [
-                `📊 **Accessibility analysis complete** for \`${crawlUrl}\`.`,
-                ``,
-                `Per-site report links were unavailable for this run.`,
-                `Use report history and the workflow run logs below:`,
-                `- [Reports history](${reportsBase}/reports.html)`,
-                ``,
-                `[View workflow run](${actionsUrl})`
-              ].join('\n');
-            }
-
-            const { data: commentData } = await github.rest.issues.createComment({
-              owner: repoOwner,
-              repo:  repoName,
-              issue_number: issueNumber,
-              body,
-            });
-
-            core.setOutput('comment_url', commentData.html_url);
-
-            for (const label of ['scan-in-progress', 'scan-failed', 'scan-complete', 'scan-partial']) {
-              try {
-                await github.rest.issues.removeLabel({
-                  owner: repoOwner,
-                  repo:  repoName,
-                  issue_number: issueNumber,
-                  name: label,
-                });
-              } catch (err) {
-                if (err.status !== 404) throw err;
-              }
-            }
-
-            const pendingCount = parseInt(process.env.SITE_PENDING || '0', 10) || 0;
-            const finalLabel = pendingCount > 0 ? 'scan-partial' : 'scan-complete';
-
-            await github.rest.issues.addLabels({
-              owner: repoOwner,
-              repo:  repoName,
-              issue_number: issueNumber,
-              labels: [finalLabel]
-            });
-
-      # DEPRECATION FIX: Upgraded to official v7 (Node 20 compatible)
-      - name: Auto-continue partial scan
-        if: >-
-          steps.meta.outputs.issue_number != '' &&
-          steps.site_pending.outputs.pending != '0'
-        uses: actions/github-script@v9
-        env:
-          ISSUE_NUMBER: ${{ steps.meta.outputs.issue_number }}
-          CRAWL_URL: ${{ steps.meta.outputs.crawl_url }}
-          CRAWL_SITE: ${{ steps.meta.outputs.crawl_site }}
-          CRAWL_MAX_PAGES: ${{ steps.meta.outputs.max_pages }}
-          CRAWL_MAX_PDFS: ${{ steps.meta.outputs.max_pdfs }}
-          RUN_VERAPDF: ${{ steps.meta.outputs.run_verapdf }}
-          CRAWLER_VERSION: ${{ steps.meta.outputs.crawler_version }}
-          SCAN_LANGUAGE: ${{ steps.meta.outputs.scan_language }}
-          CONTINUE_ATTEMPT: ${{ steps.meta.outputs.continue_attempt }}
-          SITE_PENDING: ${{ steps.site_pending.outputs.pending }}
-          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
-          MAX_CONTINUE_ATTEMPTS: "5"
-        with:
-          script: |
-            const issueNumber = parseInt(process.env.ISSUE_NUMBER, 10);
-            if (!Number.isInteger(issueNumber) || issueNumber <= 0) return;
-
-            const pendingCount = parseInt(process.env.SITE_PENDING || '0', 10) || 0;
-            if (pendingCount <= 0) return;
-
-            const attempt = parseInt(process.env.CONTINUE_ATTEMPT || '0', 10) || 0;
-            const maxAttempts = parseInt(process.env.MAX_CONTINUE_ATTEMPTS || '5', 10) || 5;
-
-            if (attempt >= maxAttempts) {
-              await github.rest.issues.createComment({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                issue_number: issueNumber,
-                body: [
-                  `⚠️ **Partial scan paused after ${attempt} automatic continuation attempts.**`,
-                  '',
-                  `There are still **${pendingCount} pending PDFs** for this site.`,
-                  `A fresh crawl is needed to complete the remainder.`,
-                  `To continue: close and reopen this issue to trigger a fresh crawl.`,
-                  `The fresh crawl will clear stale entries and reset the continuation counter.`,
-                  '',
-                  `[View latest analysis run](${process.env.RUN_URL})`
-                ].join('\n'),
-              });
-              return;
-            }
-
-            const nextAttempt = attempt + 1;
-            await github.rest.actions.createWorkflowDispatch({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              workflow_id: 'analyse.yml',
-              ref: context.ref,
-              inputs: {
-                keep_files: 'false',
-                site: process.env.CRAWL_SITE || '',
-                issue_number: String(issueNumber),
-                crawl_url: process.env.CRAWL_URL || '',
-                max_pages: process.env.CRAWL_MAX_PAGES || '500',
-                max_pdfs: process.env.CRAWL_MAX_PDFS || '200',
-                run_verapdf: process.env.RUN_VERAPDF || 'false',
-                crawler_version: process.env.CRAWLER_VERSION || 'original',
-                scan_language: process.env.SCAN_LANGUAGE || 'en',
-                continue_attempt: String(nextAttempt),
-              },
-            });
-
-            await github.rest.issues.createComment({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              issue_number: issueNumber,
-              body: [
-                `🔁 **Partial scan continues automatically** (${nextAttempt}/${maxAttempts}).`,
-                '',
-                `Pending PDFs remaining after this run: **${pendingCount}**.`,
-                `A follow-up analysis pass has been queued.`,
-                '',
-                `[View latest analysis run](${process.env.RUN_URL})`
-              ].join('\n'),
-            });
-
-      - name: Link issue comment URL to reports index
-        if: >-
-          github.event_name == 'workflow_run' &&
-          steps.meta.outputs.issue_number != '' &&
-          steps.comment.outputs.comment_url != ''
-        env:
-          COMMENT_URL: ${{ steps.comment.outputs.comment_url }}
-          CRAWL_SITE:  ${{ steps.meta.outputs.crawl_site }}
-        run: |
-          python3 - << 'PYEOF'
-          import json, os, sys
-          from pathlib import Path
-
-          archive_dir = 'docs/reports'
-          site        = os.environ.get('CRAWL_SITE', '').strip()
-          comment_url = os.environ.get('COMMENT_URL', '').strip()
-
-          if not site or not comment_url:
-              print('Skipping: CRAWL_SITE or COMMENT_URL is empty.')
-              sys.exit(0)
-
-          index_path = Path(archive_dir) / 'index.json'
-          if not index_path.exists():
-              print(f'Skipping: {index_path} does not exist.')
-              sys.exit(0)
-
-          data = json.loads(index_path.read_text(encoding='utf-8'))
-          updated = False
-          for entry in data:
-              if entry.get('site') == site and not entry.get('issue_url'):
-                  entry['issue_url'] = comment_url
-                  updated = True
-                  break
-
-          if updated:
-              index_path.write_text(
-                  json.dumps(data, indent=2, default=str), encoding='utf-8'
-              )
-              print(f'Updated index.json: issue_url={comment_url!r} for site={site!r}')
-          else:
-              print(f'No matching entry without issue_url found for site={site!r}')
-          PYEOF
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/reports/index.json
-          if git diff --cached --quiet; then
-            echo "No index changes to commit."
-          else
-            git commit -m "chore: link issue comment to reports index"
-            PUSH_DONE=false
-            for attempt in 1 2 3; do
-              if git push; then
-                PUSH_DONE=true
-                break
-              fi
-              echo "Push attempt $attempt failed – pulling and retrying…"
-              git pull --rebase origin "${{ github.ref_name }}" || { echo "::warning::Rebase failed on attempt $attempt; aborting."; git rebase --abort 2>/dev/null || true; }
-            done
-            if [ "$PUSH_DONE" = "false" ]; then
-              git push || echo "::warning::All push attempts exhausted."
-            fi
-          fi
 
       - name: Write workflow summary
         if: always()
@@ -874,18 +602,15 @@ jobs:
           ISSUE_NUMBER:     ${{ steps.meta.outputs.issue_number }}
           CRAWL_URL:       ${{ steps.meta.outputs.crawl_url }}
           CRAWL_SITE:      ${{ steps.meta.outputs.crawl_site }}
-          STALE_COUNT:     ${{ steps.stale_check.outputs.stale_count }}
-          NEEDS_RECRAWL:   ${{ steps.stale_check.outputs.needs_recrawl }}
           REPO_OWNER:      ${{ github.repository_owner }}
           REPO_NAME:       ${{ github.event.repository.name }}
           RUN_ID:          ${{ github.run_id }}
-          CRAWL_RUN_ID:    ${{ github.event.workflow_run.id }}
+          CRAWL_RUN_ID:    ${{ steps.source.outputs.crawl_run_id }}
           PDF_OUTCOME:     ${{ steps.download_pdfs.outcome }}
           META_OUTCOME:    ${{ steps.download_meta.outcome }}
         run: |
           CRAWL_URL="${CRAWL_URL:-unknown}"
           ISSUE_NUMBER="${ISSUE_NUMBER:-}"
-          STALE_COUNT="${STALE_COUNT:-0}"
           REPO_OWNER="${REPO_OWNER:-}"
           REPO_NAME="${REPO_NAME:-}"
           RUN_ID="${RUN_ID:-}"
@@ -896,28 +621,31 @@ jobs:
             echo "| Field | Value |"
             echo "|-------|-------|"
             echo "| Site | \`${CRAWL_URL}\` |"
-            echo "|-------|-------|"
             if [ -n "$ISSUE_NUMBER" ]; then
               echo "| Issue | [#${ISSUE_NUMBER}](https://github.com/${REPO_OWNER}/${REPO_NAME}/issues/${ISSUE_NUMBER}) |"
             fi
-            if [ -n "$CRAWL_RUN_ID" ] && [ "$EVENT_NAME" = "workflow_run" ]; then
-              echo "| Crawl run | [View](https://github.com/${REPO_OWNER}/${REPO_NAME}/actions/runs/${CRAWL_RUN_ID}) |"
+            if [ -n "$CRAWL_RUN_ID" ]; then
+              echo "| Original crawl run | [View](https://github.com/${REPO_OWNER}/${REPO_NAME}/actions/runs/${CRAWL_RUN_ID}) |"
             fi
             echo "| Analysis run | [View](https://github.com/${REPO_OWNER}/${REPO_NAME}/actions/runs/${RUN_ID}) |"
             echo "| PDF artifact | \`${PDF_OUTCOME:-n/a}\` |"
             echo "| Metadata artifact | \`${META_OUTCOME:-n/a}\` |"
-            echo "| Stale entries skipped | ${STALE_COUNT} |"
             echo ""
-            if [ "$STALE_COUNT" -gt 0 ]; then
-              echo "### ♻️ Stale Entries Detected"
+            if [ -f scan-meta/lifecycle_decision.json ]; then
+              python3 - <<'PY'
+          import json
+          decision = json.load(open("scan-meta/lifecycle_decision.json", encoding="utf-8"))
+          print("### Scan lifecycle")
+          print()
+          print(f"**Outcome:** `{decision['outcome']}` (`{decision['reason']}`)")
+          print()
+          print(decision["message"])
+          print()
+          PY
+            else
+              echo "The lifecycle decision was not produced. No completion is claimed."
               echo ""
-              echo "${STALE_COUNT} manifest entries from a previous crawl could not be analysed"
-              echo "because their downloaded files are no longer available."
-              echo ""
-              echo "**This is not a scan failure.** The current scan completed successfully."
-              echo "To analyse the remaining PDFs, reopen the issue to trigger a fresh crawl."
             fi
-            echo ""
             echo "### ℹ️ About Skipped Jobs"
             echo ""
             echo "The \`note_crawl_skipped\` and \`report_crawl_failure\` jobs appear as"
@@ -927,152 +655,67 @@ jobs:
             echo "analysis job ran instead."
           } >> "$GITHUB_STEP_SUMMARY"
 
-      # DEPRECATION FIX: Upgraded to official v7 (Node 20 compatible)
-      - name: Close issue after scan and report
-        if: >-
-          steps.meta.outputs.issue_number != '' &&
-          steps.site_pending.outputs.pending == '0'
+      - name: Handle analysis cancellation
+        if: cancelled() && steps.meta.outputs.issue_number != ''
         uses: actions/github-script@v9
         env:
           ISSUE_NUMBER: ${{ steps.meta.outputs.issue_number }}
-          REPO_OWNER: ${{ github.repository_owner }}
-          REPO_NAME: ${{ github.event.repository.name }}
+          CRAWL_URL: ${{ steps.meta.outputs.crawl_url }}
+          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
         with:
           script: |
             const issueNumber = parseInt(process.env.ISSUE_NUMBER, 10);
             if (!Number.isInteger(issueNumber) || issueNumber <= 0) return;
-            await github.rest.issues.update({
-              owner: process.env.REPO_OWNER,
-              repo:  process.env.REPO_NAME,
-              issue_number: issueNumber,
-              state: 'closed',
-              state_reason: 'completed',
-            });
-
-      # DEPRECATION FIX: Upgraded to official v7 (Node 20 compatible)
-      - name: Note stale entries from previous crawl
-        if: >-
-          github.event_name == 'workflow_run' &&
-          steps.meta.outputs.issue_number != '' &&
-          steps.stale_check.outputs.needs_recrawl == 'true'
-        uses: actions/github-script@v9
-        env:
-          ISSUE_NUMBER:  ${{ steps.meta.outputs.issue_number }}
-          CRAWL_URL:     ${{ steps.meta.outputs.crawl_url }}
-          CRAWL_SITE:    ${{ steps.meta.outputs.crawl_site }}
-          STALE_COUNT:   ${{ steps.stale_check.outputs.stale_count }}
-          RUN_URL:       https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        with:
-          script: |
-            const issueNumber = parseInt(process.env.ISSUE_NUMBER, 10);
-            if (!Number.isInteger(issueNumber) || issueNumber <= 0) return;
-            const crawlUrl   = process.env.CRAWL_URL || '(unknown)';
-            const staleCount = process.env.STALE_COUNT || '0';
-            const runUrl     = process.env.RUN_URL;
-
-            await github.rest.issues.createComment({
-              owner: context.repo.owner,
-              repo:  context.repo.repo,
-              issue_number: issueNumber,
-              body: [
-                `♻️ **Heads up: ${staleCount} PDF entries from a previous crawl of \`${crawlUrl}\` could not be analysed.**`,
-                ``,
-                `These entries are still marked as pending in the manifest, but their`,
-                `downloaded files are no longer available (the GitHub Actions artifact`,
-                `from the previous crawl has likely expired).`,
-                ``,
-                `The current scan has been completed and this issue has been closed.`,
-                `To analyse the remaining PDFs, reopen this issue (or open a new one`,
-                `with the same URL) to trigger a fresh crawl.`,
-                ``,
-                `<a href="${runUrl}">View workflow run</a>`,
-              ].join('\n'),
-            });
-
-      # DEPRECATION FIX: Upgraded to official v7 (Node 20 compatible)
-      - name: Handle analysis cancellation or timeout
-        if: >-
-          cancelled() &&
-          github.event_name == 'workflow_run' &&
-          steps.meta.outputs.issue_number != ''
-        uses: actions/github-script@v9
-        env:
-          ISSUE_NUMBER:  ${{ steps.meta.outputs.issue_number }}
-          CRAWL_URL:     ${{ steps.meta.outputs.crawl_url }}
-          CRAWL_MAX_PDFS: ${{ steps.meta.outputs.max_pdfs }}
-          RUN_URL:       https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        with:
-          script: |
-            const issueNumber = parseInt(process.env.ISSUE_NUMBER, 10);
-            if (!Number.isInteger(issueNumber) || issueNumber <= 0) return;
-            const crawlUrl   = process.env.CRAWL_URL || '(unknown)';
-            const runUrl     = process.env.RUN_URL;
-            const currentMax = parseInt(process.env.CRAWL_MAX_PDFS, 10) || 200;
-            const newMax     = Math.max(25, Math.floor(currentMax / 2));
-
             const { data: issue } = await github.rest.issues.get({
               owner: context.repo.owner,
-              repo:  context.repo.repo,
+              repo: context.repo.repo,
               issue_number: issueNumber,
             });
-            let body = issue.body || '';
-            if (/^PDFs:\s*\d+/mi.test(body)) {
-              body = body.replace(/^PDFs:\s*\d+/mi, `PDFs: ${newMax}`);
-            } else {
-              body = body.trim() + `\nPDFs: ${newMax}`;
-            }
-            await github.rest.issues.update({
-              owner: context.repo.owner,
-              repo:  context.repo.repo,
-              issue_number: issueNumber,
-              body,
-            });
+            if (issue.state !== 'open') return;
 
-            await github.rest.issues.createComment({
-              owner: context.repo.owner,
-              repo:  context.repo.repo,
-              issue_number: issueNumber,
-              body: [
-                `⏱️ **Analysis timed out** for \`${crawlUrl}\`.`,
-                ``,
-                `The accessibility analysis job exceeded its time limit (60 minutes) and was cancelled.`,
-                `Please check the [workflow run](${runUrl}) for details.`,
-                ``,
-                `To help the next attempt succeed, the PDF analysis limit has been automatically`,
-                `reduced to **${newMax} PDFs** (was ${currentMax}).`,
-                `Close and reopen this issue to retry with the smaller batch size.`,
-                ``,
-                `**Debugging tips:**`,
-                `- Check the workflow run logs for the last PDF being analysed before the timeout`,
-                `- Consider adding \`PDFs: ${newMax}\` to the issue body to set the limit explicitly`,
-              ].join('\n'),
-            });
+            const labelName = 'scan-cancelled';
             try {
-              await github.rest.issues.removeLabel({
+              await github.rest.issues.getLabel({
                 owner: context.repo.owner,
-                repo:  context.repo.repo,
-                issue_number: issueNumber,
-                name: 'scan-in-progress',
+                repo: context.repo.repo,
+                name: labelName,
               });
             } catch (err) {
               if (err.status !== 404) throw err;
-            }
-            try {
-              await github.rest.issues.addLabels({
+              await github.rest.issues.createLabel({
                 owner: context.repo.owner,
-                repo:  context.repo.repo,
-                issue_number: issueNumber,
-                labels: ['scan-failed'],
+                repo: context.repo.repo,
+                name: labelName,
+                color: 'ededed',
+                description: 'Scan execution was cancelled and is not a completion',
               });
-            } catch (_) {}
-
-            core.summary
-              .addHeading('⏱️ Analysis timed out', 2)
-              .addRaw(`Issue: [#${issueNumber}](https://github.com/${context.repo.owner}/${context.repo.repo}/issues/${issueNumber})`)
-              .addEOL()
-              .addRaw(`Crawl URL: \`${crawlUrl}\``)
-              .addEOL()
-              .addRaw(`PDF limit reduced from ${currentMax} → ${newMax} for next retry.`)
-              .addEOL()
-              .addRaw(`[View workflow run](${runUrl})`)
-              .write();
+            }
+            for (const label of ['scan-in-progress', 'scan-partial', 'scan-publication-pending', 'scan-complete', 'scan-failed']) {
+              try {
+                await github.rest.issues.removeLabel({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: issueNumber,
+                  name: label,
+                });
+              } catch (err) {
+                if (err.status !== 404) throw err;
+              }
+            }
+            await github.rest.issues.addLabels({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: issueNumber,
+              labels: [labelName],
+            });
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: issueNumber,
+              body: [
+                `⏱️ **Analysis cancelled** for \`${process.env.CRAWL_URL || '(unknown)'}\`.`,
+                ``,
+                `No completion is claimed. The scan request is still open for recovery.`,
+                `Check the [workflow run](${process.env.RUN_URL}) and start a fresh scan when ready.`,
+              ].join('\n'),
+            });

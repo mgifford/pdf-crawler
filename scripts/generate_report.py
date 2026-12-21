@@ -650,14 +650,28 @@ def generate_issue_comment(
     )
     issues_found = len(analysed) - accessible
 
+    if pending:
+        headline = f"📊 **Accessibility analysis incomplete** for `{crawl_url}`."
+        partial_note = "Some PDFs are still pending, so this is a partial report."
+    elif errored:
+        headline = f"📊 **Accessibility analysis incomplete** for `{crawl_url}`."
+        partial_note = "Some PDFs could not be analysed, so this is not a complete report."
+    elif scoped:
+        headline = f"📊 **Accessibility analysis complete** for `{crawl_url}`."
+        partial_note = ""
+    else:
+        headline = f"📊 **Accessibility analysis results** for `{crawl_url}`."
+        partial_note = ""
     lines: List[str] = [
-        f"📊 **Accessibility analysis complete** for `{crawl_url}`.",
+        headline,
         "",
         "## Summary",
         "",
         "| Metric | Count |",
         "|--------|-------|",
     ]
+    if partial_note:
+        lines += ["", f"> ℹ️ {partial_note}"]
     if pages_crawled:
         lines.append(f"| 🌐 URLs crawled | {pages_crawled} |")
     lines += [
@@ -2547,6 +2561,7 @@ def main(
     spot_check_file: Optional[str] = None,
     engine_filter: Optional[str] = None,
     default_lang: Optional[str] = None,
+    scan_id: Optional[str] = None,
 ) -> None:
     raw_entries = load_manifest(manifest_path)
     entries = _entries_for_reporting(raw_entries, engine_filter=engine_filter)
@@ -2591,6 +2606,12 @@ def main(
 
     # JSON report (full, all sites)
     json_data = {"summary": stats, "comparison": comparison, "files": entries}
+    if scan_id:
+        json_data["scan"] = {
+            "id": scan_id,
+            "engine": engine_filter,
+            "site": site_filter,
+        }
     json_path = out_dir / "report.json"
     json_path.write_text(
         json.dumps(json_data, indent=2, default=str), encoding="utf-8"
@@ -2686,26 +2707,26 @@ def main(
                 report_index = []
 
         if not any(e.get("archive_file") == archive_name for e in report_index):
-            report_index.insert(
-                0,
-                {
-                    "date": stats["generated_at"],
-                    "site": site_filter or "all",
-                    "crawl_url": crawl_url,
-                    "run_url": run_url,
-                    "issue_url": issue_url,
-                    "archive_file": archive_name,
-                    "total": site_stats["total_files"],
-                    "analysed": site_stats["analysed"],
-                    "accessible": site_stats["accessible"],
-                    "analysis_engines": capabilities["analysis_engines"],
-                    "verapdf": capabilities["verapdf"],
-                    "vp_checked_files": capabilities["vp_checked_files"],
-                    "vp_pass_files": capabilities["vp_pass_files"],
-                    "vp_fail_files": capabilities["vp_fail_files"],
-                    "vp_error_files": capabilities["vp_error_files"],
-                },
-            )
+            index_entry = {
+                "date": stats["generated_at"],
+                "site": site_filter or "all",
+                "crawl_url": crawl_url,
+                "run_url": run_url,
+                "issue_url": issue_url,
+                "archive_file": archive_name,
+                "total": site_stats["total_files"],
+                "analysed": site_stats["analysed"],
+                "accessible": site_stats["accessible"],
+                "analysis_engines": capabilities["analysis_engines"],
+                "verapdf": capabilities["verapdf"],
+                "vp_checked_files": capabilities["vp_checked_files"],
+                "vp_pass_files": capabilities["vp_pass_files"],
+                "vp_fail_files": capabilities["vp_fail_files"],
+                "vp_error_files": capabilities["vp_error_files"],
+            }
+            if scan_id:
+                index_entry["scan_id"] = scan_id
+            report_index.insert(0, index_entry)
             index_path.write_text(
                 json.dumps(report_index, indent=2, default=str), encoding="utf-8"
             )
@@ -2726,6 +2747,12 @@ def main(
           "comparison": archive_comparison,
           "files": archive_entries,
         }
+        if scan_id:
+            archive_json_data["scan"] = {
+                "id": scan_id,
+                "engine": engine_filter,
+                "site": site_filter,
+            }
         pages_json.write_text(
           json.dumps(archive_json_data, indent=2, default=str),
           encoding="utf-8",
@@ -2882,9 +2909,9 @@ if __name__ == "__main__":  # pragma: no cover
         "--issue-url",
         default="",
         help=(
-            "URL of the GitHub issue comment for this scan "
+            "URL of the GitHub issue for this scan "
             "(shown as a link in the reports index, e.g. "
-            "https://github.com/owner/repo/issues/42#issuecomment-12345)"
+            "https://github.com/owner/repo/issues/42)"
         ),
     )
     parser.add_argument(
@@ -2915,6 +2942,14 @@ if __name__ == "__main__":  # pragma: no cover
             "When set, HTML report links include ?lang=<value>."
         ),
     )
+    parser.add_argument(
+        "--scan-id",
+        default=None,
+        help=(
+            "Stable scan identity written to report JSON and the archive index. "
+            "Used to verify that a report belongs to the request being closed."
+        ),
+    )
     args = parser.parse_args()
     main(
         manifest_path=args.manifest,
@@ -2931,4 +2966,5 @@ if __name__ == "__main__":  # pragma: no cover
         spot_check_file=args.spot_check_file,
         engine_filter=args.engine,
         default_lang=args.default_lang,
+        scan_id=args.scan_id,
     )

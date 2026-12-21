@@ -12,6 +12,13 @@ name: "4 - Rescue Abandoned Scans"
 #                The cleanup step in analyse.yml or process_scan_queue.yml
 #                may have failed to remove the in-progress label.
 #                Action: silently remove the stale scan-in-progress label.
+#
+#   Stranded   – has scan-partial, scan-publication-pending, or scan-queued,
+#                is older than stale_hours, and no scan worker is active.
+#                Action: post one non-closing reminder; never claim completion.
+#
+# Classification is deferred whenever a crawl, analysis, or queue run is queued
+# or in progress.  Dry-run is the default; writes require dry_run=false.
 
 on:
   workflow_dispatch:
@@ -25,13 +32,13 @@ on:
         type: string
       dry_run:
         description: >
-          Report what would be done without making any changes (default: false)
+          Report what would be done without making any changes (default: true)
         required: false
-        default: "false"
+        default: "true"
         type: choice
         options:
-          - "false"
           - "true"
+          - "false"
 
   # schedule:
     # Run once a day at 06:00 UTC to catch scans abandoned overnight.
@@ -39,6 +46,7 @@ on:
 
 permissions:
   issues: write
+  actions: read
 
 jobs:
   # ---------------------------------------------------------------------------
@@ -52,6 +60,8 @@ jobs:
       label_drift:  ${{ steps.classify.outputs.label_drift }}
       abandoned_count:   ${{ steps.classify.outputs.abandoned_count }}
       label_drift_count: ${{ steps.classify.outputs.label_drift_count }}
+      stranded:          ${{ steps.classify.outputs.stranded }}
+      stranded_count:    ${{ steps.classify.outputs.stranded_count }}
       dry_run: ${{ steps.classify.outputs.dry_run }}
 
     steps:
@@ -60,7 +70,7 @@ jobs:
         uses: actions/github-script@v9
         env:
           STALE_HOURS: ${{ inputs.stale_hours || '3' }}
-          DRY_RUN:     ${{ inputs.dry_run || 'false' }}
+          DRY_RUN:     ${{ inputs.dry_run || 'true' }}
         with:
           script: |
             const staleHours = parseFloat(process.env.STALE_HOURS) || 3;
@@ -68,55 +78,95 @@ jobs:
             const now        = Date.now();
             const staleMs    = staleHours * 60 * 60 * 1000;
 
-            core.info(`Scanning for issues stuck in scan-in-progress for >${staleHours}h (dry_run=${dryRun})`);
+            core.info(`Scanning for scan requests needing reconciliation (stale threshold ${staleHours}h, dry_run=${dryRun})`);
 
-            // Fetch every open issue that carries scan-in-progress.
-            const issues = await github.paginate(
+            // Scan state lives in labels set by the shared lifecycle decision.
+            // Only open one-time scan requests belong to this automation.
+            const allIssues = await github.paginate(
               github.rest.issues.listForRepo,
               {
                 owner:    context.repo.owner,
                 repo:     context.repo.repo,
                 state:    'open',
-                labels:   'scan-in-progress',
                 per_page: 100,
               }
             );
+            const scanIssues = allIssues.filter(i =>
+              !i.pull_request &&
+              (i.title.startsWith('SCAN:') || i.title.startsWith('PDF-CRAWL:'))
+            );
 
-            // Filter out PRs (they can carry labels too).
-            const scanIssues = issues.filter(i => !i.pull_request);
+            // Read actual Actions run state.  If any scan worker is queued or
+            // running, defer staleness decisions until a later reconciliation
+            // instead of racing an active job.  Failure to read run state also
+            // fails closed by deferring.
+            let activeScanWorkers = 0;
+            try {
+              for (const status of ['queued', 'in_progress']) {
+                const { data } = await github.rest.actions.listWorkflowRunsForRepo({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  status,
+                  per_page: 100,
+                });
+                activeScanWorkers += data.workflow_runs.filter(run =>
+                  /^(1 - Crawl Site for PDFs|2 - Analyse PDFs for Accessibility|3 - Process Scan Queue)$/.test(run.name)
+                ).length;
+              }
+            } catch (err) {
+              core.warning(`Could not read active Actions runs; deferring staleness classification: ${err.message}`);
+              activeScanWorkers = 1;
+            }
+            core.info(`Active scan workflow runs observed: ${activeScanWorkers}`);
 
             const abandoned   = [];
             const labelDrift  = [];
+            const stranded    = [];
+            const activeStateLabels = ['scan-in-progress', 'scan-partial', 'scan-publication-pending', 'scan-queued'];
 
             for (const issue of scanIssues) {
               const labels = issue.labels.map(l => l.name);
-              const hasComplete = labels.includes('scan-complete');
-              const hasFailed   = labels.includes('scan-failed');
+              if (!activeStateLabels.some(label => labels.includes(label))) continue;
+
+              const hasInProgress = labels.includes('scan-in-progress');
+              const hasTerminal = labels.some(label => ['scan-complete', 'scan-failed', 'scan-cancelled'].includes(label));
               const updatedAt   = new Date(issue.updated_at).getTime();
               const ageMs       = now - updatedAt;
+              const ageH        = (ageMs / 3600000).toFixed(1);
 
-              if (hasComplete) {
-                // Label-drift: scan finished but scan-in-progress was not removed.
+              if (hasInProgress && hasTerminal) {
+                // Label-drift: a finished scan left scan-in-progress behind.
                 labelDrift.push(issue.number);
-                core.info(`#${issue.number} label-drift (scan-complete present)`);
-              } else if (!hasFailed && ageMs > staleMs) {
-                // Truly abandoned: no completion or failure signal, stale for too long.
-                abandoned.push(issue.number);
-                const ageH = (ageMs / 3600000).toFixed(1);
-                core.info(`#${issue.number} abandoned (${ageH}h since last update, threshold ${staleHours}h)`);
-              } else {
-                // Still within the grace period – leave it alone.
-                const ageH = (ageMs / 3600000).toFixed(1);
+                core.info(`#${issue.number} label-drift (terminal state present)`);
+                continue;
+              }
+              if (hasTerminal) continue;
+
+              if (ageMs <= staleMs) {
                 core.info(`#${issue.number} still within grace period (${ageH}h old) – skipping`);
+                continue;
+              }
+              if (activeScanWorkers > 0) {
+                core.info(`#${issue.number} stale state observed but active scan worker(s) exist – deferring`);
+                continue;
+              }
+              if (hasInProgress) {
+                abandoned.push(issue.number);
+                core.info(`#${issue.number} abandoned in-progress (${ageH}h since last update)`);
+              } else {
+                stranded.push(issue.number);
+                const state = labels.filter(label => ['scan-partial', 'scan-publication-pending', 'scan-queued'].includes(label)).join(', ');
+                core.info(`#${issue.number} stranded (${state}; ${ageH}h since last update)`);
               }
             }
 
-            core.info(`Results: ${abandoned.length} abandoned, ${labelDrift.length} label-drift`);
-
+            core.info(`Results: ${abandoned.length} abandoned, ${stranded.length} stranded, ${labelDrift.length} label-drift`);
             core.setOutput('abandoned',          JSON.stringify(abandoned));
             core.setOutput('label_drift',        JSON.stringify(labelDrift));
+            core.setOutput('stranded',           JSON.stringify(stranded));
             core.setOutput('abandoned_count',    String(abandoned.length));
             core.setOutput('label_drift_count',  String(labelDrift.length));
+            core.setOutput('stranded_count',     String(stranded.length));
             core.setOutput('dry_run',            String(dryRun));
 
   # ---------------------------------------------------------------------------
@@ -240,3 +290,75 @@ jobs:
         if: needs.find.outputs.dry_run == 'true'
         run: |
           echo "[dry-run] Would mark issue #${{ matrix.issue_number }} as scan-failed and post retry instructions"
+
+  # ---------------------------------------------------------------------------
+  # Job 4: report stranded partial/publication/queued states without closing
+  # ---------------------------------------------------------------------------
+  report_stranded:
+    needs: find
+    if: needs.find.outputs.stranded_count != '0'
+    runs-on: ubuntu-latest
+
+    strategy:
+      max-parallel: 1
+      matrix:
+        issue_number: ${{ fromJson(needs.find.outputs.stranded) }}
+
+    steps:
+      - name: Report stranded scan state once
+        if: needs.find.outputs.dry_run != 'true'
+        uses: actions/github-script@v9
+        env:
+          ISSUE_NUMBER: ${{ matrix.issue_number }}
+          STALE_HOURS:  ${{ inputs.stale_hours || '3' }}
+          RESCUE_RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        with:
+          script: |
+            const issueNumber = parseInt(process.env.ISSUE_NUMBER, 10);
+            const staleHours = process.env.STALE_HOURS || '3';
+            const rescueRunUrl = process.env.RESCUE_RUN_URL;
+            const marker = `<!-- pdf-crawler-rescue: ${issueNumber} -->`;
+
+            const { data: issue } = await github.rest.issues.get({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: issueNumber,
+            });
+            if (issue.state !== 'open') return;
+
+            const comments = await github.paginate(github.rest.issues.listComments, {
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: issueNumber,
+              per_page: 100,
+            });
+            if (comments.some(comment => (comment.body || '').includes(marker))) {
+              core.info(`#${issueNumber}: stranded-state reminder already exists`);
+              return;
+            }
+
+            const labels = issue.labels.map(label => label.name);
+            const state = labels.find(label => ['scan-partial', 'scan-publication-pending', 'scan-queued'].includes(label)) || 'scan-in-progress';
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: issueNumber,
+              body: [
+                `⚠️ **Scan needs attention** for \`${issue.title.replace(/^(SCAN:|PDF-CRAWL:)\s*/, '')}\`.`,
+                ``,
+                `This one-time scan still has the \`${state}\` label after ${staleHours} hours,`,
+                `and no scan workflow was active when the rescue check ran.`,
+                `**No completion is claimed.** The latest report may cover only part of the requested work.`,
+                ``,
+                `Review the latest [workflow run](${rescueRunUrl}) and report links, then start a`,
+                `fresh scan request when ready. This reminder does not close or re-run the scan.`,
+                ``,
+                marker,
+              ].join('\n'),
+            });
+            core.info(`#${issueNumber}: posted one stranded-state reminder`);
+
+      - name: Dry-run log (stranded)
+        if: needs.find.outputs.dry_run == 'true'
+        run: |
+          echo "[dry-run] Issue #${{ matrix.issue_number }} is stranded in a partial, publication-pending, or queued state; would post one non-closing reminder"

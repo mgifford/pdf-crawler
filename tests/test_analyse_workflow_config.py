@@ -1,50 +1,128 @@
-"""Regression checks for analyse workflow auto-continue wiring.
+"""Regression checks for the Phase 0 analyse-workflow lifecycle wiring."""
 
-These tests validate critical snippets in `.github/workflows/analyse.yml`
-so partial-scan continuation does not regress silently.
-"""
+from __future__ import annotations
 
 from pathlib import Path
+from typing import Any, Dict
+
+import yaml
 
 
 REPO_ROOT = Path(__file__).parent.parent
 ANALYSE_WORKFLOW = REPO_ROOT / ".github" / "workflows" / "analyse.yml"
 
 
+def _workflow() -> Dict[str, Any]:
+    return yaml.safe_load(ANALYSE_WORKFLOW.read_text(encoding="utf-8"))
+
+
 def _workflow_text() -> str:
     return ANALYSE_WORKFLOW.read_text(encoding="utf-8")
 
 
-def test_workflow_dispatch_inputs_include_auto_continue_fields():
-    """workflow_dispatch must accept issue metadata for continuation runs."""
-    content = _workflow_text()
-    assert "issue_number:" in content
-    assert "continue_attempt:" in content
-    assert "scan_language:" in content
+def _steps(job: str) -> Dict[str, Dict[str, Any]]:
+    return {
+        step["name"]: step
+        for step in _workflow()["jobs"][job]["steps"]
+        if "name" in step
+    }
 
 
-def test_meta_step_reads_dispatch_continue_attempt():
-    """Read scan metadata step must parse and export continue_attempt."""
-    content = _workflow_text()
-    assert "DISPATCH_CONTINUE_ATTEMPT" in content
-    assert "continue_attempt=$CONTINUE_ATTEMPT" in content
+def _dispatch_inputs() -> Dict[str, Any]:
+    data = _workflow()
+    trigger = data.get("on", data.get(True))
+    return trigger["workflow_dispatch"]["inputs"]
 
 
-def test_auto_continue_step_dispatches_follow_up_analysis():
-    """Partial scans should dispatch analyse.yml with incremented attempt."""
-    content = _workflow_text()
-    assert "name: Auto-continue partial scan" in content
-    assert "workflow_id: 'analyse.yml'" in content
-    assert "continue_attempt: String(nextAttempt)" in content
-    assert "MAX_CONTINUE_ATTEMPTS" in content
-    assert 'MAX_CONTINUE_ATTEMPTS: "5"' in content
+def test_workflow_dispatch_inputs_include_original_crawl_and_continuation_fields():
+    inputs = _dispatch_inputs()
+    assert "crawl_run_id" in inputs
+    assert "issue_number" in inputs
+    assert "continue_attempt" in inputs
+    assert "scan_language" in inputs
+    assert "max_pdfs" in inputs
+    assert "run_verapdf" in inputs
 
 
-def test_issue_closure_allows_dispatch_runs_with_issue_number():
-    """Close-issue step should no longer require workflow_run events."""
-    content = _workflow_text()
-    close_step_header = "- name: Close issue after scan and report"
-    assert close_step_header in content
-    close_step_chunk = content.split(close_step_header, 1)[1].split("- name:", 1)[0]
-    assert "steps.meta.outputs.issue_number != ''" in close_step_chunk
-    assert "github.event_name == 'workflow_run'" not in close_step_chunk
+def test_both_artifact_downloads_use_the_original_crawl_run_id():
+    steps = _steps("analyse")
+    for name in ("Download crawled PDFs artifact", "Download scan metadata artifact"):
+        with_ = steps[name]["with"]
+        assert with_["run-id"] == "${{ steps.source.outputs.crawl_run_id }}"
+        assert with_["name"].endswith("${{ steps.source.outputs.crawl_run_id }}")
+        assert "workflow_run.id" not in with_["run-id"]
+
+
+def test_source_run_id_is_resolved_for_workflow_run_and_dispatch():
+    source = _steps("analyse")["Resolve original crawl run ID"]
+    env = source["env"]
+    assert env["WORKFLOW_RUN_ID"] == "${{ github.event.workflow_run.id }}"
+    assert env["DISPATCH_CRAWL_RUN_ID"] == "${{ github.event.inputs.crawl_run_id }}"
+    assert "crawl_run_id=$SOURCE_RUN_ID" in source["run"]
+
+
+def test_request_metadata_is_validated_against_trigger_identity():
+    step = _steps("analyse")["Validate scan request metadata"]
+    assert "scripts/scan_lifecycle.py validate-request" in step["run"]
+    assert "EXPECTED_CRAWL_RUN_ID" in step["env"]
+    assert "EXPECTED_ISSUE_NUMBER" in step["env"]
+    assert "scan-meta/request.json" in step["run"]
+    assert "must not be closed" in step["run"]
+
+
+def test_frozen_work_list_is_validated_before_analysis():
+    steps = _steps("analyse")
+    assert "Validate frozen scan work list" in steps
+    assert "scripts/scan_lifecycle.py validate-work" in steps["Validate frozen scan work list"]["run"]
+
+
+def test_analysis_and_closure_use_shared_lifecycle_not_site_totals():
+    text = _workflow_text()
+    steps = _steps("analyse")
+    assert "Classify scan lifecycle" in steps
+    assert "Apply lifecycle decision to the issue" in steps
+    assert "scripts/scan_lifecycle.py classify" in steps["Classify scan lifecycle"]["run"]
+    assert "scripts/scan_lifecycle.py apply" in steps["Apply lifecycle decision to the issue"]["run"]
+    assert "Auto-continue partial scan" not in steps
+    assert "Close issue after scan and report" not in steps
+    assert "site_pending" not in text
+    assert "workflow_id: 'analyse.yml'" not in text
+
+
+def test_report_generation_carries_scan_identity_and_issue_link():
+    step = _steps("analyse")["Generate accessibility reports"]
+    assert '--scan-id "$SCAN_ID"' in step["run"]
+    assert '--issue-url "$ISSUE_URL"' in step["run"]
+    assert step["env"]["SCAN_ID"] == "${{ steps.meta.outputs.scan_id }}"
+    assert "steps.comment.outputs.comment_url" not in _workflow_text()
+
+
+def test_publication_failure_is_reported_to_closure_decision_without_ours_merge():
+    step = _steps("analyse")["Commit updated manifest and reports"]
+    assert "published=$PUBLISHED" in step["run"]
+    classify = _steps("analyse")["Classify scan lifecycle"]
+    assert "steps.publish_reports.outputs.published" in classify["env"]["PUBLICATION_STATUS"]
+    assert "merge --no-edit -X ours" not in step["run"]
+    assert "git rebase \"origin/$GIT_BRANCH\"" in step["run"]
+
+
+def test_artifacts_are_uploaded_even_when_publication_or_finalisation_fails():
+    step = _steps("analyse")["Upload accessibility report as artifact"]
+    assert step["if"] == "always()"
+    assert "scan-meta/" in step["with"]["path"]
+
+
+def test_non_scan_display_titles_do_not_enter_analysis_job():
+    condition = _workflow()["jobs"]["analyse"]["if"]
+    assert "github.event.workflow_run.display_title" in condition
+    assert "SCAN:" in condition
+    assert "PDF-CRAWL:" in condition
+    assert "github.event.workflow_run.event == 'workflow_dispatch'" in condition
+
+
+def test_cancellation_marks_scan_cancelled_instead_of_claiming_completion():
+    text = _workflow_text()
+    assert "Handle analysis cancellation" in text
+    assert "scan-cancelled" in text
+    assert "No completion is claimed" in text
+    assert "Close and reopen this issue" not in text

@@ -25,7 +25,7 @@ This directory stores the outputs produced by the crawl and analysis workflows.
 
 | Value | Meaning |
 |-------|---------|
-| `pending` | Discovered but not yet analysed.  If the downloaded PDF file is no longer available (e.g. the GitHub Actions artifact expired after 90 days or the crawl was interrupted), the entry is counted as *stale* and skipped for that analysis pass.  Stale entries are cleared on the next successful crawl. |
+| `pending` | Discovered but not yet analysed.  If the downloaded PDF file is no longer available, the entry stays `pending`; it is a missing input, not an analysis failure.  The workflow leaves it pending and reports an incomplete scan.  Crawl artifacts are retained for 24 hours and restored for automatic continuations. |
 | `analysed` | Successfully analysed; results are stored in `report`. |
 | `error` | Analysis was attempted but failed; details are in `errors`. |
 
@@ -119,3 +119,25 @@ For ML-powered classification, see
 
 This allows the same unchanged PDF to be skipped for an engine that has already
 analysed it, while still allowing analysis by another engine for comparison.
+
+### Scan identity in JSON and archive metadata
+
+Reports generated for a GitHub issue use a stable scan ID such as
+`issue-309-crawl-123456`.  The ID combines the issue number with the original
+crawl run and is reused by every automatic continuation of that crawl.
+
+When `generate_report.py` receives `--scan-id`, `report.json` and each archived
+JSON report include:
+
+```json
+"scan": {
+  "id": "issue-309-crawl-123456",
+  "engine": "bloom",
+  "site": "example.com"
+}
+```
+
+The same `scan_id` is added to the matching `docs/reports/index.json` entry.
+These fields are additive: existing report consumers and legacy direct links
+remain unchanged.  Older reports without these fields have unknown scan
+provenance and are not migrated automatically.

@@ -4,6 +4,7 @@
 # pylint: disable=use-implicit-booleaness-not-comparison,unspecified-encoding
 # pylint: disable=unused-import,unused-variable
 
+import json
 import sys
 from pathlib import Path
 
@@ -244,8 +245,8 @@ def _pending_entry_no_file(url: str, site: str, crawled_at: str) -> dict:
     }
 
 
-def test_file_not_found_produces_error_status(tmp_path, capsys):
-    """A pending entry whose file is missing must be marked as error with diagnostics."""
+def test_file_not_found_leaves_entry_pending(tmp_path, capsys):
+    """Missing inputs remain pending instead of becoming analysis errors."""
     from manifest import save_manifest, load_manifest
 
     url = "https://a.com/missing.pdf"
@@ -260,12 +261,12 @@ def test_file_not_found_produces_error_status(tmp_path, capsys):
     )
 
     entries = load_manifest(manifest_path)
-    assert entries[0]["status"] == "error"
-    # Error message should include the local path
-    assert any("missing.pdf" in str(e) for e in entries[0]["errors"])
+    assert entries[0]["status"] == "pending"
+    assert entries[0]["errors"] == []
 
     out = capsys.readouterr().out
     assert "SKIP (file not found)" in out
+    assert "missing input" in out
     # crawled_at date should appear in the output
     assert "2024-01-01" in out
 
@@ -291,8 +292,34 @@ def test_file_not_found_summary_shows_count(tmp_path, capsys):
     assert "File not found: 2" in out
 
 
-def test_max_age_days_marks_old_entry_as_stale(tmp_path, capsys):
-    """Entries older than max_age_days whose file is missing should be marked stale."""
+def test_missing_inputs_are_reported_machine_readably(tmp_path, monkeypatch):
+    """Missing inputs must be reported separately from analysis errors."""
+    from manifest import save_manifest
+    import pdf_analyser as analyser
+
+    entry = _pending_entry_no_file(
+        "https://a.com/missing.pdf", "a.com", "2024-01-01T00:00:00+00:00"
+    )
+    manifest_path = tmp_path / "manifest.yaml"
+    save_manifest([entry], manifest_path)
+    missing_report = tmp_path / "missing_inputs.json"
+    monkeypatch.setattr(analyser, "MISSING_INPUTS_FILE", str(missing_report))
+    monkeypatch.setattr(analyser, "STALE_COUNT_FILE", str(tmp_path / "stale.txt"))
+
+    analyser_main(
+        manifest_path=str(manifest_path),
+        crawled_dir=str(tmp_path),
+        keep_files=True,
+    )
+
+    report = json.loads(missing_report.read_text(encoding="utf-8"))
+    assert report["count"] == 1
+    assert report["items"][0]["url"] == "https://a.com/missing.pdf"
+    assert report["items"][0]["stale"] is False
+
+
+def test_max_age_days_counts_old_missing_entry_as_stale(tmp_path, capsys):
+    """Old missing inputs are counted as stale but stay pending, not errors."""
     from manifest import save_manifest, load_manifest
     from datetime import datetime, timezone, timedelta
 
@@ -310,9 +337,8 @@ def test_max_age_days_marks_old_entry_as_stale(tmp_path, capsys):
     )
 
     entries = load_manifest(manifest_path)
-    assert entries[0]["status"] == "error"
-    # Error message should mention "stale"
-    assert any("stale" in str(e).lower() for e in entries[0]["errors"])
+    assert entries[0]["status"] == "pending"
+    assert entries[0]["errors"] == []
 
     out = capsys.readouterr().out
     assert "stale" in out.lower()
@@ -431,7 +457,7 @@ def test_max_age_days_recent_entry_keeps_normal_message(tmp_path, capsys):
     )
 
     entries = load_manifest(manifest_path)
-    assert entries[0]["status"] == "error"
+    assert entries[0]["status"] == "pending"
 
     out = capsys.readouterr().out
     # Should NOT use the stale label for a recent entry
@@ -529,9 +555,9 @@ def test_max_files_file_not_found_does_not_count(tmp_path):
     assert by_url["https://a.com/real.pdf"]["status"] != "pending", \
         "Real file should have been analysed despite max_files=1 and two preceding misses"
 
-    # Both missing entries should be marked as error
-    assert by_url["https://a.com/gone1.pdf"]["status"] == "error"
-    assert by_url["https://a.com/gone2.pdf"]["status"] == "error"
+    # Missing inputs remain pending; they are not analysis failures or results.
+    assert by_url["https://a.com/gone1.pdf"]["status"] == "pending"
+    assert by_url["https://a.com/gone2.pdf"]["status"] == "pending"
 
 
 def test_max_files_none_is_unlimited(tmp_path):

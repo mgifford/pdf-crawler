@@ -12,8 +12,9 @@ No servers to deploy, no accounts to configure, no software to install.
    creates a GitHub issue titled `SCAN: https://…` with a single click.
 2. GitHub Actions crawls the site for up to one hour, analyses every PDF it
    finds, and posts the full results as a comment on that issue.
-3. The issue is **automatically closed** once the report is ready.  The report
-   is **public**.  Reopen the issue any time to re-run the scan.
+3. The issue is **automatically closed** once the complete, verified report is
+   published.  The report is **public**.  Reopen the issue any time to request
+   a fresh scan.
 
 ---
 
@@ -144,8 +145,8 @@ with the issue title pre-filled as `SCAN: https://…` — just click
 *Submit new issue* to start the crawl.
 
 The `SCAN:` prefix triggers the *Crawl Site for PDFs* workflow automatically.
-The workflow will post a comment when the crawl starts and another comment with
-the full accessibility report links when analysis is complete.
+The workflow will post a comment when the crawl starts and a status comment
+with the current report links after each analysis pass.
 
 > **Note:** Issues are processed when **opened** or **reopened**.  Editing the
 > issue body will not re-trigger a scan, so there is no risk of accidental
@@ -165,44 +166,59 @@ can happen when many issues are opened at the same time and GitHub's
 `workflow_run` event queue becomes saturated.  The scan then appears stuck with
 a `scan-in-progress` label indefinitely.
 
-The **4 – Rescue Abandoned Scans** workflow detects these stuck issues
-automatically:
+The **4 – Rescue Abandoned Scans** workflow can be triggered manually via
+**Actions → 4 – Rescue Abandoned Scans → Run workflow**.  Its scheduled trigger
+is currently disabled, and **dry-run is the default**: a normal manual run only
+reports what it would change.  Writes require explicitly setting `dry_run` to
+`false`.  The workflow only considers open `SCAN:` / `PDF-CRAWL:` issues and
+leaves ordinary development issues alone.
 
-* It runs **every day at 06:00 UTC**.
-* It can also be triggered manually via
-  **Actions → 4 – Rescue Abandoned Scans → Run workflow**.
-* Any issue that has been in `scan-in-progress` for more than **3 hours**
-  without a `scan-complete` or `scan-failed` label is marked `scan-failed`
-  and a comment is posted explaining what happened and how to retry.
-* Issues that carry *both* `scan-in-progress` and `scan-complete` (a stale
-  label left over from an earlier run) are silently tidied up.
+The rescue check reads the actual queued and in-progress Actions runs.  If any
+scan worker is active, it defers staleness decisions instead of racing it.  It
+also considers `scan-partial`, `scan-publication-pending`, and `scan-queued`
+requests, not only `scan-in-progress`.  With `dry_run: false` it can mark a
+stale in-progress runner as `scan-failed`, and posts one non-closing reminder
+for a stranded partial/publication/queued request.  It never launches scans or
+closes issues.  Per-scan leases and durable attempt state remain Phase 1 work.
 
 #### Partial scans (`scan-partial`)
 
-After an initial crawl, the analyser processes up to 200 PDFs per run and will
-automatically re-queue itself up to **5 times**.  If the site has more than
-~1 000 pending PDFs, or if many entries are *stale* (their downloaded files
-expired before they could be analysed), the scan will pause with a `scan-partial`
-label and a comment that reads "Partial scan paused after 5 automatic
-continuation attempts."
+After an initial crawl, the analyser processes up to 200 PDFs per run.  The
+crawl freezes the pending work list for the requested engine, and every
+automatic continuation restores the **original crawl run's** metadata and PDF
+artifact.  The original crawl run ID is carried with the continuation, so a
+clean runner sees the same inputs.  Up to **5** automatic continuation passes
+are dispatched.
 
-To continue: **close and reopen the issue** to trigger a fresh crawl.  The
-fresh crawl re-downloads all PDFs, clears stale entries, and resets the
-continuation counter to 0.
+The status is calculated from that frozen work list, the selected engine, and
+the matching report — not from the cumulative site report totals.  A worker
+batch limit is not completion: if PDFs remain pending or have analysis errors,
+the issue keeps the `scan-partial` label and stays open.  It becomes
+`scan-complete` and is closed only after every work item is analysed and the
+matching report has been published successfully.
 
-> **Note:** Increasing the `Number:` limit in the issue body is not enough on
-> its own — stale entries must be cleared by re-crawling.
+Crawl artifacts are retained for **24 hours**.  They are reused by automatic
+continuations, not kept indefinitely.  If the artifact has expired, pending
+inputs stay pending: they are not turned into accessibility findings or
+analysis errors.  After the automatic continuation budget is used, submit a
+fresh scan request (or get a maintainer to recover it) rather than repeatedly
+closing and reopening the issue.
 
 #### Issue lifecycle
 
 | Label | Meaning |
 |-------|---------|
+| `scan-queued` | The manual queue has selected the request |
 | `scan-in-progress` | Crawl or analysis is currently running |
-| `scan-failed` | The crawl workflow failed; reopen the issue to retry |
-| `scan-partial` | Analysis ran but PDFs remain pending; close and reopen to re-crawl |
-| `scan-complete` | Analysis finished and reports have been generated |
+| `scan-partial` | Work remains; a retry may be queued, or the retry budget is exhausted |
+| `scan-publication-pending` | Reports were generated but could not be published |
+| `scan-failed` | The crawl or discovery could not complete; no successful scan is claimed |
+| `scan-cancelled` | Execution was cancelled; the request is not complete |
+| `scan-complete` | Every frozen work item completed and the matching report was verified and published |
 
-Issues are **automatically closed** once the accessibility report is posted.
+Issues are **automatically closed** only after the completion checks above
+pass.  Pending, errored, cancelled, and publication-pending scans remain open.
+Manual closure is preserved and is never reopened by an old worker.
 
 ### 2 – Submit a crawl manually
 
@@ -219,7 +235,10 @@ Go to **Actions → 1 – Crawl Site for PDFs → Run workflow** and enter the U
 you want to crawl.
 
 Once the crawl finishes, the *2 – Analyse PDFs for Accessibility* workflow
-starts automatically.  You can also trigger it manually.
+starts automatically.  A manual analysis dispatch must supply the original
+`crawl_run_id`; the validated metadata artifact is authoritative for the site,
+limits, engine, veraPDF setting, and language.  A manual dispatch without that
+artifact fails closed instead of analysing an empty or mismatched scope.
 
 ---
 
@@ -277,12 +296,11 @@ Repeat this process until the crawl completes within the time limit.
 * **Large PDFs slow analysis** – even a crawl of 50 pages can time out during
   the *Analyse PDFs* step if the individual files are very large.  The
   `scan-failed` label signals an analysis failure; reopen the issue to retry.
-* **Stale entries** – If analysis pauses and the workflow logs show a non-zero
-  `STALE_COUNT`, those are manifest entries from a previous crawl whose PDF
-  files are no longer available (artifact retention is 90 days).  Stale entries
-  count against the 200-PDF-per-pass limit but can never be resolved without a
-  fresh crawl.  If `NEEDS_RECRAWL: true` appears in the logs, close and reopen
-  the issue to trigger a fresh crawl.
+* **Missing inputs** – If the workflow logs show `File not found`, those
+  pending records were not in the restored artifact.  They remain pending, do
+  not count against the 200-PDF-per-pass limit, and are not recorded as
+  analysis errors.  Crawl artifacts are retained for 24 hours.  After that,
+  start a fresh scan request rather than retrying an expired artifact.
 * **Sequential queue** – if multiple scans are queued, use
   **Actions → 3 – Process Scan Queue** to run them one-at-a-time instead of
   triggering them all simultaneously.
@@ -294,9 +312,9 @@ Repeat this process until the crawl completes within the time limit.
 | Workflow | File | Trigger |
 |----------|------|---------|
 | Crawl Site for PDFs | `.github/workflows/crawl.yml` | Manual dispatch or issue opened/reopened with `SCAN:` title (legacy: `PDF-CRAWL:`) |
-| Analyse PDFs for Accessibility | `.github/workflows/analyse.yml` | After crawl succeeds, or manual dispatch |
+| Analyse PDFs for Accessibility | `.github/workflows/analyse.yml` | After a recognised scan crawl succeeds, or manual dispatch with the original `crawl_run_id` |
 | Process Scan Queue | `.github/workflows/process_scan_queue.yml` | Manual dispatch |
-| Rescue Abandoned Scans | `.github/workflows/rescue_abandoned_scans.yml` | Daily at 06:00 UTC, or manual dispatch |
+| Rescue Abandoned Scans | `.github/workflows/rescue_abandoned_scans.yml` | Manual dispatch (dry-run by default; scheduled trigger currently disabled) |
 
 ---
 
@@ -434,6 +452,7 @@ to have been applied to this repository:
 | GPT-4-class models via Copilot Chat | GitHub / OpenAI | Content drafting, structural editing, documentation |
 | Claude (Anthropic) | Anthropic via GitHub Copilot Coding Agent | Automated issue resolution and code changes via the GitHub Copilot coding agent |
 | Claude Code | Anthropic | Diagnosing and fixing report bugs, with tests, reviewed in pull requests |
+| DeepSeek Harness (deepseek-flash) | DeepSeek | Phase 0 scan lifecycle implementation, regression tests and documentation |
 
 Each use involved human review and editing before the output was merged.
 
