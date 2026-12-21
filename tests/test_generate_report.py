@@ -154,6 +154,38 @@ def test_issue_comment_contains_crawl_url():
     assert "`https://example.com`" in comment
 
 
+def test_issue_comment_partial_heading_does_not_claim_completion():
+    entries = [
+        _make_entry("https://example.com/done.pdf"),
+        _make_entry("https://example.com/waiting.pdf", status="pending"),
+    ]
+    comment = generate_issue_comment(
+        entries,
+        crawl_url="https://example.com",
+        pages_base="",
+        run_url="",
+    )
+    assert "Accessibility analysis incomplete" in comment
+    assert "partial report" in comment
+    assert "Accessibility analysis complete" not in comment
+
+
+def test_issue_comment_error_heading_does_not_claim_completion():
+    entries = [
+        _make_entry("https://example.com/done.pdf"),
+        _make_entry("https://example.com/failed.pdf", status="error"),
+    ]
+    comment = generate_issue_comment(
+        entries,
+        crawl_url="https://example.com",
+        pages_base="",
+        run_url="",
+    )
+    assert "Accessibility analysis incomplete" in comment
+    assert "not a complete report" in comment
+    assert "Accessibility analysis complete" not in comment
+
+
 def test_issue_comment_summary_counts():
     entries = [
         _make_entry("https://a.com/1.pdf", accessible=True),
@@ -1662,6 +1694,40 @@ def test_generate_main_writes_issue_comment_file(tmp_path):
     assert comment_path.exists()
     comment = comment_path.read_text(encoding="utf-8")
     assert comment.startswith("📊 **Accessibility analysis complete**")
+
+
+def test_generate_main_writes_scan_identity_to_report_and_index(tmp_path):
+    """The report and its index entry must carry the exact scan ID."""
+    from manifest import save_manifest
+
+    entries = [_make_entry("https://example.com/doc.pdf", site="example.com")]
+    manifest_path = tmp_path / "manifest.yaml"
+    save_manifest(entries, manifest_path)
+
+    report_dir = tmp_path / "reports"
+    html_dir = tmp_path / "docs"
+    archive_dir = html_dir / "reports"
+
+    generate_main(
+        manifest_path=str(manifest_path),
+        report_dir=str(report_dir),
+        site_filter="example.com",
+        html_dir=str(html_dir),
+        archive_dir=str(archive_dir),
+        engine_filter="original",
+        scan_id="issue-42-crawl-1001",
+        issue_url="https://github.com/owner/repo/issues/42",
+    )
+
+    report = json.loads((report_dir / "report.json").read_text(encoding="utf-8"))
+    assert report["scan"] == {
+        "id": "issue-42-crawl-1001",
+        "engine": "original",
+        "site": "example.com",
+    }
+    index = json.loads((archive_dir / "index.json").read_text(encoding="utf-8"))
+    assert index[0]["scan_id"] == "issue-42-crawl-1001"
+    assert index[0]["issue_url"].endswith("/issues/42")
 
 
 # ---------------------------------------------------------------------------

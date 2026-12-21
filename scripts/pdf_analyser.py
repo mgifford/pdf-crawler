@@ -27,6 +27,7 @@ References
 
 from __future__ import annotations
 
+import json
 import multiprocessing
 import re
 import shutil
@@ -74,6 +75,8 @@ DEADLINE_DATE_STR = "2018-09-23T00:00:00+02:00"
 # Path where main() writes the stale entry count after each run, so that the
 # calling workflow can check it without parsing stdout.
 STALE_COUNT_FILE = "/tmp/pdf_analyser_stale.txt"
+# Machine-readable details of pending records whose local input was unavailable.
+MISSING_INPUTS_FILE = "/tmp/pdf_analyser_missing_inputs.json"
 
 # ---------------------------------------------------------------------------
 # Optional veraPDF validation
@@ -981,9 +984,9 @@ def main(
         per_file_timeout: Maximum seconds to spend analysing a single file.
             Uses SIGALRM on POSIX systems; ignored on Windows.
         max_age_days: If set, pending entries older than this many days whose
-            local file is not found are marked as stale errors and skipped.
-            This prevents stale manifest entries from previous runs from
-            generating spurious "file not found" noise.
+            local file is not found are counted as stale and skipped.  They
+            remain pending, because a missing input is a retrieval problem,
+            not an analysis failure or an accessibility result.
         max_files: If set, stop after analysing this many PDF files (entries
             that are skipped as file-not-found, non-PDF, or oversized do not
             count toward this limit).  Useful for bounding the run time when
@@ -1024,7 +1027,7 @@ def main(
     if max_age_days is not None:
         print(
             f"  Stale-entry threshold: entries older than {max_age_days} day(s) "
-            "without a local file will be marked as stale errors and skipped."
+            "without a local file will be counted as stale pending inputs."
         )
     if run_verapdf_check:
         if shutil.which("verapdf"):
@@ -1038,6 +1041,7 @@ def main(
     error_count = 0
     file_not_found_count = 0
     stale_count = 0
+    missing_inputs: List[Dict[str, Any]] = []
     skipped_count = 0
     files_analysed_count = 0
 
@@ -1087,31 +1091,25 @@ def main(
                     f"  SKIP (stale – file not found): {local_path}{age_str}\n"
                     f"    → This pending entry is older than {max_age_days} day(s) and "
                     "its file is no longer on disk.\n"
-                    f"    → It is likely a leftover from a previous crawl run. "
-                    "Marking as stale error."
-                )
-                error_msg = (
-                    f"Stale manifest entry: file not found after {max_age_days}+ days "
-                    f"(crawled_at: {crawled_at}). "
-                    "The file was probably downloaded in a previous run whose "
-                    "crawled_files directory is no longer available."
+                    "    → It remains pending: a missing input is not an analysis error."
                 )
             else:
                 print(
                     f"  SKIP (file not found): {local_path}{age_str}\n"
                     f"    → The file is listed as pending in the manifest but is not "
                     "present on disk.\n"
-                    f"    → This may indicate a failed download, an incomplete artifact "
-                    "transfer, or a stale manifest entry from a prior crawl run."
+                    "    → It remains pending; this is a missing input, not an "
+                    "accessibility result or an analysis failure."
                 )
-                error_msg = (
-                    f"File not found: {local_path}{age_str}. "
-                    "Possible causes: failed download, incomplete artifact transfer, "
-                    "or stale manifest entry from a previous run."
-                )
-
-            entries = mark_error(entries, url, [error_msg], crawler_version=crawler_version)
-            save_manifest(entries, manifest_path)
+            missing_inputs.append(
+                {
+                    "url": url,
+                    "site": site,
+                    "filename": filename,
+                    "crawled_at": crawled_at,
+                    "stale": is_stale,
+                }
+            )
             file_not_found_count += 1
             if is_stale:
                 stale_count += 1
@@ -1268,7 +1266,7 @@ def main(
                 print(f"    → Could not delete {local_path}: {exc}")
 
     print(
-        f"Analysis complete. "
+        f"Analysis pass finished. "
         f"Accessible: {accessible_count}, "
         f"Issues found: {issues_count}, "
         f"Broken: {broken_count}, "
@@ -1292,16 +1290,30 @@ def main(
     if stale_count > 0:
         stale_word = "entry" if stale_count == 1 else "entries"
         print(
-            f"\n  ♻ {stale_count} stale manifest {stale_word} found (pending files "
-            f"older than {max_age_days} day(s) with no local copy).\n"
-            "  These entries are from a previous crawl whose downloaded files are no "
-            "longer available.\n"
-            "  Re-crawl the site to refresh them."
+            f"\n  ♻ {stale_count} stale pending manifest {stale_word} found "
+            f"(older than {max_age_days} day(s) with no local copy).\n"
+            "  They remain pending, not errors, until their input is restored."
         )
 
     # Write stale count to a file so the calling workflow can check it.
     try:
         Path(STALE_COUNT_FILE).write_text(str(stale_count), encoding="utf-8")
+    except OSError:
+        pass
+    try:
+        Path(MISSING_INPUTS_FILE).write_text(
+            json.dumps(
+                {
+                    "schema_version": 1,
+                    "crawled_dir": str(Path(crawled_dir)),
+                    "site": site_filter,
+                    "count": len(missing_inputs),
+                    "items": missing_inputs,
+                },
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
     except OSError:
         pass
 
@@ -1349,10 +1361,10 @@ if __name__ == "__main__":  # pragma: no cover
         type=int,
         default=None,
         help=(
-            "Mark pending entries whose local file is not found and whose "
-            "crawled_at date is older than this many days as stale errors "
-            "(default: disabled). Useful for clearing out stale manifest "
-            "entries from previous crawl runs."
+            "Count pending entries whose local file is not found and whose "
+            "crawled_at date is older than this many days as stale (default: "
+            "disabled). Missing inputs stay pending and are not marked as "
+            "analysis errors."
         ),
     )
     parser.add_argument(

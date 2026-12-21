@@ -127,14 +127,14 @@ patterns in `tests/`.
 | Workflow | File | Trigger |
 |----------|------|---------|
 | Crawl Site for PDFs | `crawl.yml` | Issue opened/reopened with `SCAN:` title, or manual dispatch |
-| Analyse PDFs for Accessibility | `analyse.yml` | After crawl succeeds, or manual dispatch |
+| Analyse PDFs for Accessibility | `analyse.yml` | After a recognised scan crawl succeeds, or manual dispatch with the original `crawl_run_id` |
 | Deploy GitHub Pages | `pages.yml` | After analysis, or manual dispatch |
 | Process Scan Queue | `process_scan_queue.yml` | Manual dispatch |
-| Rescue Abandoned Scans | `rescue_abandoned_scans.yml` | Daily at 06:00 UTC, or manual dispatch |
+| Rescue Abandoned Scans | `rescue_abandoned_scans.yml` | Manual dispatch (dry-run by default; scheduled trigger currently disabled) |
 
 ### Key workflow details
 
-- **Crawl limits:** default `max_pages=500` (URLs visited), default
+- **Crawl limits:** default `max_pages=2500` (URLs visited), default
   `max_pdfs=200` (PDFs analysed).  Both are saved to `scan-meta/` for the
   analysis workflow to read.
 - **Timeout handling:** `pdf_analyser.py` uses `multiprocessing.Process` with a
@@ -142,17 +142,21 @@ patterns in `tests/`.
   it cannot interrupt C-extension calls in pdfminer/pikepdf.
 - **Deduplication:** `manifest.py` computes an MD5 hash for each discovered
   file.  Unchanged files are skipped on subsequent runs, keeping CI compute low.
-- **Auto-continue (`scan-partial`):** After each analysis pass, if pending PDFs
-  remain the workflow automatically dispatches another `analyse.yml` run
-  (`continue_attempt` incremented by 1, max 5).  Once `continue_attempt`
-  reaches 5 the workflow stops and posts a "paused" comment on the issue.  The
-  fix is always a fresh crawl (reopen the issue), not a manual re-dispatch of
-  `analyse.yml`, because manual re-dispatch does not clear stale manifest
-  entries.
-- **Debugging a stuck scan:** Check (a) `SITE_PENDING` in the
-  "Auto-continue partial scan" step logs, (b) `STALE_COUNT` in the
-  "Check stale entries" step, and (c) `CONTINUE_ATTEMPT` in the env block.
-  If attempt ≥ 5 and stale count > 0, a fresh crawl is required.
+- **Auto-continue (`scan-partial`):** The crawl writes validated
+  `scan-meta/request.json` and a frozen `scan-meta/work_items.json` work list.
+  Every continuation carries the original crawl run ID and restores that run's
+  metadata and PDF artifact.  Up to five automatic continuations are
+  dispatched through the shared `scripts/scan_lifecycle.py` decision.
+- **Completion:** A scan is complete only when every item in its frozen work
+  list is analysed by the requested engine and a matching report has been
+  committed and pushed successfully.  Pending inputs, analysis errors, missing
+  artifacts, mismatched reports, failed publication, and unreachable discovery
+  are not completion.  See the issue lifecycle table in `README.md`.
+- **Debugging a stuck scan:** Inspect the lifecycle step output and
+  `scan-meta/lifecycle_decision.json` (also in the accessibility-report
+  artifact).  Check `scan-meta/request.json` for the original `crawl_run_id`,
+  the attempt number in the workflow dispatch, and whether the original crawl
+  artifact still exists (retention is 24 hours).
 
 ---
 

@@ -41,8 +41,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Log – not a scan request
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
         run: |
-          echo "Issue #${{ github.event.issue.number }} (\"${{ github.event.issue.title }}\") does not start with 'SCAN:' or 'PDF-CRAWL:'."
+          echo "Issue #$ISSUE_NUMBER (\"$ISSUE_TITLE\") does not start with 'SCAN:' or 'PDF-CRAWL:'."
           echo "No crawl will be started. To request a scan, open an issue whose title begins with 'SCAN: https://example.com'."
 
   # ---------------------------------------------------------------------------
@@ -132,7 +135,7 @@ jobs:
             echo "url=$DISPATCH_URL"            >> "$GITHUB_OUTPUT"
             echo "timeout=$DISPATCH_TIMEOUT"    >> "$GITHUB_OUTPUT"
             echo "max_pages=${DISPATCH_MAX_PAGES:-2500}" >> "$GITHUB_OUTPUT"
-            echo "max_pdfs="                    >> "$GITHUB_OUTPUT"
+            echo "max_pdfs=200"                 >> "$GITHUB_OUTPUT"
             echo "issue_number="                >> "$GITHUB_OUTPUT"
             echo "notes="                       >> "$GITHUB_OUTPUT"
             echo "verapdf=false"                >> "$GITHUB_OUTPUT"
@@ -339,6 +342,7 @@ jobs:
         env:
           CRAWL_URL: ${{ steps.params.outputs.url }}
           IS_RESTART: ${{ github.event.action == 'reopened' }}
+          GENERATION_ID: ${{ github.run_id }}
         with:
           script: |
             const url = process.env.CRAWL_URL;
@@ -376,7 +380,11 @@ jobs:
               owner: context.repo.owner,
               repo: context.repo.repo,
               issue_number: context.issue.number,
-              body: commentLines.join('\n')
+              body: [
+                ...commentLines,
+                '',
+                `<!-- pdf-crawler-scan-generation: ${process.env.GENERATION_ID} -->`,
+              ].join('\n')
             });
             await github.rest.issues.addLabels({
               owner: context.repo.owner,
@@ -429,10 +437,12 @@ jobs:
             "${NOTES_ARGS[@]}"
 
       - name: Commit updated manifest
+        id: commit_manifest
         env:
           CRAWL_URL:       ${{ steps.params.outputs.url }}
           CRAWL_NOTES:     ${{ steps.params.outputs.notes }}
           CRAWL_MAX_PAGES: ${{ steps.params.outputs.max_pages }}
+          CRAWLER_VERSION: ${{ steps.params.outputs.crawler_version }}
           GIT_BRANCH:      ${{ github.ref_name }}
         run: |
           git config user.name  "github-actions[bot]"
@@ -475,6 +485,7 @@ jobs:
                 --output-dir crawled_files \
                 --report-dir reports \
                 --max-pages "$CRAWL_MAX_PAGES" \
+                --crawler-version "$CRAWLER_VERSION" \
                 --skip-crawl \
                 "${NOTES_ARGS[@]}"
               # Stage and re-commit the freshly merged manifest
@@ -490,7 +501,12 @@ jobs:
             # If every push attempt failed, make one final attempt for the commit
             # created during the last reset+recommit iteration.
             if [ "$PUSH_DONE" = "false" ]; then
-              git push || echo "::warning::All push attempts exhausted; manifest saved as workflow artifact."
+              if git push; then
+                echo "Push succeeded on final attempt."
+              else
+                echo "::error::Could not publish the crawl manifest after all retries. Analysis must not start from an unpublished manifest."
+                exit 1
+              fi
             fi
           fi
 
@@ -525,8 +541,31 @@ jobs:
           netloc = urlparse(url).netloc.lower()
           print(netloc.removeprefix('www.'))
           " > scan-meta/crawl_site.txt
+          python scripts/scan_lifecycle.py write-request \
+            --crawl-run-id "$GITHUB_RUN_ID" \
+            --issue-number "$ISSUE_NUMBER" \
+            --crawl-url "$CRAWL_URL" \
+            --site "$(cat scan-meta/crawl_site.txt)" \
+            --max-pages "$CRAWL_MAX_PAGES" \
+            --max-pdfs "$CRAWL_MAX_PDFS" \
+            --run-verapdf "$CRAWL_VERAPDF" \
+            --crawler-version "$CRAWLER_VERSION" \
+            --scan-language "$CRAWL_LANGUAGE" \
+            --notes "$CRAWL_NOTES" \
+            --source crawl.yml \
+            --output scan-meta/request.json
+
+      - name: Freeze the scan work list for every continuation
+        run: |
+          python scripts/scan_lifecycle.py build-work \
+            --request scan-meta/request.json \
+            --manifest reports/manifest.yaml \
+            --crawled-dir crawled_files \
+            --spot-check scan-meta/spot_check.json \
+            --output scan-meta/work_items.json
 
       - name: Upload crawled files as artifact
+        if: always()
         uses: actions/upload-artifact@v7
         with:
           name: crawled-pdfs-${{ github.run_id }}
