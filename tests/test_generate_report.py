@@ -1800,6 +1800,72 @@ def test_generate_main_with_archive_dir(tmp_path):
     assert len(html_files) == 1
 
 
+def test_generate_main_adds_state_backed_coverage_metadata(tmp_path):
+    """Coverage metadata is attached to JSON, structured JSON and archive index."""
+    from manifest import save_manifest
+
+    entries = [_make_entry("https://example.com/doc.pdf", site="example.com")]
+    manifest_path = tmp_path / "manifest.yaml"
+    save_manifest(entries, manifest_path)
+    state = {
+        "scan_id": "issue-42-crawl-1",
+        "issue_number": 42,
+        "status": "incomplete",
+        "revision": 2,
+        "attempt": 1,
+        "created_at": "2026-12-20T00:00:00+00:00",
+        "updated_at": "2026-12-20T00:10:00+00:00",
+        "profile": {"engine": "original", "fingerprint": "abc123", "rules_sha256": "r",
+                    "run_verapdf": False},
+        "discovery": {"pages_crawled": 4, "status": "pages_visited"},
+        "request": {
+            "crawl_url": "https://example.com", "site": "example.com",
+            "crawler_version": "original", "scan_language": "en",
+            "max_pages": 25, "max_pdfs": 10, "run_verapdf": False,
+        },
+        "work": {
+            "total": 1,
+            "counts": {"total": 1, "completed": 1, "pending": 0, "reused": 0,
+                       "retryable_errors": 0, "terminal_errors": 0, "excluded": 0,
+                       "missing_from_manifest": 0},
+            "items": {
+                "a": {
+                    "url": "https://example.com/doc.pdf",
+                    "state": "completed",
+                    "content": {"sha256": "a" * 64},
+                }
+            },
+        },
+        "publication": {"status": "pending"},
+    }
+    state_path = tmp_path / "state.json"
+    state_path.write_text(json.dumps(state), encoding="utf-8")
+    report_dir = tmp_path / "reports"
+    html_dir = tmp_path / "docs"
+    archive_dir = html_dir / "reports"
+    generate_main(
+        manifest_path=str(manifest_path),
+        report_dir=str(report_dir),
+        site_filter="example.com",
+        html_dir=str(html_dir),
+        archive_dir=str(archive_dir),
+        scan_id="issue-42-crawl-1",
+        state_file=str(state_path),
+    )
+    report = json.loads((report_dir / "report.json").read_text(encoding="utf-8"))
+    assert report["schema_version"] == 2
+    assert report["coverage"]["coverage"]["unique_pdf_urls"] == 1
+    assert report["coverage"]["outcomes"]["no_automated_issues_detected"] == 1
+    structured = json.loads(
+        (report_dir / "report_structured.json").read_text(encoding="utf-8")
+    )
+    assert structured["scan"]["id"] == "issue-42-crawl-1"
+    assert structured["coverage"]["schema_version"] == 1
+    index = json.loads((archive_dir / "index.json").read_text(encoding="utf-8"))
+    assert index[0]["schema_version"] == 2
+    assert index[0]["coverage"]["completed_evaluations"] == 1
+
+
 def test_generate_main_archive_dir_reuses_existing_index(tmp_path):
     """main() must append to an existing index.json without adding duplicates."""
     from manifest import save_manifest

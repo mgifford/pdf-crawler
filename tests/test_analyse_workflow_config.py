@@ -231,3 +231,21 @@ def test_analysis_recovery_artifacts_follow_seven_day_retention():
         if "name" in step
     }
     assert retry_steps["Upload refreshed accessibility report artifact"]["with"]["retention-days"] == 7
+
+
+def test_status_comment_uses_durable_state_and_exact_report_links():
+    step = _steps("analyse")["Apply lifecycle decision to the issue"]
+    for option in ("--state-dir", "--manifest", "--report-index", "--pages-base"):
+        assert option in step["run"]
+    assert "reports/scan-state" in step["run"]
+    assert "docs/reports/index.json" in step["run"]
+    retry_steps = {
+        item["name"]: item
+        for item in _workflow()["jobs"]["publish_retry"]["steps"]
+        if "name" in item
+    }
+    for step in (
+        retry_steps["Apply lifecycle decision after publication retry"],
+    ):
+        for option in ("--state-dir", "--manifest", "--report-index", "--pages-base"):
+            assert option in step["run"]

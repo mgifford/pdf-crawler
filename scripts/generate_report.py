@@ -28,6 +28,7 @@ from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 sys.path.insert(0, str(Path(__file__).parent))
 from manifest import get_engine_analysis, load_manifest, save_manifest
+from report_coverage import build_scan_coverage
 from structured_report import build_json_report
 
 
@@ -138,7 +139,13 @@ def _engine_comparison(entries: List[Dict[str, Any]]) -> Dict[str, Any]:
     }
 
 
-def generate_structured_json(entries: List[Dict[str, Any]], stats: Dict[str, Any]) -> Dict[str, Any]:
+def generate_structured_json(
+    entries: List[Dict[str, Any]],
+    stats: Dict[str, Any],
+    *,
+    scan: Optional[Dict[str, Any]] = None,
+    coverage: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
     """Return structured-report JSON for analysed manifest entries.
 
     Args:
@@ -182,7 +189,7 @@ def generate_structured_json(entries: List[Dict[str, Any]], stats: Dict[str, Any
             }
         )
 
-    return {
+    result = {
         "generated_at": stats.get("generated_at"),
         "summary": {
             "total_files": stats.get("total_files", 0),
@@ -191,6 +198,12 @@ def generate_structured_json(entries: List[Dict[str, Any]], stats: Dict[str, Any
         },
         "files": files,
     }
+    if scan is not None:
+        result["scan"] = scan
+    if coverage is not None:
+        result["schema_version"] = 2
+        result["coverage"] = coverage
+    return result
 
 
 def _fmt(value) -> str:
@@ -2556,12 +2569,28 @@ def main(
     engine_filter: Optional[str] = None,
     default_lang: Optional[str] = None,
     scan_id: Optional[str] = None,
+    state_file: Optional[str] = None,
 ) -> None:
     raw_entries = load_manifest(manifest_path)
     entries = _entries_for_reporting(raw_entries, engine_filter=engine_filter)
     stats = _summary_stats(entries)
     comparison = _engine_comparison(raw_entries)
     capabilities = _scan_capabilities(raw_entries, site_filter=site_filter)
+    coverage: Optional[Dict[str, Any]] = None
+    if state_file:
+        try:
+            state = json.loads(Path(state_file).read_text(encoding="utf-8"))
+            if scan_id and state.get("scan_id") != scan_id:
+                print(
+                    "Warning: state_file scan_id does not match --scan-id; "
+                    "coverage metadata will be omitted."
+                )
+            else:
+                coverage = build_scan_coverage(
+                    state.get("request") or {}, state, raw_entries
+                )
+        except (OSError, ValueError, TypeError) as exc:
+            print(f"Warning: could not read scan state for coverage: {exc}")
 
     # Compute per-site stats for the archive index entry so that values in
     # index.json (Total PDFs, Analysed, Accessible) reflect only the current
@@ -2600,6 +2629,9 @@ def main(
 
     # JSON report (full, all sites)
     json_data = {"summary": stats, "comparison": comparison, "files": entries}
+    if coverage is not None:
+        json_data["schema_version"] = 2
+        json_data["coverage"] = coverage
     if scan_id:
         json_data["scan"] = {
             "id": scan_id,
@@ -2614,7 +2646,12 @@ def main(
 
     # Structured JSON report (all analysed files)
     structured_json_path = out_dir / "report_structured.json"
-    structured_data = generate_structured_json(entries, stats)
+    structured_data = generate_structured_json(
+        entries,
+        stats,
+        scan=json_data.get("scan"),
+        coverage=coverage,
+    )
     structured_json_path.write_text(
         json.dumps(structured_data, indent=2, default=str), encoding="utf-8"
     )
@@ -2725,6 +2762,9 @@ def main(
                     for entry in report_index
                     if entry.get("scan_id") != scan_id
                 ]
+            if coverage is not None:
+                index_entry["schema_version"] = 2
+                index_entry["coverage"] = coverage["coverage"]
             report_index.insert(0, index_entry)
             index_path.write_text(
                 json.dumps(report_index, indent=2, default=str), encoding="utf-8"
@@ -2746,6 +2786,9 @@ def main(
           "comparison": archive_comparison,
           "files": archive_entries,
         }
+        if coverage is not None:
+            archive_json_data["schema_version"] = 2
+            archive_json_data["coverage"] = coverage
         if scan_id:
             archive_json_data["scan"] = {
                 "id": scan_id,
@@ -2765,7 +2808,12 @@ def main(
         pages_structured_json = archive_bundle_dir / archive_assets["structured"]
         pages_structured_json.write_text(
           json.dumps(
-            generate_structured_json(archive_entries, archive_stats),
+            generate_structured_json(
+                archive_entries,
+                archive_stats,
+                scan=archive_json_data.get("scan"),
+                coverage=coverage,
+            ),
             indent=2,
             default=str,
           ),
@@ -2949,6 +2997,14 @@ if __name__ == "__main__":  # pragma: no cover
             "Used to verify that a report belongs to the request being closed."
         ),
     )
+    parser.add_argument(
+        "--state-file",
+        default=None,
+        help=(
+            "Optional durable scan-state JSON. When present, adds request-scoped "
+            "coverage metadata to report JSON and archived reports."
+        ),
+    )
     args = parser.parse_args()
     main(
         manifest_path=args.manifest,
@@ -2966,4 +3022,5 @@ if __name__ == "__main__":  # pragma: no cover
         engine_filter=args.engine,
         default_lang=args.default_lang,
         scan_id=args.scan_id,
+        state_file=args.state_file,
     )

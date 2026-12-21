@@ -574,6 +574,7 @@ jobs:
             --run-url "$RUN_URL" \
             --crawl-url "$CRAWL_URL" \
             --scan-id "$SCAN_ID" \
+            --state-file "reports/scan-state/${SCAN_ID}.json" \
             --issue-url "$ISSUE_URL" \
             --default-lang "$SCAN_LANGUAGE"
 
@@ -671,6 +672,10 @@ jobs:
             --decision scan-meta/lifecycle_decision.json \
             --request scan-meta/request.json \
             --comment-file scan-meta/issue_comment.md \
+            --state-dir reports/scan-state \
+            --manifest reports/manifest.yaml \
+            --report-index docs/reports/index.json \
+            --pages-base "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" \
             --run-url "$RUN_URL" \
             --ref "$GIT_BRANCH" \
             --repository "$GITHUB_REPOSITORY" \
@@ -939,6 +944,7 @@ jobs:
             $ENGINE_FLAG \
             --crawl-url "$CRAWL_URL" \
             --scan-id "$SCAN_ID" \
+            --state-file "reports/scan-state/${SCAN_ID}.json" \
             --issue-url "$ISSUE_URL" \
             --default-lang "$SCAN_LANGUAGE" \
             --pages-base "$PAGES_BASE" \
@@ -1033,6 +1039,10 @@ jobs:
             --decision scan-meta/lifecycle_decision.json \
             --request scan-meta/request.json \
             --comment-file scan-meta/issue_comment.md \
+            --state-dir reports/scan-state \
+            --manifest reports/manifest.yaml \
+            --report-index docs/reports/index.json \
+            --pages-base "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" \
             --run-url "$RUN_URL" \
             --ref "$GIT_BRANCH" \
             --repository "$GITHUB_REPOSITORY" \

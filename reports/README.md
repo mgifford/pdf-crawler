@@ -153,3 +153,31 @@ The same `scan_id` is added to the matching `docs/reports/index.json` entry.
 These fields are additive: existing report consumers and legacy direct links
 remain unchanged.  Older reports without these fields have unknown scan
 provenance and are not migrated automatically.
+
+### Coverage metadata (schema version 2)
+
+When `generate_report.py` is given `--state-file`, the JSON reports and the
+archive index add `schema_version: 2` and a request-scoped `coverage` object
+derived from durable scan state.  Existing keys are retained, and legacy
+reports without `schema_version` or `coverage` are treated as unknown rather
+than given fabricated counts.
+
+The `coverage.coverage` block separates:
+
+- `unique_pdf_urls`, `unique_content_identities`, and
+  `content_identity_unknown`;
+- `planned_evaluations`, `completed_evaluations`, `reused_evaluations`,
+  `pending_evaluations`, `retryable_errors`, `terminal_errors`, and
+  `excluded_evaluations`;
+- `evaluated`, `not_evaluated`, and `coverage_ratio`.
+
+`outcomes` reports `no_automated_issues_detected`,
+`automated_issues_detected`, and `evaluated_without_readable_report`.
+`errors_by_kind`, the engine/profile fingerprint, discovery page count, and
+publication state are included separately.  These are automated-check
+counts, not WCAG or PDF/UA conformance claims.
+
+The issue status comment uses the same model and the stable
+`<!-- pdf-crawler-scan-status: <scan_id> -->` marker.  It is updated in
+place across retries rather than appending another full PDF table.  Full
+detail remains in the downloadable reports.

@@ -310,6 +310,11 @@ Pages artifacts use the action's one-day default retention.
 
 #### Issue lifecycle
 
+Each logical scan keeps one bot-owned status comment with a stable scan-ID
+marker.  It is updated in place on retry and summarizes request-scoped
+coverage, exclusions, next action, and exact report links; the full PDF table
+remains in the downloadable report instead of being appended to every batch.
+
 | Lifecycle outcome | Label | Issue state | Next action |
 |-------|-------|-------|-------|
 | queued / in progress | `scan-queued`, `scan-in-progress` | open | wait for the active worker |
