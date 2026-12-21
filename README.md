@@ -554,6 +554,13 @@ pdf-crawler/
 
 ---
 
+## Lessons learned
+
+See [docs/lessons.md](docs/lessons.md) for practical lessons from the scan
+lifecycle, durable-state, reconciliation and reporting work.
+
+---
+
 ## AI Disclosure
 
 This section documents all AI tools used in this project.  Transparency about
@@ -571,7 +578,7 @@ to have been applied to this repository:
 | GPT-4-class models via Copilot Chat | GitHub / OpenAI | Content drafting, structural editing, documentation |
 | Claude (Anthropic) | Anthropic via GitHub Copilot Coding Agent | Automated issue resolution and code changes via the GitHub Copilot coding agent |
 | Claude Code | Anthropic | Diagnosing and fixing report bugs, with tests, reviewed in pull requests |
-| DeepSeek Harness (deepseek-flash) | DeepSeek | Phase 0 scan lifecycle implementation, regression tests and documentation |
+| DeepSeek Harness (deepseek-flash) | DeepSeek | Phase 0–3 lifecycle, recovery, reporting, tests and documentation |
 
 Each use involved human review and editing before the output was merged.
 
