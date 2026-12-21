@@ -58,6 +58,7 @@ from manifest import (
     mark_error,
     pending_entries,
 )
+from scan_state import profile_for_analysis
 from pdf_checks.structure import load_structure_items
 from pdf_checks.tagged_content import check_tagged_content
 from pdf_checks.forms import check_forms, check_form_fields
@@ -1007,6 +1008,9 @@ def main(
         no stale entries exist.
     """
     print(f"pikepdf version: {pikepdf.__version__}")
+    profile_fingerprint = profile_for_analysis(
+        crawler_version, run_verapdf_check
+    )["fingerprint"]
 
     entries = load_manifest(manifest_path)
     pending = pending_entries(entries, crawler_version=crawler_version)
@@ -1125,6 +1129,7 @@ def main(
                 [f"Not a PDF file: {ext}"],
                 crawler_version=crawler_version,
                 error_kind="unsupported_file_type",
+                profile_fingerprint=profile_fingerprint,
             )
             save_manifest(entries, manifest_path)
             if not keep_files:
@@ -1149,6 +1154,7 @@ def main(
                 [f"File too large to analyse: {file_size_mb:.1f} MB (limit: {max_file_size_mb:.0f} MB)"],
                 crawler_version=crawler_version,
                 error_kind="oversized_file",
+                profile_fingerprint=profile_fingerprint,
             )
             save_manifest(entries, manifest_path)
             if not keep_files:
@@ -1196,6 +1202,7 @@ def main(
                 report,
                 errors,
                 crawler_version=crawler_version,
+                profile_fingerprint=profile_fingerprint,
             )
 
             # Print per-check results for transparency
@@ -1254,6 +1261,7 @@ def main(
                 [str(exc)],
                 crawler_version=crawler_version,
                 error_kind="timeout",
+                profile_fingerprint=profile_fingerprint,
             )
             print(f"    → TIMEOUT after {elapsed:.1f}s: {exc}")
             error_count += 1
@@ -1265,6 +1273,7 @@ def main(
                 [str(exc)],
                 crawler_version=crawler_version,
                 error_kind="analysis_exception",
+                profile_fingerprint=profile_fingerprint,
             )
             print(f"    → ERROR after {elapsed:.1f}s: {exc}")
             error_count += 1

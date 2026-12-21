@@ -151,7 +151,9 @@ def document_id_for_url(url: str) -> str:
     return f"doc-{digest[:24]}"
 
 
-def profile_for_request(request: Dict[str, Any]) -> Dict[str, Any]:
+def profile_for_analysis(
+    crawler_version: str, run_verapdf: bool
+) -> Dict[str, Any]:
     """Return the checker/profile fingerprint used for cache compatibility."""
     rules = hashlib.sha256()
     base = Path(__file__).parent
@@ -163,14 +165,20 @@ def profile_for_request(request: Dict[str, Any]) -> Dict[str, Any]:
         rules.update(path.name.encode("utf-8"))
         rules.update(path.read_bytes())
     profile = {
-        "engine": request["crawler_version"],
-        "run_verapdf": bool(request["run_verapdf"]),
+        "engine": crawler_version,
+        "run_verapdf": bool(run_verapdf),
         "rules_sha256": rules.hexdigest(),
     }
     profile["fingerprint"] = hashlib.sha256(
         json.dumps(profile, sort_keys=True, separators=(",", ":")).encode("utf-8")
     ).hexdigest()
     return profile
+
+
+def profile_for_request(request: Dict[str, Any]) -> Dict[str, Any]:
+    return profile_for_analysis(
+        str(request["crawler_version"]), bool(request["run_verapdf"])
+    )
 
 
 def cache_key_for_document(item: Dict[str, Any], profile: Dict[str, Any]) -> Optional[str]:
@@ -565,15 +573,18 @@ def sync_progress(
         status = analysis.get("status")
         previous_state = item.get("state", "pending")
         if status == "analysed":
-            if previous_state != "completed":
+            reused_from = analysis.get("reused_from")
+            reused = isinstance(reused_from, dict)
+            if previous_state not in {"completed", "reused"}:
                 item["attempts"] = int(item.get("attempts", 0)) + 1
-            item["state"] = "completed"
+            item["state"] = "reused" if reused else "completed"
             item["last_error_kind"] = None
             item["result"] = {
                 "status": "analysed",
                 "profile_fingerprint": state["profile"]["fingerprint"],
                 "analysed_at": analysis.get("analysed_at"),
                 "cache_key": cache_key_for_document(item, state["profile"]),
+                "reused_from": reused_from if reused else None,
             }
         elif status == "error":
             kind = analysis.get("error_kind")
@@ -592,6 +603,56 @@ def sync_progress(
 
     state["work"]["counts"] = _count_items(state["work"]["items"])
     _bump(state, now_dt)
+    return validate_state(state)
+
+
+def record_content_observations(
+    state: Dict[str, Any],
+    observations: Sequence[Dict[str, Any]],
+    *,
+    worker_run_id: Any,
+    attempt: Any,
+    expected_revision: Optional[int] = None,
+    now: Optional[datetime | str] = None,
+) -> Dict[str, Any]:
+    """Record changed bytes seen during targeted refetch without reusing them.
+
+    The previous content stays the basis of the pending work item; the new
+    observation is stored explicitly for a fresh crawl to adopt.  No download
+    is substituted into the old result.
+    """
+    validate_state(state)
+    now_dt = _now_datetime(now)
+    _require_active_lease(state, worker_run_id, attempt, now=now_dt)
+    if expected_revision is not None and int(expected_revision) != int(state["revision"]):
+        raise LeaseConflict("expected revision does not match scan state")
+    by_url = {item["url"]: item for item in state["work"]["items"].values()}
+    changed = False
+    timestamp = _iso(now_dt)
+    for observation in observations:
+        item = by_url.get(observation.get("url"))
+        if item is None:
+            continue
+        content = item.get("content") or {}
+        if (
+            content.get("sha256") == observation.get("sha256")
+            and content.get("md5") == observation.get("md5")
+        ):
+            continue
+        observations_list = item.setdefault("content_observations", [])
+        observations_list.append(
+            {
+                "url": observation.get("url"),
+                "sha256": observation.get("sha256"),
+                "md5": observation.get("md5"),
+                "observed_at": observation.get("observed_at") or timestamp,
+            }
+        )
+        # Keep only recent evidence in the per-document state.
+        item["content_observations"] = observations_list[-5:]
+        changed = True
+    if changed:
+        _bump(state, now_dt)
     return validate_state(state)
 
 

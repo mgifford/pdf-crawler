@@ -1,0 +1,104 @@
+name: "6 - Dispatch Actionable Scans"
+
+# Normal progression is triggered when an analysis workflow finishes.  This
+# six-hour fallback reconciles durable scan state with the actual Actions run
+# list and rescues stranded queued/retryable work.  It is read-only unless the
+# manual dispatch explicitly sets dry_run=false; a scheduled run is allowed to
+# dispatch a single bounded attempt.
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Plan only; do not dispatch any workflow runs (default: true)"
+        required: false
+        default: "true"
+        type: choice
+        options:
+          - "true"
+          - "false"
+      max_dispatches:
+        description: "Maximum attempts to dispatch in this run (1-5, default: 1)"
+        required: false
+        default: "1"
+        type: string
+
+permissions:
+  contents: read
+  issues: read
+  actions: write
+
+concurrency:
+  group: dispatch-actionable-scans
+  cancel-in-progress: false
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up uv & Python 3.13
+        uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.13"
+          enable-cache: true
+
+      - name: Install Python dependencies
+        run: |
+          uv sync --frozen
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+
+      - name: Plan or dispatch actionable scans
+        id: dispatch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPOSITORY: ${{ github.repository }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run || 'false' }}
+          MAX_DISPATCHES: ${{ github.event.inputs.max_dispatches || '1' }}
+        run: |
+          ARGS=(
+            --state-dir reports/scan-state
+            --repository "$REPOSITORY"
+            --ref "${{ github.ref_name }}"
+            --max-dispatches "$MAX_DISPATCHES"
+            --report /tmp/dispatch-plan.json
+            --github-output "$GITHUB_OUTPUT"
+          )
+          if [ "$DRY_RUN" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          python scripts/dispatch_scans.py "${ARGS[@]}"
+
+      - name: Write dispatcher summary
+        if: always()
+        run: |
+          if [ -f /tmp/dispatch-plan.json ]; then
+            python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          plan = json.load(open("/tmp/dispatch-plan.json", encoding="utf-8"))
+          print("## Actionable scan dispatcher")
+          print()
+          print(f"- Dry run: `{plan['dry_run']}`")
+          print(f"- Candidates: {plan['candidate_count']}")
+          print(f"- Dispatched: {plan['dispatched']}")
+          print(f"- Active analysis crawl IDs: {', '.join(plan['active_analysis_crawl_ids']) or 'none'}")
+          print(f"- Unknown active analysis runs: `{plan['unknown_active_analysis_runs']}`")
+          print()
+          for entry in plan["entries"]:
+              outcome = entry.get("action")
+              reason = entry.get("reason")
+              attempt = entry.get("next_attempt")
+              detail = reason or (f"attempt {attempt}" if attempt is not None else "")
+              print(f"- `{entry['scan_id']}` — {outcome} ({detail})")
+          PY
+          else
+            echo "No dispatcher plan was produced."
+          fi

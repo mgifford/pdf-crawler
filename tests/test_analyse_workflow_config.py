@@ -183,12 +183,34 @@ def test_analyse_acquires_syncs_and_publishes_durable_scan_state():
     assert "steps.meta.outputs.scan_id" in lease["run"]
     sync = steps["Sync durable scan progress"]
     assert "scripts/scan_state.py sync" in sync["run"]
-    assert "steps.state_lease.outputs.revision" in sync["run"]
+    assert "steps.refetch_inputs.outputs.revision" in sync["run"]
     prep = steps["Prepare durable lifecycle state for publication"]
     assert "prepublication_decision.json" in prep["run"]
     assert "scripts/scan_state.py apply-decision" in prep["run"]
     assert "Keep publication-pending state with the recovery artifact" in steps
     assert "reports/scan-state/" in steps["Upload accessibility report as artifact"]["with"]["path"]
+
+
+def test_analyse_refetches_missing_inputs_before_analysis():
+    steps = _steps("analyse")
+    refetch = steps["Refetch missing pending inputs"]
+    assert "scripts/refetch_pending.py" in refetch["run"]
+    assert "steps.state_lease.outputs.revision" in refetch["run"]
+    assert "--report scan-meta/refetch_report.json" in refetch["run"]
+    assert "--limit \"$LIMIT\"" in refetch["run"]
+    names = [step.get("name") for step in _workflow()["jobs"]["analyse"]["steps"]]
+    assert names.index("Validate frozen scan work list") < names.index("Refetch missing pending inputs")
+    assert names.index("Refetch missing pending inputs") < names.index("Analyse PDFs for accessibility issues")
+
+
+def test_analyse_reuses_profile_compatible_results_before_analysis():
+    steps = _steps("analyse")
+    reuse = steps["Reuse compatible cached evaluations"]
+    assert "scripts/reuse_cache.py" in reuse["run"]
+    assert "--report scan-meta/cache_reuse_report.json" in reuse["run"]
+    names = [step.get("name") for step in _workflow()["jobs"]["analyse"]["steps"]]
+    assert names.index("Refetch missing pending inputs") < names.index("Reuse compatible cached evaluations")
+    assert names.index("Reuse compatible cached evaluations") < names.index("Analyse PDFs for accessibility issues")
 
 
 def test_publication_retry_restores_and_updates_durable_state():

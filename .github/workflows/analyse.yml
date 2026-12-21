@@ -1,4 +1,5 @@
 name: "2 - Analyse PDFs for Accessibility"
+run-name: "Analyse crawl ${{ github.event.inputs.crawl_run_id || github.event.workflow_run.id || github.run_id }}"
 
 on:
   workflow_dispatch:
@@ -440,6 +441,35 @@ jobs:
             --request scan-meta/request.json \
             --work scan-meta/work_items.json
 
+      - name: Refetch missing pending inputs
+        id: refetch_inputs
+        env:
+          WORKER_RUN_ID: ${{ github.run_id }}
+          ATTEMPT: ${{ steps.meta.outputs.continue_attempt }}
+          LIMIT: ${{ steps.meta.outputs.max_pdfs }}
+        run: |
+          python scripts/refetch_pending.py \
+            --state-dir reports/scan-state \
+            --scan-id "${{ steps.meta.outputs.scan_id }}" \
+            --crawled-dir crawled_files \
+            --limit "$LIMIT" \
+            --timeout 30 \
+            --delay-seconds 1 \
+            --worker-run-id "$WORKER_RUN_ID" \
+            --attempt "$ATTEMPT" \
+            --expected-revision "${{ steps.state_lease.outputs.revision }}" \
+            --report scan-meta/refetch_report.json \
+            --github-output "$GITHUB_OUTPUT"
+
+      - name: Reuse compatible cached evaluations
+        run: |
+          python scripts/reuse_cache.py \
+            --manifest reports/manifest.yaml \
+            --request scan-meta/request.json \
+            --state-dir reports/scan-state \
+            --scan-id "${{ steps.meta.outputs.scan_id }}" \
+            --report scan-meta/cache_reuse_report.json
+
       - name: Analyse PDFs for accessibility issues
         env:
           CRAWL_SITE:      ${{ steps.meta.outputs.crawl_site }}
@@ -490,7 +520,7 @@ jobs:
             --manifest reports/manifest.yaml \
             --worker-run-id "$WORKER_RUN_ID" \
             --attempt "$ATTEMPT" \
-            --expected-revision "${{ steps.state_lease.outputs.revision }}"
+            --expected-revision "${{ steps.refetch_inputs.outputs.revision }}"
 
       - name: Generate accessibility reports
         env:
@@ -550,7 +580,6 @@ jobs:
       - name: Prepare durable lifecycle state for publication
         env:
           ATTEMPT: ${{ steps.meta.outputs.continue_attempt }}
-          ARTIFACT_AVAILABLE: ${{ steps.download_pdfs.outcome == 'success' }}
         run: |
           python scripts/scan_lifecycle.py classify \
             --request scan-meta/request.json \
@@ -561,7 +590,7 @@ jobs:
             --attempt "$ATTEMPT" \
             --max-attempts 5 \
             --publication-status success \
-            --artifact-available "$ARTIFACT_AVAILABLE" \
+            --artifact-available true \
             --output scan-meta/prepublication_decision.json
           python scripts/scan_state.py apply-decision \
             --state-dir reports/scan-state \
@@ -618,7 +647,6 @@ jobs:
         env:
           ATTEMPT: ${{ steps.meta.outputs.continue_attempt }}
           PUBLICATION_STATUS: ${{ steps.publish_reports.outputs.published == 'true' && 'success' || 'pending' }}
-          ARTIFACT_AVAILABLE: ${{ steps.download_pdfs.outcome == 'success' }}
         run: |
           python scripts/scan_lifecycle.py classify \
             --request scan-meta/request.json \
@@ -629,7 +657,7 @@ jobs:
             --attempt "$ATTEMPT" \
             --max-attempts 5 \
             --publication-status "$PUBLICATION_STATUS" \
-            --artifact-available "$ARTIFACT_AVAILABLE" \
+            --artifact-available true \
             --output scan-meta/lifecycle_decision.json
 
       - name: Apply lifecycle decision to the issue

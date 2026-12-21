@@ -360,6 +360,7 @@ def mark_analysed(
     report: Dict[str, Any],
     errors: Optional[List[str]] = None,
     crawler_version: str = "original",
+    profile_fingerprint: Optional[str] = None,
 ) -> List[Dict[str, Any]]:
     """Record analysis results for *url* in the manifest."""
     for entry in entries:
@@ -368,12 +369,15 @@ def mark_analysed(
             entry["report"] = report
             entry["errors"] = errors or []
             analyses = entry.setdefault("analyses", {})
-            analyses[crawler_version] = {
+            engine_record: Dict[str, Any] = {
                 "status": "analysed",
                 "report": report,
                 "errors": errors or [],
                 "analysed_at": datetime.now(timezone.utc).isoformat(),
             }
+            if profile_fingerprint:
+                engine_record["profile_fingerprint"] = profile_fingerprint
+            analyses[crawler_version] = engine_record
             return entries
     return entries
 
@@ -384,6 +388,7 @@ def mark_error(
     errors: List[str],
     crawler_version: str = "original",
     error_kind: Optional[str] = None,
+    profile_fingerprint: Optional[str] = None,
 ) -> List[Dict[str, Any]]:
     """Record analysis failure for *url*."""
     for entry in entries:
@@ -399,6 +404,8 @@ def mark_error(
             }
             if error_kind:
                 engine_record["error_kind"] = error_kind
+            if profile_fingerprint:
+                engine_record["profile_fingerprint"] = profile_fingerprint
             analyses[crawler_version] = engine_record
             return entries
     return entries

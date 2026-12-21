@@ -163,6 +163,12 @@ patterns in `tests/`.
   the manifest, and records the shared lifecycle outcome in the same commit as
   the reports.  See `reports/scan-state/README.md`; the manifest stays the
   global result/cache inventory, not the queue of record.
+- **Recovery paths:** Missing pending PDFs are refetched only from the frozen
+  work list with robots.txt, timeout/size/delay controls, and content-hash
+  verification. Compatible results are reused across URLs/sites only when
+  hash and engine/veraPDF/rules profile fingerprints match. The scheduled
+  `6 - Dispatch Actionable Scans` workflow is a manual-dry-run-by-default
+  fallback to completion-triggered continuation.
 - **Debugging a stuck scan:** Inspect the lifecycle step output and
   `scan-meta/lifecycle_decision.json` (also in the accessibility-report
   artifact).  Check `scan-meta/request.json` for the original `crawl_run_id`,

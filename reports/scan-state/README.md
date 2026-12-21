@@ -49,6 +49,24 @@ and `content_changed_at`; it never silently applies an old result to new bytes.
 - `python scripts/scan_state.py list`, `plan --scan-id <id>`, and
   `dispatch-plan` are read-only operator inspection commands.  The dispatcher
   plan excludes complete, leased, and no-work scans.
+- `python scripts/refetch_pending.py ...` restores missing pending PDFs from
+  the frozen URL list. It is sequential, checks robots.txt, applies timeout,
+  request-delay, and 200 MB response caps, rejects HTML error pages, and
+  verifies the original SHA-256/MD5. Changed bytes become explicit content
+  observations and a fresh crawl is required instead of substituting them.
+- `python scripts/reuse_cache.py ...` reuses a result across URLs/sites only
+  when content hash and the complete checker profile match. New analysis
+  records include `profile_fingerprint`; legacy records without one are not
+  reused. Legacy MD5-only matching is labelled `md5`.
+- The scheduled `6 - Dispatch Actionable Scans` workflow runs every six hours
+  as a fallback and can be manually dry-run. It checks actual active analysis
+  runs, issue state, cancellation labels, retry timing, and a bounded
+  dispatch budget (default one). Normal completion-triggered continuation
+  remains the primary path.
+- `python scripts/scan_state_experiment.py` runs the offline cancellation
+  experiment: partial checkpoint, cancelled lease, early takeover rejection,
+  expiry takeover, old-worker fencing, remaining-batch recovery, and complete
+  publication.
 
 State and checkpoint records are retained as audit evidence, including after
 terminal publication.  Redundant checkpoint segments may be compacted only

@@ -1307,7 +1307,7 @@ def _set_outcome_labels(
     client.add_labels(issue_number, [outcome_label])
 
 
-def _continuation_inputs(request: Dict[str, Any], next_attempt: int) -> Dict[str, str]:
+def continuation_inputs(request: Dict[str, Any], next_attempt: int) -> Dict[str, str]:
     return {
         "keep_files": "false",
         "site": request["site"],
@@ -1375,7 +1375,7 @@ def apply_decision(
             client.dispatch_workflow(
                 "analyse.yml",
                 ref,
-                _continuation_inputs(request, int(decision["next_attempt"])),
+                continuation_inputs(request, int(decision["next_attempt"])),
             )
         except GitHubAPIError as exc:
             print(f"Continuation dispatch failed: {exc}", file=sys.stderr)
