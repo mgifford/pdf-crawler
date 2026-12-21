@@ -2427,6 +2427,13 @@ def test_generate_reports_index_html_translation_strings_escape_apostrophes():
     assert not _unescaped_quote_lines(generate_reports_index_html([]))
 
 
+def test_generate_reports_index_shows_optional_coverage_only_when_present():
+    html = generate_reports_index_html([])
+    assert "colCoverage" in html
+    assert "r.coverage.coverage_ratio" in html
+    assert "hasCoverage" in html
+
+
 @pytest.mark.skipif(shutil.which("node") is None, reason="needs node to parse the inline scripts")
 def test_generated_inline_scripts_parse(tmp_path):
     pages = {

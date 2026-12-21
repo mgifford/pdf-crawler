@@ -186,6 +186,8 @@ When coverage metadata is present, the report HTML embeds it and renders a
 captioned “Request-scoped coverage” table in English or French.  It labels
 automated results as “no automated issues detected” rather than as a
 conformance claim.  Legacy reports without coverage simply omit this section.
+The reports history table likewise adds a sortable Coverage column only when
+at least one indexed report carries the new coverage metadata.
 
 When generated with `--state-file`, `report.csv` appends the optional
 `report_schema_version`, `scan_id`, `engine`, `coverage_completed`, and

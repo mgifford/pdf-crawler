@@ -2182,6 +2182,7 @@ _REPORTS_INDEX_TEMPLATE = """\
           colAccessible: '✅ Accessible',
           colIssues: '❌ Issues',
           colPctAccessible: '% Accessible',
+          colCoverage: 'Coverage',
           colReport: 'Report',
           viewReport: 'View report',
           runLabel: 'Run',
@@ -2219,6 +2220,7 @@ _REPORTS_INDEX_TEMPLATE = """\
           colAccessible: '✅ Accessibles',
           colIssues: '❌ Problèmes',
           colPctAccessible: '% Accessible',
+          colCoverage: 'Couverture',
           colReport: 'Rapport',
           viewReport: 'Voir le rapport',
           runLabel: 'Exécution',
@@ -2382,6 +2384,7 @@ _REPORTS_INDEX_TEMPLATE = """\
           case 'accessible': return accessible;
           case 'issues': return issues;
           case 'pct': return pct;
+          case 'coverage': return r.coverage && r.coverage.coverage_ratio != null ? r.coverage.coverage_ratio : -1;
           default: return '';
         }}
       }}
@@ -2446,6 +2449,7 @@ _REPORTS_INDEX_TEMPLATE = """\
         var hasVeraPDF = reports.some(function (r) {{ return r.verapdf || (r.vp_checked_files || 0) > 0; }});
         var hasVPFail = hasVeraPDF && reports.some(function (r) {{ return r.vp_fail_files != null; }});
         var hasVPError = hasVeraPDF && reports.some(function (r) {{ return r.vp_error_files != null; }});
+        var hasCoverage = reports.some(function (r) {{ return r.coverage && r.coverage.coverage_ratio != null; }});
         var html = '<table id="reports-table"><thead><tr>' +
           '<th class="sortable" data-col="date" data-label="' + esc(t('colDate')) + '" aria-sort="none" tabindex="0"><span class="sort-label">' + esc(t('colDate')) + '</span></th>' +
           '<th class="sortable" data-col="site" data-label="' + esc(t('colSite')) + '" aria-sort="none" tabindex="0"><span class="sort-label">' + esc(t('colSite')) + '</span></th>' +
@@ -2459,6 +2463,7 @@ _REPORTS_INDEX_TEMPLATE = """\
           '<th class="sortable" data-col="accessible" data-label="' + esc(t('colAccessible')) + '" aria-sort="none" tabindex="0"><span class="sort-label">' + esc(t('colAccessible')) + '</span></th>' +
           '<th class="sortable" data-col="issues" data-label="' + esc(t('colIssues')) + '" aria-sort="none" tabindex="0"><span class="sort-label">' + esc(t('colIssues')) + '</span></th>' +
           '<th class="sortable" data-col="pct" data-label="' + esc(t('colPctAccessible')) + '" aria-sort="none" tabindex="0"><span class="sort-label">' + esc(t('colPctAccessible')) + '</span></th>' +
+          (hasCoverage ? '<th class="sortable" data-col="coverage" data-label="' + esc(t('colCoverage')) + '" aria-sort="none" tabindex="0"><span class="sort-label">' + esc(t('colCoverage')) + '</span></th>' : '') +
           '<th>' + esc(t('colReport')) + '</th>' +
           '</tr></thead><tbody>';
 
@@ -2479,6 +2484,9 @@ _REPORTS_INDEX_TEMPLATE = """\
             ? '<a href="' + esc(r.crawl_url) + '" target="_blank" rel="noopener">' + esc(r.site) + '</a>'
             : esc(r.site || '');
           var reportLink = '<a href="reports/' + esc(r.archive_file) + '">' + esc(t('viewReport')) + '</a>';
+          var coverageLabel = r.coverage && r.coverage.coverage_ratio != null
+            ? (Math.round(r.coverage.coverage_ratio * 1000) / 10) + '%'
+            : '&#x2014;';
           html += '<tr>' +
             '<td>' + esc(dateStr) + '</td>' +
             '<td>' + siteCell + '</td>' +
@@ -2492,6 +2500,7 @@ _REPORTS_INDEX_TEMPLATE = """\
             '<td>' + (r.accessible || 0) + '</td>' +
             '<td>' + issues + '</td>' +
             '<td>' + pctBar(r.accessible || 0, r.analysed || 0) + '</td>' +
+            (hasCoverage ? '<td>' + coverageLabel + '</td>' : '') +
             '<td>' + reportLink + '</td>' +
             '</tr>';
         }});
