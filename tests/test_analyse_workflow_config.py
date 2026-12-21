@@ -104,6 +104,8 @@ def test_publication_failure_is_reported_to_closure_decision_without_ours_merge(
     assert "steps.publish_reports.outputs.published" in classify["env"]["PUBLICATION_STATUS"]
     assert "merge --no-edit -X ours" not in step["run"]
     assert "git rebase \"origin/$GIT_BRANCH\"" in step["run"]
+    assert "Could not stage reports" in step["run"]
+    assert 'echo "published=false"' in step["run"]
 
 
 def test_artifacts_are_uploaded_even_when_publication_or_finalisation_fails():
@@ -126,3 +128,41 @@ def test_cancellation_marks_scan_cancelled_instead_of_claiming_completion():
     assert "scan-cancelled" in text
     assert "No completion is claimed" in text
     assert "Close and reopen this issue" not in text
+
+
+def test_publication_retry_job_reuses_artifact_without_running_analyser():
+    data = _workflow()
+    retry_steps = {
+        step["name"]: step
+        for step in data["jobs"]["publish_retry"]["steps"]
+        if "name" in step
+    }
+    assert "Download existing accessibility report artifact" in retry_steps
+    download = retry_steps["Download existing accessibility report artifact"]
+    assert download["with"]["name"] == "accessibility-report"
+    assert download["with"]["run-id"] == "${{ steps.source_run.outputs.run_id }}"
+    assert "Validate publication-only retry state" in retry_steps
+    assert "publication_pending" in retry_steps["Validate publication-only retry state"]["run"]
+    assert "Merge saved results into the current manifest" in retry_steps
+    assert "merge-results" in retry_steps["Merge saved results into the current manifest"]["run"]
+    assert "Reclassify scan after publication retry" in retry_steps
+    assert "Apply lifecycle decision after publication retry" in retry_steps
+    assert not any("pdf_analyser.py" in (step.get("run") or "") for step in retry_steps.values())
+
+
+def test_publication_retry_is_manual_and_separate_from_normal_analysis():
+    data = _workflow()
+    inputs = _dispatch_inputs()
+    assert inputs["publication_retry_run_id"]["default"] == ""
+    normal_condition = data["jobs"]["analyse"]["if"]
+    assert "publication_retry_run_id == ''" in normal_condition
+    retry_condition = data["jobs"]["publish_retry"]["if"]
+    assert "publication_retry_run_id != ''" in retry_condition
+
+
+def test_concurrency_serializes_initial_and_continued_analysis_by_crawl_run():
+    data = _workflow()
+    group = data["concurrency"]["group"]
+    assert "github.event.inputs.crawl_run_id" in group
+    assert "github.event.workflow_run.id" in group
+    assert "github.event.inputs.site" not in group

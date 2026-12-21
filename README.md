@@ -197,6 +197,11 @@ the issue keeps the `scan-partial` label and stays open.  It becomes
 `scan-complete` and is closed only after every work item is analysed and the
 matching report has been published successfully.
 
+Non-PDF files and files over the analysis size limit are recorded as terminal
+exclusions with a machine-readable error kind.  They are not presented as
+accessibility failures and are not retried automatically; review them manually
+or start a fresh request with different limits.
+
 Crawl artifacts are retained for **24 hours**.  They are reused by automatic
 continuations, not kept indefinitely.  If the artifact has expired, pending
 inputs stay pending: they are not turned into accessibility findings or
@@ -204,21 +209,41 @@ analysis errors.  After the automatic continuation budget is used, submit a
 fresh scan request (or get a maintainer to recover it) rather than repeatedly
 closing and reopening the issue.
 
+#### Publication pending (`scan-publication-pending`)
+
+If a report was generated but its commit or push did not finish, the scan is
+labelled `scan-publication-pending` and stays open.  The generated reports are
+kept in the analysis run's `accessibility-report` artifact for 30 days.
+
+To retry without reanalysis, open **Actions → 2 – Analyse PDFs for
+Accessibility → Run workflow** and enter the failed analysis run's ID in
+`publication_retry_run_id`.  That job downloads the saved report artifact,
+merges this scan's engine results into the latest manifest without dropping
+another worker's entries, regenerates the report pages, and retries
+publication.  It refuses artifacts that are not in the
+`publication_pending` state.
+
+If the artifact is gone, or the saved state is not publication-pending, start a
+fresh scan request.  A failed retry keeps the issue open and publication-pending.
+
 #### Issue lifecycle
 
-| Label | Meaning |
-|-------|---------|
-| `scan-queued` | The manual queue has selected the request |
-| `scan-in-progress` | Crawl or analysis is currently running |
-| `scan-partial` | Work remains; a retry may be queued, or the retry budget is exhausted |
-| `scan-publication-pending` | Reports were generated but could not be published |
-| `scan-failed` | The crawl or discovery could not complete; no successful scan is claimed |
-| `scan-cancelled` | Execution was cancelled; the request is not complete |
-| `scan-complete` | Every frozen work item completed and the matching report was verified and published |
+| Lifecycle outcome | Label | Issue state | Next action |
+|-------|-------|-------|-------|
+| queued / in progress | `scan-queued`, `scan-in-progress` | open | wait for the active worker |
+| retry scheduled | `scan-partial` | open | automatic continuation with the original crawl inputs |
+| incomplete | `scan-partial` | open | review the remaining counts; submit a fresh request after the retry budget |
+| publication pending | `scan-publication-pending` | open | retry publication from the saved report artifact |
+| failed | `scan-failed` | open | fix or retry discovery; no successful scan is claimed |
+| cancelled | `scan-cancelled` | open | start a fresh scan when ready |
+| complete | `scan-complete` | closed (`state_reason: completed`) | none |
 
-Issues are **automatically closed** only after the completion checks above
-pass.  Pending, errored, cancelled, and publication-pending scans remain open.
-Manual closure is preserved and is never reopened by an old worker.
+Only `complete` closes automatically, with `state_reason: completed`.  This phase
+never uses `not_planned` automatically: incomplete, failed, cancelled, and
+publication-pending requests remain open with the next action shown in their
+status comment.  Manual closure is preserved and is never reopened by an old
+worker.  Automation owns only the `scan-*` state labels above; it preserves
+unrelated labels and all human comments.
 
 ### 2 – Submit a crawl manually
 

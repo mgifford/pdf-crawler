@@ -13,6 +13,11 @@ on:
         required: false
         default: ""
         type: string
+      publication_retry_run_id:
+        description: "Analysis run ID whose accessibility-report artifact should be republished without reanalysis."
+        required: false
+        default: ""
+        type: string
       site:
         description: "Site/domain to restrict analysis to (e.g. example.com). Leave blank to process all pending entries."
         required: false
@@ -69,7 +74,7 @@ permissions:
 
 # OPTIMIZATION: Concurrency serialization prevents race conditions & push conflicts
 concurrency:
-  group: pdf-analyse-${{ github.event.inputs.site || github.event.workflow_run.id || github.run_id }}
+  group: pdf-analyse-${{ github.event.inputs.crawl_run_id || github.event.inputs.publication_retry_run_id || github.event.workflow_run.id || github.run_id }}
   cancel-in-progress: false
 
 jobs:
@@ -219,7 +224,8 @@ jobs:
   # ---------------------------------------------------------------------------
   analyse:
     if: >-
-      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'workflow_dispatch' &&
+       github.event.inputs.publication_retry_run_id == '') ||
       (github.event_name == 'workflow_run' &&
        github.event.workflow_run.conclusion == 'success' &&
        (github.event.workflow_run.event == 'workflow_dispatch' ||
@@ -515,7 +521,11 @@ jobs:
           if [ -f reports/crawled_urls.csv ]; then
             cp reports/crawled_urls.csv docs/reports/crawled_urls.csv
           fi
-          git add reports/ docs/report.html docs/reports.html docs/reports/
+          if ! git add reports/ docs/report.html docs/reports.html docs/reports/; then
+            echo "::warning::Could not stage reports; publication is pending."
+            echo "published=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           PUBLISHED=false
           if git diff --cached --quiet; then
             echo "No report changes to commit."
@@ -719,3 +729,208 @@ jobs:
                 `Check the [workflow run](${process.env.RUN_URL}) and start a fresh scan when ready.`,
               ].join('\n'),
             });
+
+  # ---------------------------------------------------------------------------
+  # Job 3: retry publication from an existing analysis-report artifact only
+  # ---------------------------------------------------------------------------
+  publish_retry:
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      github.event.inputs.publication_retry_run_id != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Validate publication retry run ID
+        id: source_run
+        env:
+          DISPATCH_RETRY_RUN_ID: ${{ github.event.inputs.publication_retry_run_id }}
+        run: |
+          RETRY_RUN_ID=$(printf '%s' "$DISPATCH_RETRY_RUN_ID" | tr -d '[:space:]')
+          if ! printf '%s' "$RETRY_RUN_ID" | grep -Eq '^[1-9][0-9]*$'; then
+            echo "::error::publication_retry_run_id must be the numeric ID of a prior analysis run."
+            exit 1
+          fi
+          echo "run_id=$RETRY_RUN_ID" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up uv & Python 3.13
+        uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.13"
+          enable-cache: true
+
+      - name: Install Python dependencies
+        run: |
+          uv sync --frozen
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+
+      - name: Download existing accessibility report artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: accessibility-report
+          run-id: ${{ steps.source_run.outputs.run_id }}
+          path: retry_artifact/
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Restore report state without reanalysis
+        run: |
+          test -f retry_artifact/scan-meta/request.json
+          test -f retry_artifact/scan-meta/work_items.json
+          test -f retry_artifact/scan-meta/lifecycle_decision.json
+          test -f retry_artifact/reports/report.json
+          cp reports/manifest.yaml retry_artifact/current_manifest.yaml
+          rm -rf scan-meta
+          cp -a retry_artifact/scan-meta scan-meta
+          cp -a retry_artifact/reports/. reports/
+
+      - name: Validate publication-only retry state
+        id: retry_meta
+        run: |
+          ATTEMPT=$(python3 -c 'import json; print(json.load(open("scan-meta/lifecycle_decision.json"))["attempt"])')
+          python3 - <<'PY'
+          import json
+
+          decision = json.load(open("scan-meta/lifecycle_decision.json", encoding="utf-8"))
+          request = json.load(open("scan-meta/request.json", encoding="utf-8"))
+          if decision.get("outcome") != "publication_pending" or decision.get("reason") != "publication_pending":
+              raise SystemExit("Refusing publication retry: artifact is not in publication-pending state")
+          if not request.get("issue_number"):
+              raise SystemExit("Refusing publication retry: artifact has no originating issue")
+          PY
+          python scripts/scan_lifecycle.py validate-request \
+            --request scan-meta/request.json \
+            --attempt "$ATTEMPT" \
+            --github-output "$GITHUB_OUTPUT"
+
+      - name: Merge saved results into the current manifest
+        run: |
+          python scripts/scan_lifecycle.py merge-results \
+            --request scan-meta/request.json \
+            --work scan-meta/work_items.json \
+            --current retry_artifact/current_manifest.yaml \
+            --artifact retry_artifact/reports/manifest.yaml \
+            --output reports/manifest.yaml
+
+      - name: Regenerate report pages from the saved manifest
+        env:
+          CRAWL_URL: ${{ steps.retry_meta.outputs.crawl_url }}
+          CRAWL_SITE: ${{ steps.retry_meta.outputs.crawl_site }}
+          CRAWLER_VERSION: ${{ steps.retry_meta.outputs.crawler_version }}
+          SCAN_LANGUAGE: ${{ steps.retry_meta.outputs.scan_language }}
+          SCAN_ID: ${{ steps.retry_meta.outputs.scan_id }}
+          ISSUE_NUMBER: ${{ steps.retry_meta.outputs.issue_number }}
+          REPO_OWNER: ${{ github.repository_owner }}
+          REPO_NAME: ${{ github.event.repository.name }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          PAGES_BASE="https://${REPO_OWNER}.github.io/${REPO_NAME}"
+          RUN_URL="https://github.com/${GITHUB_REPOSITORY}/actions/runs/${RUN_ID}"
+          ISSUE_URL="https://github.com/${GITHUB_REPOSITORY}/issues/${ISSUE_NUMBER}"
+          ENGINE_FLAG="--engine original"
+          if [ "$CRAWLER_VERSION" = "bloom" ]; then
+            ENGINE_FLAG="--engine bloom"
+          fi
+          python scripts/generate_report.py \
+            --manifest reports/manifest.yaml \
+            --report-dir reports \
+            --site "$CRAWL_SITE" \
+            --issue-comment-file scan-meta/issue_comment.md \
+            $ENGINE_FLAG \
+            --crawl-url "$CRAWL_URL" \
+            --scan-id "$SCAN_ID" \
+            --issue-url "$ISSUE_URL" \
+            --default-lang "$SCAN_LANGUAGE" \
+            --pages-base "$PAGES_BASE" \
+            --run-url "$RUN_URL" \
+            --html-dir docs \
+            --archive-dir docs/reports
+
+      - name: Publish regenerated reports
+        id: publish_reports
+        env:
+          GIT_BRANCH: ${{ github.ref_name }}
+        run: |
+          set +e
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add reports/ docs/report.html docs/reports.html docs/reports/
+          PUBLISHED=false
+          if git diff --cached --quiet; then
+            echo "No report changes to commit."
+            PUBLISHED=true
+          elif ! git commit -m "chore: publish accessibility reports (publication retry)"; then
+            echo "::warning::Could not commit regenerated reports; publication is pending."
+          else
+            for attempt in 1 2 3; do
+              if git push; then
+                PUBLISHED=true
+                break
+              fi
+              echo "Push attempt $attempt failed; integrating the remote branch without discarding either side..."
+              if ! git fetch origin "$GIT_BRANCH"; then
+                echo "::warning::Could not fetch the remote branch; publication is pending."
+                break
+              fi
+              if ! git rebase "origin/$GIT_BRANCH"; then
+                echo "::warning::Rebase conflict while publishing reports; preserving local work and leaving publication pending."
+                git rebase --abort 2>/dev/null || true
+                break
+              fi
+            done
+          fi
+          echo "published=$PUBLISHED" >> "$GITHUB_OUTPUT"
+          if [ "$PUBLISHED" != "true" ]; then
+            echo "::warning::Regenerated report publication did not complete."
+          fi
+          exit 0
+
+      - name: Reclassify scan after publication retry
+        env:
+          ATTEMPT: ${{ steps.retry_meta.outputs.continue_attempt }}
+          PUBLICATION_STATUS: ${{ steps.publish_reports.outputs.published == 'true' && 'success' || 'pending' }}
+        run: |
+          python scripts/scan_lifecycle.py classify \
+            --request scan-meta/request.json \
+            --work scan-meta/work_items.json \
+            --manifest reports/manifest.yaml \
+            --report reports/report.json \
+            --attempt "$ATTEMPT" \
+            --max-attempts 5 \
+            --publication-status "$PUBLICATION_STATUS" \
+            --artifact-available true \
+            --output scan-meta/lifecycle_decision.json
+
+      - name: Apply lifecycle decision after publication retry
+        env:
+          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          GIT_BRANCH: ${{ github.ref_name }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/scan_lifecycle.py apply \
+            --decision scan-meta/lifecycle_decision.json \
+            --request scan-meta/request.json \
+            --comment-file scan-meta/issue_comment.md \
+            --run-url "$RUN_URL" \
+            --ref "$GIT_BRANCH" \
+            --repository "$GITHUB_REPOSITORY" \
+            --decision-output scan-meta/lifecycle_decision.json
+
+      - name: Upload refreshed accessibility report artifact
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: accessibility-report
+          path: |
+            reports/report.md
+            reports/report.json
+            reports/report.csv
+            reports/report_structured.json
+            reports/crawled_urls.csv
+            reports/manifest.yaml
+            scan-meta/
+          retention-days: 30

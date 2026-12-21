@@ -1730,6 +1730,33 @@ def test_generate_main_writes_scan_identity_to_report_and_index(tmp_path):
     assert index[0]["issue_url"].endswith("/issues/42")
 
 
+def test_generate_main_keeps_one_index_entry_per_logical_scan(tmp_path):
+    """Continuation attempts of one scan update one index entry, not many."""
+    from manifest import save_manifest
+
+    entries = [_make_entry("https://example.com/doc.pdf", site="example.com")]
+    manifest_path = tmp_path / "manifest.yaml"
+    save_manifest(entries, manifest_path)
+    report_dir = tmp_path / "reports"
+    html_dir = tmp_path / "docs"
+    archive_dir = html_dir / "reports"
+
+    for _ in range(2):
+        generate_main(
+            manifest_path=str(manifest_path),
+            report_dir=str(report_dir),
+            site_filter="example.com",
+            html_dir=str(html_dir),
+            archive_dir=str(archive_dir),
+            engine_filter="original",
+            scan_id="issue-42-crawl-1001",
+        )
+
+    index = json.loads((archive_dir / "index.json").read_text(encoding="utf-8"))
+    same_scan = [entry for entry in index if entry.get("scan_id") == "issue-42-crawl-1001"]
+    assert len(same_scan) == 1
+
+
 # ---------------------------------------------------------------------------
 # generate_main() – archive_dir creates per-scan archive (lines 1441-1497)
 # ---------------------------------------------------------------------------

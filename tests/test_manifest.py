@@ -13,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
 from manifest import (
     _md5,
     build_entry,
+    get_engine_analysis,
     load_manifest,
     mark_analysed,
     mark_error,
@@ -261,6 +262,18 @@ def test_mark_error(tmp_pdf):
     assert "PdfError: broken" in entries[0]["errors"]
 
 
+def test_mark_error_records_machine_readable_kind(tmp_pdf):
+    entry = build_entry("https://example.com/b.pdf", tmp_pdf, "example.com")
+    entries = mark_error(
+        [entry],
+        "https://example.com/b.pdf",
+        ["File too large to analyse"],
+        crawler_version="original",
+        error_kind="oversized_file",
+    )
+    assert entries[0]["analyses"]["original"]["error_kind"] == "oversized_file"
+
+
 # ---------------------------------------------------------------------------
 # pending_entries
 # ---------------------------------------------------------------------------
@@ -285,6 +298,50 @@ def test_pending_entries_filter_per_engine(tmp_pdf):
     bloom_pending = pending_entries([e], crawler_version="bloom")
     assert len(bloom_pending) == 1
     assert bloom_pending[0]["url"] == "https://example.com/p.pdf"
+
+
+def test_pending_entries_does_not_borrow_original_result_for_bloom(tmp_pdf):
+    """A legacy original-only entry still needs a bloom analysis."""
+    entry = build_entry("https://example.com/p.pdf", tmp_pdf, "example.com")
+    del entry["analyses"]
+    entry["status"] = "analysed"
+    entry["report"] = {"Accessible": True}
+
+    assert pending_entries([entry], crawler_version="original") == []
+    assert [e["url"] for e in pending_entries([entry], crawler_version="bloom")] == [
+        "https://example.com/p.pdf"
+    ]
+    assert needs_analysis(entry, tmp_pdf, crawler_version="bloom") is True
+
+
+def test_get_engine_analysis_does_not_borrow_missing_engine_result(tmp_pdf):
+    """A top-level bloom report is not evidence that original was analysed."""
+    entry = build_entry(
+        "https://example.com/p.pdf", tmp_pdf, "example.com", crawler_version="bloom"
+    )
+    entry = mark_analysed(
+        [entry],
+        entry["url"],
+        {"Accessible": False, "TaggedTest": "Fail"},
+        crawler_version="bloom",
+    )[0]
+
+    assert get_engine_analysis(entry, "bloom")["status"] == "analysed"
+    original = get_engine_analysis(entry, "original")
+    assert original["status"] == "pending"
+    assert original["report"] is None
+    assert pending_entries([entry], crawler_version="original") == [entry]
+
+
+def test_get_engine_analysis_keeps_original_legacy_migration(tmp_pdf):
+    entry = build_entry("https://example.com/legacy.pdf", tmp_pdf, "example.com")
+    entry["analyses"]["original"]["status"] = "pending"
+    entry["status"] = "analysed"
+    entry["report"] = {"Accessible": True}
+    migrated = get_engine_analysis(entry, "original")
+    assert migrated["status"] == "analysed"
+    assert migrated["report"] == {"Accessible": True}
+    assert pending_entries([entry], crawler_version="original") == []
 
 
 # ---------------------------------------------------------------------------
@@ -343,6 +400,47 @@ def test_upsert_engine_aware_skip_and_rescan(tmp_pdf):
         crawler_version="bloom",
     )
     assert needs_scan_bloom is True
+
+
+def test_upsert_does_not_migrate_bloom_results_to_original(tmp_pdf):
+    """A top-level bloom result must not become the original engine result."""
+    url = "https://example.com/bloom-only.pdf"
+    entries = [build_entry(url, tmp_pdf, "example.com", crawler_version="bloom")]
+    entries = mark_analysed(
+        entries,
+        url,
+        {"Accessible": False, "TaggedTest": "Fail"},
+        crawler_version="bloom",
+    )
+
+    entries, needs_scan = upsert_entry(
+        entries, url, tmp_pdf, "example.com", crawler_version="original"
+    )
+    original = get_engine_analysis(entries[0], "original")
+    assert needs_scan is True
+    assert original["status"] == "pending"
+    assert original["report"] is None
+    assert get_engine_analysis(entries[0], "bloom")["status"] == "analysed"
+
+
+def test_upsert_does_not_fill_pending_original_from_bloom_top_level(tmp_pdf):
+    """A mixed-engine entry must keep the original engine pending."""
+    url = "https://example.com/mixed.pdf"
+    entries = [build_entry(url, tmp_pdf, "example.com", crawler_version="original")]
+    entries = mark_analysed(
+        entries,
+        url,
+        {"Accessible": False, "TaggedTest": "Fail"},
+        crawler_version="bloom",
+    )
+    assert entries[0]["analyses"]["original"]["status"] == "pending"
+    assert entries[0]["status"] == "analysed"
+
+    entries, needs_scan = upsert_entry(
+        entries, url, tmp_pdf, "example.com", crawler_version="original"
+    )
+    assert needs_scan is True
+    assert entries[0]["analyses"]["original"]["status"] == "pending"
 
 
 def test_needs_analysis_analysed_changed_md5(tmp_path):

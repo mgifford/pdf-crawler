@@ -142,6 +142,10 @@ def test_non_pdf_file_is_skipped(tmp_path, capsys):
         assert any("not a pdf" in str(e).lower() for e in entries[0]["errors"]), (
             f"Error message for {ext} should mention 'not a PDF', got {entries[0]['errors']!r}"
         )
+        assert (
+            entries[0]["analyses"]["original"].get("error_kind")
+            == "unsupported_file_type"
+        )
 
     out = capsys.readouterr().out
     assert "SKIP" in out, "Output should contain SKIP for non-PDF files"
@@ -196,6 +200,7 @@ def test_oversized_file_is_skipped(tmp_path, capsys):
     entries = load_manifest(manifest_path)
     assert entries[0]["status"] == "error"
     assert any("too large" in str(e).lower() for e in entries[0]["errors"])
+    assert entries[0]["analyses"]["original"].get("error_kind") == "oversized_file"
 
     out = capsys.readouterr().out
     assert "SKIP" in out
@@ -907,6 +912,10 @@ def test_per_file_timeout_marks_entry_as_error(tmp_path, capsys):
     assert by_url["https://a.com/slow.pdf"]["status"] == "error"
     assert any("exceeded" in str(e).lower() or "timeout" in str(e).lower()
                for e in by_url["https://a.com/slow.pdf"]["errors"])
+    assert (
+        by_url["https://a.com/slow.pdf"]["analyses"]["original"].get("error_kind")
+        == "timeout"
+    )
 
     # The fast file should still be processed (analyser must continue after a timeout)
     assert by_url["https://a.com/fast.pdf"]["status"] != "pending"

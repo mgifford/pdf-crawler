@@ -67,6 +67,42 @@ def _legacy_original_analysed(entry: Dict[str, Any]) -> bool:
     return entry.get("status") == "analysed"
 
 
+def get_engine_analysis(
+    entry: Dict[str, Any], crawler_version: str = "original"
+) -> Dict[str, Any]:
+    """Return only the requested engine's analysis state.
+
+    Legacy entries with no engine map hold top-level results for the original
+    engine only.  A missing bloom result, or a missing engine inside an
+    existing map, must not inherit another engine's top-level report.
+    """
+    analyses = entry.get("analyses")
+    if isinstance(analyses, dict) and analyses:
+        engine_data = analyses.get(crawler_version)
+        if not isinstance(engine_data, dict):
+            return {"status": "pending", "report": None, "errors": []}
+        if (
+            crawler_version == "original"
+            and set(analyses.keys()) == {"original"}
+            and engine_data.get("status") in (None, "pending")
+            and _legacy_original_analysed(entry)
+        ):
+            return {
+                **engine_data,
+                "status": "analysed",
+                "report": entry.get("report"),
+                "errors": entry.get("errors") or [],
+            }
+        return engine_data
+    if crawler_version == "original":
+        return {
+            "status": entry.get("status") or "pending",
+            "report": entry.get("report"),
+            "errors": entry.get("errors") or [],
+        }
+    return {"status": "pending", "report": None, "errors": []}
+
+
 def _rewrite_duplicate_anchors(raw_yaml: str) -> tuple[str, bool]:
     """Rewrite duplicate ``&idNNN`` anchors to unique names in a single pass.
 
@@ -191,13 +227,8 @@ def needs_analysis(
     - its status is "pending", or
     - the file exists on disk and its MD5 has changed since the last crawl.
     """
-    analyses = entry.get("analyses")
-    if isinstance(analyses, dict):
-        engine_data = analyses.get(crawler_version) or {}
-        status = engine_data.get("status")
-        if status in (None, "pending", "error"):
-            return True
-    elif entry.get("status") == "pending":
+    engine_data = get_engine_analysis(entry, crawler_version)
+    if engine_data.get("status") != "analysed":
         return True
     path = Path(local_path)
     if path.exists() and _md5(path) != entry.get("md5"):
@@ -255,10 +286,17 @@ def upsert_entry(
             # File unchanged – only skip if it has already been successfully
             # analysed.  If the status is 'pending' or 'error', we still need
             # to (re-)analyse it even though the content has not changed.
+            had_analyses = isinstance(entry.get("analyses"), dict) and bool(
+                entry.get("analyses")
+            )
             analyses = entry.setdefault("analyses", {})
             engine_data = analyses.get(crawler_version)
             if engine_data is None:
-                if crawler_version == "original" and _legacy_original_analysed(entry):
+                if (
+                    not had_analyses
+                    and crawler_version == "original"
+                    and _legacy_original_analysed(entry)
+                ):
                     analyses[crawler_version] = {
                         "status": "analysed",
                         "report": entry.get("report"),
@@ -280,6 +318,7 @@ def upsert_entry(
             else:
                 if (
                     crawler_version == "original"
+                    and set(analyses.keys()) == {"original"}
                     and engine_data.get("status") in (None, "pending")
                     and _legacy_original_analysed(entry)
                 ):
@@ -344,6 +383,7 @@ def mark_error(
     url: str,
     errors: List[str],
     crawler_version: str = "original",
+    error_kind: Optional[str] = None,
 ) -> List[Dict[str, Any]]:
     """Record analysis failure for *url*."""
     for entry in entries:
@@ -351,12 +391,15 @@ def mark_error(
             entry["status"] = "error"
             entry["errors"] = errors
             analyses = entry.setdefault("analyses", {})
-            analyses[crawler_version] = {
+            engine_record: Dict[str, Any] = {
                 "status": "error",
                 "report": None,
                 "errors": errors,
                 "analysed_at": datetime.now(timezone.utc).isoformat(),
             }
+            if error_kind:
+                engine_record["error_kind"] = error_kind
+            analyses[crawler_version] = engine_record
             return entries
     return entries
 
@@ -366,20 +409,8 @@ def pending_entries(
     crawler_version: str = "original",
 ) -> List[Dict[str, Any]]:
     """Return entries pending for *crawler_version*."""
-    pending: List[Dict[str, Any]] = []
-    for entry in entries:
-        analyses = entry.get("analyses")
-        if isinstance(analyses, dict):
-            engine_data = analyses.get(crawler_version)
-            if (
-                crawler_version == "original"
-                and isinstance(engine_data, dict)
-                and engine_data.get("status") in (None, "pending")
-                and _legacy_original_analysed(entry)
-            ):
-                continue
-            if engine_data is None or engine_data.get("status") != "analysed":
-                pending.append(entry)
-        elif entry.get("status") == "pending":
-            pending.append(entry)
-    return pending
+    return [
+        entry
+        for entry in entries
+        if get_engine_analysis(entry, crawler_version).get("status") != "analysed"
+    ]
