@@ -42,7 +42,7 @@ class _NoAliasDumper(yaml.SafeDumper):
 # ---------------------------------------------------------------------------
 
 def _md5(path: str | Path) -> str:
-    h = hashlib.md5()
+    h = hashlib.md5(usedforsecurity=False)
     with open(path, "rb") as fh:
         for chunk in iter(lambda: fh.read(65536), b""):
             h.update(chunk)

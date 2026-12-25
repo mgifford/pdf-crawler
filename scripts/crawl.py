@@ -578,7 +578,7 @@ def fetch_sitemap_pdfs(
         pdf_path = urlparse(pdf_url).path
         segments = [s for s in pdf_path.split("/") if s]
         raw_name = segments[-1] if segments else (
-            "doc-" + hashlib.md5(pdf_url.encode()).hexdigest()[:8]
+            "doc-" + hashlib.md5(pdf_url.encode(), usedforsecurity=False).hexdigest()[:8]
         )
         basename, ext = os.path.splitext(raw_name)
         if not ext:
@@ -837,7 +837,7 @@ def fetch_duckduckgo_pdfs(
         pdf_path = urlparse(pdf_url).path
         segments = [s for s in pdf_path.split("/") if s]
         raw_name = segments[-1] if segments else (
-            "doc-" + hashlib.md5(pdf_url.encode()).hexdigest()[:8]
+            "doc-" + hashlib.md5(pdf_url.encode(), usedforsecurity=False).hexdigest()[:8]
         )
         basename, ext = os.path.splitext(raw_name)
         if not ext:
@@ -951,7 +951,7 @@ def fetch_google_pdfs(
         pdf_path = urlparse(pdf_url).path
         segments = [s for s in pdf_path.split("/") if s]
         raw_name = segments[-1] if segments else (
-            "doc-" + hashlib.md5(pdf_url.encode()).hexdigest()[:8]
+            "doc-" + hashlib.md5(pdf_url.encode(), usedforsecurity=False).hexdigest()[:8]
         )
         basename, ext = os.path.splitext(raw_name)
         if not ext:

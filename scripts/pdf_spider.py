@@ -280,7 +280,7 @@ class PdfA11ySpider(scrapy.Spider):
         else:
             # Root path ("/") or empty path: derive a stable name from the URL
             # to avoid all such PDFs colliding under the same filename.
-            raw_path = "doc-" + hashlib.md5(response.url.encode()).hexdigest()[:8]
+            raw_path = "doc-" + hashlib.md5(response.url.encode(), usedforsecurity=False).hexdigest()[:8]
         basename, ext = os.path.splitext(os.path.basename(raw_path))
         # When the URL has no file extension (common on CMS-generated PDF
         # links such as /DocumentCenter/View/1234/), default to .pdf so the
