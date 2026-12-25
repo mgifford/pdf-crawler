@@ -2403,7 +2403,7 @@ _JS_STRING_LINE = re.compile(r"^\s+\w+: '(.*)',?\s*$")
 
 
 def _inline_scripts(html):
-    return re.findall(r"<script(?![^>]*\bsrc=)(?![^>]*application/json)[^>]*>(.*?)</script>", html, re.S | re.I)
+    return re.findall(r"<script(?![^>]*\bsrc=)(?![^>]*application/json)[^>]*>(.*?)</script[^>]*>", html, re.S | re.I)
 
 
 def _unescaped_quote_lines(html):
