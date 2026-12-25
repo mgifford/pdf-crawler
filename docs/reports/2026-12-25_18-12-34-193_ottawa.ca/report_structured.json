@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-12-25T18:12:34.209065+00:00",
+  "summary": {
+    "total_files": 0,
+    "analysed": 0,
+    "files_with_structured_report": 0
+  },
+  "files": [],
+  "scan": {
+    "id": "issue-81-crawl-51826032175",
+    "engine": "original",
+    "site": "ottawa.ca"
+  },
+  "schema_version": 2,
+  "coverage": {
+    "schema_version": 1,
+    "generated_at": "2026-12-25T18:12:34.207368+00:00",
+    "scan_id": "issue-81-crawl-51826032175",
+    "issue_number": 81,
+    "scope": {
+      "crawl_url": "https://ottawa.ca",
+      "site": "ottawa.ca",
+      "engine": "original",
+      "scan_language": "en",
+      "max_pages": 2500,
+      "max_pdfs": 200,
+      "run_verapdf": false
+    },
+    "discovery": {
+      "pages_crawled": 54,
+      "status": "pages_visited",
+      "started_at": "2026-12-25T18:07:05.383119+00:00"
+    },
+    "profile": {
+      "engine": "original",
+      "fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+      "rules_sha256": "bf1af327c87c6851061191f870649443d6da06b56ebb5da546650c76f5cc11fc",
+      "run_verapdf": false,
+      "checker_version": null
+    },
+    "coverage": {
+      "unique_pdf_urls": 0,
+      "unique_content_identities": 0,
+      "content_identity_unknown": 0,
+      "planned_evaluations": 0,
+      "completed_evaluations": 0,
+      "reused_evaluations": 0,
+      "pending_evaluations": 0,
+      "retryable_errors": 0,
+      "terminal_errors": 0,
+      "excluded_evaluations": 0,
+      "missing_from_manifest": 0,
+      "evaluated": 0,
+      "not_evaluated": 0,
+      "coverage_ratio": null
+    },
+    "outcomes": {
+      "no_automated_issues_detected": 0,
+      "automated_issues_detected": 0,
+      "evaluated_without_readable_report": 0
+    },
+    "errors_by_kind": {},
+    "state": {
+      "status": "in_progress",
+      "revision": 2,
+      "attempt": 0,
+      "updated_at": "2026-12-25T18:11:53.568432+00:00"
+    },
+    "publication": {
+      "status": "pending",
+      "report_id": null
+    }
+  }
+}

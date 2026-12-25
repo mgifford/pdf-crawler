@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-25T18:12:34.193100+00:00",
+    "site": "ottawa.ca",
+    "crawl_url": "https://ottawa.ca",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/51826771774",
+    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/81",
+    "archive_file": "2026-12-25_18-12-34-193_ottawa.ca.html",
+    "total": 0,
+    "analysed": 0,
+    "accessible": 0,
+    "analysis_engines": [
+      "original"
+    ],
+    "verapdf": false,
+    "vp_checked_files": 0,
+    "vp_pass_files": 0,
+    "vp_fail_files": 0,
+    "vp_error_files": 0,
+    "scan_id": "issue-81-crawl-51826032175",
+    "schema_version": 2,
+    "coverage": {
+      "unique_pdf_urls": 0,
+      "unique_content_identities": 0,
+      "content_identity_unknown": 0,
+      "planned_evaluations": 0,
+      "completed_evaluations": 0,
+      "reused_evaluations": 0,
+      "pending_evaluations": 0,
+      "retryable_errors": 0,
+      "terminal_errors": 0,
+      "excluded_evaluations": 0,
+      "missing_from_manifest": 0,
+      "evaluated": 0,
+      "not_evaluated": 0,
+      "coverage_ratio": null
+    }
+  },
+  {
     "date": "2026-12-21T13:24:18.978531+00:00",
     "site": "lib.hoover.mcdaniel.edu",
     "crawl_url": "https://lib.hoover.mcdaniel.edu",
