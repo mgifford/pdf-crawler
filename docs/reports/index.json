@@ -1,13 +1,13 @@
 [
   {
-    "date": "2026-12-25T21:16:50.314450+00:00",
+    "date": "2026-12-25T22:13:09.841297+00:00",
     "site": "torcnm.gov",
     "crawl_url": "https://www.torcnm.gov",
-    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/51843566591",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/51849579234",
     "issue_url": "https://github.com/mgifford/pdf-crawler/issues/307",
-    "archive_file": "2026-12-25_21-16-50-314_torcnm.gov.html",
+    "archive_file": "2026-12-25_22-13-09-841_torcnm.gov.html",
     "total": 1679,
-    "analysed": 563,
+    "analysed": 678,
     "accessible": 7,
     "analysis_engines": [
       "bloom",
@@ -25,16 +25,16 @@
       "unique_content_identities": 856,
       "content_identity_unknown": 0,
       "planned_evaluations": 1490,
-      "completed_evaluations": 218,
-      "reused_evaluations": 156,
-      "pending_evaluations": 1114,
+      "completed_evaluations": 269,
+      "reused_evaluations": 220,
+      "pending_evaluations": 998,
       "retryable_errors": 1,
-      "terminal_errors": 1,
+      "terminal_errors": 2,
       "excluded_evaluations": 0,
       "missing_from_manifest": 0,
-      "evaluated": 374,
-      "not_evaluated": 1116,
-      "coverage_ratio": 0.251
+      "evaluated": 489,
+      "not_evaluated": 1001,
+      "coverage_ratio": 0.3282
     }
   },
   {
