@@ -1,95 +1,95 @@
 {
   "schema_version": 1,
-  "report_id": "issue-81-crawl-51826032175",
-  "generated_at": "2026-12-25T18:12:34.193100+00:00",
+  "report_id": "issue-307-crawl-51825963156",
+  "generated_at": "2026-12-25T19:27:59.951149+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 50410272,
-      "sha256": "ef3a754df0cc659288c09074d3a36aaf6115fc8a7929bfb00754186266826999"
+      "size_bytes": 38933899,
+      "sha256": "0ffe33ec2936c71f367a8bb5289928e7c70c9532b0df9a9c3b6d368fb4b3839e"
     },
     {
-      "path": "docs/reports/2026-12-25_18-12-34-193_ottawa.ca.html",
-      "size_bytes": 45753,
-      "sha256": "9b0f39e24596f31abba452911a60d04c97b99c44bf1cfcd6710f9aeb90557eea"
+      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov.html",
+      "size_bytes": 4089167,
+      "sha256": "295fdefc87d6b5fe3df4838ca0b4222dd2cba7c6a704b440bb4e2467383b463d"
     },
     {
-      "path": "docs/reports/2026-12-25_18-12-34-193_ottawa.ca/20261225-181234-ottawa.ca_bundle.zip",
-      "size_bytes": 3524,
-      "sha256": "f3620ca3043c8cf02325ff17dc4ee30a098044c380b44e14b5a5a33fcf803195"
+      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/20261225-192759-torcnm.gov_bundle.zip",
+      "size_bytes": 787710,
+      "sha256": "167929238126358d95709c81a357df8b995a432ba78d3b7161f069cb73bf3602"
     },
     {
-      "path": "docs/reports/2026-12-25_18-12-34-193_ottawa.ca/20261225-181234-ottawa.ca_crawled_urls.csv",
-      "size_bytes": 3429,
-      "sha256": "29cd378e2d87c206f11d6307400b8cf610cbda33b04fa3f731da0200623b4a20"
+      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/20261225-192759-torcnm.gov_crawled_urls.csv",
+      "size_bytes": 144306,
+      "sha256": "3ffcb11a3866c6a5827a782b223013ac165f8a22a796dc41984c89150ae6e02c"
     },
     {
-      "path": "docs/reports/2026-12-25_18-12-34-193_ottawa.ca/20261225-181234-ottawa.ca_manifest.yaml",
-      "size_bytes": 3,
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/20261225-192759-torcnm.gov_manifest.yaml",
+      "size_bytes": 3296057,
+      "sha256": "6bf88608e8708c7d3e98e62b2b7d6f5f52f474748c27ad18ee89d71af4e37ef3"
     },
     {
-      "path": "docs/reports/2026-12-25_18-12-34-193_ottawa.ca/20261225-181234-ottawa.ca_report.csv",
-      "size_bytes": 441,
-      "sha256": "13ca48c3160446b42fcaaba23dad179a282d87220d8764461cd84bec9ea1a8c2"
+      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/20261225-192759-torcnm.gov_report.csv",
+      "size_bytes": 562077,
+      "sha256": "69679853d6d43b4dc4954b136d94022760ee114cfad600e8248201e3cf453887"
     },
     {
-      "path": "docs/reports/2026-12-25_18-12-34-193_ottawa.ca/20261225-181234-ottawa.ca_report.json",
-      "size_bytes": 2362,
-      "sha256": "c9f50ac6cfb11eb56b09fc440f78945f56c4cb4ce54c94194d476b0b9452d918"
+      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/20261225-192759-torcnm.gov_report.json",
+      "size_bytes": 4045764,
+      "sha256": "a7697d46b68ba767892d86dcf38d9f614f1e0504085b6ff6ddefd38979f1916b"
     },
     {
-      "path": "docs/reports/2026-12-25_18-12-34-193_ottawa.ca/20261225-181234-ottawa.ca_report_structured.json",
-      "size_bytes": 1982,
-      "sha256": "0340efb584f4fc71c35ca244872648fb2687ee4c1b840cd2944918494c4711a8"
+      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/20261225-192759-torcnm.gov_report_structured.json",
+      "size_bytes": 3014409,
+      "sha256": "9c0b65e5d00952cf4e02f0efa73d058dbc08c89b085e36b80a06299948f2079e"
     },
     {
-      "path": "docs/reports/2026-12-25_18-12-34-193_ottawa.ca/crawled_urls.csv",
-      "size_bytes": 3374,
-      "sha256": "237984a31dfd99b933dbfdd9df0245c3a53748108d02bbccda0feaf11103abee"
+      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/crawled_urls.csv",
+      "size_bytes": 143210,
+      "sha256": "305baec8b06a0fbc8850daa10a087694b43d9c13459364342606c665d0890605"
     },
     {
-      "path": "docs/reports/2026-12-25_18-12-34-193_ottawa.ca/manifest.yaml",
-      "size_bytes": 3,
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/manifest.yaml",
+      "size_bytes": 3296057,
+      "sha256": "6bf88608e8708c7d3e98e62b2b7d6f5f52f474748c27ad18ee89d71af4e37ef3"
     },
     {
-      "path": "docs/reports/2026-12-25_18-12-34-193_ottawa.ca/report.csv",
-      "size_bytes": 441,
-      "sha256": "13ca48c3160446b42fcaaba23dad179a282d87220d8764461cd84bec9ea1a8c2"
+      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/report.csv",
+      "size_bytes": 562077,
+      "sha256": "69679853d6d43b4dc4954b136d94022760ee114cfad600e8248201e3cf453887"
     },
     {
-      "path": "docs/reports/2026-12-25_18-12-34-193_ottawa.ca/report.json",
-      "size_bytes": 2362,
-      "sha256": "c9f50ac6cfb11eb56b09fc440f78945f56c4cb4ce54c94194d476b0b9452d918"
+      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/report.json",
+      "size_bytes": 4045764,
+      "sha256": "a7697d46b68ba767892d86dcf38d9f614f1e0504085b6ff6ddefd38979f1916b"
     },
     {
-      "path": "docs/reports/2026-12-25_18-12-34-193_ottawa.ca/report_structured.json",
-      "size_bytes": 1982,
-      "sha256": "0340efb584f4fc71c35ca244872648fb2687ee4c1b840cd2944918494c4711a8"
+      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/report_structured.json",
+      "size_bytes": 3014409,
+      "sha256": "9c0b65e5d00952cf4e02f0efa73d058dbc08c89b085e36b80a06299948f2079e"
     },
     {
       "path": "reports/report.csv",
-      "size_bytes": 10319241,
-      "sha256": "f7da37febc3ede3d4133faebfec402bbe07d9fa883a91818b264c7808a493b5a"
+      "size_bytes": 9074512,
+      "sha256": "0643556cdecb3ab91857a1676941f3d306bbcf84d7ffa42113e646af29e2ce29"
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 50367330,
-      "sha256": "ac40d267c53cee499f5e239db760e7b09f3698f7040b77013181659a0f3980fe"
+      "size_bytes": 38890956,
+      "sha256": "29e36eb672c2ce442be08bc7469ed5dcbd32dba09dd15d1490ae64097bf0e7af"
     },
     {
       "path": "reports/report.md",
-      "size_bytes": 5854125,
-      "sha256": "0daf3400fcb54f2ea6784ac0f5f71ac104417bd3cce2cf2c6cec78040b0f5444"
+      "size_bytes": 1143390,
+      "sha256": "1352a17ff6cfaf92a5d5c1bd45207d513679becc79dd10825eabf21777e55d20"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 81715557,
-      "sha256": "335860c7760531d02e5fcdb0651ccd1c880c134c22591734b4389afb2de6fdde"
+      "size_bytes": 9784067,
+      "sha256": "bae75158707eb8fe4b2e196e6c38507fece86a06d2eaf9f847fc487779226640"
     }
   ],
   "file_count": 17,
-  "total_bytes": 198732181
+  "total_bytes": 124827831
 }
