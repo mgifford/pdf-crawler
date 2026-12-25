@@ -391,6 +391,15 @@ def _page_count_from_dir(
     return None
 
 
+def _has_downloaded_pdfs(crawled_dir: str | Path | None, site: str) -> bool:
+    if not crawled_dir:
+        return False
+    site_dir = Path(crawled_dir) / site
+    return site_dir.is_dir() and any(
+        path.suffix.lower() == ".pdf" for path in site_dir.iterdir()
+    )
+
+
 def _discovery_state(pages_crawled: Optional[int]) -> str:
     if pages_crawled is None:
         return "unknown"
@@ -456,6 +465,9 @@ def build_work_snapshot(
     }
     if pages_blocked:
         snapshot["discovery"]["pages_blocked"] = pages_blocked
+    if pages_crawled == 0 and _has_downloaded_pdfs(crawled_dir, site):
+        # The sitemap or a search led to PDFs although no page could be read.
+        snapshot["discovery"]["pdfs_without_pages"] = True
     return snapshot
 
 
@@ -740,7 +752,10 @@ def _discovery_is_unreachable(snapshot: Dict[str, Any]) -> bool:
     seed_status = spot_check.get("seed_status")
     if seed_status is None:
         return isinstance(pages, int) and pages == 0
-    return not isinstance(seed_status, int) or seed_status >= 400
+    if not isinstance(seed_status, int) or seed_status >= 400:
+        return True
+    # The starting page opens, but the crawl itself read nothing.
+    return pages == 0 and not discovery.get("pdfs_without_pages")
 
 
 def _discovery_failure_message(snapshot: Dict[str, Any]) -> str:
@@ -752,6 +767,12 @@ def _discovery_failure_message(snapshot: Dict[str, Any]) -> str:
         action = (
             "Check the spelling of the address and whether the site is online. "
             "If both are fine, close and reopen this issue later to try again."
+        )
+    elif status < 400:
+        cause = "The starting page opens, but the crawler could not read any pages."
+        action = (
+            "Check that the address is an ordinary web page, or submit a new scan "
+            "with a more specific page, such as a documents page."
         )
     elif status in (401, 403):
         cause = f"The site refused the crawler (HTTP {status})."
