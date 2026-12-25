@@ -1,0 +1,38 @@
+name: Bandit Security Scan
+
+# Static security checks for the Python code. The full report is printed in
+# the log; only high-severity findings fail the job.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**.py"
+      - ".github/workflows/bandit.yml"
+  pull_request:
+    paths:
+      - "scripts/**.py"
+      - ".github/workflows/bandit.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  bandit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up uv & Python 3.13
+        uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.13"
+
+      - name: Report all findings
+        run: uvx bandit@1.9.4 -r scripts --exit-zero
+
+      - name: Fail on high-severity findings
+        run: uvx bandit@1.9.4 -r scripts --severity-level high --quiet
