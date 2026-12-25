@@ -513,6 +513,40 @@ def test_verified_zero_discovery_completes_but_unreachable_site_does_not(tmp_pat
     assert blocked_decision["should_close"] is False
 
 
+@pytest.mark.parametrize(
+    ("seed_status", "cause", "action"),
+    [
+        (401, "refused the crawler (HTTP 401)", "Ask the site owner"),
+        (403, "refused the crawler (HTTP 403)", "Ask the site owner"),
+        (404, "not found (HTTP 404)", "submit a new scan"),
+        (410, "not found (HTTP 410)", "submit a new scan"),
+        (408, "busy or had an error (HTTP 408)", "reopen this issue later"),
+        (429, "busy or had an error (HTTP 429)", "reopen this issue later"),
+        (503, "busy or had an error (HTTP 503)", "reopen this issue later"),
+        (418, "did not return the starting page (HTTP 418)", "opens in a browser"),
+        (None, "could not connect", "Check the spelling"),
+    ],
+)
+def test_failed_discovery_message_names_cause_and_next_step(
+    tmp_path, seed_status, cause, action
+):
+    request = _request()
+    snapshot = _snapshot(
+        [],
+        request,
+        tmp_path,
+        pages_crawled=0,
+        spot_check={"seed_status": seed_status},
+    )
+    decision = lifecycle.classify_scan(request, snapshot, [])
+    assert decision["outcome"] == "failed"
+    assert decision["should_close"] is False
+    assert decision["should_dispatch"] is False
+    assert cause in decision["message"]
+    assert action in decision["message"]
+    assert "not a zero-PDF result" in decision["message"]
+
+
 def test_zero_discovery_without_page_metadata_is_not_completion(tmp_path):
     request = _request()
     snapshot = _snapshot([], request, tmp_path, pages_crawled=None)

@@ -327,7 +327,7 @@ remains in the downloadable report instead of being appended to every batch.
 | retry scheduled | `scan-partial` | open | automatic continuation with the original crawl inputs |
 | incomplete | `scan-partial` | open | review the remaining counts; submit a fresh request after the retry budget |
 | publication pending | `scan-publication-pending` | open | retry publication from the saved report artifact |
-| failed | `scan-failed` | open | fix or retry discovery; no successful scan is claimed |
+| failed | `scan-failed` | open | follow the cause in the status comment (blocked, not found, temporary error or no connection); failed scans are not retried automatically |
 | cancelled | `scan-cancelled` | open | start a fresh scan when ready |
 | complete | `scan-complete` | closed (`state_reason: completed`) | none |
 
