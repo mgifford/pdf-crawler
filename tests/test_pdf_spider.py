@@ -785,3 +785,53 @@ def test_unique_filename_no_collision_returns_plain(tmp_path):
 
     first = PdfA11ySpider._unique_filename(str(tmp_path), "report", ".pdf")
     assert first == "report.pdf"
+
+
+# ---------------------------------------------------------------------------
+# Bot-protection pages served with HTTP 200
+# ---------------------------------------------------------------------------
+
+
+def _html_response(url, body):
+    from scrapy.http import HtmlResponse
+    return HtmlResponse(
+        url=url, body=body.encode(), encoding="utf-8", request=ScrapyRequest(url)
+    )
+
+
+def test_block_page_is_not_counted_as_crawled(tmp_path):
+    """A block page must be recorded as blocked, never as a visited page."""
+    import json
+    spider = _make_spider(tmp_path)
+    list(spider.parse(_html_response(
+        "https://example.com/ok", "<html><body><a href='/a'>a</a></body></html>"
+    )))
+    list(spider.parse(_html_response(
+        "https://example.com/blocked",
+        "<html><body><h1>Pardon Our Interruption</h1></body></html>",
+    )))
+    spider.closed("finished")
+
+    site_dir = tmp_path / "example.com"
+    crawled = json.loads((site_dir / "_crawled_pages.json").read_text(encoding="utf-8"))
+    blocked = json.loads((site_dir / "_blocked_pages.json").read_text(encoding="utf-8"))
+    assert crawled == ["https://example.com/ok"]
+    assert blocked == ["https://example.com/blocked"]
+
+
+def test_article_quoting_a_block_page_is_still_crawled(tmp_path):
+    """A normal page that mentions a marker has links, so it is crawled."""
+    spider = _make_spider(tmp_path)
+    requests = list(spider.parse(_html_response(
+        "https://example.com/help",
+        "<html><body><p>Pardon Our Interruption</p><a href='/b'>b</a></body></html>",
+    )))
+    assert spider._crawled_pages == ["https://example.com/help"]
+    assert spider._blocked_pages == []
+    assert len(requests) == 1
+
+
+def test_no_blocked_pages_file_without_blocks(tmp_path):
+    spider = _make_spider(tmp_path)
+    spider.closed("finished")
+    assert not (tmp_path / "example.com" / "_blocked_pages.json").exists()

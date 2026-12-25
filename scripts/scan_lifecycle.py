@@ -376,10 +376,12 @@ def _summarize_spot_check(spot_check: Any) -> Optional[Dict[str, Any]]:
     return summary or None
 
 
-def _pages_crawled_from_dir(crawled_dir: str | Path | None, site: str) -> Optional[int]:
+def _page_count_from_dir(
+    crawled_dir: str | Path | None, site: str, filename: str
+) -> Optional[int]:
     if not crawled_dir:
         return None
-    path = Path(crawled_dir) / site / "_crawled_pages.json"
+    path = Path(crawled_dir) / site / filename
     try:
         pages = _read_json(path)
     except (OSError, ValueError):
@@ -436,7 +438,8 @@ def build_work_snapshot(
             }
         )
     items.sort(key=lambda item: item["url"])
-    pages_crawled = _pages_crawled_from_dir(crawled_dir, site)
+    pages_crawled = _page_count_from_dir(crawled_dir, site, "_crawled_pages.json")
+    pages_blocked = _page_count_from_dir(crawled_dir, site, "_blocked_pages.json")
     snapshot = {
         "schema_version": SCHEMA_VERSION,
         "scan_id": scan_id_for_request(request),
@@ -451,6 +454,8 @@ def build_work_snapshot(
         },
         "items": items,
     }
+    if pages_blocked:
+        snapshot["discovery"]["pages_blocked"] = pages_blocked
     return snapshot
 
 
@@ -851,6 +856,21 @@ def classify_scan(
                 ),
                 **common,
             )
+        blocked = discovery.get("pages_blocked") or 0
+        if blocked:
+            return _decision(
+                request,
+                outcome="failed",
+                reason="discovery_blocked",
+                message=(
+                    f"The site's bot protection blocked the crawler on {blocked} of "
+                    f"{pages + blocked} page(s), so PDFs may have been missed and "
+                    "this is not a zero-PDF result. Trying again is unlikely to "
+                    "help. Ask the site owner to allow the crawler, or close this "
+                    "issue."
+                ),
+                **common,
+            )
         if _discovery_is_unreachable(snapshot):
             return _decision(
                 request,
@@ -943,6 +963,7 @@ def classify_scan(
             **common,
         )
     if counts["completed"] == total:
+        blocked = (snapshot.get("discovery") or {}).get("pages_blocked") or 0
         return _decision(
             request,
             outcome="complete",
@@ -950,6 +971,12 @@ def classify_scan(
             message=(
                 f"All {total} PDF record(s) in the frozen work list completed "
                 "analysis. The verified report has been published."
+                + (
+                    f" The site's bot protection blocked {blocked} page(s), so "
+                    "some PDFs may be missing."
+                    if blocked
+                    else ""
+                )
             ),
             **common,
         )

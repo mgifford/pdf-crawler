@@ -68,6 +68,25 @@ USER_AGENTS = [
 ]
 
 
+# Text shown by bot-protection pages that are served with HTTP 200, so the
+# status code alone does not reveal that the site refused the crawler.
+BLOCK_PAGE_MARKERS = (
+    "Pardon Our Interruption",
+    "Request unsuccessful. Incapsula incident ID",
+)
+
+
+def is_block_page(response):
+    """Return True if *response* is a bot-protection page, not site content.
+
+    A page with links is never treated as a block page, so an article that
+    quotes one of the markers is still crawled.
+    """
+    if response.xpath("//a[@href]"):
+        return False
+    return any(marker in response.text for marker in BLOCK_PAGE_MARKERS)
+
+
 class PdfA11ySpider(scrapy.Spider):
     name = "pdf_a11y_crawler"
     custom_settings = {
@@ -121,6 +140,8 @@ class PdfA11ySpider(scrapy.Spider):
         self._url_maps: dict = {}
         # Track every HTML page URL visited during the crawl.
         self._crawled_pages: list = []
+        # Track pages where the site returned a bot-protection page instead.
+        self._blocked_pages: list = []
         # Accumulate filename→referer mappings (the page that linked to each
         # downloadable file).  Keyed by save_dir like _url_maps.
         self._referer_maps: dict = {}
@@ -202,6 +223,12 @@ class PdfA11ySpider(scrapy.Spider):
         # PDF (requested with no_follow=True) must not have their links
         # followed.  The response is HTML (not a PDF), so just return.
         if response.meta.get("no_follow"):
+            return
+
+        if is_block_page(response):
+            self.logger.warning("Blocked by the site: %s", response.url)
+            print(f"  BLOCKED: {response.url}", flush=True)
+            self._blocked_pages.append(response.url)
             return
 
         print(f"Crawling: {response.url}", flush=True)
@@ -349,3 +376,7 @@ class PdfA11ySpider(scrapy.Spider):
         pages_path = os.path.join(pages_save_dir, "_crawled_pages.json")
         with open(pages_path, "w", encoding="utf-8") as fh:
             json.dump(self._crawled_pages, fh, indent=2, ensure_ascii=False)
+        if self._blocked_pages:
+            blocked_path = os.path.join(pages_save_dir, "_blocked_pages.json")
+            with open(blocked_path, "w", encoding="utf-8") as fh:
+                json.dump(self._blocked_pages, fh, indent=2, ensure_ascii=False)
