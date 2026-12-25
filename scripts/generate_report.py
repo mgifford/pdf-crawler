@@ -1368,7 +1368,7 @@ _HTML_TEMPLATE = """\
       ];
       html += '<h2>' + esc(t('summary')) + '</h2><div class="stats-grid">';
       cards.forEach(function (c) {{
-        html += '<div class="stat-card"><div class="value">' + (c.value || 0) +
+        html += '<div class="stat-card"><div class="value">' + num(c.value || 0) +
                 '</div><div class="label">' + c.label + '</div></div>';
       }});
       html += '</div>';
@@ -1419,7 +1419,7 @@ _HTML_TEMPLATE = """\
         html += '<h2>' + esc(t('sitesScanned')) + '</h2>';
         html += '<table><thead><tr><th>' + esc(t('site')) + '</th><th>' + esc(t('pdfs')) + '</th></tr></thead><tbody>';
         siteNames.forEach(function (s) {{
-          html += '<tr><td>' + esc(s) + '</td><td>' + sites[s] + '</td></tr>';
+          html += '<tr><td>' + esc(s) + '</td><td>' + num(sites[s]) + '</td></tr>';
         }});
         html += '</tbody></table>';
       }}
@@ -1587,14 +1587,14 @@ _HTML_TEMPLATE = """\
           (hasLists         ? '<td>' + icon(r.ListsTest) + '</td>' : '') +
           (hasTables        ? '<td>' + icon(r.TablesTest) + '</td>' : '') +
           (hasVeraPDF       ? '<td>' + vpStatus + '</td>' : '') +
-          (hasVPFailed      ? '<td>' + ((vp && vp.failed_checks != null) ? vp.failed_checks : '&#x2014;') + '</td>' : '') +
-          (hasVPPassed      ? '<td>' + ((vp && vp.passed_checks != null) ? vp.passed_checks : '&#x2014;') + '</td>' : '') +
+          (hasVPFailed      ? '<td>' + num(vp && vp.failed_checks) + '</td>' : '') +
+          (hasVPPassed      ? '<td>' + num(vp && vp.passed_checks) + '</td>' : '') +
           (hasVPRules       ? '<td>' + (vpRules != null ? vpRules : '&#x2014;') + '</td>' : '') +
           (hasVPError       ? '<td>' + (vpError ? esc(vpError) : '&#x2014;') + '</td>' : '') +
-          '<td>' + (r.Pages  != null ? r.Pages  : '&#x2014;') + '</td>' +
+          '<td>' + num(r.Pages) + '</td>' +
           (hasFileSize ? '<td>' + formatSize(f.file_size_bytes) + '</td>' : '') +
-          (hasWords  ? '<td>' + (r.Words  != null ? r.Words  : '&#x2014;') + '</td>' : '') +
-          (hasImages ? '<td>' + (r.Images != null ? r.Images : '&#x2014;') + '</td>' : '') +
+          (hasWords  ? '<td>' + num(r.Words) + '</td>' : '') +
+          (hasImages ? '<td>' + num(r.Images) + '</td>' : '') +
           '</tr>';
       }}
 
@@ -1793,6 +1793,12 @@ _HTML_TEMPLATE = """\
         }});
       }}
 
+      // Report values are untrusted; anything that is not a number shows as a dash.
+      function num(v) {{
+        var n = Number(v);
+        return v == null || !isFinite(n) ? '&#x2014;' : String(n);
+      }}
+
       function icon(v) {{
         if (v === true  || v === 'Pass') return '<span class="pass">&#x2705;</span>';
         if (v === false || v === 'Fail') return '<span class="fail">&#x274C;</span>';
@@ -1878,7 +1884,9 @@ def generate_html(
     embedded = {"summary": stats, "files": entries}
     if coverage is not None:
         embedded["coverage"] = coverage
-    json_data = json.dumps(embedded, indent=2, default=str)
+    # PDF metadata is untrusted. Without this, a PDF title containing
+    # "</script>" would end the data block and run as code in the page.
+    json_data = json.dumps(embedded, indent=2, default=str).replace("<", "\\u003c")
     return _HTML_TEMPLATE.format(
         json_data=json_data,
         back_url=back_url,

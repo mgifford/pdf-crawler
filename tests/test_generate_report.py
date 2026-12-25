@@ -2403,7 +2403,7 @@ _JS_STRING_LINE = re.compile(r"^\s+\w+: '(.*)',?\s*$")
 
 
 def _inline_scripts(html):
-    return re.findall(r"<script(?![^>]*\bsrc=)(?![^>]*application/json)[^>]*>(.*?)</script>", html, re.S)
+    return re.findall(r"<script(?![^>]*\bsrc=)(?![^>]*application/json)[^>]*>(.*?)</script>", html, re.S | re.I)
 
 
 def _unescaped_quote_lines(html):
@@ -2446,3 +2446,24 @@ def test_generated_inline_scripts_parse(tmp_path):
             path.write_text(script, encoding="utf-8")
             result = subprocess.run(["node", "--check", str(path)], capture_output=True, text=True, check=False)
             assert result.returncode == 0, f"{name} script {i}: {result.stderr}"
+
+
+# ---------------------------------------------------------------------------
+# PDF metadata is untrusted and must not break out of the embedded data
+# ---------------------------------------------------------------------------
+
+
+def test_pdf_metadata_cannot_end_the_embedded_data_block():
+    title = "</script><script>alert(1)</script><!--"
+    entry = {
+        "url": "https://example.com/a.pdf",
+        "filename": "a.pdf",
+        "site": "example.com",
+        "status": "analysed",
+        "report": {"Title": title},
+    }
+    html = generate_html([entry], {"total_files": 1, "analysed": 1})
+    assert title not in html
+    start = html.index(">", html.index('id="report-data"')) + 1
+    block = html[start:html.index("</script>", start)]
+    assert json.loads(block)["files"][0]["report"]["Title"] == title

@@ -237,18 +237,29 @@ jobs:
 
     steps:
       - name: Debug – log triggering workflow context
+        # Event values are passed as variables so their text is never run as code.
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SOURCE_ID: ${{ github.event.workflow_run.id }}
+          SOURCE_NAME: ${{ github.event.workflow_run.name }}
+          SOURCE_STATUS: ${{ github.event.workflow_run.status }}
+          SOURCE_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          SOURCE_URL: ${{ github.event.workflow_run.html_url }}
+          SOURCE_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          SOURCE_SHA: ${{ github.event.workflow_run.head_sha }}
+          REF_NAME: ${{ github.ref_name }}
         run: |
           echo "=== Triggering event ==="
-          echo "Event name:            ${{ github.event_name }}"
-          echo "Workflow run ID:       ${{ github.event.workflow_run.id }}"
-          echo "Workflow run name:     ${{ github.event.workflow_run.name }}"
-          echo "Workflow run status:   ${{ github.event.workflow_run.status }}"
-          echo "Workflow run conclusion: ${{ github.event.workflow_run.conclusion }}"
-          echo "Workflow run HTML URL: ${{ github.event.workflow_run.html_url }}"
-          echo "Head branch:           ${{ github.event.workflow_run.head_branch }}"
-          echo "Head SHA:              ${{ github.event.workflow_run.head_sha }}"
-          echo "This run ID:           ${{ github.run_id }}"
-          echo "Ref:                   ${{ github.ref_name }}"
+          echo "Event name:            $EVENT_NAME"
+          echo "Workflow run ID:       $SOURCE_ID"
+          echo "Workflow run name:     $SOURCE_NAME"
+          echo "Workflow run status:   $SOURCE_STATUS"
+          echo "Workflow run conclusion: $SOURCE_CONCLUSION"
+          echo "Workflow run HTML URL: $SOURCE_URL"
+          echo "Head branch:           $SOURCE_BRANCH"
+          echo "Head SHA:              $SOURCE_SHA"
+          echo "This run ID:           $GITHUB_RUN_ID"
+          echo "Ref:                   $REF_NAME"
           echo "Artifact names are resolved from the original crawl run ID after setup."
           echo ""
           echo "=== Job visibility note ==="
