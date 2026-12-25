@@ -3,9 +3,9 @@ name = "pdf-crawler"
 version = "0.1.0"
 description = "Serverless PDF accessibility auditor using GitHub Actions and GitHub Pages."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
-    "scrapy>=2.19.0",
+    "scrapy>=2.20.0",
     "pikepdf~=10.5",
     "langcodes",
     "pdfminer.six",
@@ -14,7 +14,7 @@ dependencies = [
     "typer",
     "PyYAML>=6.0",
     "pytz",
-    "pillow>=12.3.0",
+    "pillow>=13.0.0",
 ]
 
 [dependency-groups]
