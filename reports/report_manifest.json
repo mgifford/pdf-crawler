@@ -1,95 +1,95 @@
 {
   "schema_version": 1,
   "report_id": "issue-307-crawl-51825963156",
-  "generated_at": "2026-12-25T19:27:59.951149+00:00",
+  "generated_at": "2026-12-25T20:25:36.705004+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 38933899,
-      "sha256": "0ffe33ec2936c71f367a8bb5289928e7c70c9532b0df9a9c3b6d368fb4b3839e"
+      "size_bytes": 40619300,
+      "sha256": "1aed8048a2846e502f5e99f3fb0ab238eaaa0d111bdfc13de5b4483324bc51da"
     },
     {
-      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov.html",
-      "size_bytes": 4089167,
-      "sha256": "295fdefc87d6b5fe3df4838ca0b4222dd2cba7c6a704b440bb4e2467383b463d"
+      "path": "docs/reports/2026-12-25_20-25-36-705_torcnm.gov.html",
+      "size_bytes": 5535008,
+      "sha256": "40927ad76bcdde2a234c582eeb862c69f7a5aa343f51f5ed0cb5d48900b13bdb"
     },
     {
-      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/20261225-192759-torcnm.gov_bundle.zip",
-      "size_bytes": 787710,
-      "sha256": "167929238126358d95709c81a357df8b995a432ba78d3b7161f069cb73bf3602"
+      "path": "docs/reports/2026-12-25_20-25-36-705_torcnm.gov/20261225-202536-torcnm.gov_bundle.zip",
+      "size_bytes": 1013022,
+      "sha256": "5de919ef785df5d1057bb1c24a4d291f9e448fbb11a895ce10be9d981a522ca1"
     },
     {
-      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/20261225-192759-torcnm.gov_crawled_urls.csv",
+      "path": "docs/reports/2026-12-25_20-25-36-705_torcnm.gov/20261225-202536-torcnm.gov_crawled_urls.csv",
       "size_bytes": 144306,
       "sha256": "3ffcb11a3866c6a5827a782b223013ac165f8a22a796dc41984c89150ae6e02c"
     },
     {
-      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/20261225-192759-torcnm.gov_manifest.yaml",
-      "size_bytes": 3296057,
-      "sha256": "6bf88608e8708c7d3e98e62b2b7d6f5f52f474748c27ad18ee89d71af4e37ef3"
+      "path": "docs/reports/2026-12-25_20-25-36-705_torcnm.gov/20261225-202536-torcnm.gov_manifest.yaml",
+      "size_bytes": 4558976,
+      "sha256": "1d51b2af7271c32f9d860bf47d3e0e1910304f2ad209d7cf4db33fefaf1b2049"
     },
     {
-      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/20261225-192759-torcnm.gov_report.csv",
-      "size_bytes": 562077,
-      "sha256": "69679853d6d43b4dc4954b136d94022760ee114cfad600e8248201e3cf453887"
+      "path": "docs/reports/2026-12-25_20-25-36-705_torcnm.gov/20261225-202536-torcnm.gov_report.csv",
+      "size_bytes": 611677,
+      "sha256": "7fc736312bf5b9c35754929c096544fb75bbf95e4e767a2f47bfbed22b793af1"
     },
     {
-      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/20261225-192759-torcnm.gov_report.json",
-      "size_bytes": 4045764,
-      "sha256": "a7697d46b68ba767892d86dcf38d9f614f1e0504085b6ff6ddefd38979f1916b"
+      "path": "docs/reports/2026-12-25_20-25-36-705_torcnm.gov/20261225-202536-torcnm.gov_report.json",
+      "size_bytes": 5491605,
+      "sha256": "a5ce60fa389f73b916a9fc9837e39b9b696ef3c3e38c4d91c5071410d6ebcb98"
     },
     {
-      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/20261225-192759-torcnm.gov_report_structured.json",
-      "size_bytes": 3014409,
-      "sha256": "9c0b65e5d00952cf4e02f0efa73d058dbc08c89b085e36b80a06299948f2079e"
+      "path": "docs/reports/2026-12-25_20-25-36-705_torcnm.gov/20261225-202536-torcnm.gov_report_structured.json",
+      "size_bytes": 4783690,
+      "sha256": "4b872a3f04240cea6c62959268ac58c0ef2d41c2f40b011ecbef53a2063144dd"
     },
     {
-      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/crawled_urls.csv",
+      "path": "docs/reports/2026-12-25_20-25-36-705_torcnm.gov/crawled_urls.csv",
       "size_bytes": 143210,
       "sha256": "305baec8b06a0fbc8850daa10a087694b43d9c13459364342606c665d0890605"
     },
     {
-      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/manifest.yaml",
-      "size_bytes": 3296057,
-      "sha256": "6bf88608e8708c7d3e98e62b2b7d6f5f52f474748c27ad18ee89d71af4e37ef3"
+      "path": "docs/reports/2026-12-25_20-25-36-705_torcnm.gov/manifest.yaml",
+      "size_bytes": 4558976,
+      "sha256": "1d51b2af7271c32f9d860bf47d3e0e1910304f2ad209d7cf4db33fefaf1b2049"
     },
     {
-      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/report.csv",
-      "size_bytes": 562077,
-      "sha256": "69679853d6d43b4dc4954b136d94022760ee114cfad600e8248201e3cf453887"
+      "path": "docs/reports/2026-12-25_20-25-36-705_torcnm.gov/report.csv",
+      "size_bytes": 611677,
+      "sha256": "7fc736312bf5b9c35754929c096544fb75bbf95e4e767a2f47bfbed22b793af1"
     },
     {
-      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/report.json",
-      "size_bytes": 4045764,
-      "sha256": "a7697d46b68ba767892d86dcf38d9f614f1e0504085b6ff6ddefd38979f1916b"
+      "path": "docs/reports/2026-12-25_20-25-36-705_torcnm.gov/report.json",
+      "size_bytes": 5491605,
+      "sha256": "a5ce60fa389f73b916a9fc9837e39b9b696ef3c3e38c4d91c5071410d6ebcb98"
     },
     {
-      "path": "docs/reports/2026-12-25_19-27-59-951_torcnm.gov/report_structured.json",
-      "size_bytes": 3014409,
-      "sha256": "9c0b65e5d00952cf4e02f0efa73d058dbc08c89b085e36b80a06299948f2079e"
+      "path": "docs/reports/2026-12-25_20-25-36-705_torcnm.gov/report_structured.json",
+      "size_bytes": 4783690,
+      "sha256": "4b872a3f04240cea6c62959268ac58c0ef2d41c2f40b011ecbef53a2063144dd"
     },
     {
       "path": "reports/report.csv",
-      "size_bytes": 9074512,
-      "sha256": "0643556cdecb3ab91857a1676941f3d306bbcf84d7ffa42113e646af29e2ce29"
+      "size_bytes": 9232105,
+      "sha256": "d1ce1039fbf3f035e20b430cc46b86b3057a9f342212176680249fefae075cfa"
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 38890956,
-      "sha256": "29e36eb672c2ce442be08bc7469ed5dcbd32dba09dd15d1490ae64097bf0e7af"
+      "size_bytes": 40576357,
+      "sha256": "925cd4e4caf81d5069d02a6983e7ac5108871938cafeb43e76181de9afc98dc0"
     },
     {
       "path": "reports/report.md",
-      "size_bytes": 1143390,
-      "sha256": "1352a17ff6cfaf92a5d5c1bd45207d513679becc79dd10825eabf21777e55d20"
+      "size_bytes": 1254928,
+      "sha256": "2924ac6c0eab069a2615a45c920e3ef1e19e77f2c75eeb5fefbe629d36a3ec80"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 9784067,
-      "sha256": "bae75158707eb8fe4b2e196e6c38507fece86a06d2eaf9f847fc487779226640"
+      "size_bytes": 11553350,
+      "sha256": "7a61e3e94f960521b8a75a5773c6ad56529d3dc21fa22fb00a2f1e19e834ec68"
     }
   ],
   "file_count": 17,
-  "total_bytes": 124827831
+  "total_bytes": 140963482
 }
