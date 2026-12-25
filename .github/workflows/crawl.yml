@@ -626,7 +626,11 @@ jobs:
           CRAWL_SITE=$(cat scan-meta/crawl_site.txt 2>/dev/null | tr -d '[:space:]' || echo "")
           PAGES_CRAWLED=0
           PDF_COUNT=0
+          DOWNLOADED=0
           if [ -n "$CRAWL_SITE" ]; then
+            if [ -d "crawled_files/${CRAWL_SITE}" ]; then
+              DOWNLOADED=$(find "crawled_files/${CRAWL_SITE}" -maxdepth 1 -type f -iname '*.pdf' | wc -l | tr -d '[:space:]')
+            fi
             PAGES_FILE="crawled_files/${CRAWL_SITE}/_crawled_pages.json"
             if [ -f "$PAGES_FILE" ]; then
               PAGES_CRAWLED=$(python3 -c "import json,sys; data=json.load(open(sys.argv[1])); print(len(data))" "$PAGES_FILE" 2>&1) \
@@ -641,6 +645,7 @@ jobs:
           fi
           echo "pages_crawled=$PAGES_CRAWLED" >> "$GITHUB_OUTPUT"
           echo "pdf_count=$PDF_COUNT"         >> "$GITHUB_OUTPUT"
+          echo "downloaded=$DOWNLOADED"       >> "$GITHUB_OUTPUT"
 
       - name: Comment crawl complete on issue
         if: github.event_name == 'issues'
@@ -649,11 +654,25 @@ jobs:
           CRAWL_URL:     ${{ steps.params.outputs.url }}
           PAGES_CRAWLED: ${{ steps.crawl_stats.outputs.pages_crawled }}
           PDF_COUNT:     ${{ steps.crawl_stats.outputs.pdf_count }}
+          DOWNLOADED:    ${{ steps.crawl_stats.outputs.downloaded }}
         with:
           script: |
             const url          = process.env.CRAWL_URL;
             const pagesCrawled = parseInt(process.env.PAGES_CRAWLED, 10) || 0;
             const pdfCount     = parseInt(process.env.PDF_COUNT, 10) || 0;
+            const downloaded   = parseInt(process.env.DOWNLOADED, 10) || 0;
+
+            // PDF_COUNT includes PDFs from earlier scans of the same site, so
+            // only this run's pages and downloads show whether it reached the site.
+            if (pagesCrawled === 0 && downloaded === 0) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: context.issue.number,
+                body: `⚠️ **No pages could be visited** on \`${url}\`.\n\nThe reason and the next step will be posted here shortly.`
+              });
+              return;
+            }
 
             const statsLines = [];
             if (pagesCrawled > 0) {

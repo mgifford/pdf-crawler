@@ -557,13 +557,27 @@ jobs:
         uses: actions/github-script@v9
         env:
           CRAWL_URL: ${{ steps.params.outputs.url }}
+          CRAWL_SITE: ${{ steps.params.outputs.site }}
         with:
           script: |
+            const fs = require('fs');
+            const siteDir = `crawled_files/${process.env.CRAWL_SITE}`;
+            const files = fs.existsSync(siteDir) ? fs.readdirSync(siteDir) : [];
+            const downloaded = files.some(name => name.toLowerCase().endsWith('.pdf'));
+            let pagesCrawled = 0;
+            try {
+              pagesCrawled = JSON.parse(fs.readFileSync(`${siteDir}/_crawled_pages.json`, 'utf8')).length;
+            } catch (err) {
+              core.warning(`Could not read the crawled pages list: ${err.message}`);
+            }
+            const reached = pagesCrawled > 0 || downloaded;
             await github.rest.issues.createComment({
               owner: context.repo.owner,
               repo:  context.repo.repo,
               issue_number: ${{ matrix.issue_number }},
-              body: `✅ **Crawl complete** for \`${process.env.CRAWL_URL}\`.\n\nThe manifest has been updated. Accessibility analysis is now running and results will be posted here when ready.`,
+              body: reached
+                ? `✅ **Crawl complete** for \`${process.env.CRAWL_URL}\`.\n\nThe manifest has been updated. Accessibility analysis is now running and results will be posted here when ready.`
+                : `⚠️ **No pages could be visited** on \`${process.env.CRAWL_URL}\`.\n\nThe reason and the next step will be posted here shortly.`,
             });
 
       # -----------------------------------------------------------------------

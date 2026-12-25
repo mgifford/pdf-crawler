@@ -738,6 +738,37 @@ def _discovery_is_unreachable(snapshot: Dict[str, Any]) -> bool:
     return not isinstance(seed_status, int) or seed_status >= 400
 
 
+def _discovery_failure_message(snapshot: Dict[str, Any]) -> str:
+    """Say why no page could be visited, and what the requester can do next."""
+    spot_check = (snapshot.get("discovery") or {}).get("spot_check") or {}
+    status = spot_check.get("seed_status")
+    if not isinstance(status, int):
+        cause = "The crawler could not connect to the site."
+        action = (
+            "Check the spelling of the address and whether the site is online. "
+            "If both are fine, close and reopen this issue later to try again."
+        )
+    elif status in (401, 403):
+        cause = f"The site refused the crawler (HTTP {status})."
+        action = (
+            "Trying again is unlikely to help. Ask the site owner to allow the "
+            "crawler, or close this issue."
+        )
+    elif status in (404, 410):
+        cause = f"The starting page was not found (HTTP {status})."
+        action = "Check the address and submit a new scan with the correct one."
+    elif status in (408, 429) or status >= 500:
+        cause = f"The site was busy or had an error (HTTP {status})."
+        action = (
+            "This is often temporary. Close and reopen this issue later to try "
+            "again."
+        )
+    else:
+        cause = f"The site did not return the starting page (HTTP {status})."
+        action = "Check that the address opens in a browser before trying again."
+    return f"{cause} No pages were checked, so this is not a zero-PDF result. {action}"
+
+
 def _decision(
     request: Dict[str, Any],
     *,
@@ -825,10 +856,7 @@ def classify_scan(
                 request,
                 outcome="failed",
                 reason="discovery_unreachable",
-                message=(
-                    "Discovery could not visit the site, so no zero-PDF completion "
-                    "is claimed. Start a new scan when the site is reachable."
-                ),
+                message=_discovery_failure_message(snapshot),
                 **common,
             )
         if not report_valid:
