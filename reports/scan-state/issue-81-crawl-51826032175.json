@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "scan_id": "issue-81-crawl-51826032175",
+  "issue_number": 81,
+  "crawl_run_id": "51826032175",
+  "request": {
+    "schema_version": 1,
+    "crawl_run_id": "51826032175",
+    "issue_number": 81,
+    "crawl_url": "https://ottawa.ca",
+    "site": "ottawa.ca",
+    "max_pages": 2500,
+    "max_pdfs": 200,
+    "run_verapdf": false,
+    "crawler_version": "original",
+    "scan_language": "en",
+    "notes": "City of Ottawa",
+    "source": "crawl.yml"
+  },
+  "request_fingerprint": "18e618adbdc67cd4e7036b1456d24f8758015f98b582a9064e0ea2c6e19b6ac9",
+  "scope": {
+    "seed_url": "https://ottawa.ca",
+    "site": "ottawa.ca",
+    "crawler": "original"
+  },
+  "limits": {
+    "max_discovery_pages": 2500,
+    "batch_pdf_limit": 200
+  },
+  "profile": {
+    "engine": "original",
+    "run_verapdf": false,
+    "rules_sha256": "bf1af327c87c6851061191f870649443d6da06b56ebb5da546650c76f5cc11fc",
+    "fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563"
+  },
+  "status": "queued",
+  "revision": 0,
+  "attempt": 0,
+  "next_retry_at": null,
+  "lease": null,
+  "discovery": {
+    "pages_crawled": 54,
+    "status": "pages_visited",
+    "spot_check": null,
+    "finished": true,
+    "coverage_limitations": []
+  },
+  "work": {
+    "total": 0,
+    "counts": {
+      "total": 0,
+      "pending": 0,
+      "running": 0,
+      "completed": 0,
+      "retryable_errors": 0,
+      "terminal_errors": 0,
+      "excluded": 0,
+      "reused": 0,
+      "missing_from_manifest": 0
+    },
+    "items": {}
+  },
+  "publication": {
+    "status": "pending",
+    "report_id": null
+  },
+  "terminal_reason": null,
+  "last_reason": null,
+  "created_at": "2026-12-25T18:07:05.383119+00:00",
+  "updated_at": "2026-12-25T18:07:05.383119+00:00"
+}
