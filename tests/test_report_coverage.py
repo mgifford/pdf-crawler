@@ -192,3 +192,14 @@ def test_comment_omits_unpublished_report_links():
     body = report_coverage.render_coverage_comment(decision, _coverage())
     assert "Scan status: publication pending" in body
     assert "HTML report" not in body
+
+
+def test_comment_shows_blocked_pages_only_when_there_are_some():
+    decision = {"outcome": "failed", "message": "Blocked."}
+    coverage = _coverage()
+    assert "blocked by the site" not in report_coverage.render_coverage_comment(
+        decision, coverage
+    )
+    coverage["discovery"]["pages_blocked"] = 40
+    body = report_coverage.render_coverage_comment(decision, coverage)
+    assert "10 pages visited · 40 blocked by the site · started" in body

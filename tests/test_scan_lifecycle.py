@@ -547,6 +547,44 @@ def test_failed_discovery_message_names_cause_and_next_step(
     assert "not a zero-PDF result" in decision["message"]
 
 
+def _record_blocked_pages(tmp_path: Path, count: int) -> None:
+    site_dir = tmp_path / "crawled" / SITE
+    site_dir.mkdir(parents=True, exist_ok=True)
+    (site_dir / "_blocked_pages.json").write_text(
+        json.dumps([f"https://example.test/blocked-{i}" for i in range(count)]),
+        encoding="utf-8",
+    )
+
+
+@pytest.mark.parametrize("pages_crawled", [0, 14])
+def test_blocked_pages_prevent_a_zero_pdf_completion(tmp_path, pages_crawled):
+    request = _request()
+    _record_blocked_pages(tmp_path, 40)
+    snapshot = _snapshot(
+        [],
+        request,
+        tmp_path,
+        pages_crawled=pages_crawled,
+        spot_check={"seed_status": 200},
+    )
+    decision = lifecycle.classify_scan(request, snapshot, [])
+    assert decision["outcome"] == "failed"
+    assert decision["reason"] == "discovery_blocked"
+    assert decision["should_close"] is False
+    assert f"40 of {40 + pages_crawled} page(s)" in decision["message"]
+
+
+def test_completed_scan_mentions_blocked_pages(tmp_path):
+    request = _request()
+    _record_blocked_pages(tmp_path, 3)
+    url = "https://example.test/a.pdf"
+    snapshot = _work_snapshot([url], request, tmp_path)
+    entries = [_entry(url, analyses={request["crawler_version"]: _analysed_engine()})]
+    decision = lifecycle.classify_scan(request, snapshot, entries)
+    assert decision["outcome"] == "complete"
+    assert "blocked 3 page(s)" in decision["message"]
+
+
 def test_zero_discovery_without_page_metadata_is_not_completion(tmp_path):
     request = _request()
     snapshot = _snapshot([], request, tmp_path, pages_crawled=None)

@@ -107,6 +107,7 @@ def build_scan_coverage(
         },
         "discovery": {
             "pages_crawled": (state.get("discovery") or {}).get("pages_crawled"),
+            "pages_blocked": (state.get("discovery") or {}).get("pages_blocked"),
             "status": (state.get("discovery") or {}).get("status"),
             "started_at": state.get("created_at"),
         },
@@ -203,7 +204,8 @@ def render_coverage_comment(
         "",
         f"- **Scope:** {scope.get('crawl_url') or 'unknown'}",
         f"- **Discovery:** {discovery.get('pages_crawled') if discovery.get('pages_crawled') is not None else 'unknown'} pages visited"
-        f" · started {discovery.get('started_at') or 'unknown'}",
+        + (f" · {discovery['pages_blocked']} blocked by the site" if discovery.get("pages_blocked") else "")
+        + f" · started {discovery.get('started_at') or 'unknown'}",
         f"- **Limits:** {scope.get('max_pages')} pages requested · {scope.get('max_pdfs')} PDFs per batch",
         f"- **Checker:** {profile.get('engine') or scope.get('engine') or 'unknown'}"
         f" · profile fingerprint `{str(profile.get('fingerprint') or 'unknown')[:16]}`"
