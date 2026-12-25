@@ -236,7 +236,7 @@ Before opening a PR, confirm:
 
 ## Coding conventions
 
-- **Language:** Python 3.10+
+- **Language:** Python 3.11+
 - **Style:** follow the existing code style in `scripts/`.  No formatter is
   enforced, but keep changes consistent with the surrounding code.
 - **Dependencies:** declared in `pyproject.toml` (with `uv.lock`); keep

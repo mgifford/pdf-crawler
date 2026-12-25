@@ -25,7 +25,7 @@ If you encounter barriers to contributing, contact the maintainers to discuss al
 
 ## Development environment
 
-PDF Crawler uses Python 3.10 or later, Scrapy, pikepdf, pdfminer.six, YAML, JSON and static web technologies. GitHub Actions provides the automated scanning infrastructure.
+PDF Crawler uses Python 3.11 or later, Scrapy, pikepdf, pdfminer.six, YAML, JSON and static web technologies. GitHub Actions provides the automated scanning infrastructure.
 
 Install Git and [uv](https://docs.astral.sh/uv/getting-started/installation/) before starting.
 
