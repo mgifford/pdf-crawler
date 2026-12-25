@@ -525,6 +525,7 @@ def test_verified_zero_discovery_completes_but_unreachable_site_does_not(tmp_pat
         (503, "busy or had an error (HTTP 503)", "reopen this issue later"),
         (418, "did not return the starting page (HTTP 418)", "opens in a browser"),
         (None, "could not connect", "Check the spelling"),
+        (200, "could not read any pages", "more specific page"),
     ],
 )
 def test_failed_discovery_message_names_cause_and_next_step(
@@ -545,6 +546,17 @@ def test_failed_discovery_message_names_cause_and_next_step(
     assert cause in decision["message"]
     assert action in decision["message"]
     assert "not a zero-PDF result" in decision["message"]
+
+
+def test_unchanged_sitemap_pdfs_still_complete_without_pages(tmp_path):
+    """PDFs found without reading a page, and already analysed, are not a failure."""
+    request = _request()
+    _write_file(tmp_path, "a.pdf")
+    snapshot = _snapshot(
+        [], request, tmp_path, pages_crawled=0, spot_check={"seed_status": 200}
+    )
+    decision = lifecycle.classify_scan(request, snapshot, [])
+    assert decision["outcome"] == "complete"
 
 
 def _record_blocked_pages(tmp_path: Path, count: int) -> None:
