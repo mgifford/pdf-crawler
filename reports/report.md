@@ -1,6 +1,6 @@
 # PDF Accessibility Scan Report
 
-Generated: 2026-12-25T23:08:35.493238+00:00
+Generated: 2026-12-26T00:07:35.027072+00:00
 
 ## Summary
 
@@ -8,14 +8,14 @@ Generated: 2026-12-25T23:08:35.493238+00:00
 |--------|-------|
 | URLs crawled | 235 |
 | Total files tracked | 33654 |
-| Analysed | 1361 |
-| Pending analysis | 30916 |
+| Analysed | 1470 |
+| Pending analysis | 30807 |
 | Errors during analysis | 1377 |
 | Accessible | 73 |
-| Issues found | 1288 |
-| Totally inaccessible subset | 91 |
+| Issues found | 1397 |
+| Totally inaccessible subset | 96 |
 | Broken / unreadable | 6 |
-| Exempt (pre-2018) | 145 |
+| Exempt (pre-2018) | 149 |
 
 ## Files per Site
 
@@ -1034,6 +1034,71 @@ Generated: 2026-12-25T23:08:35.493238+00:00
 | [9-23-26-cc-agenda-packet.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/asijej40/9-23-26-cc-agenda-packet.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-09-22 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | 166 | 7.5 MB | — | — |
 | [9-23-26-cc-agenda.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/3kcnkbpg/9-23-26-cc-agenda.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-09-18 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 277.3 KB | — | — |
 | [9-23-26-cc-minutes.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/fkkfwnku/9-23-26-cc-minutes.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 10 | 430.6 KB | — | — |
+| [9-24-2024-cc-minutes.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/gi3is532/9-24-2024-cc-minutes.pdf?t=202510301306550) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2024-10-23 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 29 | 3.4 MB | — | — |
+| [9-24-24-cc-agenda-packet.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/33tp3j3s/9-24-24-cc-agenda-packet.pdf?t=202510301307030) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2024-09-20 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ❌ Fail | 270 | 38.6 MB | — | — |
+| [9-24-24-cc-agenda.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/kyifk3vm/9-24-24-cc-agenda.pdf?t=202510301307100) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2024-09-20 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 259.4 KB | — | — |
+| [9-24-25-animal-ord-workshop-packet.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/y5sd5s2e/9-24-25-animal-ord-workshop-packet.pdf?t=202510301404290) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-09-24 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | ❌ Fail | 96 | 3.4 MB | — | — |
+| [9-24-25-animal-ord-workshop.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/1slnfdp4/9-24-25-animal-ord-workshop.pdf?t=202510301404220) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-09-19 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 1 | 241.5 KB | — | — |
+| [9-24-25-cc-agenda-packet.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/y0mf4iem/9-24-25-cc-agenda-packet.pdf?t=202510301315420) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-09-24 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 151 | 15.6 MB | — | — |
+| [9-24-25-cc-agenda.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/dg2alvan/9-24-25-cc-agenda.pdf?t=202510301315510) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-09-19 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 320.9 KB | — | — |
+| [9-24-25-cc-minutes.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/pypd0lld/9-24-25-cc-minutes.pdf?t=202510301315590) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 50 | 3.8 MB | — | — |
+| [9-24-25-cc-workshop-minutes.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/upqnpkcm/9-24-25-cc-workshop-minutes.pdf?t=202510301404060) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-10-09 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 21 | 1.8 MB | — | — |
+| [9-27-23-cc-agenda-packet.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/teyclexv/9-27-23-cc-agenda-packet.pdf?t=202510301307160) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2023-09-22 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 186 | 25.0 MB | — | — |
+| [9-27-23-cc-agenda.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/0kzme05o/9-27-23-cc-agenda.pdf?t=202510301307240) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2023-09-22 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 195.8 KB | — | — |
+| [9-28-22-cc-agenda-packet.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/arqbrgjs/9-28-22-cc-agenda-packet.pdf?t=202510301655010) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2022-09-23 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 356 | 75.1 MB | — | — |
+| [9-28-22-cc-agenda.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/fdolk0f3/9-28-22-cc-agenda.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2022-09-23 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 325.6 KB | — | — |
+| [9-28-22-cc-minutes.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/tiaa1pj0/9-28-22-cc-minutes.pdf?t=202510301655070) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2014-06-02 | — | — | — | — | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 12 | 849.9 KB | — | — |
+| [9-8-2025-pz-packet.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/2mfpb42u/9-8-2025-pz-packet.pdf?t=202510301403540) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-09-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | ✅ Pass | ❌ Fail | 45 | 887.7 KB | — | — |
+| [9-9-2024-p-z-agenda.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/jjgbcufe/9-9-2024-p-z-agenda.pdf?t=202602061556100) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2024-09-06 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 1 | 77.8 KB | — | — |
+| [9-9-2024-pz-signed-minutes.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/m31npqgu/9-9-2024-pz-signed-minutes.pdf?t=202602061556140) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | — | — | — | — | — | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 6 | 122.4 KB | — | — |
+| [9-9-26-cc-agenda-packet.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/gurbv5ym/9-9-26-cc-agenda-packet.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-09-08 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | 196 | 6.4 MB | — | — |
+| [9-9-26-cc-agenda.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/3gofqunk/9-9-26-cc-agenda.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-09-04 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 255.0 KB | — | — |
+| [9-9-26-cc-minutes.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/it3jxcyi/9-9-26-cc-minutes.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 24 | 1.5 MB | — | — |
+| [ada-accommodation-plan-final.pdf](https://www.torcnm.gov/media/b3opsnz2/ada-accommodation-plan-final.pdf?t=202603231512340) | torcnm.gov | 2016-07-28 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 1 | 57.2 KB | — | — |
+| [ada-grievance-procedure-revised-06062022.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/k5felki4/ada-grievance-procedure-revised-06062022.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2022-06-06 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 419.0 KB | — | — |
+| [admin-asst-public-services-acm.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/d12nxfvj/admin-asst-public-services-acm.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-07-01 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 3 | 164.7 KB | — | — |
+| [affordable-housing-plan-2014.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/3qtduftp/affordable-housing-plan-2014.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2014-11-05 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ✅ Pass | 104 | 18.4 MB | — | — |
+| [agenda-april-2024.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/dwob2vuj/agenda-april-2024.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-02-06 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 53.8 KB | — | — |
+| [agenda-january-2024.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/q1bnzbls/agenda-january-2024.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-02-06 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 53.8 KB | — | — |
+| [agenda-request-form.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/jkjhlz0v/agenda-request-form.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-08-25 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 157.1 KB | — | — |
+| [annual-budget-fy-20-21.pdf](https://www.torcnm.gov/media/3mwdifeu/annual-budget-fy-20-21.pdf) | torcnm.gov | 2020-12-21 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ❌ Fail | 142 | 3.4 MB | — | — |
+| [annual-budget-fy-21-22.pdf](https://www.torcnm.gov/media/inposz3m/annual-budget-fy-21-22.pdf) | torcnm.gov | 2021-09-08 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | NotApplicable | ❌ Fail | ❌ Fail | 193 | 3.6 MB | — | — |
+| [annual-budget-fy-22-23.pdf](https://www.torcnm.gov/media/4mhdud4x/annual-budget-fy-22-23.pdf) | torcnm.gov | 2024-01-10 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ❌ Fail | 128 | 1.9 MB | — | — |
+| [annual-budget-fy-24-25.pdf](https://www.torcnm.gov/media/z3xdmtqs/annual-budget-fy-24-25.pdf) | torcnm.gov | 2024-11-25 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 80 | 27.7 MB | — | — |
+| [annual-budget-fy-25-26.pdf](https://www.torcnm.gov/media/5u0n3kux/annual-budget-fy-25-26.pdf) | torcnm.gov | 2026-01-05 | — | — | — | — | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 185 | 26.6 MB | — | — |
+| [apprentice-lineman.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/aytft0p2/apprentice-lineman.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-09-30 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ❌ Fail | 3 | 178.8 KB | — | — |
+| [april-12-2023-cc-minutes.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/hs2kqw0b/april-12-2023-cc-minutes.pdf?t=202602232229230) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 127 | 15.8 MB | — | — |
+| [april-26-2023-cc-minutes.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/ueod522a/april-26-2023-cc-minutes.pdf?t=202603091026320) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 13 | 676.4 KB | — | — |
+| [august-09-2023-cc-minutes.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/0pfaznt1/august-09-2023-cc-minutes.pdf?t=202511142254230) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 18 | 836.9 KB | — | — |
+| [august-23-2023-cc-minutes.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/3mufqvsf/august-23-2023-cc-minutes.pdf?t=202510301316140) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 14 | 675.6 KB | — | — |
+| [backpage-ad-1.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/ytfnkijr/backpage-ad-1.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-06-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.5 MB | — | — |
+| [backpage-ad-10.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/oqqo0hqu/backpage-ad-10.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-09-23 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 1 | 127.2 KB | — | — |
+| [backpage-ad-11.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/iubgxt3i/backpage-ad-11.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-08-26 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.6 MB | — | — |
+| [backpage-ad-12.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/twbhjkjx/backpage-ad-12.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-09-23 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | 1 | 117.9 KB | — | — |
+| [backpage-ad-13.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/bfqbi1qr/backpage-ad-13.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-09-09 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.7 MB | — | — |
+| [backpage-ad-14.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/s2gbimm4/backpage-ad-14.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-09-23 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | 1 | 118.5 KB | — | — |
+| [backpage-ad-15.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/wgucpffm/backpage-ad-15.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-09-23 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.6 MB | — | — |
+| [backpage-ad-16.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/oghbdaqn/backpage-ad-16.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-09-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.6 MB | — | — |
+| [backpage-ad-17.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/hbpeg40b/backpage-ad-17.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-10-07 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.6 MB | — | — |
+| [backpage-ad-18.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/qvkl3zxw/backpage-ad-18.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-10-14 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.6 MB | — | — |
+| [backpage-ad-19.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/2e0fa14p/backpage-ad-19.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-10-14 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.6 MB | — | — |
+| [backpage-ad-2.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/fj1ncgea/backpage-ad-2.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-06-24 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | ✅ Pass | NotApplicable | ❌ Fail | 1 | 312.4 KB | — | — |
+| [backpage-ad-20.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/bupdqfzl/backpage-ad-20.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-10-28 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.6 MB | — | — |
+| [backpage-ad-21.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/tfoficmy/backpage-ad-21.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-11-04 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.6 MB | — | — |
+| [backpage-ad-22.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/hmleklgd/backpage-ad-22.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-11-10 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.7 MB | — | — |
+| [backpage-ad-23.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/0dtdtmjx/backpage-ad-23.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-11-18 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.7 MB | — | — |
+| [backpage-ad-24.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/x4sa3ych/backpage-ad-24.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-11-21 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.7 MB | — | — |
+| [backpage-ad-25.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/d4ybhamc/backpage-ad-25.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-12-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.7 MB | — | — |
+| [backpage-ad-26.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/f5xb2qv2/backpage-ad-26.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-12-09 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.7 MB | — | — |
+| [backpage-ad-27.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/fngpg5cf/backpage-ad-27.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-12-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.7 MB | — | — |
+| [backpage-ad-28.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/sioftkm1/backpage-ad-28.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-12-18 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.7 MB | — | — |
+| [backpage-ad-29.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/5vpkfemt/backpage-ad-29.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-12-19 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.7 MB | — | — |
+| [backpage-ad-3.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/vtil1dtm/backpage-ad-3.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-06-30 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.9 MB | — | — |
+| [backpage-ad-30.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/03afbmcm/backpage-ad-30.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-01-06 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.7 MB | — | — |
+| [backpage-ad-31.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/dsdj5vb3/backpage-ad-31.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-01-12 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.7 MB | — | — |
+| [backpage-ad-32.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/otdlqhwv/backpage-ad-32.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-01-16 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.7 MB | — | — |
+| [backpage-ad-33.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/wdbi0rpy/backpage-ad-33.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-01-26 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.7 MB | — | — |
+| [backpage-ad-34.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/z3wgbiwx/backpage-ad-34.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2026-02-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 2.7 MB | — | — |
 | [130520%20GRLL%20Press%20Release.pdf](https://gothicjournal.com/130520%20GRLL%20Press%20Release.pdf) | lib.hoover.mcdaniel.edu *(ext: gothicjournal.com)* | 2013-05-21 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 2 | 62.4 KB | — | — |
 | [BlackandWhite1924-25.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/BlackandWhite1924-25.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 112 | 23.4 MB | — | — |
 | [BlackandWhite1924.pdf](https://hoover.mcdaniel.edu/archives/Newspapers/BlackandWhite1924.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-10-15 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 73 | 16.0 MB | — | — |
@@ -1470,6 +1535,50 @@ Generated: 2026-12-25T23:08:35.493238+00:00
 | [8-12-2024-pz-minutes-signed.pdf](https://www.torcnm.gov/media/0jog4ooq/8-12-2024-pz-minutes-signed.pdf?t=202602061557070) | torcnm.gov | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 383.4 KB | — | — |
 | [8-12-26-cc-agenda-packet.pdf](https://www.torcnm.gov/media/vtvd1rc4/8-12-26-cc-agenda-packet.pdf) | torcnm.gov | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 356 | 14.9 MB | — | — |
 | [8-12-26-cc-agenda.pdf](https://www.torcnm.gov/media/prvlq4ab/8-12-26-cc-agenda.pdf) | torcnm.gov | 2026-08-07 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 3 | 259.0 KB | — | — |
+| [8-12-26-cc-minutes.pdf](https://www.torcnm.gov/media/tymb1z1e/8-12-26-cc-minutes.pdf) | torcnm.gov | 2026-09-14 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 43 | 3.0 MB | — | — |
+| [8-13-25-cc-agenda-packet.pdf](https://www.torcnm.gov/media/ecegj5gl/8-13-25-cc-agenda-packet.pdf?t=202510301407130) | torcnm.gov | 2025-08-12 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | ❌ Fail | 520 | 59.1 MB | — | — |
+| [8-13-25-cc-agenda.pdf](https://www.torcnm.gov/media/su5hlqqv/8-13-25-cc-agenda.pdf?t=202510301407030) | torcnm.gov | 2025-08-08 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 3 | 259.9 KB | — | — |
+| [8-13-25-cc-minutes.pdf](https://www.torcnm.gov/media/hoibjtjb/8-13-25-cc-minutes.pdf?t=202510301406510) | torcnm.gov | 2025-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 95 | 13.4 MB | — | — |
+| [8-14-24-cc-agenda-packet.pdf](https://www.torcnm.gov/media/0rcpka2t/8-14-24-cc-agenda-packet.pdf?t=202510301305360) | torcnm.gov | 2024-08-13 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | 416 | 46.3 MB | — | — |
+| [8-14-24-cc-agenda.pdf](https://www.torcnm.gov/media/ldwpldr0/8-14-24-cc-agenda.pdf?t=202510301305430) | torcnm.gov | 2024-08-09 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 3 | 266.1 KB | — | — |
+| [8-14-24-cc-minutes.pdf](https://www.torcnm.gov/media/ge3dqeme/8-14-24-cc-minutes.pdf?t=202510301305490) | torcnm.gov | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 91 | 8.0 MB | — | — |
+| [8-18-2025-puab-packet.pdf](https://www.torcnm.gov/media/xcgkz5jc/8-18-2025-puab-packet.pdf) | torcnm.gov | 2025-08-15 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 3 | 182.3 KB | — | — |
+| [8-19-24-agenda.pdf](https://www.torcnm.gov/media/r5ibufcs/8-19-24-agenda.pdf) | torcnm.gov | 2024-08-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 1 | 122.3 KB | — | — |
+| [8-23-23-cc-agenda-packet.pdf](https://www.torcnm.gov/media/o0bbh35h/8-23-23-cc-agenda-packet.pdf?t=202510301305560) | torcnm.gov | 2023-08-18 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 120 | 53.2 MB | — | — |
+| [8-24-2022-cc-agenda-packet.pdf](https://www.torcnm.gov/media/f3rp3xq1/8-24-2022-cc-agenda-packet.pdf) | torcnm.gov | 2022-08-19 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 132 | 43.9 MB | — | — |
+| [8-24-22-cc-agenda.pdf](https://www.torcnm.gov/media/isznes4g/8-24-22-cc-agenda.pdf) | torcnm.gov | 2022-08-19 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 423.0 KB | — | — |
+| [8-26-24-recreation-advisory-board-agenda.pdf](https://www.torcnm.gov/media/gnrhlyrs/8-26-24-recreation-advisory-board-agenda.pdf) | torcnm.gov | 2024-08-23 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 1 | 30.9 KB | — | — |
+| [8-27-25-cc-agenda-packet.pdf](https://www.torcnm.gov/media/uctffq3g/8-27-25-cc-agenda-packet.pdf?t=202510301406190) | torcnm.gov | 2025-08-26 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 293 | 64.4 MB | — | — |
+| [8-27-25-cc-agenda.pdf](https://www.torcnm.gov/media/lybmhbmm/8-27-25-cc-agenda.pdf?t=202510301406110) | torcnm.gov | 2025-08-22 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 299.5 KB | — | — |
+| [8-27-25-cc-minutes.pdf](https://www.torcnm.gov/media/nuxjcoyg/8-27-25-cc-minutes.pdf?t=202510301405260) | torcnm.gov | 2025-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 28 | 1.9 MB | — | — |
+| [8-28-24-cc-agenda-packet.pdf](https://www.torcnm.gov/media/3f2md1jv/8-28-24-cc-agenda-packet.pdf?t=202510301306040) | torcnm.gov | 2024-08-27 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 94 | 14.9 MB | — | — |
+| [8-28-24-cc-agenda.pdf](https://www.torcnm.gov/media/5zmfofdf/8-28-24-cc-agenda.pdf?t=202510301306100) | torcnm.gov | 2024-08-23 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 260.3 KB | — | — |
+| [8-28-24-cc-minutes.pdf](https://www.torcnm.gov/media/z53nbilu/8-28-24-cc-minutes.pdf?t=202510301306160) | torcnm.gov | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 106 | 20.0 MB | — | — |
+| [8-28-26-cc-agenda-packet-1.pdf](https://www.torcnm.gov/media/24vpr04p/8-28-26-cc-agenda-packet-1.pdf) | torcnm.gov | 2026-08-26 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | 435 | 51.4 MB | — | — |
+| [8-28-26-cc-agenda.pdf](https://www.torcnm.gov/media/xujeouun/8-28-26-cc-agenda.pdf) | torcnm.gov | 2026-08-24 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 3 | 305.8 KB | — | — |
+| [8-28-26-cc-minutes.pdf](https://www.torcnm.gov/media/ixzh3r1n/8-28-26-cc-minutes.pdf) | torcnm.gov | 2026-09-14 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 39 | 10.0 MB | — | — |
+| [9-10-25-cc-agenda-packet.pdf](https://www.torcnm.gov/media/poyd1244/9-10-25-cc-agenda-packet.pdf?t=202510301405130) | torcnm.gov | 2025-09-05 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 334 | 43.2 MB | — | — |
+| [9-10-25-cc-agenda.pdf](https://www.torcnm.gov/media/qtehvgpw/9-10-25-cc-agenda.pdf?t=202510301404590) | torcnm.gov | 2025-09-05 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 296.0 KB | — | — |
+| [9-10-25-cc-minutes.pdf](https://www.torcnm.gov/media/0rkhftu0/9-10-25-cc-minutes.pdf?t=202510301404500) | torcnm.gov | 2025-10-08 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 85 | 10.0 MB | — | — |
+| [9-11-2024-cc-minutes.pdf](https://www.torcnm.gov/media/puyo21ga/9-11-2024-cc-minutes.pdf?t=202510301306230) | torcnm.gov | 2024-10-23 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 32 | 3.0 MB | — | — |
+| [9-11-24-cc-agenda-packet.pdf](https://www.torcnm.gov/media/2igd1555/9-11-24-cc-agenda-packet.pdf?t=202510301306290) | torcnm.gov | 2024-09-10 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | 180 | 15.8 MB | — | — |
+| [9-11-24-cc-agenda.pdf](https://www.torcnm.gov/media/ehlc2tpu/9-11-24-cc-agenda.pdf?t=202510301306360) | torcnm.gov | 2024-09-06 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 265.9 KB | — | — |
+| [9-13-2023-cc-agenda-packet.pdf](https://www.torcnm.gov/media/iaepi5pd/9-13-2023-cc-agenda-packet.pdf?t=202510301306420) | torcnm.gov | 2023-09-08 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 132 | 44.5 MB | — | — |
+| [9-13-2023-cc-agenda.pdf](https://www.torcnm.gov/media/4mwbfm0v/9-13-2023-cc-agenda.pdf?t=202510301306490) | torcnm.gov | 2023-09-08 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 216.8 KB | — | — |
+| [9-14-2022-cc-agenda-packet.pdf](https://www.torcnm.gov/media/v0en1b4v/9-14-2022-cc-agenda-packet.pdf?t=202510301654560) | torcnm.gov | 2022-09-09 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 504 | 73.4 MB | — | — |
+| [9-14-2026-pz-agenda.pdf](https://www.torcnm.gov/media/ddukhrud/9-14-2026-pz-agenda.pdf) | torcnm.gov | 2026-09-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 1 | 120.0 KB | — | — |
+| [9-14-2026-pz-packet.pdf](https://www.torcnm.gov/media/i03oqhhd/9-14-2026-pz-packet.pdf) | torcnm.gov | 2026-09-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 22 | 214.1 KB | — | — |
+| [9-14-22-cc-agenda.pdf](https://www.torcnm.gov/media/0fxizhm2/9-14-22-cc-agenda.pdf) | torcnm.gov | 2022-09-09 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 3 | 422.8 KB | — | — |
+| [9-14-22-cc-minutes.pdf](https://www.torcnm.gov/media/5j5j4zbv/9-14-22-cc-minutes.pdf) | torcnm.gov | 2014-06-02 | — | — | — | — | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 18 | 1.2 MB | — | — |
+| [9-14-26-rab-agenda.pdf](https://www.torcnm.gov/media/t5sbhw24/9-14-26-rab-agenda.pdf) | torcnm.gov | 2026-09-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 1 | 163.0 KB | — | — |
+| [9-16-2024-ltab-signed-minutes.pdf](https://www.torcnm.gov/media/0mhbgzj3/9-16-2024-ltab-signed-minutes.pdf) | torcnm.gov | — | — | — | — | — | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 154.2 KB | — | — |
+| [9-16-2024-paab-minutes-signed.pdf](https://www.torcnm.gov/media/kflhqtxl/9-16-2024-paab-minutes-signed.pdf) | torcnm.gov | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 6 | 253.3 KB | — | — |
+| [9-16-24-puab-agenda.pdf](https://www.torcnm.gov/media/r0pdkrgr/9-16-24-puab-agenda.pdf) | torcnm.gov | 2024-09-12 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 1 | 113.3 KB | — | — |
+| [9-17-24-paab-agenda.pdf](https://www.torcnm.gov/media/edijhaxv/9-17-24-paab-agenda.pdf) | torcnm.gov | 2024-09-13 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 1 | 125.3 KB | — | — |
+| [9-22-2025-recreation-advisory-board-agenda.pdf](https://www.torcnm.gov/media/c35pyguu/9-22-2025-recreation-advisory-board-agenda.pdf) | torcnm.gov | 2026-09-15 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 161.6 KB | — | — |
+| [9-23-26-cc-agenda-packet.pdf](https://www.torcnm.gov/media/asijej40/9-23-26-cc-agenda-packet.pdf) | torcnm.gov | 2026-09-22 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | 166 | 7.5 MB | — | — |
+| [9-23-26-cc-agenda.pdf](https://www.torcnm.gov/media/3kcnkbpg/9-23-26-cc-agenda.pdf) | torcnm.gov | 2026-09-18 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 277.3 KB | — | — |
+| [9-23-26-cc-minutes.pdf](https://www.torcnm.gov/media/fkkfwnku/9-23-26-cc-minutes.pdf) | torcnm.gov | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 10 | 430.6 KB | — | — |
 
 ## Files with Errors or Notes
 
@@ -15249,6 +15358,396 @@ Generated: 2026-12-25T23:08:35.493238+00:00
 - **Status**: analysed
 - no date found, title, tagged, lang, fonts:/Helveticauntagged-images, 
 
+### 9-24-2024-cc-minutes.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/gi3is532/9-24-2024-cc-minutes.pdf?t=202510301306550
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helveticauntagged-images, 
+
+### 9-24-24-cc-agenda-packet.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/33tp3j3s/9-24-24-cc-agenda-packet.pdf?t=202510301307030
+- **Status**: analysed
+- title, tagged, tagged-content-fail, lang, fonts:/MMVGRF+Calibri, /EGHMAG+ArialMT, /VQWKEY+TimesNewRomanPS-ItalicMT, /*Calibri-Bold-13412-Identity-H, /*Calibri-13411-Identity-H, /*Calibri-BoldItalic-13410-Identity-H, /ESWPJV+MicrosoftSansSerif, /CIDFont+F1, /TZMBLR+Calibri-Bold, /ASAUUS+ArialMT, /NWXOWO+Cambria, /TKOEAG+Garamond, /SBKSOE+Cambria-Bold, /XLXWGU+TimesNewRomanPSMT, /BZYUKM+TimesNewRomanPS-BoldItalicMT, /NWMPUS+Garamond-Bold, /PHUAYK+SymbolMT, /CIDFont+F2, /DZOMKM+ArialRoundedMTBold, /VIYKEY+TimesNewRomanPS-BoldMT, /*Calibri-Bold-13502-Identity-H, /*Calibri-BoldItalic-13500-Identity-H, /*Calibri-13501-Identity-H, /Helveticafigures-alt, headings-none, tables-fail, 
+
+### 9-24-24-cc-agenda.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/kyifk3vm/9-24-24-cc-agenda.pdf?t=202510301307100
+- **Status**: analysed
+- title, fonts:/NWXOWO+Cambria, /EGHMAG+ArialMT, /VQWKEY+TimesNewRomanPS-ItalicMT, /SBKSOE+Cambria-Bold, /XLXWGU+TimesNewRomanPSMT, /BZYUKM+TimesNewRomanPS-BoldItalicMT, /PHUAYK+SymbolMT, /VIYKEY+TimesNewRomanPS-BoldMTfigures-alt, headings-none, 
+
+### 9-24-25-animal-ord-workshop-packet.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/y5sd5s2e/9-24-25-animal-ord-workshop-packet.pdf?t=202510301404290
+- **Status**: analysed
+- title, tagged, tagged-content-fail, lang, fonts:/BCDJEE+TimesNewRomanPS-BoldItalicMT, /KTHJIT+TimesNewRomanPS-BoldItalicMT, /EFFZCF+TimesNewRomanPS-ItalicMT, /BCDKEE+SegoeUI-Bold, /BCDFEE+Calibri, /BTIORL+Calibri-Bold, /BCDGEE+TimesNewRomanPS-BoldMT, /BCDHEE+TimesNewRomanPS-BoldMT, /ZSUAKP+Cambria, /BCDLEE+TimesNewRomanPS-ItalicMT, /DYXYOH+TimesNewRomanPSMT, /NQHIDN+Calibri, /BCDFEE+MonotypeCorsiva, /BCDLEE+Consolas, /BCDOEE+ArialMT, /BCDPEE+TimesNewRomanPS-BoldItalicMT, /BCDJEE+TimesNewRomanPS-BoldMT, /SFIKQD+Cambria-Bold, /BCDNEE+TimesNewRomanPS-BoldItalicMT, /BCDOEE+TimesNewRomanPS-BoldItalicMT, /MWGAKP+TimesNewRomanPS-BoldMT, /BCDIEE+TimesNewRomanPSMT, /BCDNEE+TimesNewRomanPS-ItalicMT, /BCDPEE+TimesNewRomanPS-ItalicMT, /OZFMML+ArialMT, /BCDGEE+TimesNewRomanPSMT, /BCDEEE+TimesNewRomanPSMT, /BCDKEE+TimesNewRomanPS-BoldMT, /SDXMVD+Calibri-BoldItalic, /CCGNAJ+SymbolMT, /BCDEEE+MonotypeCorsiva, /BCDIEE+ArialNarrow, /BCDHEE+TimesNewRomanPSMT, /BCEAEE+Calibri, /BCDMEE+TimesNewRomanPS-ItalicMT, /OXUORL+Calibri-Italicfigures-alt, lists-fail, 
+
+### 9-24-25-animal-ord-workshop.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/1slnfdp4/9-24-25-animal-ord-workshop.pdf?t=202510301404220
+- **Status**: analysed
+- title, fonts:/ZSUAKP+Cambria, /KTHJIT+TimesNewRomanPS-BoldItalicMT, /EFFZCF+TimesNewRomanPS-ItalicMT, /DYXYOH+TimesNewRomanPSMT, /MWGAKP+TimesNewRomanPS-BoldMT, /OZFMML+ArialMT, /SFIKQD+Cambria-Bold, /CCGNAJ+SymbolMTfigures-alt, headings-none, 
+
+### 9-24-25-cc-agenda-packet.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/y0mf4iem/9-24-25-cc-agenda-packet.pdf?t=202510301315420
+- **Status**: analysed
+- title, tagged, tagged-content-fail, lang, fonts:/VSFMEH+TimesNewRomanPS-BoldItalicMT, /BCDOEE+Calibri-Light, /BCDJEE+ArialMT, /QAUNMR+TimesNewRomanPSMT, /BCDIEE+SymbolMT, /LVHJUB+Cambria-Bold, /BCEAEE+Arial-BoldMT, /QNSIMR+TimesNewRomanPS-ItalicMT, /QQFERI+ArialNarrow-Bold, /WZHOXW+ArialNarrow, /BCDNEE+Calibri-Bold, /GLUFCL+Cambria, /LDFEUB+SymbolMT, /HAUCVA+Arial-BoldItalicMT, /NYGVWX+TimesNewRomanPS-BoldMT, /BCDGEE+Calibri, /DMTERI+RockwellLight, /KZQYGD+Calibri-Bold, /BCDPEE+MonotypeCorsiva, /YZTEUB+ArialMT, /KHIULU+ArialNarrow-Italic, /BCDHEE+Calibri-BoldItalic, /BCDKEE+Calibri-Italic, /BCDMEE+SegoeUISymbol, /BCDFEE+Calibri-Bold, /BCDEEE+Broadway, /AFFMBO+Arial-BoldMT, /BCDLEE+MS-Gothic, /Helveticafigures-alt, 
+
+### 9-24-25-cc-agenda.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/dg2alvan/9-24-25-cc-agenda.pdf?t=202510301315510
+- **Status**: analysed
+- title, fonts:/NYGVWX+TimesNewRomanPS-BoldMT, /VSFMEH+TimesNewRomanPS-BoldItalicMT, /KZQYGD+Calibri-Bold, /QAUNMR+TimesNewRomanPSMT, /YZTEUB+ArialMT, /LVHJUB+Cambria-Bold, /QNSIMR+TimesNewRomanPS-ItalicMT, /GLUFCL+Cambria, /LDFEUB+SymbolMTfigures-alt, headings-none, 
+
+### 9-24-25-cc-minutes.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/pypd0lld/9-24-25-cc-minutes.pdf?t=202510301315590
+- **Status**: analysed
+- no date found, title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helveticauntagged-images, 
+
+### 9-24-25-cc-workshop-minutes.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/upqnpkcm/9-24-25-cc-workshop-minutes.pdf?t=202510301404060
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helveticauntagged-images, 
+
+### 9-27-23-cc-agenda-packet.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/teyclexv/9-27-23-cc-agenda-packet.pdf?t=202510301307160
+- **Status**: analysed
+- title, tagged, tagged-content-fail, lang, fonts:/BCDEEE+Cambria, /SymbolMT, /ArialMT, /BCDFEE+Cambria-Bold, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPSMT, /Helvetica, /TimesNewRomanPS-BoldItalicMTheadings-none, 
+
+### 9-27-23-cc-agenda.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/0kzme05o/9-27-23-cc-agenda.pdf?t=202510301307240
+- **Status**: analysed
+- title, fonts:/BCDEEE+Cambria, /ArialMT, /BCDFEE+Cambria-Bold, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPSMT, /SymbolMT, /TimesNewRomanPS-BoldItalicMTheadings-none, 
+
+### 9-28-22-cc-agenda-packet.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/arqbrgjs/9-28-22-cc-agenda-packet.pdf?t=202510301655010
+- **Status**: analysed
+- title, tagged, lang, fonts:/Times New Roman, /Arial, /Symbol, /ABCDEE+Cambria, /Times New Roman,Italic, /ABCDEE+Cambria,Bold, /Times New Roman,BoldItalicuntagged-images, 
+
+### 9-28-22-cc-agenda.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/fdolk0f3/9-28-22-cc-agenda.pdf
+- **Status**: analysed
+- title, fonts:/Times New Roman, /ABCDEE+Cambria, /Times New Roman,Italic, /ABCDEE+Cambria,Bold, /Arial, /Symbol, /Times New Roman,BoldItalicheadings-none, 
+
+### 9-28-22-cc-minutes.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/tiaa1pj0/9-28-22-cc-minutes.pdf?t=202510301655070
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 9-8-2025-pz-packet.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/2mfpb42u/9-8-2025-pz-packet.pdf?t=202510301403540
+- **Status**: analysed
+- title, tagged, tagged-content-fail, lang, fonts:/QAMVLN+TimesNewRomanPS-BoldMT, /RORONV+ArialMT, /JPSXFL+Calibri-Bold, /QAMVLN+TimesNewRomanPS-ItalicMT, /LPHMLH+Consolas, /GTYKYH+Candara-BoldItalic, /TRVAPR+Arial-BoldMT, /TYRFXH+TimesNewRomanPS-BoldItalicMT, /NZZCXX+Calibri-Italic, /KKSPHD+Calibri-Bold, /YZZOQX+Candara, /QAMVLN+Broadway, /PUFTZT+Aptos, /AZHVJD+Calibri, /LDLOQX+Calibri-Light, /QAMVLN+TimesNewRomanPSMT, /VGQRZD+SymbolMTfigures-alt, headings-warn, 
+
+### 9-9-2024-p-z-agenda.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/jjgbcufe/9-9-2024-p-z-agenda.pdf?t=202602061556100
+- **Status**: analysed
+- title, fonts:/ArialMT, /BCDFEE+Aptos, /BCDEEE+Calibri-Bold, /BCDHEE+Aptos,Bold, /BCDGEE+Aptos,Bold, /Arial-BoldMT, /BCDIEE+Aptosheadings-none, 
+
+### 9-9-2024-pz-signed-minutes.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/m31npqgu/9-9-2024-pz-signed-minutes.pdf?t=202602061556140
+- **Status**: analysed
+- no date found, title, tagged, lang, untagged-images, 
+
+### 9-9-26-cc-agenda-packet.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/gurbv5ym/9-9-26-cc-agenda-packet.pdf
+- **Status**: analysed
+- title, tagged, tagged-content-fail, lang, fonts:/BCDOEE+Calibri-Light, /BCDJEE+Cambria, /TimesNewRomanPS-BoldMT, /ArialMT, /BCDGEE+Cambria-Bold, /BCDNEE+Calibri-Bold, /BCDGEE+Calibri, /BCDPEE+MonotypeCorsiva, /BCDJEE+SymbolMT, /BCDHEE+Calibri-BoldItalic, /BCDKEE+Calibri-Italic, /BCDMEE+SegoeUISymbol, /BCDLEE+MS-Gothic, /BCDFEE+Calibri-Bold, /BCDHEE+Cambria, /BCDEEE+Broadway, /BCDMEE+TimesNewRomanPS-ItalicMT, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPSMT, /Helvetica, /TimesNewRomanPS-BoldItalicMTfigures-alt, tables-fail, 
+
+### 9-9-26-cc-agenda.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/3gofqunk/9-9-26-cc-agenda.pdf
+- **Status**: analysed
+- title, fonts:/BCDJEE+Cambria, /BCDLEE+TimesNewRomanPS-ItalicMT, /BCDHEE+Cambria, /BCDEEE+TimesNewRomanPSMT, /BCDGEE+Cambria-Bold, /BCDFEE+TimesNewRomanPS-BoldMT, /BCDMEE+TimesNewRomanPS-ItalicMT, /BCDKEE+TimesNewRomanPS-BoldItalicMT, /BCDIEE+ArialMTheadings-none, 
+
+### 9-9-26-cc-minutes.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/it3jxcyi/9-9-26-cc-minutes.pdf
+- **Status**: analysed
+- no date found, title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helveticauntagged-images, 
+
+### ada-accommodation-plan-final.pdf
+
+- **URL**: https://www.torcnm.gov/media/b3opsnz2/ada-accommodation-plan-final.pdf?t=202603231512340
+- **Status**: analysed
+- title, tagged, lang, fonts:/GMTXSU+Arial,Bold, /VNZQXL+Arial,Italic, /XTSEBN+Arial, /YNAHAD+Arial,BoldItalic
+
+### ada-grievance-procedure-revised-06062022.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/k5felki4/ada-grievance-procedure-revised-06062022.pdf
+- **Status**: analysed
+- tagged, fonts:/OXIDKL+MinionPro-Regular, /OCGBHR+MinionPro-Regular, /CSXPZE+MinionPro-Regular, /YRHXCS+ArialMT, /NimbusRomNo9L-Regu, /NimbusRomNo9L-Medi, /BBUJLB+Arial-BoldMT, /TZXHCB+ArialMT, /NimbusSanL-Bold, /NimbusSanL-Reguannotations-untagged, 
+
+### admin-asst-public-services-acm.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/d12nxfvj/admin-asst-public-services-acm.pdf
+- **Status**: analysed
+- title, fonts:/BCDHEE+Aptos, /BCDJEE+Aptos,Italic, /BCDFEE+Roboto, /BCDEEE+Aptos, /BCDGEE+Roboto, /BCDIEE+ArialMTheadings-none, 
+
+### affordable-housing-plan-2014.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/3qtduftp/affordable-housing-plan-2014.pdf
+- **Status**: analysed
+- title, lang, no bookmarks and more than 20 pages, fonts:/KZGBKJ+Wingdings2, /SLHCST+ArialMT, /NJSTAD+FuturaBT-Bold, /MSBIMF+FuturaBT-Book, /SWZSST+FuturaBT-Book, /AXDYAD+FuturaBT-BookItalic, /HVMEUP+FuturaBT-Bold, /MKDNMF+FuturaBT-BookItalic, /YKFHYH+FuturaBT-Bold, /CDBACZ+FuturaBT-Book, /AFGTAD+FuturaBT-Bold, /KZGBKJ+Myriad-CnBold, /XDSBKJ+FuturaBT-BookItalic, /XTOWKJ+MinionPro-Regular, /MIXDMF+FuturaBT-Book, /ICZFIN+FuturaBT-BookItalic, /RANHEV+Tahoma-Bold, /CIFFCZ+Humanist521BT-Italic, /QQGLQX+Calibri, /WHBVWL+Calibri, /PXJVCZ+Tahoma, /HAQJUP+FuturaBT-BookItalic, /ZOPNMF+FuturaBT-Book, /TFNDGR+FuturaBT-Bold, /MCFNMF+Myriad-CnBoldItalic, /JYQQWL+FuturaBT-Book, /ArialNarrow,Bold, /BBSEOB+Humanist521BT-Roman, /LGOHYH+Futura#20Md#20BT,Bold, /GRCYGR+Helvetica-Bold, /ICZFIN+FuturaBT-Book, /QYELQX+FuturaBT-Bold, /JDPVWL+Futura#20Bk#20BT,Italic, /IWHPIN+Arial-BoldMT, /JVRVWL+Wingdings3, /ZGRNMF+FuturaBT-Book, /BUNPOB+MyriadPro-Regular, /JNTAWL+FuturaBT-Medium, /PPLACZ+FuturaBT-Book, /GGFIGR+FuturaBT-Book, /MPHSMF+ArialRoundedMTBold, /SEXNST+FuturaBT-BoldItalic, /LJNXYH+FuturaBT-Medium, /BJQZOB+FuturaBT-Book, /UMAEUP+FuturaBT-Book, /RCOREV+FuturaBT-Book, /LYQHYH+Myriad-Italic, /MAZIMF+ArialNarrow, /VNQUIN+FuturaBT-Bold, /LORCYH+Calibri, /TDMTGR+FuturaBT-BookItalic, /XLQBKJ+FuturaBT-Book, /WZDVWL+Arial-ItalicMT, /ZMODMF+FuturaBT-BookItalic, /WRFAWL+FuturaBT-Light, /LGOHYH+Futura#20Bk#20BTfigures-alt, headings-none, tables-fail, 
+
+### agenda-april-2024.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/dwob2vuj/agenda-april-2024.pdf
+- **Status**: analysed
+- tagged, fonts:/Arial-BoldMT, /ArialMT
+
+### agenda-january-2024.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/q1bnzbls/agenda-january-2024.pdf
+- **Status**: analysed
+- tagged, fonts:/Arial-BoldMT, /ArialMT
+
+### agenda-request-form.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/jkjhlz0v/agenda-request-form.pdf
+- **Status**: analysed
+- title, tagged, lang, fonts:/JFKGDE+Calibri,BoldItalic, /JFKGCA+Calibri, /JFKGDC+Arial, /JFKFPN+Broadway, /JFKGIG+CalibriLight, /JFKGEG+Calibri,Italic, /JFKGAP+Calibri,Bolduntagged-images, 
+
+### annual-budget-fy-20-21.pdf
+
+- **URL**: https://www.torcnm.gov/media/3mwdifeu/annual-budget-fy-20-21.pdf
+- **Status**: analysed
+- title, tagged, tagged-content-fail, no bookmarks and more than 20 pages, fonts:/TimesNewRomanPS-BoldMT, /Times New Roman,BoldItalic, /Arial,BoldItalic, /ABCDEE+Book Antiqua,Bold, /Arial, /Symbol, /SymbolMT, /Times New Roman,Bold, /Times New Roman, /Times New Roman,Italic, /ABCDEE+Calibri,Bold, /ABCDEE+Calibri, /Arial,Bold, /ABCDEE+Book Antiqua,Italic, /Arial,Italic, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPSMTfigures-alt, headings-none, tables-fail, 
+
+### annual-budget-fy-21-22.pdf
+
+- **URL**: https://www.torcnm.gov/media/inposz3m/annual-budget-fy-21-22.pdf
+- **Status**: analysed
+- title, tagged, tagged-content-fail, no bookmarks and more than 20 pages, fonts:/SRWUFF+Verdana, /SRGMJP+Microsoft Sans Serif,Bold, /TimesNewRomanPS-BoldMT, /Arial,BoldItalic, /Arial, /Times New Roman,Bold, /SymbolMT, /Helv, /SRGMJP+Microsoft Sans Serif, /SRPFOA+Calibri, /ABCDEE+Calibri,Bold, /ABCDEE+Calibri, /Arial,Bold, /SRGMJP+Calibri,Bold, /Arial,Italic, /Arial-BoldMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPSMTheadings-none, tables-fail, 
+
+### annual-budget-fy-22-23.pdf
+
+- **URL**: https://www.torcnm.gov/media/4mhdud4x/annual-budget-fy-22-23.pdf
+- **Status**: analysed
+- title, no bookmarks and more than 20 pages, fonts:/Arial, /ABCDEE+Calibri, /Arial,Bold, /Arial,BoldItalic, /Times New Roman,Bold, /ABCDEE+Calibri,Boldheadings-none, tables-fail, 
+
+### annual-budget-fy-24-25.pdf
+
+- **URL**: https://www.torcnm.gov/media/z3xdmtqs/annual-budget-fy-24-25.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helveticauntagged-images, 
+
+### annual-budget-fy-25-26.pdf
+
+- **URL**: https://www.torcnm.gov/media/5u0n3kux/annual-budget-fy-25-26.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, untagged-images, 
+
+### apprentice-lineman.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/aytft0p2/apprentice-lineman.pdf
+- **Status**: analysed
+- title, fonts:/BCDHEE+Aptos, /BCDJEE+ArialMT, /BCDFEE+Roboto, /BCDEEE+Aptos, /BCDGEE+Roboto, /BCDKEE+Aptos,Bold, /BCDIEE+ArialMTheadings-none, 
+
+### april-12-2023-cc-minutes.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/hs2kqw0b/april-12-2023-cc-minutes.pdf?t=202602232229230
+- **Status**: analysed
+- no date found, title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helveticauntagged-images, 
+
+### april-26-2023-cc-minutes.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/ueod522a/april-26-2023-cc-minutes.pdf?t=202603091026320
+- **Status**: analysed
+- no date found, title, tagged, lang, fonts:/Helveticauntagged-images, 
+
+### august-09-2023-cc-minutes.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/0pfaznt1/august-09-2023-cc-minutes.pdf?t=202511142254230
+- **Status**: analysed
+- no date found, title, tagged, lang, fonts:/Helveticauntagged-images, 
+
+### august-23-2023-cc-minutes.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/3mufqvsf/august-23-2023-cc-minutes.pdf?t=202510301316140
+- **Status**: analysed
+- no date found, title, tagged, lang, fonts:/Helveticauntagged-images, 
+
+### backpage-ad-1.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/ytfnkijr/backpage-ad-1.pdf
+- **Status**: analysed
+- tagged-content-fail, fonts:/AAAAAA+Roboto-Regular, /DAAAAA+TwemojiMozilla, /CAAAAA+Roboto-Bold, /BAAAAA+Oswald-Regularfigures-alt, headings-skip, 
+
+### backpage-ad-10.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/oqqo0hqu/backpage-ad-10.pdf
+- **Status**: analysed
+- fonts:/AAAAAA+Roboto-Regular, /CAAAAA+NotoColorEmoji, /BAAAAA+Oswald-Regularfigures-alt, 
+
+### backpage-ad-11.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/iubgxt3i/backpage-ad-11.pdf
+- **Status**: analysed
+- tagged, fonts:/KDPBYT+Oswald-Regular, /EVJIML+Oswald-Regular, /VNFUUC+Oswald-Regular, /YFOZJX+Roboto-Regular, /PBCIHU+Roboto-Regularuntagged-images, 
+
+### backpage-ad-12.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/twbhjkjx/backpage-ad-12.pdf
+- **Status**: analysed
+- fonts:/AAAAAA+Roboto-Regular, /CAAAAA+Oswald-Regular, /BAAAAA+LiberationSeriffigures-alt, headings-skip, 
+
+### backpage-ad-13.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/bfqbi1qr/backpage-ad-13.pdf
+- **Status**: analysed
+- tagged, fonts:/LAWBGR+Roboto-Regular, /FIQJUU+Oswald-Bold, /VEEROF+Playlist-Script, /HLISWA+Norwester-Regular, /AATVOK+Roboto-Regular, /SCCKDY+Oswald-Regular, /MWZFTX+Roboto-Bold, /SHGZZL+Oswald-Regular, /JUECPJ+Norwester-Regular, /HQIFSB+Oswald-Regularuntagged-images, 
+
+### backpage-ad-14.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/s2gbimm4/backpage-ad-14.pdf
+- **Status**: analysed
+- fonts:/AAAAAA+Roboto-Regular, /BAAAAA+NotoColorEmoji, /CAAAAA+Oswald-Regularfigures-alt, headings-skip, 
+
+### backpage-ad-15.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/wgucpffm/backpage-ad-15.pdf
+- **Status**: analysed
+- tagged, fonts:/UYDEGP+Roboto-Regular, /LEDXAH+Roboto-Regular, /CCUBPH+Oswald-Regular, /RQCIQL+Oswald-Regular, /EVXJZE+Oswald-Regularuntagged-images, 
+
+### backpage-ad-16.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/oghbdaqn/backpage-ad-16.pdf
+- **Status**: analysed
+- tagged, fonts:/PFRANI+Oswald-Regular, /LAXYNA+Roboto-Regular, /MLLYAG+Oswald-Regular, /MXTWWT+Oswald-Regular, /IWDBCU+Roboto-Regularuntagged-images, 
+
+### backpage-ad-17.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/hbpeg40b/backpage-ad-17.pdf
+- **Status**: analysed
+- tagged, fonts:/LLPVQM+Oswald-Regular, /EBFZQC+Oswald-Regular, /FAKCUD+Oswald-Regular, /ZHWXNJ+Roboto-Bold, /TNZOPI+Roboto-Regular, /WGGWIO+Roboto-Regularuntagged-images, 
+
+### backpage-ad-18.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/qvkl3zxw/backpage-ad-18.pdf
+- **Status**: analysed
+- tagged, fonts:/OCGLVG+Oswald-Regular, /EBAMUB+Oswald-Regular, /RGVVXS+Oswald-Regular, /MACCWA+Roboto-Regular, /NYEPNP+Roboto-Regularuntagged-images, 
+
+### backpage-ad-19.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/2e0fa14p/backpage-ad-19.pdf
+- **Status**: analysed
+- tagged, fonts:/OIWTUW+Oswald-Regular, /SRTAIY+Oswald-Regular, /ZJZDSW+Roboto-Regular, /AUWQFM+Roboto-Regular, /ATQNPG+Oswald-Regularuntagged-images, 
+
+### backpage-ad-2.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/fj1ncgea/backpage-ad-2.pdf
+- **Status**: analysed
+- tagged-content-fail, fonts:/AAAAAA+Roboto-Regular, /CAAAAA+Roboto-Bold, /BAAAAA+Oswald-Regularfigures-alt, headings-skip, 
+
+### backpage-ad-20.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/bupdqfzl/backpage-ad-20.pdf
+- **Status**: analysed
+- tagged, fonts:/TSBTJI+Roboto-Regular, /MMQMFU+Oswald-Regular, /IDNALE+Oswald-Regular, /SCUEMC+Roboto-Bold, /SUQZZS+Roboto-Regular, /RJCHLG+Oswald-Regularuntagged-images, 
+
+### backpage-ad-21.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/tfoficmy/backpage-ad-21.pdf
+- **Status**: analysed
+- tagged, fonts:/JDPTFI+Roboto-Regular, /KQGBUZ+Oswald-Regular, /EGLPZE+Oswald-Regular, /YFDGBT+Oswald-Regularuntagged-images, 
+
+### backpage-ad-22.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/hmleklgd/backpage-ad-22.pdf
+- **Status**: analysed
+- tagged, fonts:/CQSQVA+Oswald-Regular, /NGIXGC+Roboto-Regular, /ELVRDP+Oswald-Regular, /HAORFV+Roboto-Regular, /ULHHWX+Roboto-Italic, /CKTKXO+Oswald-Regularuntagged-images, 
+
+### backpage-ad-23.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/0dtdtmjx/backpage-ad-23.pdf
+- **Status**: analysed
+- tagged, fonts:/JROORJ+Oswald-Regular, /KMUZWU+Roboto-Regular, /ELVRDP+Oswald-Regular, /QPUPOL+Oswald-Regularuntagged-images, 
+
+### backpage-ad-24.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/x4sa3ych/backpage-ad-24.pdf
+- **Status**: analysed
+- tagged, fonts:/YXFOXU+Oswald-Regular, /VZQERQ+Roboto-Regular, /ULHHWX+Roboto-Italic, /VFKQRQ+Oswald-Regular, /MGNYYJ+Oswald-Regular, /QGKSJP+Roboto-Regularuntagged-images, 
+
+### backpage-ad-25.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/d4ybhamc/backpage-ad-25.pdf
+- **Status**: analysed
+- tagged, fonts:/BLRMCN+Roboto-Regular, /STENWX+Oswald-Regular, None, /USLFZS+Roboto-Regular, /TSUYXM+Oswald-Regular, /GIGPJS+Oswald-Regularuntagged-images, 
+
+### backpage-ad-26.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/f5xb2qv2/backpage-ad-26.pdf
+- **Status**: analysed
+- tagged, fonts:/CWKGWX+Roboto-Bold, /LNMPQR+Roboto-Regular, /YSRPQI+Oswald-Regular, /MRQDKA+Oswald-Regular, /HXEPJL+Oswald-Regular, /FXCGFT+Roboto-Regular, /OOACFT+Oswald-Regular, /UQNOSJ+Oswald-Regularuntagged-images, 
+
+### backpage-ad-27.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/fngpg5cf/backpage-ad-27.pdf
+- **Status**: analysed
+- tagged, fonts:/GLWNOU+Roboto-Regular, /HDQUAY+Oswald-Regular, /EWYRSN+Oswald-Regular, /SWHJVZ+Roboto-Bold, /RKFUXM+Roboto-Regular, /XXHZIF+Oswald-Regularuntagged-images, 
+
+### backpage-ad-28.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/sioftkm1/backpage-ad-28.pdf
+- **Status**: analysed
+- tagged, fonts:/EZQEMF+Oswald-Regular, /BEJNHD+Oswald-Regular, /EYBZJO+Roboto-Regular, /FOVZUK+Roboto-Regular, /OAPTYY+Oswald-Regularuntagged-images, 
+
+### backpage-ad-29.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/5vpkfemt/backpage-ad-29.pdf
+- **Status**: analysed
+- tagged, fonts:/ZGTFNV+Roboto-Regular, /FIAOWB+Roboto-Regular, /ESXPSD+Oswald-Regular, /DIOONY+Oswald-Regular, /ACXGZZ+Oswald-Regular, /XJEVJB+Roboto-Bolduntagged-images, 
+
+### backpage-ad-3.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/vtil1dtm/backpage-ad-3.pdf
+- **Status**: analysed
+- tagged-content-fail, fonts:/AAAAAA+Roboto-Regular, /DAAAAA+TwemojiMozilla, /CAAAAA+Roboto-Bold, /BAAAAA+Oswald-Regularfigures-alt, 
+
+### backpage-ad-30.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/03afbmcm/backpage-ad-30.pdf
+- **Status**: analysed
+- tagged, fonts:/DTUEOS+Oswald-Regular, /XWBLYR+Roboto-Regular, /ELVRDP+Oswald-Regular, /NIKQEZ+Oswald-Regular, /XJEVJB+Roboto-Bolduntagged-images, 
+
+### backpage-ad-31.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/dsdj5vb3/backpage-ad-31.pdf
+- **Status**: analysed
+- tagged, fonts:/UESDBW+Roboto-Regular, /DWDOBL+Oswald-Regular, /NOZBGN+Roboto-Regular, /BUIYAE+Oswald-Regular, /PJQSZB+Oswald-Regularuntagged-images, 
+
+### backpage-ad-32.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/otdlqhwv/backpage-ad-32.pdf
+- **Status**: analysed
+- tagged, fonts:/IRISHN+Oswald-Regular, /ZSTFZP+Oswald-Regular, /VBYOPI+Roboto-Regular, /ZYMFDP+Roboto-Regular, /WXOOKT+Oswald-Regularuntagged-images, 
+
+### backpage-ad-33.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/wdbi0rpy/backpage-ad-33.pdf
+- **Status**: analysed
+- tagged, fonts:/WKKERY+Oswald-Regular, /MAEEQD+Roboto-Bold, /FBPBDN+Roboto-Bold, /UGXIXT+Oswald-Regular, /CXABHN+Roboto-Regular, /HPFQRW+Roboto-Regular, /PCSRLO+Oswald-Regularuntagged-images, 
+
+### backpage-ad-34.pdf
+
+- **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/z3wgbiwx/backpage-ad-34.pdf
+- **Status**: analysed
+- tagged, fonts:/SKKMRC+Roboto-Bold, /KGINAE+Roboto-Regular, /DUUIPH+Roboto-Italic, /TJKDOB+Roboto-Regular, /DIMBDU+Oswald-Regular, /PSVPGA+Oswald-Regular, /SEMJNO+Oswald-Regularuntagged-images, 
+
 ### 130520%20GRLL%20Press%20Release.pdf
 
 - **URL**: https://gothicjournal.com/130520%20GRLL%20Press%20Release.pdf
@@ -17900,3 +18399,267 @@ Generated: 2026-12-25T23:08:35.493238+00:00
 - **URL**: https://www.torcnm.gov/media/prvlq4ab/8-12-26-cc-agenda.pdf
 - **Status**: analysed
 - title, fonts:/TTVGGM+TimesNewRomanPS-BoldItalicMT, /JRXYWG+TimesNewRomanPSMT, /TTVGGM+Cambria, /DQTJQS+SymbolMT, /DQTJQS+TimesNewRomanPS-ItalicMT, /JRXYWG+Cambria-Bold, /TTVGGM+ArialMT, /JRXYWG+TimesNewRomanPS-BoldMTfigures-alt, headings-none, 
+
+### 8-12-26-cc-minutes.pdf
+
+- **URL**: https://www.torcnm.gov/media/tymb1z1e/8-12-26-cc-minutes.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helveticauntagged-images, 
+
+### 8-13-25-cc-agenda-packet.pdf
+
+- **URL**: https://www.torcnm.gov/media/ecegj5gl/8-13-25-cc-agenda-packet.pdf?t=202510301407130
+- **Status**: analysed
+- title, tagged, tagged-content-fail, lang, fonts:/MCNOZK+TimesNewRomanPS-BoldItalicMT, /*Times New Roman-Italic-7144-Identity-H, /BCDKEE+Calibri-Italic, /*Calibri-7146-Identity-H, /GOLETW+TimesNewRomanPS-ItalicMT, /*Times New Roman-4446-Identity-H, /*Times New Roman-Italic-7143-Identity-H, /BCDOEE+Calibri-Light, /*Calibri-Bold-4449-Identity-H, /BCDEEE+Broadway, /BCDJEE+ArialMT, /BCEAEE+Calibri, /*Calibri-Bold-4877-Identity-H, /CAPGPE+Cambria-Bold, /*Times New Roman-BoldItalic-Identity-H, /BCDNEE+Calibri-Bold, /BCDFEE+Calibri-Bold, /BCDLEE+MS-Gothic, /BCDHEE+TimesNewRomanPS-BoldMT, /*Times New Roman-7142-Identity-H, /*Times New Roman-Bold-7145-Identity-H, /*Times New Roman-7141-Identity-H, /*Times New Roman-4874-Identity-H, /XQCCXO+Cambria, /*Calibri-4448-Identity-H, /BCDHEE+Calibri-BoldItalic, /*Times New Roman-4445-Identity-H, /OFMABG+ArialMT, /BCDPEE+TimesNewRomanPS-BoldItalicMT, /*Minion Pro-Italic-4452-Identity-H, /BCDGEE+Calibri, /BCDIEE+SymbolMT, /BCDMEE+TimesNewRomanPS-ItalicMT, /*Times New Roman-7140-Identity-H, /BCDGEE+TimesNewRomanPS-BoldMT, /*Calibri-BoldItalic-7148-Identity-H, /BCDMEE+SegoeUISymbol, /BCDNEE+TimesNewRomanPS-ItalicMT, /BCDJEE+TimesNewRomanPS-BoldItalicMT, /*Minion Pro-Italic-4880-Identity-H, /Helvetica, /BCDKEE+SegoeUI-Bold, /BCDOEE+ArialMT, /AFOUNI+SymbolMT, /BCDPEE+MonotypeCorsiva, /*Calibri-BoldItalic-4450-Identity-H, /BCDIEE+TimesNewRomanPSMT, /*Arial Black-4879-Identity-H, /*Calibri-Bold-7147-Identity-H, /*Times New Roman-Italic-Identity-H, /BCDEEE+TimesNewRomanPSMT, /*Calibri-BoldItalic-4878-Identity-H, /*Arial Black-4451-Identity-H, /FHDDFY+TimesNewRomanPS-BoldMT, /*Arial-7149-Identity-H, /BCDLEE+Consolas, /KMQHXO+TimesNewRomanPSMT, /BCDFEE+Calibri, /*Calibri-4876-Identity-Hfigures-alt, lists-fail, 
+
+### 8-13-25-cc-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/su5hlqqv/8-13-25-cc-agenda.pdf?t=202510301407030
+- **Status**: analysed
+- title, fonts:/MCNOZK+TimesNewRomanPS-BoldItalicMT, /XQCCXO+Cambria, /GOLETW+TimesNewRomanPS-ItalicMT, /OFMABG+ArialMT, /AFOUNI+SymbolMT, /CAPGPE+Cambria-Bold, /KMQHXO+TimesNewRomanPSMT, /FHDDFY+TimesNewRomanPS-BoldMTfigures-alt, headings-none, 
+
+### 8-13-25-cc-minutes.pdf
+
+- **URL**: https://www.torcnm.gov/media/hoibjtjb/8-13-25-cc-minutes.pdf?t=202510301406510
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helveticauntagged-images, 
+
+### 8-14-24-cc-agenda-packet.pdf
+
+- **URL**: https://www.torcnm.gov/media/0rcpka2t/8-14-24-cc-agenda-packet.pdf?t=202510301305360
+- **Status**: analysed
+- title, tagged, tagged-content-fail, lang, fonts:/UMYSEP+TimesNewRomanPSMT, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPSMT, /Helvetica, /BCDEEE+Cambria-Bold, /BCDEEE+Calibri-Bold, /ArialMT, /ZIKYHQ+TimesNewRomanPS-BoldMT, /XPHAZJ+Cambria, /SymbolMT, /BCDGEE+Cambria, /BCDFEE+MicrosoftSansSerif, /TimesNewRomanPS-BoldItalicMT, /BCDFEE+Cambria, /LWIQIH+ArialMT, /BCDGEE+Calibritables-fail, 
+
+### 8-14-24-cc-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/ldwpldr0/8-14-24-cc-agenda.pdf?t=202510301305430
+- **Status**: analysed
+- title, fonts:/TimesNewRomanPS-BoldMT, /SymbolMT, /BCDGEE+Cambria, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldItalicMT, /ZZKSQK+Cambria, /BCDFEE+Cambria, /TimesNewRomanPSMT, /BCDEEE+Cambria-Bold, /ArialMTheadings-none, 
+
+### 8-14-24-cc-minutes.pdf
+
+- **URL**: https://www.torcnm.gov/media/ge3dqeme/8-14-24-cc-minutes.pdf?t=202510301305490
+- **Status**: analysed
+- no date found, title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helveticauntagged-images, 
+
+### 8-18-2025-puab-packet.pdf
+
+- **URL**: https://www.torcnm.gov/media/xcgkz5jc/8-18-2025-puab-packet.pdf
+- **Status**: analysed
+- title, lang, fonts:/ASWPLD+Calibri-Bold, /LTJYJH+ArialMT, /IDVTRS+Calibri-Bold, /YOVGHM+Calibri, /LTJYJH+Arial-BoldMT, /LTJYJH+Calibriheadings-none, 
+
+### 8-19-24-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/r5ibufcs/8-19-24-agenda.pdf
+- **Status**: analysed
+- title, fonts:/BCDGEE+Aptos, /BCDEEE+Calibri-Bold, /ArialMT, /Arial-BoldMT, /BCDFEE+Calibriheadings-none, 
+
+### 8-23-23-cc-agenda-packet.pdf
+
+- **URL**: https://www.torcnm.gov/media/o0bbh35h/8-23-23-cc-agenda-packet.pdf?t=202510301305560
+- **Status**: analysed
+- title, tagged, lang, fonts:/SymbolMT, /BCDGEE+Cambria, /BCDEEE+Cambria, /BCDFEE+Cambria-Bold, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPSMT, /Helvetica, /ArialMTuntagged-images, 
+
+### 8-24-2022-cc-agenda-packet.pdf
+
+- **URL**: https://www.torcnm.gov/media/f3rp3xq1/8-24-2022-cc-agenda-packet.pdf
+- **Status**: analysed
+- title, tagged, lang, fonts:/Arial, /ABCDEE+Cambria, /ABCDEE+Cambria,Italic, /Times New Roman, /Symbol, /Times New Roman,Italic, /ABCDEE+Cambria,Bold, /Times New Roman,BoldItalicuntagged-images, 
+
+### 8-24-22-cc-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/isznes4g/8-24-22-cc-agenda.pdf
+- **Status**: analysed
+- title, fonts:/Arial, /ABCDEE+Cambria, /ABCDEE+Cambria,Italic, /Times New Roman, /Symbol, /Times New Roman,Italic, /ABCDEE+Cambria,Bold, /Times New Roman,BoldItalicheadings-none, 
+
+### 8-26-24-recreation-advisory-board-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/gnrhlyrs/8-26-24-recreation-advisory-board-agenda.pdf
+- **Status**: analysed
+- title, fonts:/TimesNewRomanPSMT, /Arial-ItalicMT, /BCDEEE+Calibri, /ArialMT, /Arial-BoldMT, /Arial-BoldItalicMTheadings-none, 
+
+### 8-27-25-cc-agenda-packet.pdf
+
+- **URL**: https://www.torcnm.gov/media/uctffq3g/8-27-25-cc-agenda-packet.pdf?t=202510301406190
+- **Status**: analysed
+- title, tagged, tagged-content-fail, lang, fonts:/WFLUKF+TimesNewRomanPS-ItalicMT, /*Calibri-Bold-5334-Identity-H, /ERMQSP+ArialMT, /MINMAZ+Cambria, /BPYYCV+TimesNewRomanPS-BoldItalicMT, /*Times New Roman-Italic-5329-Identity-H, /*Calibri-BoldItalic-5335-Identity-H, /*Minion Pro-Italic-5337-Identity-H, /*Microsoft Sans Serif-Bold-5336-Identity-H, /Helvetica, /VIXWFX+TimesNewRomanPS-ItalicMT, /*Times New Roman-5327-Identity-H, /TQZCUL+TimesNewRomanPS-BoldMT, /*Calibri-Identity-H, /XWCAYD+TimesNewRomanPSMT, /QWOKER+SymbolMT, /*Times New Roman-Italic-5330-Identity-H, /*Times New Roman-5331-Identity-H, /YKLOVR+Cambria-Bold, /RNAQSP+Cambria-Bold, /*Times New Roman-5328-Identity-H, /*Calibri-5333-Identity-H, /*Times New Roman-Bold-5332-Identity-Hfigures-alt, headings-none, 
+
+### 8-27-25-cc-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/lybmhbmm/8-27-25-cc-agenda.pdf?t=202510301406110
+- **Status**: analysed
+- title, fonts:/OXWTDQ+TimesNewRomanPSMT, /NBFNPS+TimesNewRomanPS-ItalicMT, /JNJPLA+Cambria-Bold, /UORDJE+ArialMT, /SLSRHI+TimesNewRomanPS-BoldItalicMT, /DEHFFM+Cambria, /HSDDJE+SymbolMT, /LQIBNW+TimesNewRomanPS-BoldMTfigures-alt, headings-none, 
+
+### 8-27-25-cc-minutes.pdf
+
+- **URL**: https://www.torcnm.gov/media/nuxjcoyg/8-27-25-cc-minutes.pdf?t=202510301405260
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helveticauntagged-images, 
+
+### 8-28-24-cc-agenda-packet.pdf
+
+- **URL**: https://www.torcnm.gov/media/3f2md1jv/8-28-24-cc-agenda-packet.pdf?t=202510301306040
+- **Status**: analysed
+- title, tagged, tagged-content-fail, lang, fonts:/XNWUYT+Garamond, /KAMIFU+SymbolMT, /QBQXLI+Cambria, /BCDIEE+Aptos, /YNRTTS+TimesNewRomanPS-BoldMT, /BUFLJM+TimesNewRomanPSMT, /BCDEEE+Aptos, /Helvetica, /HCWCIZ+ArialRoundedMTBold, /ArialMT, /BCDFEE+Calibri-Bold, /QCLCZS+Garamond, /WSQHRW+TimesNewRomanPS-BoldItalicMT, /QJOXLI+TimesNewRomanPS-ItalicMT, /YVPTTS+ArialMT, /Arial-BoldMT, /BCDHEE+Calibri, /REUFSF+Garamond-Bold, /BCDGEE+Calibri, /WKSHRW+Cambria-Bold, /FZSQGD+ArialMTfigures-alt, headings-none, 
+
+### 8-28-24-cc-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/5zmfofdf/8-28-24-cc-agenda.pdf?t=202510301306100
+- **Status**: analysed
+- title, fonts:/BUFLJM+TimesNewRomanPSMT, /KAMIFU+SymbolMT, /WSQHRW+TimesNewRomanPS-BoldItalicMT, /QJOXLI+TimesNewRomanPS-ItalicMT, /YVPTTS+ArialMT, /QBQXLI+Cambria, /YNRTTS+TimesNewRomanPS-BoldMT, /WKSHRW+Cambria-Boldfigures-alt, headings-none, 
+
+### 8-28-24-cc-minutes.pdf
+
+- **URL**: https://www.torcnm.gov/media/z53nbilu/8-28-24-cc-minutes.pdf?t=202510301306160
+- **Status**: analysed
+- no date found, title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helveticauntagged-images, 
+
+### 8-28-26-cc-agenda-packet-1.pdf
+
+- **URL**: https://www.torcnm.gov/media/24vpr04p/8-28-26-cc-agenda-packet-1.pdf
+- **Status**: analysed
+- title, tagged, tagged-content-fail, lang, fonts:/QEYPJS+Cambria, /SFYERO+Aptos-Italic, /NRHCYO+Calibri, /EEBVXQ+TimesNewRomanPSMT, /WPVEUW+Calibri-Italic, /ZUORFA+TimesNewRomanPS-BoldMT, /SPABLO+SymbolMT, /UMWSSA+MS-Gothic, /Helvetica, /OYUIMM+SegoeUISymbol, /JHPCVG+Aptos-Bold, /TAJREC+Calibri-Bold, /ANVHYO+Broadway, /ZCMRFA+TimesNewRomanPS-ItalicMT, /WNAZPG+Cambria-Bold, /JTHEUW+MonotypeCorsiva, /JHPCVG+Aptos, /GPYHZM+TimesNewRomanPS-BoldItalicMT, /MVVWKQ+Calibri-Light, /ISCTBI+ArialMT, /HQISSA+Arial-BoldMT, /AVTCYO+SymbolMT, /DGLNPS+Calibri-Bold, /FAGGQE+Calibri-BoldItalicfigures-alt, tables-fail, 
+
+### 8-28-26-cc-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/xujeouun/8-28-26-cc-agenda.pdf
+- **Status**: analysed
+- title, fonts:/QEYPJS+Cambria, /ZCMRFA+TimesNewRomanPS-ItalicMT, /WNAZPG+Cambria-Bold, /GPYHZM+TimesNewRomanPS-BoldItalicMT, /EEBVXQ+TimesNewRomanPSMT, /ISCTBI+ArialMT, /ZUORFA+TimesNewRomanPS-BoldMT, /SPABLO+SymbolMTfigures-alt, headings-none, 
+
+### 8-28-26-cc-minutes.pdf
+
+- **URL**: https://www.torcnm.gov/media/ixzh3r1n/8-28-26-cc-minutes.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helveticauntagged-images, 
+
+### 9-10-25-cc-agenda-packet.pdf
+
+- **URL**: https://www.torcnm.gov/media/poyd1244/9-10-25-cc-agenda-packet.pdf?t=202510301405130
+- **Status**: analysed
+- title, tagged, tagged-content-fail, lang, fonts:/MNXFGV+TimesNewRomanPS-BoldItalicMT, /FAGPMJ+TimesNewRomanPS-ItalicMT, /WHXNQB+Cambria, /BMKRIR+Cambria-Bold, /AVTLUT+SymbolMT, /OQWRIR+ArialMT, /Helvetica, /HVHBOF+TimesNewRomanPSMT, /CQUXWP+TimesNewRomanPS-BoldMTfigures-alt, headings-none, 
+
+### 9-10-25-cc-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/qtehvgpw/9-10-25-cc-agenda.pdf?t=202510301404590
+- **Status**: analysed
+- title, fonts:/MNXFGV+TimesNewRomanPS-BoldItalicMT, /FAGPMJ+TimesNewRomanPS-ItalicMT, /WHXNQB+Cambria, /BMKRIR+Cambria-Bold, /AVTLUT+SymbolMT, /OQWRIR+ArialMT, /HVHBOF+TimesNewRomanPSMT, /CQUXWP+TimesNewRomanPS-BoldMTfigures-alt, headings-none, 
+
+### 9-10-25-cc-minutes.pdf
+
+- **URL**: https://www.torcnm.gov/media/0rkhftu0/9-10-25-cc-minutes.pdf?t=202510301404500
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helveticauntagged-images, 
+
+### 9-11-2024-cc-minutes.pdf
+
+- **URL**: https://www.torcnm.gov/media/puyo21ga/9-11-2024-cc-minutes.pdf?t=202510301306230
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, fonts:/Helveticauntagged-images, 
+
+### 9-11-24-cc-agenda-packet.pdf
+
+- **URL**: https://www.torcnm.gov/media/2igd1555/9-11-24-cc-agenda-packet.pdf?t=202510301306290
+- **Status**: analysed
+- title, tagged, tagged-content-fail, lang, fonts:/Helv, /FAYULY+SymbolMT, /TimesNewRomanPS-BoldMT, /BCDKEE+SegoeUISymbol, /WVUDKW+MS-Gothic, /ZIHRJV+CourierNewPSMT, /LAHERC+TimesNewRomanPS-BoldMT, /DJGIJS+Cambria, /BCDEEE+Broadway, /XJXYDO+SegoeUISymbol, /JSDSPG+Cambria-Bold, /EWOOXA+Calibri-Italic, /ArialMT, /BCDFEE+Calibri-Bold, /BCDJEE+MS-Gothic, /GIGPUM+SegoeUISymbol, /EFHDSQ+MS-Gothic, /UHJGNU+Calibri-Light, /LVGRPS+SegoeUISymbol, /BFMHCM+SymbolMT, /Arial-BoldMT, /AZMQTN+SymbolMT, /DBHTNH+SymbolMT, /BNYEEM+SymbolMT, /PPYCVE+Calibri-BoldItalic, /XXDYDT+MS-Gothic, /WCPSPQ+Calibri, /BCDGEE+Calibri, /BCDIEE+Calibri-Italic, /OCVWHW+TimesNewRomanPSMT, /BCDLEE+Calibri-Bold, /BUAWHG+MS-Gothic, /QUJLBI+SegoeUISymbol, /VEWUYY+MS-Gothic, /CLMCVE+Calibri-Bold, /TAIMIW+MicrosoftSansSerif, /SNQULD+SegoeUISymbol, /BCDMEE+Calibri-Light, /SEKULY+MonotypeCorsiva, /TimesNewRomanPSMT, /Helvetica, /QBLIJC+Arial-BoldMT, /JYDXPQ+Broadway, /VXFMBI+ArialMT, /BCDNEE+MonotypeCorsiva, /RQHZSG+SegoeUISymbol, /SymbolMT, /NLELTY+TimesNewRomanPS-ItalicMT, /PBJPTK+MS-Gothic, /VKGZZY+SymbolMT, /JKUHKG+SymbolMT, /GYSVZM+SymbolMT, /TUGAZM+TimesNewRomanPS-BoldItalicMT, /BCDHEE+Calibri-BoldItalicfigures-alt, tables-fail, 
+
+### 9-11-24-cc-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/ehlc2tpu/9-11-24-cc-agenda.pdf?t=202510301306360
+- **Status**: analysed
+- title, fonts:/VXFMBI+ArialMT, /TUGAZM+TimesNewRomanPS-BoldItalicMT, /NLELTY+TimesNewRomanPS-ItalicMT, /LAHERC+TimesNewRomanPS-BoldMT, /DJGIJS+Cambria, /JSDSPG+Cambria-Bold, /GYSVZM+SymbolMT, /OCVWHW+TimesNewRomanPSMTfigures-alt, headings-none, 
+
+### 9-13-2023-cc-agenda-packet.pdf
+
+- **URL**: https://www.torcnm.gov/media/iaepi5pd/9-13-2023-cc-agenda-packet.pdf?t=202510301306420
+- **Status**: analysed
+- title, tagged, lang, fonts:/SymbolMT, /BCDEEE+Cambria, /BCDFEE+Cambria-Bold, /BCDGEE+Cambria-Italic, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPSMT, /Helvetica, /ArialMTuntagged-images, 
+
+### 9-13-2023-cc-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/4mwbfm0v/9-13-2023-cc-agenda.pdf?t=202510301306490
+- **Status**: analysed
+- title, fonts:/SymbolMT, /BCDEEE+Cambria, /BCDFEE+Cambria-Bold, /BCDGEE+Cambria-Italic, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPS-BoldItalicMT, /TimesNewRomanPSMT, /ArialMTheadings-none, 
+
+### 9-14-2022-cc-agenda-packet.pdf
+
+- **URL**: https://www.torcnm.gov/media/v0en1b4v/9-14-2022-cc-agenda-packet.pdf?t=202510301654560
+- **Status**: analysed
+- title, tagged, lang, fonts:/Arial, /ABCDEE+Cambria, /ABCDEE+Cambria,Italic, /Times New Roman, /Symbol, /Times New Roman,Italic, /ABCDEE+Cambria,Bold, /Times New Roman,BoldItalicuntagged-images, 
+
+### 9-14-2026-pz-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/ddukhrud/9-14-2026-pz-agenda.pdf
+- **Status**: analysed
+- title, fonts:/JBNIXQ+Arial-BoldMT, /HYOWVU+ArialMT, /PKPSDE+Calibri, /XWQTLO+Calibri-Boldheadings-none, 
+
+### 9-14-2026-pz-packet.pdf
+
+- **URL**: https://www.torcnm.gov/media/i03oqhhd/9-14-2026-pz-packet.pdf
+- **Status**: analysed
+- title, lang, fonts:/HYOWVU+ArialMT, /JBNIXQ+Arial-BoldMT, /XWQTLO+Calibri-Bold, /LRWONR+Aptos, /PKPSDE+Calibriheadings-none, 
+
+### 9-14-22-cc-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/0fxizhm2/9-14-22-cc-agenda.pdf
+- **Status**: analysed
+- title, fonts:/Arial, /ABCDEE+Cambria, /ABCDEE+Cambria,Italic, /Times New Roman, /Symbol, /Times New Roman,Italic, /ABCDEE+Cambria,Bold, /Times New Roman,BoldItalicheadings-none, 
+
+### 9-14-22-cc-minutes.pdf
+
+- **URL**: https://www.torcnm.gov/media/5j5j4zbv/9-14-22-cc-minutes.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 9-14-26-rab-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/t5sbhw24/9-14-26-rab-agenda.pdf
+- **Status**: analysed
+- title, lang, fonts:/WTLNTW+ArialMT, /ZAZFJQ+Calibri, /PGUSZK+TimesNewRomanPSMT, /MELAJQ+Arial-BoldItalicMT, /IYICFY+Arial-ItalicMT, /EFMJBG+Arial-BoldMT
+
+### 9-16-2024-ltab-signed-minutes.pdf
+
+- **URL**: https://www.torcnm.gov/media/0mhbgzj3/9-16-2024-ltab-signed-minutes.pdf
+- **Status**: analysed
+- no date found, title, tagged, lang, untagged-images, 
+
+### 9-16-2024-paab-minutes-signed.pdf
+
+- **URL**: https://www.torcnm.gov/media/kflhqtxl/9-16-2024-paab-minutes-signed.pdf
+- **Status**: analysed
+- no date found, title, tagged, lang, fonts:/Helveticauntagged-images, 
+
+### 9-16-24-puab-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/r0pdkrgr/9-16-24-puab-agenda.pdf
+- **Status**: analysed
+- title, fonts:/BCDEEE+Calibri-Bold, /ArialMT, /Arial-BoldMT, /BCDFEE+Calibriheadings-none, 
+
+### 9-17-24-paab-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/edijhaxv/9-17-24-paab-agenda.pdf
+- **Status**: analysed
+- title, fonts:/BCDGEE+Calibri, /BCDEEE+Calibri-Bold, /ArialMT, /Arial-BoldMT, /BCDFEE+Calibriheadings-none, 
+
+### 9-22-2025-recreation-advisory-board-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/c35pyguu/9-22-2025-recreation-advisory-board-agenda.pdf
+- **Status**: analysed
+- title, fonts:/LWNBVH+Arial-BoldItalicMT, /SODWUT+Calibri, /BMRYQB+ArialMT, /YPHLAH+Arial-BoldMT, /LWNBVH+TimesNewRomanPSMT, /DSPFNX+Arial-ItalicMTheadings-none, 
+
+### 9-23-26-cc-agenda-packet.pdf
+
+- **URL**: https://www.torcnm.gov/media/asijej40/9-23-26-cc-agenda-packet.pdf
+- **Status**: analysed
+- title, tagged, tagged-content-fail, lang, fonts:/*Times New Roman-5582-Identity-H, /TimesNewRomanPS-BoldMT, /VUYOEY+Cambria-Bold, /ECMWHK+Calibri, /TimesNewRomanPS-ItalicMT, /TimesNewRomanPSMT, /KLOGNY+Calibri-Bold, /*Times New Roman-5583-Identity-H, /Helvetica, /PLWEYK+Cambria, /ArialMT, /CourierNewPSMT, /AWOYDS+Calibri-BoldItalic, /*Times New Roman-5586-Identity-H, /YXSJDR+SymbolMT, /JYFSBV+Calibri-Light, /NSCYDS+MonotypeCorsiva, /OISWTL+MS-Gothic, /TESCCC+SymbolMT, /*Times New Roman-Italic-5585-Identity-H, /TimesNewRomanPS-BoldItalicMT, /RYAWHK+Broadway, /*Times New Roman-Bold-5584-Identity-H, /*Times New Roman-Bold-Identity-H, /MBLNKU+Calibri-Italic, /*Cambria-BoldItalic-5587-Identity-Hfigures-alt, tables-fail, 
+
+### 9-23-26-cc-agenda.pdf
+
+- **URL**: https://www.torcnm.gov/media/3kcnkbpg/9-23-26-cc-agenda.pdf
+- **Status**: analysed
+- title, fonts:/TESCCC+SymbolMT, /VUYOEY+Cambria-Bold, /HZVIQA+ArialMT, /XCXAGU+TimesNewRomanPS-BoldMT, /FWWWOE+TimesNewRomanPS-BoldItalicMT, /AELSWO+TimesNewRomanPSMT, /PLWEYK+Cambria, /ZNUMIQ+TimesNewRomanPS-ItalicMTfigures-alt, headings-none, 
+
+### 9-23-26-cc-minutes.pdf
+
+- **URL**: https://www.torcnm.gov/media/fkkfwnku/9-23-26-cc-minutes.pdf
+- **Status**: analysed
+- no date found, title, tagged, lang, fonts:/Helveticauntagged-images, 
