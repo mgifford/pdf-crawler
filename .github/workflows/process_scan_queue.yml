@@ -421,6 +421,9 @@ jobs:
           steps.issue.outputs.state == 'open' &&
           steps.params.outputs.skip == 'false'
         uses: astral-sh/setup-uv@v7
+        with:
+          # This job can write, so it must not use a cache other jobs can change.
+          enable-cache: false
 
       - name: Install Python dependencies
         if: >-

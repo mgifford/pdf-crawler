@@ -437,6 +437,22 @@ Repeat this process until the crawl completes within the time limit.
 
 ---
 
+### Keeping untrusted PDFs away from write access
+
+PDFs come from arbitrary websites, so a harmful file could try to exploit the
+software that reads it.  The analysis workflow uses two jobs to limit the
+damage:
+
+- **`analyse`** opens the PDFs.  It can read the repository but cannot change
+  the code, issues or workflows.
+- **`publish`** never opens a PDF.  It checks the results against the original
+  scan request and frozen work list, then updates the reports and the issue.
+
+`scripts/analysis_handoff.py` passes the results between them.  The manual
+`3 - Process Scan Queue` workflow still analyses and publishes in one job.
+
+---
+
 ## Output files
 
 | File | Description |
@@ -577,7 +593,7 @@ to have been applied to this repository:
 | GitHub Copilot (GPT-4-class) | GitHub / OpenAI | Code suggestions, CI workflow improvements, PR support |
 | GPT-4-class models via Copilot Chat | GitHub / OpenAI | Content drafting, structural editing, documentation |
 | Claude (Anthropic) | Anthropic via GitHub Copilot Coding Agent | Automated issue resolution and code changes via the GitHub Copilot coding agent |
-| Claude Code | Anthropic | Diagnosing and fixing report bugs, with tests, reviewed in pull requests |
+| Claude Code | Anthropic | Diagnosing and fixing report bugs, and separating PDF analysis from publishing in the workflows, with tests, reviewed in pull requests |
 | DeepSeek Harness (deepseek-flash) | DeepSeek | Phase 0–3 lifecycle, recovery, reporting, tests and documentation |
 
 Each use involved human review and editing before the output was merged.

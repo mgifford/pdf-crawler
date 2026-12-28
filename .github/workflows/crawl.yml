@@ -400,6 +400,9 @@ jobs:
 
       - name: Set up uv
         uses: astral-sh/setup-uv@v7
+        with:
+          # This job can write, so it must not use a cache other jobs can change.
+          enable-cache: false
 
       - name: Install Python dependencies
         run: |
