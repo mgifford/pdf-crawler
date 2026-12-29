@@ -1,21 +1,21 @@
 # PDF Accessibility Scan Report
 
-Generated: 2026-12-29T06:19:49.410901+00:00
+Generated: 2026-12-29T06:29:25.293478+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
-| URLs crawled | 31 |
+| URLs crawled | 145 |
 | Total files tracked | 33721 |
-| Analysed | 1479 |
-| Pending analysis | 30875 |
-| Errors during analysis | 1367 |
+| Analysed | 1549 |
+| Pending analysis | 30812 |
+| Errors during analysis | 1360 |
 | Accessible | 73 |
-| Issues found | 1406 |
+| Issues found | 1476 |
 | Totally inaccessible subset | 96 |
-| Broken / unreadable | 5 |
-| Exempt (pre-2018) | 153 |
+| Broken / unreadable | 7 |
+| Exempt (pre-2018) | 201 |
 
 ## Files per Site
 
@@ -482,14 +482,22 @@ Generated: 2026-12-29T06:19:49.410901+00:00
 | [Most%20Borrowed%20Books%20and%20Authors%202019.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2020-02/Most%20Borrowed%20Books%20and%20Authors%202019.pdf) | librariesireland.ie | 2020-02-24 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | Warn | ❌ Fail | 6 | 230.8 KB | — | — |
 | [Past%20years%20Glossaries%20leaflet%201%20-%20V2%20%281%29.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-08/Past%20years%20Glossaries%20leaflet%201%20-%20V2%20%281%29.pdf) | librariesireland.ie | 2023-05-19 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 2 | 877.8 KB | — | — |
 | [Past%20years%20Glossaries%20leaflet%202%20-%20V2%20%281%29.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-08/Past%20years%20Glossaries%20leaflet%202%20-%20V2%20%281%29.pdf) | librariesireland.ie | 2023-05-19 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 2 | 912.4 KB | — | — |
+| [Single%20Page%20Glossary%20Design%20GAEILGE%20-%20FRAINCIS_1.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE%20-%20FRAINCIS_1.pdf) | librariesireland.ie | 2025-04-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 2.0 MB | — | — |
 | [Single%20Page%20Glossary%20Design%20GAEILGE%20-%20FRAINCIS_1_0.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE%20-%20FRAINCIS_1_0.pdf) | librariesireland.ie | 2025-04-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 2.0 MB | — | — |
+| [Single%20Page%20Glossary%20Design%20GAEILGE-%20POLAINNIS_0.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-%20POLAINNIS_0.pdf) | librariesireland.ie | 2025-04-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 2.0 MB | — | — |
 | [Single%20Page%20Glossary%20Design%20GAEILGE-%20POLAINNIS_0_0.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-%20POLAINNIS_0_0.pdf) | librariesireland.ie | 2025-04-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 2.0 MB | — | — |
+| [Single%20Page%20Glossary%20Design%20GAEILGE-PORTAINGE%E2%95%A0%C3%BCILIS_0.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-PORTAINGE%E2%95%A0%C3%BCILIS_0.pdf) | librariesireland.ie | 2025-04-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 2.0 MB | — | — |
 | [Single%20Page%20Glossary%20Design%20GAEILGE-PORTAINGE%E2%95%A0%C3%BCILIS_0_0.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-PORTAINGE%E2%95%A0%C3%BCILIS_0_0.pdf) | librariesireland.ie | 2025-04-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 2.0 MB | — | — |
+| [Single%20Page%20Glossary%20Design%20GAEILGE-RU%E2%95%A0%C3%BCISIS_0.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-RU%E2%95%A0%C3%BCISIS_0.pdf) | librariesireland.ie | 2025-04-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 2.0 MB | — | — |
 | [Single%20Page%20Glossary%20Design%20GAEILGE-RU%E2%95%A0%C3%BCISIS_0_0.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-RU%E2%95%A0%C3%BCISIS_0_0.pdf) | librariesireland.ie | 2025-04-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 2.0 MB | — | — |
+| [Single%20Page%20Glossary%20Design%20GAEILGE-SPA%E2%95%A0%C3%BCINNIS_0.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-SPA%E2%95%A0%C3%BCINNIS_0.pdf) | librariesireland.ie | 2025-04-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 2.0 MB | — | — |
 | [Single%20Page%20Glossary%20Design%20GAEILGE-SPA%E2%95%A0%C3%BCINNIS_0_0.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-SPA%E2%95%A0%C3%BCINNIS_0_0.pdf) | librariesireland.ie | 2025-04-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 2.0 MB | — | — |
+| [Single%20Page%20Glossary%20Design%20GAEILGE-U%E2%95%A0%C3%BCCRA%E2%95%A0%C3%BCINIS_0.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-U%E2%95%A0%C3%BCCRA%E2%95%A0%C3%BCINIS_0.pdf) | librariesireland.ie | 2025-04-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 2.0 MB | — | — |
 | [Single%20Page%20Glossary%20Design%20GAEILGE-U%E2%95%A0%C3%BCCRA%E2%95%A0%C3%BCINIS_0_0.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-U%E2%95%A0%C3%BCCRA%E2%95%A0%C3%BCINIS_0_0.pdf) | librariesireland.ie | 2025-04-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 2.0 MB | — | — |
+| [Single%20Page%20Glossary%20Design%20Irish%20English%20.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20Irish%20English%20.pdf) | librariesireland.ie | 2025-04-01 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 1.2 MB | — | — |
 | [Single%20Page%20Glossary%20Design%20Irish%20English%20_0.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20Irish%20English%20_0.pdf) | librariesireland.ie | 2025-04-01 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 1.2 MB | — | — |
 | [bbx_digital_user_guide_1.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2020-04/bbx_digital_user_guide_1.pdf) | librariesireland.ie | 2020-04-03 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | NotApplicable | NotApplicable | ❌ Fail | 11 | 5.6 MB | — | — |
+| [effective_interview_skills.pdf](https://careersportal.ie/pdfs/effective_interview_skills.pdf) | librariesireland.ie *(ext: careersportal.ie)* | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | 32.6 KB | — | — |
 | [fai-wwc-school-activity-book.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2023-06/fai-wwc-school-activity-book.pdf) | librariesireland.ie | 2023-05-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 15 | 7.9 MB | — | — |
 | [leo-response-supports-pdf.pdf](https://www.localenterprise.ie/portal/response/other-leo-supports/leo-response-supports-pdf.pdf) | librariesireland.ie *(ext: localenterprise.ie)* | 2020-05-12 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 2 | 545.0 KB | — | — |
 | [lgma-little-library-childminders-leaflet-a5-irish-v1.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2023-11/lgma-little-library-childminders-leaflet-a5-irish-v1.pdf) | librariesireland.ie | 2023-09-21 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 2 | 1.2 MB | — | — |
@@ -1588,6 +1596,68 @@ Generated: 2026-12-29T06:19:49.410901+00:00
 | [9-23-26-cc-agenda-packet.pdf](https://www.torcnm.gov/media/asijej40/9-23-26-cc-agenda-packet.pdf) | torcnm.gov | 2026-09-22 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | 166 | 7.5 MB | — | — |
 | [9-23-26-cc-agenda.pdf](https://www.torcnm.gov/media/3kcnkbpg/9-23-26-cc-agenda.pdf) | torcnm.gov | 2026-09-18 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 277.3 KB | — | — |
 | [9-23-26-cc-minutes.pdf](https://www.torcnm.gov/media/fkkfwnku/9-23-26-cc-minutes.pdf) | torcnm.gov | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 10 | 430.6 KB | — | — |
+| [An-Bradan-Feasa-sinsir.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/An-Bradan-Feasa-sinsir.pdf) | librariesireland.ie | 2011-04-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 3 | 254.9 KB | — | — |
+| [An-Bradan-Feasa-soisir.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/An-Bradan-Feasa-soisir.pdf) | librariesireland.ie | 2011-04-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 2 | 250.4 KB | — | — |
+| [An-Siofra.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/An-Siofra.pdf) | librariesireland.ie | 2011-05-18 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 3 | 260.9 KB | — | — |
+| [An-Tain-Bo-Cuailgne-2.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/An-Tain-Bo-Cuailgne-2.pdf) | librariesireland.ie | 2011-06-17 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 5 | 355.8 KB | — | — |
+| [Broga-Draiochta.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Broga-Draiochta.pdf) | librariesireland.ie | 2011-08-10 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 6 | 167.4 KB | — | — |
+| [Catherine%20-%20Making%20Room%20for%20Reading.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Catherine%20-%20Making%20Room%20for%20Reading.pdf) | librariesireland.ie | 2022-10-27 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 14 | 7.1 MB | — | — |
+| [Clann-Lir-sinsir.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Clann-Lir-sinsir.pdf) | librariesireland.ie | 2011-04-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 7 | 269.6 KB | — | — |
+| [Elaina%20Ryan%20-%20Reading%20is%20FUNdamental%20-%20School%20library%20grant%20Oct%202022.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Elaina%20Ryan%20-%20Reading%20is%20FUNdamental%20-%20School%20library%20grant%20Oct%202022.pdf) | librariesireland.ie | 2022-10-28 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 29 | 6.5 MB | — | — |
+| [Joe%20Seminar%202%20Creating%20a%20Reading%20Space%20-No%20Notes.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Joe%20Seminar%202%20Creating%20a%20Reading%20Space%20-No%20Notes.pdf) | librariesireland.ie | 2022-10-27 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 24 | 3.1 MB | — | — |
+| [Karen%20-%20Public%20Procurement_Schools%20presentation%20October%202022.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Karen%20-%20Public%20Procurement_Schools%20presentation%20October%202022.pdf) | librariesireland.ie | 2022-10-28 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 6 | 571.4 KB | — | — |
+| [Kathleen%20-%202022%20-%20October%20-%20Space%20for%20Reading.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Kathleen%20-%202022%20-%20October%20-%20Space%20for%20Reading.pdf) | librariesireland.ie | 2022-10-27 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 15 | 3.7 MB | — | — |
+| [Kathleen%20-%202022%20-%20October%20-%20Space%20for%20Reading_0.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Kathleen%20-%202022%20-%20October%20-%20Space%20for%20Reading_0.pdf) | librariesireland.ie | 2022-10-27 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 15 | 3.7 MB | — | — |
+| [LGMA%20-%20Public%20Library%20Resource%20Guide%20for%20Schools%20-%20A4%20Booklet%20-%20FINAL.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-06/LGMA%20-%20Public%20Library%20Resource%20Guide%20for%20Schools%20-%20A4%20Booklet%20-%20FINAL.pdf) | librariesireland.ie | 2022-06-08 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 23 | 7.2 MB | — | — |
+| [Mac-Ri-na-hEireann.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Mac-Ri-na-hEireann.pdf) | librariesireland.ie | 2011-05-18 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 9 | 352.5 KB | — | — |
+| [Maedhbh%20Rogan%20School%20Grant%20Webinar%20Oct%2022.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Maedhbh%20Rogan%20School%20Grant%20Webinar%20Oct%2022.pdf) | librariesireland.ie | 2022-10-24 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 11 | 11.5 MB | — | — |
+| [Post-primary-schools-and-partner-library-branches.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Post-primary-schools-and-partner-library-branches.pdf) | librariesireland.ie | 2016-05-25 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 29 | 834.7 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Cavan-County.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Cavan-County.pdf) | librariesireland.ie | 2015-04-02 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 3 | 53.4 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Clare.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Clare.pdf) | librariesireland.ie | 2015-04-02 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 5 | 66.2 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Cork.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Cork.pdf) | librariesireland.ie | 2015-04-02 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 14 | 143.1 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-County-Carlow.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-County-Carlow.pdf) | librariesireland.ie | 2015-04-02 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 2 | 44.5 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-County-Carlow_0.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-County-Carlow_0.pdf) | librariesireland.ie | 2015-04-02 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 2 | 44.5 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Donegal.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Donegal.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 7 | 89.0 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Dublin-City.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Dublin-City.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 14 | 136.2 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Dublin-County.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Dublin-County.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 5 | 70.7 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Galway.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Galway.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 9 | 105.8 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Kerry.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Kerry.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 6 | 74.2 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Kildare.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Kildare.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 5 | 70.0 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Kilkenny.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Kilkenny.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 3 | 52.2 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Laois.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Laois.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 3 | 50.2 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Leitrim.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Leitrim.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 2 | 44.0 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Limerick.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2019-05/Public-Libraries-and-Partner-Primary-Schools-Limerick.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 6 | 74.8 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Longford.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Longford.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 2 | 43.4 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Louth.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Louth.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 3 | 55.3 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Mayo.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Mayo.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 7 | 83.0 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Meath.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Meath.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 5 | 66.4 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Monaghan.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Monaghan.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 3 | 50.2 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Offaly.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Offaly.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 3 | 51.2 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Roscommon.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Roscommon.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 4 | 60.6 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Sligo.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Sligo.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 3 | 50.5 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Tipperary.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Tipperary.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 7 | 82.1 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Waterford.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Waterford.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 3 | 54.0 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Westmeath.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Westmeath.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 4 | 57.5 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Wexford.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Wexford.pdf) | librariesireland.ie | 2015-11-25 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 2 | 230.0 KB | — | — |
+| [Public-Libraries-and-Partner-Primary-Schools-Wicklow.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Wicklow.pdf) | librariesireland.ie | 2015-04-16 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ✅ Pass | 4 | 57.8 KB | — | — |
+| [Recommended%20Reads%200%20to%202%20Years.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2019-02/Recommended%20Reads%200%20to%202%20Years.pdf) | librariesireland.ie | 2019-02-13 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 3 | 147.5 KB | — | — |
+| [Recommended%20Reads%202%20to%204%20years.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2019-02/Recommended%20Reads%202%20to%204%20years.pdf) | librariesireland.ie | 2019-02-13 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ❌ Fail | 3 | 139.3 KB | — | — |
+| [Recommended%20Reads%204%20to%207.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2019-02/Recommended%20Reads%204%20to%207.pdf) | librariesireland.ie | 2019-02-13 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 5 | 107.1 KB | — | — |
+| [Recommended%20Reads%207%20to%209%20years.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2019-02/Recommended%20Reads%207%20to%209%20years.pdf) | librariesireland.ie | 2019-02-13 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ❌ Fail | 3 | 140.2 KB | — | — |
+| [Recommended%20Reads.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-08/Recommended%20Reads.pdf) | librariesireland.ie | 2025-08-20 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 3 | 97.3 KB | — | — |
+| [Seminar%201%20Creating%20a%20Reading%20School%20-%20Joseph%20Kelly.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Seminar%201%20Creating%20a%20Reading%20School%20-%20Joseph%20Kelly.pdf) | librariesireland.ie | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | 0 B | — | — |
+| [St-Brigid-Junior-English-text.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/St-Brigid-Junior-English-text.pdf) | librariesireland.ie | 2011-04-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 1 | 326.0 KB | — | — |
+| [St-Brigid-Junior-Irish-text.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/St-Brigid-Junior-Irish-text.pdf) | librariesireland.ie | 2011-04-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 2 | 249.3 KB | — | — |
+| [St-Brigid-Senior-English-text.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/St-Brigid-Senior-English-text.pdf) | librariesireland.ie | 2011-04-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 3 | 417.2 KB | — | — |
+| [St-Brigid-Senior-Irish-text.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/St-Brigid-Senior-Irish-text.pdf) | librariesireland.ie | 2011-04-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 3 | 259.9 KB | — | — |
+| [Tain-Bo-Cuailgne-doc-eng-2_0.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Tain-Bo-Cuailgne-doc-eng-2_0.pdf) | librariesireland.ie | 2011-06-17 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 5 | 437.9 KB | — | — |
+| [The-Changeling.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Changeling.pdf) | librariesireland.ie | 2011-05-18 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 4 | 263.9 KB | — | — |
+| [The-Children-of-Lir-Junior.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Children-of-Lir-Junior.pdf) | librariesireland.ie | 2011-05-24 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 2 | 255.5 KB | — | — |
+| [The-Children-of-Lir-Senior.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Children-of-Lir-Senior.pdf) | librariesireland.ie | 2011-04-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 7 | 357.9 KB | — | — |
+| [The-King-With-Donkey-Ears-Junior-version-Irish.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-With-Donkey-Ears-Junior-version-Irish.pdf) | librariesireland.ie | 2011-04-15 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 2 | 249.9 KB | — | — |
+| [The-King-of-Irelands-Son-text.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-of-Irelands-Son-text.pdf) | librariesireland.ie | 2011-05-18 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 8 | 524.9 KB | — | — |
+| [The-King-with-the-Donkey-senior-version-English.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-with-the-Donkey-senior-version-English.pdf) | librariesireland.ie | 2011-04-15 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 4 | 495.3 KB | — | — |
+| [The-King-with-the-Donkey.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-with-the-Donkey.pdf) | librariesireland.ie | 2011-04-15 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 2 | 331.0 KB | — | — |
 
 ## Files with Errors or Notes
 
@@ -11914,8 +11984,8 @@ Generated: 2026-12-29T06:19:49.410901+00:00
 ### Single%20Page%20Glossary%20Design%20GAEILGE%20-%20FRAINCIS_1.pdf
 
 - **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE%20-%20FRAINCIS_1.pdf
-- **Status**: error
-- File not found: crawled_files/librariesireland.ie/Single%20Page%20Glossary%20Design%20GAEILGE%20-%20FRAINCIS_1.pdf (crawled 0.1 day(s) ago at 2026-10-09T11:27:06.602917+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, fonts:/RJJLBU+Freude-Normal, /RJJLBU+Ubuntu, /RJJLBU+Ubuntu-MediumItalic, /RJJLBU+Ubuntu-Bold, /RJJLBU+Ubuntu-Lightuntagged-images, 
 
 ### Single%20Page%20Glossary%20Design%20GAEILGE%20-%20FRAINCIS_1_0.pdf
 
@@ -11926,8 +11996,8 @@ Generated: 2026-12-29T06:19:49.410901+00:00
 ### Single%20Page%20Glossary%20Design%20GAEILGE-%20POLAINNIS_0.pdf
 
 - **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-%20POLAINNIS_0.pdf
-- **Status**: error
-- File not found: crawled_files/librariesireland.ie/Single%20Page%20Glossary%20Design%20GAEILGE-%20POLAINNIS_0.pdf (crawled 0.1 day(s) ago at 2026-10-09T11:27:06.621155+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, fonts:/KQRVHI+Ubuntu-Bold, /KQRVHI+Freude-Normal, /KQRVHI+Ubuntu-MediumItalic, /KQRVHI+Ubuntu, /KQRVHI+Ubuntu-Lightuntagged-images, 
 
 ### Single%20Page%20Glossary%20Design%20GAEILGE-%20POLAINNIS_0_0.pdf
 
@@ -11938,8 +12008,8 @@ Generated: 2026-12-29T06:19:49.410901+00:00
 ### Single%20Page%20Glossary%20Design%20GAEILGE-PORTAINGE%E2%95%A0%C3%BCILIS_0.pdf
 
 - **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-PORTAINGE%E2%95%A0%C3%BCILIS_0.pdf
-- **Status**: error
-- File not found: crawled_files/librariesireland.ie/Single%20Page%20Glossary%20Design%20GAEILGE-PORTAINGE%E2%95%A0%C3%BCILIS_0.pdf (crawled 0.1 day(s) ago at 2026-10-09T11:27:06.640409+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, fonts:/QRZFNW+Ubuntu-Light, /QRZFNW+Ubuntu-MediumItalic, /QRZFNW+Ubuntu, /QRZFNW+Freude-Normal, /QRZFNW+Ubuntu-Bolduntagged-images, 
 
 ### Single%20Page%20Glossary%20Design%20GAEILGE-PORTAINGE%E2%95%A0%C3%BCILIS_0_0.pdf
 
@@ -11950,8 +12020,8 @@ Generated: 2026-12-29T06:19:49.410901+00:00
 ### Single%20Page%20Glossary%20Design%20GAEILGE-RU%E2%95%A0%C3%BCISIS_0.pdf
 
 - **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-RU%E2%95%A0%C3%BCISIS_0.pdf
-- **Status**: error
-- File not found: crawled_files/librariesireland.ie/Single%20Page%20Glossary%20Design%20GAEILGE-RU%E2%95%A0%C3%BCISIS_0.pdf (crawled 0.1 day(s) ago at 2026-10-09T11:27:06.659206+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, fonts:/LNWBVG+Freude-Normal, /LNWBVG+Ubuntu-Light, /LNWBVG+Ubuntu, /LNWBVG+Ubuntu-Bold, /LNWBVG+Ubuntu-MediumItalicuntagged-images, 
 
 ### Single%20Page%20Glossary%20Design%20GAEILGE-RU%E2%95%A0%C3%BCISIS_0_0.pdf
 
@@ -11962,8 +12032,8 @@ Generated: 2026-12-29T06:19:49.410901+00:00
 ### Single%20Page%20Glossary%20Design%20GAEILGE-SPA%E2%95%A0%C3%BCINNIS_0.pdf
 
 - **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-SPA%E2%95%A0%C3%BCINNIS_0.pdf
-- **Status**: error
-- File not found: crawled_files/librariesireland.ie/Single%20Page%20Glossary%20Design%20GAEILGE-SPA%E2%95%A0%C3%BCINNIS_0.pdf (crawled 0.1 day(s) ago at 2026-10-09T11:27:06.677381+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, fonts:/FXTRPS+Ubuntu-Light, /FXTRPS+Ubuntu-Bold, /FXTRPS+Ubuntu-MediumItalic, /FXTRPS+Freude-Normal, /FXTRPS+Ubuntuuntagged-images, 
 
 ### Single%20Page%20Glossary%20Design%20GAEILGE-SPA%E2%95%A0%C3%BCINNIS_0_0.pdf
 
@@ -11974,8 +12044,8 @@ Generated: 2026-12-29T06:19:49.410901+00:00
 ### Single%20Page%20Glossary%20Design%20GAEILGE-U%E2%95%A0%C3%BCCRA%E2%95%A0%C3%BCINIS_0.pdf
 
 - **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-U%E2%95%A0%C3%BCCRA%E2%95%A0%C3%BCINIS_0.pdf
-- **Status**: error
-- File not found: crawled_files/librariesireland.ie/Single%20Page%20Glossary%20Design%20GAEILGE-U%E2%95%A0%C3%BCCRA%E2%95%A0%C3%BCINIS_0.pdf (crawled 0.1 day(s) ago at 2026-10-09T11:27:06.696259+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, fonts:/WVCPTK+Ubuntu, /WVCPTK+Freude-Normal, /WVCPTK+Ubuntu-MediumItalic, /WVCPTK+Ubuntu-Light, /WVCPTK+Ubuntu-Bolduntagged-images, 
 
 ### Single%20Page%20Glossary%20Design%20GAEILGE-U%E2%95%A0%C3%BCCRA%E2%95%A0%C3%BCINIS_0_0.pdf
 
@@ -11986,8 +12056,8 @@ Generated: 2026-12-29T06:19:49.410901+00:00
 ### Single%20Page%20Glossary%20Design%20Irish%20English%20.pdf
 
 - **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20Irish%20English%20.pdf
-- **Status**: error
-- File not found: crawled_files/librariesireland.ie/Single%20Page%20Glossary%20Design%20Irish%20English%20.pdf (crawled 0.1 day(s) ago at 2026-10-09T11:27:06.713929+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+- **Status**: analysed
+- title, tagged, fonts:/FGVGPS+Ubuntu-Bold, /FGVGPS+Ubuntu-MediumItalic, /FGVGPS+Ubuntu, /FGVGPS+Freude-Normal, /FGVGPS+Ubuntu-Light, /FGVGPS+Freudeuntagged-images, 
 
 ### Single%20Page%20Glossary%20Design%20Irish%20English%20_0.pdf
 
@@ -12000,6 +12070,12 @@ Generated: 2026-12-29T06:19:49.410901+00:00
 - **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2020-04/bbx_digital_user_guide_1.pdf
 - **Status**: analysed
 - title, fonts:/MPKTJU+HelveticaNeueLTStd-Lt, /GAVUMB+HelveticaNeueLTStd-Roman, /KVKFDC+HelveticaNeueLTStd-Lt, /DRSPJQ+HelveticaNeueLTStd-Lt, /HONKFZ+HelveticaNeueLTStd-Mdfigures-alt, headings-none, 
+
+### effective_interview_skills.pdf
+
+- **URL**: https://careersportal.ie/pdfs/effective_interview_skills.pdf
+- **Status**: analysed
+- PdfError: crawled_files/librariesireland.ie/effective_interview_skills.pdf: unable to find trailer dictionary while recovering damaged file
 
 ### fai-wwc-school-activity-book.pdf
 
@@ -18666,3 +18742,375 @@ Generated: 2026-12-29T06:19:49.410901+00:00
 - **URL**: https://www.torcnm.gov/media/fkkfwnku/9-23-26-cc-minutes.pdf
 - **Status**: analysed
 - no date found, title, tagged, lang, fonts:/Helveticauntagged-images, 
+
+### An-Bradan-Feasa-sinsir.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/An-Bradan-Feasa-sinsir.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### An-Bradan-Feasa-soisir.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/An-Bradan-Feasa-soisir.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### An-Siofra.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/An-Siofra.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### An-Tain-Bo-Cuailgne-2.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/An-Tain-Bo-Cuailgne-2.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri,Italic, /ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### Broga-Draiochta.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Broga-Draiochta.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri, /Times New Roman, /Times New Roman,Boldheadings-none, 
+
+### Catherine%20-%20Making%20Room%20for%20Reading.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Catherine%20-%20Making%20Room%20for%20Reading.pdf
+- **Status**: analysed
+- title, fonts:/GTTHKC+Calibri, /QVRPUI+ArialMT, /NODXEO+Calibri-Bold, /SQSBWE+Calibri-Lightfigures-alt, headings-warn, 
+
+### Clann-Lir-sinsir.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Clann-Lir-sinsir.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### Elaina%20Ryan%20-%20Reading%20is%20FUNdamental%20-%20School%20library%20grant%20Oct%202022.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Elaina%20Ryan%20-%20Reading%20is%20FUNdamental%20-%20School%20library%20grant%20Oct%202022.pdf
+- **Status**: analysed
+- title, fonts:/MMFOJK+Calibri, /YRCIVM+ArialMT, /GVFEDW+Calibri-Boldfigures-alt, headings-warn, 
+
+### Joe%20Seminar%202%20Creating%20a%20Reading%20Space%20-No%20Notes.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Joe%20Seminar%202%20Creating%20a%20Reading%20Space%20-No%20Notes.pdf
+- **Status**: analysed
+- title, fonts:/GRUWBC+TrebuchetMS, /SWWQNE+Wingdings3, /NELMVO+TrebuchetMS-Boldfigures-alt, headings-warn, 
+
+### Karen%20-%20Public%20Procurement_Schools%20presentation%20October%202022.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Karen%20-%20Public%20Procurement_Schools%20presentation%20October%202022.pdf
+- **Status**: analysed
+- title, fonts:/FZKYRO+Arial-BoldMT, /JSLWVG+SymbolMT, /TZNJFM+ArialMTfigures-alt, 
+
+### Kathleen%20-%202022%20-%20October%20-%20Space%20for%20Reading.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Kathleen%20-%202022%20-%20October%20-%20Space%20for%20Reading.pdf
+- **Status**: analysed
+- title, fonts:/MPQSOZ+Arial-BoldMT, /FUGHUN+CenturyGothic-Bold, /VAGUKH+ArialMT, /QNQVSR+CenturyGothic, /OANEQV+ArialNarrow-Bold, /XQDGMD+ArialNarrowfigures-alt, headings-warn, 
+
+### Kathleen%20-%202022%20-%20October%20-%20Space%20for%20Reading_0.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Kathleen%20-%202022%20-%20October%20-%20Space%20for%20Reading_0.pdf
+- **Status**: analysed
+- title, fonts:/MPQSOZ+Arial-BoldMT, /FUGHUN+CenturyGothic-Bold, /VAGUKH+ArialMT, /QNQVSR+CenturyGothic, /OANEQV+ArialNarrow-Bold, /XQDGMD+ArialNarrowfigures-alt, headings-warn, 
+
+### LGMA%20-%20Public%20Library%20Resource%20Guide%20for%20Schools%20-%20A4%20Booklet%20-%20FINAL.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-06/LGMA%20-%20Public%20Library%20Resource%20Guide%20for%20Schools%20-%20A4%20Booklet%20-%20FINAL.pdf
+- **Status**: analysed
+- title, tagged, no bookmarks and more than 20 pages, fonts:/YGAZZQ+Ubuntu-Light, /TXCVHA+Ubuntu-Medium, /YGAZZQ+Ubuntu-Bold, /YGAZZQ+Verdana, /YGAZZQ+Ubuntu, /YGAZZQ+Verdana-Bolduntagged-images, annotations-untagged, 
+
+### Mac-Ri-na-hEireann.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Mac-Ri-na-hEireann.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri,Italic, /ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### Maedhbh%20Rogan%20School%20Grant%20Webinar%20Oct%2022.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Maedhbh%20Rogan%20School%20Grant%20Webinar%20Oct%2022.pdf
+- **Status**: analysed
+- tagged, fonts:/CAAAAA+BukhariScript-Regular, /EAAAAA+CanvaSans-Bold, /DAAAAA+Montserrat-Medium, /AAAAAA+Radley-Regular, /CAAAAA+CanvaSans-Regular, /CAAAAA+Montserrat-Regular, /BAAAAA+CanvaSans-Bold, /AAAAAA+Montserrat-Regular, /BAAAAA+Radley-Regularuntagged-images, 
+
+### Post-primary-schools-and-partner-library-branches.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Post-primary-schools-and-partner-library-branches.pdf
+- **Status**: analysed
+- title, no bookmarks and more than 20 pages, fonts:/ABCDEE+Calibri, /ABCDEE+Tahoma, /ABCDEE+Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Cavan-County.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Cavan-County.pdf
+- **Status**: analysed
+- title, fonts:/Tahoma, /NVXDUS+Calibri, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Clare.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Clare.pdf
+- **Status**: analysed
+- title, fonts:/SRCJIJ+Calibri, /Tahoma, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Cork.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Cork.pdf
+- **Status**: analysed
+- title, fonts:/Tahoma, /WAUZQW+Calibri, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-County-Carlow.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-County-Carlow.pdf
+- **Status**: analysed
+- title, fonts:/FTCDTE+Calibri, /Tahoma, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-County-Carlow_0.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-County-Carlow_0.pdf
+- **Status**: analysed
+- title, fonts:/FTCDTE+Calibri, /Tahoma, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Donegal.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Donegal.pdf
+- **Status**: analysed
+- title, lang, fonts:/DUZFHC+Calibri, /Tahoma, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Dublin-City.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Dublin-City.pdf
+- **Status**: analysed
+- title, lang, fonts:/PMOUHU+Calibri, /Tahoma, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Dublin-County.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Dublin-County.pdf
+- **Status**: analysed
+- title, lang, fonts:/Tahoma-Bold, /Tahoma, /VZKTEY+Calibriheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Galway.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Galway.pdf
+- **Status**: analysed
+- title, lang, fonts:/Tahoma, /Tahoma-Bold, /LCVPDS+Calibriheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Kerry.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Kerry.pdf
+- **Status**: analysed
+- title, lang, fonts:/Tahoma, /MKXOIZ+Calibri, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Kildare.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Kildare.pdf
+- **Status**: analysed
+- title, lang, fonts:/MJPIWU+Calibri, /Tahoma, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Kilkenny.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Kilkenny.pdf
+- **Status**: analysed
+- title, lang, fonts:/STBAGI+Calibri, /Tahoma, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Laois.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Laois.pdf
+- **Status**: analysed
+- title, lang, fonts:/SKLVUD+Calibri, /Tahoma, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Leitrim.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Leitrim.pdf
+- **Status**: analysed
+- title, lang, fonts:/Tahoma-Bold, /Tahoma, /NXFXLN+Calibriheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Limerick.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2019-05/Public-Libraries-and-Partner-Primary-Schools-Limerick.pdf
+- **Status**: analysed
+- title, lang, fonts:/TKNYCW+Calibri, /Tahoma, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Longford.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Longford.pdf
+- **Status**: analysed
+- title, lang, fonts:/TYHJGR+Calibri, /Tahoma, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Louth.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Louth.pdf
+- **Status**: analysed
+- title, lang, fonts:/FBSRCO+Calibri, /Tahoma, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Mayo.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Mayo.pdf
+- **Status**: analysed
+- title, lang, fonts:/FASJMO+Calibri, /Tahoma, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Meath.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Meath.pdf
+- **Status**: analysed
+- title, lang, fonts:/Tahoma-Bold, /Tahoma, /ACWITT+Calibriheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Monaghan.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Monaghan.pdf
+- **Status**: analysed
+- title, lang, fonts:/Tahoma-Bold, /Tahoma, /JSZBZW+Calibriheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Offaly.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Offaly.pdf
+- **Status**: analysed
+- title, lang, fonts:/Tahoma, /UENDIJ+Calibri, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Roscommon.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Roscommon.pdf
+- **Status**: analysed
+- title, lang, fonts:/ERVLVP+Calibri, /Tahoma, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Sligo.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Sligo.pdf
+- **Status**: analysed
+- title, lang, fonts:/Tahoma, /BSOUVQ+Calibri, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Tipperary.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Tipperary.pdf
+- **Status**: analysed
+- title, lang, fonts:/Tahoma, /AGUYGN+Calibri, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Waterford.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Waterford.pdf
+- **Status**: analysed
+- title, lang, fonts:/LAAFJR+Calibri, /Tahoma, /Tahoma-Boldheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Westmeath.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Westmeath.pdf
+- **Status**: analysed
+- title, lang, fonts:/Tahoma-Bold, /Tahoma, /GOHGAW+Calibriheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Wexford.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Wexford.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Tahoma,Bold, /ABCDEE+Tahoma, /ABCDEE+Calibriheadings-none, tables-fail, 
+
+### Public-Libraries-and-Partner-Primary-Schools-Wicklow.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Wicklow.pdf
+- **Status**: analysed
+- title, lang, fonts:/Tahoma-Bold, /Tahoma, /HZFCFP+Calibriheadings-none, tables-fail, 
+
+### Recommended%20Reads%200%20to%202%20Years.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2019-02/Recommended%20Reads%200%20to%202%20Years.pdf
+- **Status**: analysed
+- title, fonts:/BCDJEE+Calibri, /BCDFEE+Calibri-Light, /BCDGEE+Calibri-Italic, /BCDHEE+Calibri, /BCDIEE+Calibri-Italic, /BCDEEE+Calibri-Light
+
+### Recommended%20Reads%202%20to%204%20years.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2019-02/Recommended%20Reads%202%20to%204%20years.pdf
+- **Status**: analysed
+- title, fonts:/BCDGEE+Calibri-Italic, /BCDFEE+Calibri-Light, /BCDJEE+Calibri, /BCDHEE+Calibri, /BCDIEE+Calibri-Italic, /BCDEEE+Calibri-Lightheadings-none, 
+
+### Recommended%20Reads%204%20to%207.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2019-02/Recommended%20Reads%204%20to%207.pdf
+- **Status**: analysed
+- title, fonts:/BCDGEE+Calibri, /BCDFEE+Calibri-Light, /BCDHEE+Calibri, /BCDEEE+Calibri-Light
+
+### Recommended%20Reads%207%20to%209%20years.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2019-02/Recommended%20Reads%207%20to%209%20years.pdf
+- **Status**: analysed
+- title, fonts:/BCDJEE+Calibri, /BCDFEE+Calibri-Light, /BCDGEE+Calibri-Italic, /BCDHEE+Calibri, /BCDIEE+Calibri-Italic, /BCDEEE+Calibri-Lightheadings-none, 
+
+### Recommended%20Reads.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-08/Recommended%20Reads.pdf
+- **Status**: analysed
+- title, tagged, lang, fonts:/CIDFont+F3, /CIDFont+F2, /CIDFont+F1
+
+### Seminar%201%20Creating%20a%20Reading%20School%20-%20Joseph%20Kelly.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Seminar%201%20Creating%20a%20Reading%20School%20-%20Joseph%20Kelly.pdf
+- **Status**: analysed
+- PdfError: crawled_files/librariesireland.ie/Seminar%201%20Creating%20a%20Reading%20School%20-%20Joseph%20Kelly.pdf: unable to find trailer dictionary while recovering damaged file
+
+### St-Brigid-Junior-English-text.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/St-Brigid-Junior-English-text.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### St-Brigid-Junior-Irish-text.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/St-Brigid-Junior-Irish-text.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### St-Brigid-Senior-English-text.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/St-Brigid-Senior-English-text.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri,Italic, /ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### St-Brigid-Senior-Irish-text.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/St-Brigid-Senior-Irish-text.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### Tain-Bo-Cuailgne-doc-eng-2_0.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Tain-Bo-Cuailgne-doc-eng-2_0.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri,BoldItalic, /ABCDEE+Calibri,Italic, /Times New Roman, /ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### The-Changeling.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Changeling.pdf
+- **Status**: analysed
+- title, fonts:/Times New Roman, /ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### The-Children-of-Lir-Junior.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Children-of-Lir-Junior.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### The-Children-of-Lir-Senior.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Children-of-Lir-Senior.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Verdana, /ABCDEE+Calibri,BoldItalic, /ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-warn, 
+
+### The-King-With-Donkey-Ears-Junior-version-Irish.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-With-Donkey-Ears-Junior-version-Irish.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### The-King-of-Irelands-Son-text.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-of-Irelands-Son-text.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri,Italic, /ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### The-King-with-the-Donkey-senior-version-English.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-with-the-Donkey-senior-version-English.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri,Italic, /ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### The-King-with-the-Donkey.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-with-the-Donkey.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 

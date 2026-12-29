@@ -1,95 +1,95 @@
 {
   "schema_version": 1,
-  "report_id": "issue-262-crawl-52457952971",
-  "generated_at": "2026-12-29T06:19:49.410901+00:00",
+  "report_id": "issue-290-crawl-52456451386",
+  "generated_at": "2026-12-29T06:29:25.293478+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 45368019,
-      "sha256": "e72317d7c01569c600c4392169e1e888b7645766ff8a6f99ec5aae5b12753483"
+      "size_bytes": 45867055,
+      "sha256": "010287ed1d83bfad7243fa0e84654000ef5cb7deea13012fd2d22dff83291ee8"
     },
     {
-      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov.html",
-      "size_bytes": 320656,
-      "sha256": "2ede03a353f13c41208e11344feb50c2f9ed58cd469fad1b3107e08bc7fbf03a"
+      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie.html",
+      "size_bytes": 1056277,
+      "sha256": "f6ce29e2e19f35455e69f5ba847dc2e2904925478acf5a007d003813724b1ca8"
     },
     {
-      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/20261229-061949-usds.gov_bundle.zip",
-      "size_bytes": 51850,
-      "sha256": "88126897cce42d64f8329d5f17b6dd324c0aba79a6b818ca1722d31e2891352d"
+      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/20261229-062925-librariesireland.ie_bundle.zip",
+      "size_bytes": 144095,
+      "sha256": "7b5fe15e69e17640b9b0017b62c322b2d209633b827a1fd502f454985fc23bbe"
     },
     {
-      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/20261229-061949-usds.gov_crawled_urls.csv",
-      "size_bytes": 1968,
-      "sha256": "aa14025b42b6099b394c78ab17b1644c877cab43333e55b4812fc99db0aa6ec3"
+      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/20261229-062925-librariesireland.ie_crawled_urls.csv",
+      "size_bytes": 30340,
+      "sha256": "fdfad14c94f79d82c78553ba548ec767b8daacf855fad9baf898f15933eabe94"
     },
     {
-      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/20261229-061949-usds.gov_manifest.yaml",
-      "size_bytes": 227936,
-      "sha256": "30bd3e1141f7d34e0e94cad17176230d5c84c7da1d6e6999f908570012783e87"
+      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/20261229-062925-librariesireland.ie_manifest.yaml",
+      "size_bytes": 688817,
+      "sha256": "2445e77879cc4e69c93f594f43723b32287c2f31bba435d68cd6c96e433a201b"
     },
     {
-      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/20261229-061949-usds.gov_report.csv",
-      "size_bytes": 6754,
-      "sha256": "d1a4b5dd57ea53bb371f74dcf5b7ae5e7d715fb33c5d919b5ca5cae3ef624d7e"
+      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/20261229-062925-librariesireland.ie_report.csv",
+      "size_bytes": 59460,
+      "sha256": "7bfee9bbb7a434acc26b47d55865b95f7fb772d41a2d295f30d9d6c61cd6179e"
     },
     {
-      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/20261229-061949-usds.gov_report.json",
-      "size_bytes": 277142,
-      "sha256": "41265fdc8351f47006c0a9aee1da30fd992a24d554327e76f13d459196e3be31"
+      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/20261229-062925-librariesireland.ie_report.json",
+      "size_bytes": 1012712,
+      "sha256": "67ed2b375f4887c4e917f38c90b844cb31184fc91f3434dafb5327df28b689d9"
     },
     {
-      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/20261229-061949-usds.gov_report_structured.json",
-      "size_bytes": 117196,
-      "sha256": "a3ff305cd232d9afd81ce2b3beddd3ceea2203f86a4751caa9ed02fc3b0acff2"
+      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/20261229-062925-librariesireland.ie_report_structured.json",
+      "size_bytes": 1131948,
+      "sha256": "f2bbbe21f63a5b6f59ec9d6c9bd9d14b1ddb7a84e8b8ffc84077f4c637c8b649"
     },
     {
-      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/crawled_urls.csv",
-      "size_bytes": 1932,
-      "sha256": "70f700fe57018f7e1c975f10b055a77ef938f42fb7013f8a2d49c6ed2c05a10d"
+      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/crawled_urls.csv",
+      "size_bytes": 30115,
+      "sha256": "06c56ab355b4ec02a694dbb5f0cb64efb0f801fc0ffe95643d355be38777bcf9"
     },
     {
-      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/manifest.yaml",
-      "size_bytes": 227936,
-      "sha256": "30bd3e1141f7d34e0e94cad17176230d5c84c7da1d6e6999f908570012783e87"
+      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/manifest.yaml",
+      "size_bytes": 688817,
+      "sha256": "2445e77879cc4e69c93f594f43723b32287c2f31bba435d68cd6c96e433a201b"
     },
     {
-      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/report.csv",
-      "size_bytes": 6754,
-      "sha256": "d1a4b5dd57ea53bb371f74dcf5b7ae5e7d715fb33c5d919b5ca5cae3ef624d7e"
+      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/report.csv",
+      "size_bytes": 59460,
+      "sha256": "7bfee9bbb7a434acc26b47d55865b95f7fb772d41a2d295f30d9d6c61cd6179e"
     },
     {
-      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/report.json",
-      "size_bytes": 277142,
-      "sha256": "41265fdc8351f47006c0a9aee1da30fd992a24d554327e76f13d459196e3be31"
+      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/report.json",
+      "size_bytes": 1012712,
+      "sha256": "67ed2b375f4887c4e917f38c90b844cb31184fc91f3434dafb5327df28b689d9"
     },
     {
-      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/report_structured.json",
-      "size_bytes": 117196,
-      "sha256": "a3ff305cd232d9afd81ce2b3beddd3ceea2203f86a4751caa9ed02fc3b0acff2"
+      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/report_structured.json",
+      "size_bytes": 1131948,
+      "sha256": "f2bbbe21f63a5b6f59ec9d6c9bd9d14b1ddb7a84e8b8ffc84077f4c637c8b649"
     },
     {
       "path": "reports/report.csv",
-      "size_bytes": 9336139,
-      "sha256": "7ecb04311f405d56cccd6061d84e87df85e8ba4c52ae62e8f7be04247638e276"
+      "size_bytes": 9350847,
+      "sha256": "6879b9f8c42f0498ecf2bbb95eac6667b5b94ba01ac7959558246125ed5e3d74"
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 45282456,
-      "sha256": "b153c4c555800cd5714d27316b3dcd9f4ced95a9e9e2078f7d363961f12444ab"
+      "size_bytes": 45781503,
+      "sha256": "d7760a2ef6f3359c8ff21aaa59c293069de1c62a998eb801c60b5ea9f22f9483"
     },
     {
       "path": "reports/report.md",
-      "size_bytes": 1644664,
-      "sha256": "113234b185a3bcee60e5a373afea4d102c43bddcc315a8b1dc7dd850d19897c3"
+      "size_bytes": 1696404,
+      "sha256": "19e9284b426c0ce120f91d124d572742158d5c714240d7a4eb6e0d0ac1ae38e3"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 17001934,
-      "sha256": "5c3e75644136a769948811e0ec06dc72370cf33b01d88ace6fb41b2e845e0e8e"
+      "size_bytes": 17816428,
+      "sha256": "f4c14ae660615842da4da7db2867115d5cc285d6d6e10f6b0a85f3e81bdbdc84"
     }
   ],
   "file_count": 17,
-  "total_bytes": 120267674
+  "total_bytes": 127558938
 }

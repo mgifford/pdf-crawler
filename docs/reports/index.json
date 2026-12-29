@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-29T06:29:25.293478+00:00",
+    "site": "librariesireland.ie",
+    "crawl_url": "https://www.librariesireland.ie/",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52458168902",
+    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/290",
+    "archive_file": "2026-12-29_06-29-25-293_librariesireland.ie.html",
+    "total": 102,
+    "analysed": 97,
+    "accessible": 0,
+    "analysis_engines": [
+      "bloom",
+      "original"
+    ],
+    "verapdf": false,
+    "vp_checked_files": 0,
+    "vp_pass_files": 0,
+    "vp_fail_files": 0,
+    "vp_error_files": 0,
+    "scan_id": "issue-290-crawl-52456451386",
+    "schema_version": 2,
+    "coverage": {
+      "unique_pdf_urls": 75,
+      "unique_content_identities": 73,
+      "content_identity_unknown": 0,
+      "planned_evaluations": 75,
+      "completed_evaluations": 70,
+      "reused_evaluations": 0,
+      "pending_evaluations": 5,
+      "retryable_errors": 0,
+      "terminal_errors": 0,
+      "excluded_evaluations": 0,
+      "missing_from_manifest": 0,
+      "evaluated": 70,
+      "not_evaluated": 5,
+      "coverage_ratio": 0.9333
+    }
+  },
+  {
     "date": "2026-12-29T06:19:49.410901+00:00",
     "site": "usds.gov",
     "crawl_url": "https://www.usds.gov/",
