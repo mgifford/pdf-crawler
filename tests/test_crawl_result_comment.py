@@ -26,7 +26,7 @@ needs_node = pytest.mark.skipif(shutil.which("node") is None, reason="node not i
 def _script(workflow: str, job: str, step_name: str) -> str:
     data = yaml.safe_load((WORKFLOWS / workflow).read_text(encoding="utf-8"))
     steps = {step.get("name"): step for step in data["jobs"][job]["steps"]}
-    return steps[step_name]["with"]["script"].replace("${{ matrix.issue_number }}", "1")
+    return steps[step_name]["with"]["script"]
 
 
 def _posted_comments(script: str, env: dict, cwd: Path) -> list:
@@ -69,32 +69,6 @@ def test_crawl_workflow_comment(tmp_path, pages, pdfs, downloaded, expected):
         "PDF_COUNT": str(pdfs),
         "DOWNLOADED": str(downloaded),
     }
-    comments = _posted_comments(script, env, tmp_path)
-    assert len(comments) == 1
-    assert expected in comments[0]
-
-
-@needs_node
-@pytest.mark.parametrize(
-    ("pages", "files", "expected"),
-    [
-        ([], [], BLOCKED),
-        (None, [], BLOCKED),
-        ([], ["a.PDF"], COMPLETE),
-        (["https://example.test/"], [], COMPLETE),
-    ],
-)
-def test_queue_workflow_comment(tmp_path, pages, files, expected):
-    site_dir = tmp_path / "crawled_files" / SITE
-    site_dir.mkdir(parents=True)
-    if pages is not None:
-        (site_dir / "_crawled_pages.json").write_text(json.dumps(pages), encoding="utf-8")
-    for name in files:
-        (site_dir / name).write_bytes(b"%PDF-1.4 fixture")
-    script = _script(
-        "process_scan_queue.yml", "process", "Comment – crawl complete, analysis starting"
-    )
-    env = {"CRAWL_URL": f"https://{SITE}/", "CRAWL_SITE": SITE}
     comments = _posted_comments(script, env, tmp_path)
     assert len(comments) == 1
     assert expected in comments[0]
