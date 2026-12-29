@@ -1,95 +1,95 @@
 {
   "schema_version": 1,
-  "report_id": "issue-336-crawl-52454611639",
-  "generated_at": "2026-12-29T05:28:37.355682+00:00",
+  "report_id": "issue-336-crawl-52456384152",
+  "generated_at": "2026-12-29T05:41:05.985802+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 54867500,
-      "sha256": "b677c7d30d0d3e2cfa2cb96bb0b53f6531a257c348db52494e084a03f09fb4f3"
+      "size_bytes": 54922566,
+      "sha256": "829c87427809ed2b9bceb6368cb30121f8d5828d26d1258a2d034f67c0933714"
     },
     {
-      "path": "docs/reports/2026-12-29_05-28-37-355_ottawa.ca.html",
-      "size_bytes": 45830,
-      "sha256": "90b58274a9fc55159e43e4c3068dd85691b284680d16fdf162f8c896a3811061"
+      "path": "docs/reports/2026-12-29_05-41-05-985_ottawa.ca.html",
+      "size_bytes": 45831,
+      "sha256": "affeaa824b7ca499c0668d18c865aeb4d2195b9ea1a3bb26e71c883bd8fd5fd1"
     },
     {
-      "path": "docs/reports/2026-12-29_05-28-37-355_ottawa.ca/20261229-052837-ottawa.ca_bundle.zip",
-      "size_bytes": 2788,
-      "sha256": "fe481940d94c0ae4fa0569f178785e12d72240547e57e1058522a21e8761a95c"
+      "path": "docs/reports/2026-12-29_05-41-05-985_ottawa.ca/20261229-054105-ottawa.ca_bundle.zip",
+      "size_bytes": 2786,
+      "sha256": "6a496ac27870147fa65c88c8b3919d40964a18ed0fc68232fec7f7397b2a03dc"
     },
     {
-      "path": "docs/reports/2026-12-29_05-28-37-355_ottawa.ca/20261229-052837-ottawa.ca_crawled_urls.csv",
+      "path": "docs/reports/2026-12-29_05-41-05-985_ottawa.ca/20261229-054105-ottawa.ca_crawled_urls.csv",
       "size_bytes": 263,
       "sha256": "aeb72efac7618986937f9e325b6f83d64adfa56969f21b33aa6fd734bd0b0239"
     },
     {
-      "path": "docs/reports/2026-12-29_05-28-37-355_ottawa.ca/20261229-052837-ottawa.ca_manifest.yaml",
+      "path": "docs/reports/2026-12-29_05-41-05-985_ottawa.ca/20261229-054105-ottawa.ca_manifest.yaml",
       "size_bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
     },
     {
-      "path": "docs/reports/2026-12-29_05-28-37-355_ottawa.ca/20261229-052837-ottawa.ca_report.csv",
+      "path": "docs/reports/2026-12-29_05-41-05-985_ottawa.ca/20261229-054105-ottawa.ca_report.csv",
       "size_bytes": 441,
       "sha256": "13ca48c3160446b42fcaaba23dad179a282d87220d8764461cd84bec9ea1a8c2"
     },
     {
-      "path": "docs/reports/2026-12-29_05-28-37-355_ottawa.ca/20261229-052837-ottawa.ca_report.json",
-      "size_bytes": 2387,
-      "sha256": "fcbdb3501ee1e1fa4aede2be6c3a22b81306f96314ec06cd892aa2ca267f2872"
+      "path": "docs/reports/2026-12-29_05-41-05-985_ottawa.ca/20261229-054105-ottawa.ca_report.json",
+      "size_bytes": 2388,
+      "sha256": "af490437b35030d6d772624efaaedae88609ac719c6c317ca2ee3cc6ea369544"
     },
     {
-      "path": "docs/reports/2026-12-29_05-28-37-355_ottawa.ca/20261229-052837-ottawa.ca_report_structured.json",
-      "size_bytes": 2007,
-      "sha256": "a222cdf084e3ca96bd1a68886f43a47bd584d6e7c7c42007e1277a8a6053fc60"
+      "path": "docs/reports/2026-12-29_05-41-05-985_ottawa.ca/20261229-054105-ottawa.ca_report_structured.json",
+      "size_bytes": 2008,
+      "sha256": "d63e91390f668150eaf2435c9623855e52657bf55e60023c877d4e313a095a13"
     },
     {
-      "path": "docs/reports/2026-12-29_05-28-37-355_ottawa.ca/crawled_urls.csv",
+      "path": "docs/reports/2026-12-29_05-41-05-985_ottawa.ca/crawled_urls.csv",
       "size_bytes": 258,
       "sha256": "5a87fb8cc85a93980a84fd1a52c2b5667c63ecb622cbcf5db10d28b9b5809ef3"
     },
     {
-      "path": "docs/reports/2026-12-29_05-28-37-355_ottawa.ca/manifest.yaml",
+      "path": "docs/reports/2026-12-29_05-41-05-985_ottawa.ca/manifest.yaml",
       "size_bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
     },
     {
-      "path": "docs/reports/2026-12-29_05-28-37-355_ottawa.ca/report.csv",
+      "path": "docs/reports/2026-12-29_05-41-05-985_ottawa.ca/report.csv",
       "size_bytes": 441,
       "sha256": "13ca48c3160446b42fcaaba23dad179a282d87220d8764461cd84bec9ea1a8c2"
     },
     {
-      "path": "docs/reports/2026-12-29_05-28-37-355_ottawa.ca/report.json",
-      "size_bytes": 2387,
-      "sha256": "fcbdb3501ee1e1fa4aede2be6c3a22b81306f96314ec06cd892aa2ca267f2872"
+      "path": "docs/reports/2026-12-29_05-41-05-985_ottawa.ca/report.json",
+      "size_bytes": 2388,
+      "sha256": "af490437b35030d6d772624efaaedae88609ac719c6c317ca2ee3cc6ea369544"
     },
     {
-      "path": "docs/reports/2026-12-29_05-28-37-355_ottawa.ca/report_structured.json",
-      "size_bytes": 2007,
-      "sha256": "a222cdf084e3ca96bd1a68886f43a47bd584d6e7c7c42007e1277a8a6053fc60"
+      "path": "docs/reports/2026-12-29_05-41-05-985_ottawa.ca/report_structured.json",
+      "size_bytes": 2008,
+      "sha256": "d63e91390f668150eaf2435c9623855e52657bf55e60023c877d4e313a095a13"
     },
     {
       "path": "reports/report.csv",
-      "size_bytes": 10630755,
-      "sha256": "9622a5cee4242ec52527bb6e53c97bc841bc30a1a5e7b8f6a079f94644afd97e"
+      "size_bytes": 10652444,
+      "sha256": "0318e8fcc26b06066b0dfcce547cc8ac1fa635f25ba362d4edf1defdbb385aac"
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 54751311,
-      "sha256": "afe3251c7ee2fae430a622ca9fed1f944912c139fe719520b5564823e5b190d0"
+      "size_bytes": 54806377,
+      "sha256": "a01a1f88decc7a82b8ca49af8d6139b37e0504a132622470e4c277876c4e3552"
     },
     {
       "path": "reports/report.md",
-      "size_bytes": 5854151,
-      "sha256": "a93c947915a1c2014511c4ce44a9eab1c7463cd93d16499a60d984dadd43ece1"
+      "size_bytes": 5854152,
+      "sha256": "9789e33f44caba4e015e79099a2f2eeb8540deb08d2cf68a141b0385ddd1b3c5"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 81715582,
-      "sha256": "f8db72755df92911583ebd38366e4095b7b653630b9fa15970135af217a5cfbf"
+      "size_bytes": 81715583,
+      "sha256": "e4e23b862e496488f6ccbe6f2e600a9062701284f9d2e2b80cf6c9ef425911ab"
     }
   ],
   "file_count": 17,
-  "total_bytes": 207878114
+  "total_bytes": 208009940
 }

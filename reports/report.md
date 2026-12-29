@@ -1,15 +1,15 @@
 # PDF Accessibility Scan Report
 
-Generated: 2026-12-29T05:28:37.355682+00:00
+Generated: 2026-12-29T05:41:05.985802+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
 | URLs crawled | 4 |
-| Total files tracked | 33654 |
+| Total files tracked | 33721 |
 | Analysed | 7077 |
-| Pending analysis | 20946 |
+| Pending analysis | 21013 |
 | Errors during analysis | 5631 |
 | Accessible | 2167 |
 | Issues found | 4910 |
@@ -62,7 +62,7 @@ Generated: 2026-12-29T05:28:37.355682+00:00
 | lasv.brandenburg.de | 260 |
 | lib.hoover.mcdaniel.edu | 207 |
 | lib.pstcc.edu | 16 |
-| librariesireland.ie | 35 |
+| librariesireland.ie | 102 |
 | luton.gov.uk | 1073 |
 | marburg.de | 71 |
 | medicare.gov | 313 |

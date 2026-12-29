@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T05:28:37.355682+00:00",
+  "generated_at": "2026-12-29T05:41:05.985802+00:00",
   "summary": {
-    "total_files": 33654,
+    "total_files": 33721,
     "analysed": 7077,
     "files_with_structured_report": 7077
   },
@@ -2505586,30 +2505586,30 @@
     }
   ],
   "scan": {
-    "id": "issue-336-crawl-52454611639",
+    "id": "issue-336-crawl-52456384152",
     "engine": "original",
     "site": "ottawa.ca"
   },
   "schema_version": 2,
   "coverage": {
     "schema_version": 1,
-    "generated_at": "2026-12-29T05:28:37.377462+00:00",
-    "scan_id": "issue-336-crawl-52454611639",
+    "generated_at": "2026-12-29T05:41:06.003418+00:00",
+    "scan_id": "issue-336-crawl-52456384152",
     "issue_number": 336,
     "scope": {
       "crawl_url": "https://ottawa.ca",
       "site": "ottawa.ca",
       "engine": "original",
       "scan_language": "en",
-      "max_pages": 20,
+      "max_pages": 200,
       "max_pdfs": 5,
       "run_verapdf": false
     },
     "discovery": {
       "pages_crawled": 4,
-      "pages_blocked": 22,
+      "pages_blocked": 50,
       "status": "pages_visited",
-      "started_at": "2026-12-29T05:19:23.352597+00:00"
+      "started_at": "2026-12-29T05:32:48.076094+00:00"
     },
     "profile": {
       "engine": "original",
@@ -2505644,7 +2505644,7 @@
       "status": "in_progress",
       "revision": 2,
       "attempt": 0,
-      "updated_at": "2026-12-29T05:27:49.741833+00:00"
+      "updated_at": "2026-12-29T05:40:18.972522+00:00"
     },
     "publication": {
       "status": "pending",
