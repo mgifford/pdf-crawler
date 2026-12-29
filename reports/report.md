@@ -1,6 +1,6 @@
 # PDF Accessibility Scan Report
 
-Generated: 2026-12-29T06:29:25.293478+00:00
+Generated: 2026-12-29T06:43:12.226880+00:00
 
 ## Summary
 
@@ -8,14 +8,14 @@ Generated: 2026-12-29T06:29:25.293478+00:00
 |--------|-------|
 | URLs crawled | 145 |
 | Total files tracked | 33721 |
-| Analysed | 1549 |
-| Pending analysis | 30812 |
+| Analysed | 1554 |
+| Pending analysis | 30807 |
 | Errors during analysis | 1360 |
 | Accessible | 73 |
-| Issues found | 1476 |
+| Issues found | 1481 |
 | Totally inaccessible subset | 96 |
 | Broken / unreadable | 7 |
-| Exempt (pre-2018) | 201 |
+| Exempt (pre-2018) | 206 |
 
 ## Files per Site
 
@@ -1658,6 +1658,11 @@ Generated: 2026-12-29T06:29:25.293478+00:00
 | [The-King-of-Irelands-Son-text.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-of-Irelands-Son-text.pdf) | librariesireland.ie | 2011-05-18 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 8 | 524.9 KB | — | — |
 | [The-King-with-the-Donkey-senior-version-English.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-with-the-Donkey-senior-version-English.pdf) | librariesireland.ie | 2011-04-15 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 4 | 495.3 KB | — | — |
 | [The-King-with-the-Donkey.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-with-the-Donkey.pdf) | librariesireland.ie | 2011-04-15 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 2 | 331.0 KB | — | — |
+| [The-Magic-Shoes.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Magic-Shoes.pdf) | librariesireland.ie | 2011-08-10 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 7 | 90.4 KB | — | — |
+| [The-Salmon-of-Knowledge-eng-sen.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Salmon-of-Knowledge-eng-sen.pdf) | librariesireland.ie | 2011-04-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 3 | 174.7 KB | — | — |
+| [The-Salmon-of-Knowledge-jun-eng.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Salmon-of-Knowledge-jun-eng.pdf) | librariesireland.ie | 2011-04-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 2 | 257.8 KB | — | — |
+| [clann-lir-soisir.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/clann-lir-soisir.pdf) | librariesireland.ie | 2011-04-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 3 | 249.6 KB | — | — |
+| [labhrai-Loingseach-Sinsir-Gaeilge.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/labhrai-Loingseach-Sinsir-Gaeilge.pdf) | librariesireland.ie | 2011-04-15 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 4 | 262.2 KB | — | — |
 
 ## Files with Errors or Notes
 
@@ -19114,3 +19119,33 @@ Generated: 2026-12-29T06:29:25.293478+00:00
 - **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-with-the-Donkey.pdf
 - **Status**: analysed
 - title, fonts:/ABCDEE+Calibri, /ABCDEE+Calibri,Boldheadings-none, 
+
+### The-Magic-Shoes.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Magic-Shoes.pdf
+- **Status**: analysed
+- title, fonts:/Times New Roman,Bold, /Times New Romanheadings-none, 
+
+### The-Salmon-of-Knowledge-eng-sen.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Salmon-of-Knowledge-eng-sen.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri,Bold, /ABCDEE+Calibriheadings-none, 
+
+### The-Salmon-of-Knowledge-jun-eng.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Salmon-of-Knowledge-jun-eng.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri,Bold, /ABCDEE+Calibriheadings-none, 
+
+### clann-lir-soisir.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/clann-lir-soisir.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri,Bold, /ABCDEE+Calibriheadings-none, 
+
+### labhrai-Loingseach-Sinsir-Gaeilge.pdf
+
+- **URL**: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/labhrai-Loingseach-Sinsir-Gaeilge.pdf
+- **Status**: analysed
+- title, fonts:/ABCDEE+Calibri,Bold, /ABCDEE+Calibriheadings-none, 

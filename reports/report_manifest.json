@@ -1,95 +1,95 @@
 {
   "schema_version": 1,
   "report_id": "issue-290-crawl-52456451386",
-  "generated_at": "2026-12-29T06:29:25.293478+00:00",
+  "generated_at": "2026-12-29T06:43:12.226880+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 45867055,
-      "sha256": "010287ed1d83bfad7243fa0e84654000ef5cb7deea13012fd2d22dff83291ee8"
+      "size_bytes": 45897621,
+      "sha256": "44ecc610bd8842870f31d6eaadafbb57b82ae9296bdb36331666081aae054a1d"
     },
     {
-      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie.html",
-      "size_bytes": 1056277,
-      "sha256": "f6ce29e2e19f35455e69f5ba847dc2e2904925478acf5a007d003813724b1ca8"
+      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie.html",
+      "size_bytes": 1086845,
+      "sha256": "89a06598f491a3731522cb438f5f774a38339273b6b62bb368f435e909f5a289"
     },
     {
-      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/20261229-062925-librariesireland.ie_bundle.zip",
-      "size_bytes": 144095,
-      "sha256": "7b5fe15e69e17640b9b0017b62c322b2d209633b827a1fd502f454985fc23bbe"
+      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/20261229-064312-librariesireland.ie_bundle.zip",
+      "size_bytes": 146035,
+      "sha256": "d275947337d8fba7e32a52f74304efb21fc6ef7baf094d90ba651201d7f4f8fb"
     },
     {
-      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/20261229-062925-librariesireland.ie_crawled_urls.csv",
+      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/20261229-064312-librariesireland.ie_crawled_urls.csv",
       "size_bytes": 30340,
       "sha256": "fdfad14c94f79d82c78553ba548ec767b8daacf855fad9baf898f15933eabe94"
     },
     {
-      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/20261229-062925-librariesireland.ie_manifest.yaml",
-      "size_bytes": 688817,
-      "sha256": "2445e77879cc4e69c93f594f43723b32287c2f31bba435d68cd6c96e433a201b"
+      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/20261229-064312-librariesireland.ie_manifest.yaml",
+      "size_bytes": 702053,
+      "sha256": "1695f87d16fc11a8e2fa0e2b6684c512c33e9c4f16de6ac569b3a55809a33d29"
     },
     {
-      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/20261229-062925-librariesireland.ie_report.csv",
-      "size_bytes": 59460,
-      "sha256": "7bfee9bbb7a434acc26b47d55865b95f7fb772d41a2d295f30d9d6c61cd6179e"
+      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/20261229-064312-librariesireland.ie_report.csv",
+      "size_bytes": 60507,
+      "sha256": "54c5080ce3fb3ac6115a7f9c290b60924306cd3445ce185487050ac82687e134"
     },
     {
-      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/20261229-062925-librariesireland.ie_report.json",
-      "size_bytes": 1012712,
-      "sha256": "67ed2b375f4887c4e917f38c90b844cb31184fc91f3434dafb5327df28b689d9"
+      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/20261229-064312-librariesireland.ie_report.json",
+      "size_bytes": 1043280,
+      "sha256": "82d13c35b929d62cc1255b85ddc0223b00e55b43616d3dee0b93263c0ed81549"
     },
     {
-      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/20261229-062925-librariesireland.ie_report_structured.json",
-      "size_bytes": 1131948,
-      "sha256": "f2bbbe21f63a5b6f59ec9d6c9bd9d14b1ddb7a84e8b8ffc84077f4c637c8b649"
+      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/20261229-064312-librariesireland.ie_report_structured.json",
+      "size_bytes": 1189353,
+      "sha256": "b3017c2a58c6bf08591b51cf56746df35aa0f3ccd2af25a2a8d60f2972f72162"
     },
     {
-      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/crawled_urls.csv",
+      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/crawled_urls.csv",
       "size_bytes": 30115,
       "sha256": "06c56ab355b4ec02a694dbb5f0cb64efb0f801fc0ffe95643d355be38777bcf9"
     },
     {
-      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/manifest.yaml",
-      "size_bytes": 688817,
-      "sha256": "2445e77879cc4e69c93f594f43723b32287c2f31bba435d68cd6c96e433a201b"
+      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/manifest.yaml",
+      "size_bytes": 702053,
+      "sha256": "1695f87d16fc11a8e2fa0e2b6684c512c33e9c4f16de6ac569b3a55809a33d29"
     },
     {
-      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/report.csv",
-      "size_bytes": 59460,
-      "sha256": "7bfee9bbb7a434acc26b47d55865b95f7fb772d41a2d295f30d9d6c61cd6179e"
+      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/report.csv",
+      "size_bytes": 60507,
+      "sha256": "54c5080ce3fb3ac6115a7f9c290b60924306cd3445ce185487050ac82687e134"
     },
     {
-      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/report.json",
-      "size_bytes": 1012712,
-      "sha256": "67ed2b375f4887c4e917f38c90b844cb31184fc91f3434dafb5327df28b689d9"
+      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/report.json",
+      "size_bytes": 1043280,
+      "sha256": "82d13c35b929d62cc1255b85ddc0223b00e55b43616d3dee0b93263c0ed81549"
     },
     {
-      "path": "docs/reports/2026-12-29_06-29-25-293_librariesireland.ie/report_structured.json",
-      "size_bytes": 1131948,
-      "sha256": "f2bbbe21f63a5b6f59ec9d6c9bd9d14b1ddb7a84e8b8ffc84077f4c637c8b649"
+      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/report_structured.json",
+      "size_bytes": 1189353,
+      "sha256": "b3017c2a58c6bf08591b51cf56746df35aa0f3ccd2af25a2a8d60f2972f72162"
     },
     {
       "path": "reports/report.csv",
-      "size_bytes": 9350847,
-      "sha256": "6879b9f8c42f0498ecf2bbb95eac6667b5b94ba01ac7959558246125ed5e3d74"
+      "size_bytes": 9351894,
+      "sha256": "f319628d57dbe2b1326857708ba7453da44eaa1951755c7e5d274db12818e12e"
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 45781503,
-      "sha256": "d7760a2ef6f3359c8ff21aaa59c293069de1c62a998eb801c60b5ea9f22f9483"
+      "size_bytes": 45812069,
+      "sha256": "ecc58407af1d8339bedcdc39d63b8d55f812b5230c7e6d62c1e3b95555f21dc6"
     },
     {
       "path": "reports/report.md",
-      "size_bytes": 1696404,
-      "sha256": "19e9284b426c0ce120f91d124d572742158d5c714240d7a4eb6e0d0ac1ae38e3"
+      "size_bytes": 1699789,
+      "sha256": "761fd6fb549d5511eeb9cbb6c5a5f3d569dde9a3278a919bc1d8f3a5547a4c13"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 17816428,
-      "sha256": "f4c14ae660615842da4da7db2867115d5cc285d6d6e10f6b0a85f3e81bdbdc84"
+      "size_bytes": 17873831,
+      "sha256": "cc19b44e2bf2a2e6b650793cf3a59d956f6ee742643dbb05af9e68875ceecc5e"
     }
   ],
   "file_count": 17,
-  "total_bytes": 127558938
+  "total_bytes": 127918925
 }

@@ -1,13 +1,13 @@
 [
   {
-    "date": "2026-12-29T06:29:25.293478+00:00",
+    "date": "2026-12-29T06:43:12.226880+00:00",
     "site": "librariesireland.ie",
     "crawl_url": "https://www.librariesireland.ie/",
-    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52458168902",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52465242969",
     "issue_url": "https://github.com/mgifford/pdf-crawler/issues/290",
-    "archive_file": "2026-12-29_06-29-25-293_librariesireland.ie.html",
+    "archive_file": "2026-12-29_06-43-12-226_librariesireland.ie.html",
     "total": 102,
-    "analysed": 97,
+    "analysed": 102,
     "accessible": 0,
     "analysis_engines": [
       "bloom",
@@ -25,16 +25,16 @@
       "unique_content_identities": 73,
       "content_identity_unknown": 0,
       "planned_evaluations": 75,
-      "completed_evaluations": 70,
+      "completed_evaluations": 75,
       "reused_evaluations": 0,
-      "pending_evaluations": 5,
+      "pending_evaluations": 0,
       "retryable_errors": 0,
       "terminal_errors": 0,
       "excluded_evaluations": 0,
       "missing_from_manifest": 0,
-      "evaluated": 70,
-      "not_evaluated": 5,
-      "coverage_ratio": 0.9333
+      "evaluated": 75,
+      "not_evaluated": 0,
+      "coverage_ratio": 1.0
     }
   },
   {

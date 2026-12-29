@@ -1220450,10 +1220450,92 @@
   errors: []
   analyses:
     bloom:
-      status: pending
-      report: null
-      errors: []
-      analysed_at: null
+      status: analysed
+      report:
+        Site: librariesireland.ie
+        File: The-Magic-Shoes.pdf
+        Accessible: false
+        TotallyInaccessible: false
+        BrokenFile: null
+        TaggedTest: Pass
+        StructTreeRootPresent: true
+        MarkedAsTagged: true
+        TaggedContentTest: Pass
+        UntaggedContentCount: 0
+        UntaggedContentSummary: ''
+        UntaggedWhitespaceContentCount: 0
+        UntaggedWhitespaceContentSummary: ''
+        EmptyTextTest: Pass
+        ProtectedTest: Pass
+        TitleTest: Fail
+        LanguageTest: Pass
+        BookmarksTest: Pass
+        Exempt: true
+        Date: '2011-08-10 14:38:41+00:00'
+        hasTitle: false
+        hasDisplayDocTitle: null
+        hasLang: true
+        InvalidLang: null
+        hasBookmarks: false
+        hasXmp: true
+        PDFVersion: '1.5'
+        Creator: null
+        Producer: null
+        Pages: 7
+        Form: null
+        xfa: null
+        FormFieldCount: 0
+        FormFieldSummary: null
+        FormsTest: NotApplicable
+        FieldsWithoutDescription: ''
+        TaggedFormFieldsTest: NotApplicable
+        TaggedFormFieldIssues: ''
+        AnnotationsFound: false
+        AnnotationCount: 0
+        AnnotationSubtypeCounts: ''
+        LinkAnnotationCount: 0
+        WidgetAnnotationCount: 0
+        TaggedAnnotationsTest: NotApplicable
+        TaggedAnnotationIssues: ''
+        AnnotationSummary: ''
+        LinkStructureCount: 0
+        ExternalLinkAnnotationCount: 0
+        InternalLinkAnnotationCount: 0
+        AnnotationPagesWithLinks: 0
+        HidesAnnotationTest: Pass
+        HidesAnnotationIssues: ''
+        ImageObjectsFound: 0
+        PagesWithImages: 0
+        FiguresFound: 0
+        FiguresWithAlt: 0
+        FiguresWithEmptyAlt: 0
+        FiguresWithActualTextOnly: 0
+        FiguresWithoutAlt: 0
+        FiguresAltTextTest: Pass
+        FiguresAltTextIssues: ''
+        NestedAltTextTest: NotApplicable
+        NestedAltTextIssues: ''
+        HeadingsTest: Warn
+        HeadingCount: 0
+        HeadingSequence: ''
+        HeadingIssues: No headings found in tagged document
+        ListsTest: NotApplicable
+        ListCount: 0
+        InvalidListItemParents: ''
+        InvalidListChildren: ''
+        MalformedListNodes: ''
+        TablesTest: NotApplicable
+        TableCount: 0
+        InvalidTRParents: ''
+        InvalidCellParents: ''
+        TablesWithoutHeaders: ''
+        IrregularTables: ''
+        fonts: 2
+        numTxtObjects: 86
+      errors:
+      - 'title, fonts:/Times New Roman,Bold, /Times New Romanheadings-none, '
+      analysed_at: '2026-12-29T06:35:05.383670+00:00'
+      profile_fingerprint: d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d
   notes: Libraries Ireland
   link_text: The Magic Shoes pdf
 - url: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Salmon-of-Knowledge-eng-sen.pdf
@@ -1220468,10 +1220550,92 @@
   errors: []
   analyses:
     bloom:
-      status: pending
-      report: null
-      errors: []
-      analysed_at: null
+      status: analysed
+      report:
+        Site: librariesireland.ie
+        File: The-Salmon-of-Knowledge-eng-sen.pdf
+        Accessible: false
+        TotallyInaccessible: false
+        BrokenFile: null
+        TaggedTest: Pass
+        StructTreeRootPresent: true
+        MarkedAsTagged: true
+        TaggedContentTest: Pass
+        UntaggedContentCount: 0
+        UntaggedContentSummary: ''
+        UntaggedWhitespaceContentCount: 0
+        UntaggedWhitespaceContentSummary: ''
+        EmptyTextTest: Pass
+        ProtectedTest: Pass
+        TitleTest: Fail
+        LanguageTest: Pass
+        BookmarksTest: Pass
+        Exempt: true
+        Date: '2011-04-11 15:23:33+00:00'
+        hasTitle: false
+        hasDisplayDocTitle: null
+        hasLang: true
+        InvalidLang: null
+        hasBookmarks: false
+        hasXmp: true
+        PDFVersion: '1.5'
+        Creator: null
+        Producer: null
+        Pages: 3
+        Form: null
+        xfa: null
+        FormFieldCount: 0
+        FormFieldSummary: null
+        FormsTest: NotApplicable
+        FieldsWithoutDescription: ''
+        TaggedFormFieldsTest: NotApplicable
+        TaggedFormFieldIssues: ''
+        AnnotationsFound: false
+        AnnotationCount: 0
+        AnnotationSubtypeCounts: ''
+        LinkAnnotationCount: 0
+        WidgetAnnotationCount: 0
+        TaggedAnnotationsTest: NotApplicable
+        TaggedAnnotationIssues: ''
+        AnnotationSummary: ''
+        LinkStructureCount: 0
+        ExternalLinkAnnotationCount: 0
+        InternalLinkAnnotationCount: 0
+        AnnotationPagesWithLinks: 0
+        HidesAnnotationTest: Pass
+        HidesAnnotationIssues: ''
+        ImageObjectsFound: 0
+        PagesWithImages: 0
+        FiguresFound: 0
+        FiguresWithAlt: 0
+        FiguresWithEmptyAlt: 0
+        FiguresWithActualTextOnly: 0
+        FiguresWithoutAlt: 0
+        FiguresAltTextTest: Pass
+        FiguresAltTextIssues: ''
+        NestedAltTextTest: NotApplicable
+        NestedAltTextIssues: ''
+        HeadingsTest: Warn
+        HeadingCount: 0
+        HeadingSequence: ''
+        HeadingIssues: No headings found in tagged document
+        ListsTest: NotApplicable
+        ListCount: 0
+        InvalidListItemParents: ''
+        InvalidListChildren: ''
+        MalformedListNodes: ''
+        TablesTest: NotApplicable
+        TableCount: 0
+        InvalidTRParents: ''
+        InvalidCellParents: ''
+        TablesWithoutHeaders: ''
+        IrregularTables: ''
+        fonts: 2
+        numTxtObjects: 4
+      errors:
+      - 'title, fonts:/ABCDEE+Calibri,Bold, /ABCDEE+Calibriheadings-none, '
+      analysed_at: '2026-12-29T06:35:32.688282+00:00'
+      profile_fingerprint: d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d
   notes: Libraries Ireland
   link_text: The Salmon of Knowledge, senior version pdf
 - url: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Salmon-of-Knowledge-jun-eng.pdf
@@ -1220486,10 +1220650,92 @@
   errors: []
   analyses:
     bloom:
-      status: pending
-      report: null
-      errors: []
-      analysed_at: null
+      status: analysed
+      report:
+        Site: librariesireland.ie
+        File: The-Salmon-of-Knowledge-jun-eng.pdf
+        Accessible: false
+        TotallyInaccessible: false
+        BrokenFile: null
+        TaggedTest: Pass
+        StructTreeRootPresent: true
+        MarkedAsTagged: true
+        TaggedContentTest: Pass
+        UntaggedContentCount: 0
+        UntaggedContentSummary: ''
+        UntaggedWhitespaceContentCount: 0
+        UntaggedWhitespaceContentSummary: ''
+        EmptyTextTest: Pass
+        ProtectedTest: Pass
+        TitleTest: Fail
+        LanguageTest: Pass
+        BookmarksTest: Pass
+        Exempt: true
+        Date: '2011-04-11 15:27:55+00:00'
+        hasTitle: false
+        hasDisplayDocTitle: null
+        hasLang: true
+        InvalidLang: null
+        hasBookmarks: false
+        hasXmp: true
+        PDFVersion: '1.5'
+        Creator: null
+        Producer: null
+        Pages: 2
+        Form: null
+        xfa: null
+        FormFieldCount: 0
+        FormFieldSummary: null
+        FormsTest: NotApplicable
+        FieldsWithoutDescription: ''
+        TaggedFormFieldsTest: NotApplicable
+        TaggedFormFieldIssues: ''
+        AnnotationsFound: false
+        AnnotationCount: 0
+        AnnotationSubtypeCounts: ''
+        LinkAnnotationCount: 0
+        WidgetAnnotationCount: 0
+        TaggedAnnotationsTest: NotApplicable
+        TaggedAnnotationIssues: ''
+        AnnotationSummary: ''
+        LinkStructureCount: 0
+        ExternalLinkAnnotationCount: 0
+        InternalLinkAnnotationCount: 0
+        AnnotationPagesWithLinks: 0
+        HidesAnnotationTest: Pass
+        HidesAnnotationIssues: ''
+        ImageObjectsFound: 0
+        PagesWithImages: 0
+        FiguresFound: 0
+        FiguresWithAlt: 0
+        FiguresWithEmptyAlt: 0
+        FiguresWithActualTextOnly: 0
+        FiguresWithoutAlt: 0
+        FiguresAltTextTest: Pass
+        FiguresAltTextIssues: ''
+        NestedAltTextTest: NotApplicable
+        NestedAltTextIssues: ''
+        HeadingsTest: Warn
+        HeadingCount: 0
+        HeadingSequence: ''
+        HeadingIssues: No headings found in tagged document
+        ListsTest: NotApplicable
+        ListCount: 0
+        InvalidListItemParents: ''
+        InvalidListChildren: ''
+        MalformedListNodes: ''
+        TablesTest: NotApplicable
+        TableCount: 0
+        InvalidTRParents: ''
+        InvalidCellParents: ''
+        TablesWithoutHeaders: ''
+        IrregularTables: ''
+        fonts: 2
+        numTxtObjects: 31
+      errors:
+      - 'title, fonts:/ABCDEE+Calibri,Bold, /ABCDEE+Calibriheadings-none, '
+      analysed_at: '2026-12-29T06:35:59.416074+00:00'
+      profile_fingerprint: d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d
   notes: Libraries Ireland
   link_text: The Salmon of Knowledge, junior version pdf
 - url: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/clann-lir-soisir.pdf
@@ -1220504,10 +1220750,92 @@
   errors: []
   analyses:
     bloom:
-      status: pending
-      report: null
-      errors: []
-      analysed_at: null
+      status: analysed
+      report:
+        Site: librariesireland.ie
+        File: clann-lir-soisir.pdf
+        Accessible: false
+        TotallyInaccessible: false
+        BrokenFile: null
+        TaggedTest: Pass
+        StructTreeRootPresent: true
+        MarkedAsTagged: true
+        TaggedContentTest: Pass
+        UntaggedContentCount: 0
+        UntaggedContentSummary: ''
+        UntaggedWhitespaceContentCount: 0
+        UntaggedWhitespaceContentSummary: ''
+        EmptyTextTest: Pass
+        ProtectedTest: Pass
+        TitleTest: Fail
+        LanguageTest: Pass
+        BookmarksTest: Pass
+        Exempt: true
+        Date: '2011-04-11 15:38:59+00:00'
+        hasTitle: false
+        hasDisplayDocTitle: null
+        hasLang: true
+        InvalidLang: null
+        hasBookmarks: false
+        hasXmp: true
+        PDFVersion: '1.5'
+        Creator: null
+        Producer: null
+        Pages: 3
+        Form: null
+        xfa: null
+        FormFieldCount: 0
+        FormFieldSummary: null
+        FormsTest: NotApplicable
+        FieldsWithoutDescription: ''
+        TaggedFormFieldsTest: NotApplicable
+        TaggedFormFieldIssues: ''
+        AnnotationsFound: false
+        AnnotationCount: 0
+        AnnotationSubtypeCounts: ''
+        LinkAnnotationCount: 0
+        WidgetAnnotationCount: 0
+        TaggedAnnotationsTest: NotApplicable
+        TaggedAnnotationIssues: ''
+        AnnotationSummary: ''
+        LinkStructureCount: 0
+        ExternalLinkAnnotationCount: 0
+        InternalLinkAnnotationCount: 0
+        AnnotationPagesWithLinks: 0
+        HidesAnnotationTest: Pass
+        HidesAnnotationIssues: ''
+        ImageObjectsFound: 0
+        PagesWithImages: 0
+        FiguresFound: 0
+        FiguresWithAlt: 0
+        FiguresWithEmptyAlt: 0
+        FiguresWithActualTextOnly: 0
+        FiguresWithoutAlt: 0
+        FiguresAltTextTest: Pass
+        FiguresAltTextIssues: ''
+        NestedAltTextTest: NotApplicable
+        NestedAltTextIssues: ''
+        HeadingsTest: Warn
+        HeadingCount: 0
+        HeadingSequence: ''
+        HeadingIssues: No headings found in tagged document
+        ListsTest: NotApplicable
+        ListCount: 0
+        InvalidListItemParents: ''
+        InvalidListChildren: ''
+        MalformedListNodes: ''
+        TablesTest: NotApplicable
+        TableCount: 0
+        InvalidTRParents: ''
+        InvalidCellParents: ''
+        TablesWithoutHeaders: ''
+        IrregularTables: ''
+        fonts: 2
+        numTxtObjects: 8
+      errors:
+      - 'title, fonts:/ABCDEE+Calibri,Bold, /ABCDEE+Calibriheadings-none, '
+      analysed_at: '2026-12-29T06:36:26.836014+00:00'
+      profile_fingerprint: d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d
   notes: Libraries Ireland
   link_text: 'Clann Lir: éasca pdf'
 - url: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/labhrai-Loingseach-Sinsir-Gaeilge.pdf
@@ -1220522,9 +1220850,91 @@
   errors: []
   analyses:
     bloom:
-      status: pending
-      report: null
-      errors: []
-      analysed_at: null
+      status: analysed
+      report:
+        Site: librariesireland.ie
+        File: labhrai-Loingseach-Sinsir-Gaeilge.pdf
+        Accessible: false
+        TotallyInaccessible: false
+        BrokenFile: null
+        TaggedTest: Pass
+        StructTreeRootPresent: true
+        MarkedAsTagged: true
+        TaggedContentTest: Pass
+        UntaggedContentCount: 0
+        UntaggedContentSummary: ''
+        UntaggedWhitespaceContentCount: 0
+        UntaggedWhitespaceContentSummary: ''
+        EmptyTextTest: Pass
+        ProtectedTest: Pass
+        TitleTest: Fail
+        LanguageTest: Pass
+        BookmarksTest: Pass
+        Exempt: true
+        Date: '2011-04-15 13:36:30+00:00'
+        hasTitle: true
+        hasDisplayDocTitle: false
+        hasLang: true
+        InvalidLang: null
+        hasBookmarks: false
+        hasXmp: true
+        PDFVersion: '1.5'
+        Creator: null
+        Producer: null
+        Pages: 4
+        Form: null
+        xfa: null
+        FormFieldCount: 0
+        FormFieldSummary: null
+        FormsTest: NotApplicable
+        FieldsWithoutDescription: ''
+        TaggedFormFieldsTest: NotApplicable
+        TaggedFormFieldIssues: ''
+        AnnotationsFound: false
+        AnnotationCount: 0
+        AnnotationSubtypeCounts: ''
+        LinkAnnotationCount: 0
+        WidgetAnnotationCount: 0
+        TaggedAnnotationsTest: NotApplicable
+        TaggedAnnotationIssues: ''
+        AnnotationSummary: ''
+        LinkStructureCount: 0
+        ExternalLinkAnnotationCount: 0
+        InternalLinkAnnotationCount: 0
+        AnnotationPagesWithLinks: 0
+        HidesAnnotationTest: Pass
+        HidesAnnotationIssues: ''
+        ImageObjectsFound: 0
+        PagesWithImages: 0
+        FiguresFound: 0
+        FiguresWithAlt: 0
+        FiguresWithEmptyAlt: 0
+        FiguresWithActualTextOnly: 0
+        FiguresWithoutAlt: 0
+        FiguresAltTextTest: Pass
+        FiguresAltTextIssues: ''
+        NestedAltTextTest: NotApplicable
+        NestedAltTextIssues: ''
+        HeadingsTest: Warn
+        HeadingCount: 0
+        HeadingSequence: ''
+        HeadingIssues: No headings found in tagged document
+        ListsTest: NotApplicable
+        ListCount: 0
+        InvalidListItemParents: ''
+        InvalidListChildren: ''
+        MalformedListNodes: ''
+        TablesTest: NotApplicable
+        TableCount: 0
+        InvalidTRParents: ''
+        InvalidCellParents: ''
+        TablesWithoutHeaders: ''
+        IrregularTables: ''
+        fonts: 2
+        numTxtObjects: 53
+      errors:
+      - 'title, fonts:/ABCDEE+Calibri,Bold, /ABCDEE+Calibriheadings-none, '
+      analysed_at: '2026-12-29T06:36:54.403975+00:00'
+      profile_fingerprint: d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d
   notes: Libraries Ireland
   link_text: 'An Rí le Dhá Chluais Asail: ardchéim pdf'
