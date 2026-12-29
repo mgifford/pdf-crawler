@@ -289454,7 +289454,7 @@
       report: null
       errors:
       - Analysis exceeded 120s per-file limit
-      analysed_at: '2026-12-29T17:06:08.103821+00:00'
+      analysed_at: '2026-12-29T17:17:32.482944+00:00'
       error_kind: timeout
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
   link_text: ADA-Standards.pdf
@@ -303303,7 +303303,7 @@
       report: null
       errors:
       - Analysis exceeded 120s per-file limit
-      analysed_at: '2026-12-29T17:08:16.862128+00:00'
+      analysed_at: '2026-12-29T17:19:42.604679+00:00'
       error_kind: timeout
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
   link_text: dw-visual-detection.pdf
@@ -319941,7 +319941,7 @@
       report: null
       errors:
       - maximum recursion depth exceeded
-      analysed_at: '2026-12-29T17:08:37.897680+00:00'
+      analysed_at: '2026-12-29T17:19:53.857732+00:00'
       error_kind: analysis_exception
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
   link_text: usab-av-forum-2021-03-10.pdf
@@ -319961,7 +319961,7 @@
       report: null
       errors:
       - maximum recursion depth exceeded
-      analysed_at: '2026-12-29T17:08:38.219911+00:00'
+      analysed_at: '2026-12-29T17:19:54.208656+00:00'
       error_kind: analysis_exception
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
   link_text: usab-av-forum-2021-03-24.pdf
