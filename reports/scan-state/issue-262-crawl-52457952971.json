@@ -34,9 +34,9 @@
     "fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d"
   },
   "status": "retry_scheduled",
-  "revision": 11,
-  "attempt": 2,
-  "next_retry_at": "2026-12-29T15:35:51.506150+00:00",
+  "revision": 16,
+  "attempt": 3,
+  "next_retry_at": "2026-12-29T16:26:33.202945+00:00",
   "lease": null,
   "discovery": {
     "pages_crawled": 31,
@@ -78,7 +78,7 @@
           "cache_key": "sha256:cd9f1ec48a1a7e38f89cfedef78da62d63cc0afe7009f2b44d0ff1d5b44b4d80|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
           "reused_from": null
         },
-        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "updated_at": "2026-12-29T15:40:49.398504+00:00",
         "missing_from_manifest": false
       },
       "doc-aafcb4e70dbce63b73818008": {
@@ -100,7 +100,7 @@
           "cache_key": "sha256:a77ddf979575ed479b63ff8fda9446a4bb04ce03e549c14ee5cf096d5503ce65|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
           "reused_from": null
         },
-        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "updated_at": "2026-12-29T15:40:49.398504+00:00",
         "missing_from_manifest": false
       },
       "doc-35e2543626d90e7259ed2b62": {
@@ -122,7 +122,7 @@
           "cache_key": "sha256:3d58a1abc7170179312dd41d6a4c8e4a7f01affde256023ef7db85bdb2db7ba1|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
           "reused_from": null
         },
-        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "updated_at": "2026-12-29T15:40:49.398504+00:00",
         "missing_from_manifest": false
       },
       "doc-a235ac9afe5f41a58a507f6a": {
@@ -135,10 +135,10 @@
           "md5": "893c14b1fac3150d23866380a91f6016"
         },
         "state": "terminal_error",
-        "attempts": 3,
+        "attempts": 4,
         "last_error_kind": "timeout",
         "result": null,
-        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "updated_at": "2026-12-29T15:40:49.398504+00:00",
         "missing_from_manifest": false
       },
       "doc-6f1ba28e62bff72e897e0c9b": {
@@ -160,7 +160,7 @@
           "cache_key": "sha256:85ddf51ed23d5639453266b1ded4eefa30a7afb5312b0524d70ad1b03bf751af|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
           "reused_from": null
         },
-        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "updated_at": "2026-12-29T15:40:49.398504+00:00",
         "missing_from_manifest": false
       },
       "doc-f741ae4ec46c1251285e1eda": {
@@ -182,7 +182,7 @@
           "cache_key": "sha256:581354b87f7f8be44baf34028d273f244f618d7ff778824f4b29e13641b58336|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
           "reused_from": null
         },
-        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "updated_at": "2026-12-29T15:40:49.398504+00:00",
         "missing_from_manifest": false
       },
       "doc-92d20c3a78da3b753e5545c5": {
@@ -204,7 +204,7 @@
           "cache_key": "sha256:4ddeb10122c2821c83bed1fe62253e294140e61dc447f789c4fff4825bdb40aa|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
           "reused_from": null
         },
-        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "updated_at": "2026-12-29T15:40:49.398504+00:00",
         "missing_from_manifest": false
       },
       "doc-066c9f69de6de55d5c6ac8f6": {
@@ -226,7 +226,7 @@
           "cache_key": "sha256:0c4bd28a6b5b7fff540a4dd13ac87076f73597e06752e520c1bce972e84ac156|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
           "reused_from": null
         },
-        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "updated_at": "2026-12-29T15:40:49.398504+00:00",
         "missing_from_manifest": false
       },
       "doc-e2dcabf3a2a665dda653d1e5": {
@@ -248,7 +248,7 @@
           "cache_key": "sha256:5e2480e05704343c0fcce09f795c27dd920b9eb60c7bfe40aa31deb25a50edd0|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
           "reused_from": null
         },
-        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "updated_at": "2026-12-29T15:40:49.398504+00:00",
         "missing_from_manifest": false
       },
       "doc-d51114ecc058e2d79988ed3e": {
@@ -270,7 +270,7 @@
           "cache_key": "sha256:1df9c3d4eadd08bc842f68b98044f072a148a77daa32e219bfe83c33637ead6e|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
           "reused_from": null
         },
-        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "updated_at": "2026-12-29T15:40:49.398504+00:00",
         "missing_from_manifest": false
       },
       "doc-b7cbbe09b8192505621d1b0e": {
@@ -292,7 +292,7 @@
           "cache_key": "sha256:d54d316dfdbed3c606506498d79a6f444a94d6c0a1cd6c8728189734af5b03ec|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
           "reused_from": null
         },
-        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "updated_at": "2026-12-29T15:40:49.398504+00:00",
         "missing_from_manifest": false
       }
     }
@@ -304,5 +304,5 @@
   "terminal_reason": null,
   "last_reason": "analysis_errors_remaining",
   "created_at": "2026-12-29T05:45:52.046207+00:00",
-  "updated_at": "2026-12-29T15:35:51.506150+00:00"
+  "updated_at": "2026-12-29T16:26:33.202945+00:00"
 }

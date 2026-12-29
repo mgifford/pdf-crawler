@@ -421751,9 +421751,9 @@
       report: null
       errors:
       - Analysis exceeded 120s per-file limit
-      analysed_at: '2026-12-29T06:27:18.268676+00:00'
+      analysed_at: '2026-12-29T15:39:36.287526+00:00'
       error_kind: timeout
-      profile_fingerprint: d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d
+      profile_fingerprint: ce2f28239b99f94057310286b4a7062d3887b4b2d8da12414c5eff137fff7b33
   notes: What happens to the notes?
   link_text: nine hours and $150
   file_size_bytes: 4434643
