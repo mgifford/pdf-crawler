@@ -1,73 +1,73 @@
 {
   "schema_version": 1,
   "report_id": "issue-262-crawl-52457952971",
-  "generated_at": "2026-12-29T06:04:46.190094+00:00",
+  "generated_at": "2026-12-29T06:19:49.410901+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 45367992,
-      "sha256": "e0fb9f848531663366860cccdc24167c120c612295ef4d9e23c955d989638dc8"
+      "size_bytes": 45368019,
+      "sha256": "e72317d7c01569c600c4392169e1e888b7645766ff8a6f99ec5aae5b12753483"
     },
     {
-      "path": "docs/reports/2026-12-29_06-04-46-190_usds.gov.html",
-      "size_bytes": 320629,
-      "sha256": "91248dfbc210cbca6ffbadce29c8f4aa70d8dfc41cf9abc11b04a87cc5a93664"
+      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov.html",
+      "size_bytes": 320656,
+      "sha256": "2ede03a353f13c41208e11344feb50c2f9ed58cd469fad1b3107e08bc7fbf03a"
     },
     {
-      "path": "docs/reports/2026-12-29_06-04-46-190_usds.gov/20261229-060446-usds.gov_bundle.zip",
-      "size_bytes": 51848,
-      "sha256": "921d9b92abbef1a6870ee8874dbf19d5c2b04242dafea0d6213fcf4d0eac6763"
+      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/20261229-061949-usds.gov_bundle.zip",
+      "size_bytes": 51850,
+      "sha256": "88126897cce42d64f8329d5f17b6dd324c0aba79a6b818ca1722d31e2891352d"
     },
     {
-      "path": "docs/reports/2026-12-29_06-04-46-190_usds.gov/20261229-060446-usds.gov_crawled_urls.csv",
+      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/20261229-061949-usds.gov_crawled_urls.csv",
       "size_bytes": 1968,
       "sha256": "aa14025b42b6099b394c78ab17b1644c877cab43333e55b4812fc99db0aa6ec3"
     },
     {
-      "path": "docs/reports/2026-12-29_06-04-46-190_usds.gov/20261229-060446-usds.gov_manifest.yaml",
+      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/20261229-061949-usds.gov_manifest.yaml",
       "size_bytes": 227936,
-      "sha256": "299c87c8ebc0cb1faa290515b0b48666e87fdc97b1a6f1aa32570b5b99306a4a"
+      "sha256": "30bd3e1141f7d34e0e94cad17176230d5c84c7da1d6e6999f908570012783e87"
     },
     {
-      "path": "docs/reports/2026-12-29_06-04-46-190_usds.gov/20261229-060446-usds.gov_report.csv",
+      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/20261229-061949-usds.gov_report.csv",
       "size_bytes": 6754,
       "sha256": "d1a4b5dd57ea53bb371f74dcf5b7ae5e7d715fb33c5d919b5ca5cae3ef624d7e"
     },
     {
-      "path": "docs/reports/2026-12-29_06-04-46-190_usds.gov/20261229-060446-usds.gov_report.json",
-      "size_bytes": 277115,
-      "sha256": "0ca9477ea1a29f66bd5e403812dce4667199d492a8f06a96c050e9cbee8951d5"
+      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/20261229-061949-usds.gov_report.json",
+      "size_bytes": 277142,
+      "sha256": "41265fdc8351f47006c0a9aee1da30fd992a24d554327e76f13d459196e3be31"
     },
     {
-      "path": "docs/reports/2026-12-29_06-04-46-190_usds.gov/20261229-060446-usds.gov_report_structured.json",
-      "size_bytes": 117169,
-      "sha256": "5ff4a52267278babf2f10a1fc47fd6c692c0a8ed995b262a6c63a5d4119e14c0"
+      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/20261229-061949-usds.gov_report_structured.json",
+      "size_bytes": 117196,
+      "sha256": "a3ff305cd232d9afd81ce2b3beddd3ceea2203f86a4751caa9ed02fc3b0acff2"
     },
     {
-      "path": "docs/reports/2026-12-29_06-04-46-190_usds.gov/crawled_urls.csv",
+      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/crawled_urls.csv",
       "size_bytes": 1932,
       "sha256": "70f700fe57018f7e1c975f10b055a77ef938f42fb7013f8a2d49c6ed2c05a10d"
     },
     {
-      "path": "docs/reports/2026-12-29_06-04-46-190_usds.gov/manifest.yaml",
+      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/manifest.yaml",
       "size_bytes": 227936,
-      "sha256": "299c87c8ebc0cb1faa290515b0b48666e87fdc97b1a6f1aa32570b5b99306a4a"
+      "sha256": "30bd3e1141f7d34e0e94cad17176230d5c84c7da1d6e6999f908570012783e87"
     },
     {
-      "path": "docs/reports/2026-12-29_06-04-46-190_usds.gov/report.csv",
+      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/report.csv",
       "size_bytes": 6754,
       "sha256": "d1a4b5dd57ea53bb371f74dcf5b7ae5e7d715fb33c5d919b5ca5cae3ef624d7e"
     },
     {
-      "path": "docs/reports/2026-12-29_06-04-46-190_usds.gov/report.json",
-      "size_bytes": 277115,
-      "sha256": "0ca9477ea1a29f66bd5e403812dce4667199d492a8f06a96c050e9cbee8951d5"
+      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/report.json",
+      "size_bytes": 277142,
+      "sha256": "41265fdc8351f47006c0a9aee1da30fd992a24d554327e76f13d459196e3be31"
     },
     {
-      "path": "docs/reports/2026-12-29_06-04-46-190_usds.gov/report_structured.json",
-      "size_bytes": 117169,
-      "sha256": "5ff4a52267278babf2f10a1fc47fd6c692c0a8ed995b262a6c63a5d4119e14c0"
+      "path": "docs/reports/2026-12-29_06-19-49-410_usds.gov/report_structured.json",
+      "size_bytes": 117196,
+      "sha256": "a3ff305cd232d9afd81ce2b3beddd3ceea2203f86a4751caa9ed02fc3b0acff2"
     },
     {
       "path": "reports/report.csv",
@@ -76,20 +76,20 @@
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 45282429,
-      "sha256": "7c574a09017a35259e20e53e7ddde2b73619917adde17407c79a5629fc91eab0"
+      "size_bytes": 45282456,
+      "sha256": "b153c4c555800cd5714d27316b3dcd9f4ced95a9e9e2078f7d363961f12444ab"
     },
     {
       "path": "reports/report.md",
       "size_bytes": 1644664,
-      "sha256": "6f64b9261bc35024a0d950dd62639015a5cb067a24154526e58cf113efb9d48b"
+      "sha256": "113234b185a3bcee60e5a373afea4d102c43bddcc315a8b1dc7dd850d19897c3"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 17001907,
-      "sha256": "1811323256508bbbaf341408fece3b56c563bbe47b5e01a1e417dd0c4713e60c"
+      "size_bytes": 17001934,
+      "sha256": "5c3e75644136a769948811e0ec06dc72370cf33b01d88ace6fb41b2e845e0e8e"
     }
   ],
   "file_count": 17,
-  "total_bytes": 120267456
+  "total_bytes": 120267674
 }

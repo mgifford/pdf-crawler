@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:04:46.190094+00:00",
+  "generated_at": "2026-12-29T06:19:49.410901+00:00",
   "summary": {
     "total_files": 33721,
     "analysed": 1479,
@@ -523631,7 +523631,7 @@
   "schema_version": 2,
   "coverage": {
     "schema_version": 1,
-    "generated_at": "2026-12-29T06:04:46.205836+00:00",
+    "generated_at": "2026-12-29T06:19:49.435180+00:00",
     "scan_id": "issue-262-crawl-52457952971",
     "issue_number": 262,
     "scope": {
@@ -523664,8 +523664,8 @@
       "completed_evaluations": 10,
       "reused_evaluations": 0,
       "pending_evaluations": 0,
-      "retryable_errors": 1,
-      "terminal_errors": 0,
+      "retryable_errors": 0,
+      "terminal_errors": 1,
       "excluded_evaluations": 0,
       "missing_from_manifest": 0,
       "evaluated": 10,
@@ -523682,13 +523682,13 @@
     },
     "state": {
       "status": "in_progress",
-      "revision": 2,
-      "attempt": 0,
-      "updated_at": "2026-12-29T06:03:59.889856+00:00"
+      "revision": 5,
+      "attempt": 1,
+      "updated_at": "2026-12-29T06:18:57.380473+00:00"
     },
     "publication": {
-      "status": "pending",
-      "report_id": null
+      "status": "published",
+      "report_id": "issue-262-crawl-52457952971"
     }
   }
 }
