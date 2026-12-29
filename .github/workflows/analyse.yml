@@ -68,10 +68,9 @@ on:
     workflows: ["1 - Crawl Site for PDFs"]
     types: [completed]
 
-permissions:
-  contents: write
-  issues: write
-  actions: write
+# Each job asks only for the access it needs.  The analyse job opens PDFs from
+# arbitrary websites, so it must never be given write access.
+permissions: {}
 
 # OPTIMIZATION: Concurrency serialization prevents race conditions & push conflicts
 concurrency:
@@ -120,6 +119,9 @@ jobs:
       (github.event.workflow_run.conclusion == 'failure' ||
        github.event.workflow_run.conclusion == 'cancelled')
     runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      issues: write
 
     steps:
       # DEPRECATION FIX: Upgraded to official v4 (Node 20 compatible)
@@ -234,6 +236,15 @@ jobs:
         startsWith(github.event.workflow_run.display_title, 'PDF-CRAWL:')))
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    # Read-only: a PDF that exploits a parser must not be able to change the
+    # repository, its issues or its workflows.  The publish job does the writing.
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      issue_number: ${{ steps.meta.outputs.issue_number }}
+      crawl_url: ${{ steps.meta.outputs.crawl_url }}
+      pdf_outcome: ${{ steps.download_pdfs.outcome }}
 
     steps:
       - name: Debug – log triggering workflow context
@@ -272,7 +283,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
-          fetch-depth: 0
+          persist-credentials: false
 
       # OPTIMIZATION: Updated to latest setup-uv v5 using Node 20
       - name: Set up uv & Python 3.13
@@ -520,6 +531,179 @@ jobs:
             $CRAWLER_VERSION_FLAG \
             $KEEP_FLAG
 
+      - name: Export results for the publish job
+        run: |
+          python scripts/analysis_handoff.py export \
+            --manifest reports/manifest.yaml \
+            --request scan-meta/request.json \
+            --work scan-meta/work_items.json \
+            --crawled-dir crawled_files \
+            --refetch-report scan-meta/refetch_report.json \
+            --handoff-dir handoff
+
+      - name: Upload results for the publish job
+        uses: actions/upload-artifact@v7
+        with:
+          name: analysis-handoff
+          path: handoff/
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 1
+
+  # ---------------------------------------------------------------------------
+  # Job 3: publish the results. This job can write, so it never opens a PDF
+  # ---------------------------------------------------------------------------
+  publish:
+    needs: analyse
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      issues: write
+      actions: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      # Caches are shared between jobs, so a cache could carry files changed by
+      # the analyse job.  Jobs that can write install from the lockfile instead.
+      - name: Set up uv & Python 3.13
+        uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.13"
+          enable-cache: false
+
+      - name: Install Python dependencies
+        run: |
+          uv sync --frozen
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+
+      # The request and work list come from the original crawl, not from the
+      # analyse job, so its output cannot redirect results to another issue.
+      - name: Resolve original crawl run ID
+        id: source
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          WORKFLOW_RUN_ID: ${{ github.event.workflow_run.id }}
+          DISPATCH_CRAWL_RUN_ID: ${{ github.event.inputs.crawl_run_id }}
+        run: |
+          SOURCE_RUN_ID=""
+          if [ "$EVENT_NAME" = "workflow_run" ]; then
+            SOURCE_RUN_ID="$WORKFLOW_RUN_ID"
+          else
+            SOURCE_RUN_ID=$(printf '%s' "$DISPATCH_CRAWL_RUN_ID" | tr -d '[:space:]')
+          fi
+          if ! printf '%s' "$SOURCE_RUN_ID" | grep -Eq '^[1-9][0-9]*$'; then
+            SOURCE_RUN_ID=""
+          fi
+          echo "crawl_run_id=$SOURCE_RUN_ID" >> "$GITHUB_OUTPUT"
+          echo "Original crawl run ID for this analysis: ${SOURCE_RUN_ID:-missing}"
+
+      - name: Download scan metadata artifact
+        id: download_meta
+        if: steps.source.outputs.crawl_run_id != ''
+        continue-on-error: true
+        uses: actions/download-artifact@v8
+        with:
+          name: scan-meta-${{ steps.source.outputs.crawl_run_id }}
+          path: scan-meta/
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: ${{ steps.source.outputs.crawl_run_id }}
+
+      - name: Restore durable scan scope when the artifact is absent
+        if: steps.source.outputs.crawl_run_id != ''
+        run: |
+          python scripts/scan_state.py restore-artifacts \
+            --state-dir reports/scan-state \
+            --crawl-run-id "${{ steps.source.outputs.crawl_run_id }}" \
+            --scan-meta-dir scan-meta
+
+      - name: Validate scan request metadata
+        id: meta
+        env:
+          EXPECTED_CRAWL_RUN_ID: ${{ steps.source.outputs.crawl_run_id }}
+          EXPECTED_ISSUE_NUMBER: ${{ github.event.inputs.issue_number }}
+          DISPATCH_CONTINUE_ATTEMPT: ${{ github.event.inputs.continue_attempt }}
+        run: |
+          if [ ! -f scan-meta/request.json ]; then
+            echo "::error::Validated scan request metadata is missing. Restore the original crawl artifact; the issue must not be closed."
+            exit 1
+          fi
+          python scripts/scan_lifecycle.py validate-request \
+            --request scan-meta/request.json \
+            --expected-crawl-run-id "$EXPECTED_CRAWL_RUN_ID" \
+            --expected-issue-number "$EXPECTED_ISSUE_NUMBER" \
+            --attempt "${DISPATCH_CONTINUE_ATTEMPT:-0}" \
+            --github-output "$GITHUB_OUTPUT"
+
+      - name: Validate frozen scan work list
+        run: |
+          python scripts/scan_lifecycle.py validate-work \
+            --request scan-meta/request.json \
+            --work scan-meta/work_items.json
+
+      - name: Download analysis results
+        uses: actions/download-artifact@v8
+        with:
+          name: analysis-handoff
+          path: handoff/
+
+      - name: Check analysis results against this scan
+        run: |
+          python scripts/analysis_handoff.py restore \
+            --request scan-meta/request.json \
+            --work scan-meta/work_items.json \
+            --crawled-dir crawled_files \
+            --observations scan-meta/content_observations.json \
+            --handoff-dir handoff
+
+      - name: Pull latest manifest
+        run: |
+          git pull --rebase origin "${{ github.ref_name }}" || true
+
+      - name: Acquire durable scan-state lease
+        id: state_lease
+        env:
+          WORKER_RUN_ID: ${{ github.run_id }}
+          ATTEMPT: ${{ steps.meta.outputs.continue_attempt }}
+        run: |
+          python scripts/scan_state.py acquire \
+            --request scan-meta/request.json \
+            --work scan-meta/work_items.json \
+            --state-dir reports/scan-state \
+            --scan-id "${{ steps.meta.outputs.scan_id }}" \
+            --worker-run-id "$WORKER_RUN_ID" \
+            --attempt "$ATTEMPT" \
+            --ttl-minutes 70 \
+            --github-output "$GITHUB_OUTPUT"
+
+      - name: Merge analysis results into the current manifest
+        run: |
+          python scripts/scan_lifecycle.py merge-results \
+            --request scan-meta/request.json \
+            --work scan-meta/work_items.json \
+            --current reports/manifest.yaml \
+            --artifact handoff/manifest.yaml \
+            --output reports/manifest.yaml
+
+      - name: Record content changes seen while refetching
+        id: observe
+        env:
+          WORKER_RUN_ID: ${{ github.run_id }}
+          ATTEMPT: ${{ steps.meta.outputs.continue_attempt }}
+        run: |
+          python scripts/scan_state.py observe \
+            --state-dir reports/scan-state \
+            --scan-id "${{ steps.meta.outputs.scan_id }}" \
+            --observations scan-meta/content_observations.json \
+            --worker-run-id "$WORKER_RUN_ID" \
+            --attempt "$ATTEMPT" \
+            --expected-revision "${{ steps.state_lease.outputs.revision }}" \
+            --github-output "$GITHUB_OUTPUT"
+
       - name: Sync durable scan progress
         env:
           WORKER_RUN_ID: ${{ github.run_id }}
@@ -531,7 +715,7 @@ jobs:
             --manifest reports/manifest.yaml \
             --worker-run-id "$WORKER_RUN_ID" \
             --attempt "$ATTEMPT" \
-            --expected-revision "${{ steps.refetch_inputs.outputs.revision }}"
+            --expected-revision "${{ steps.observe.outputs.revision }}"
 
       - name: Generate accessibility reports
         env:
@@ -707,6 +891,8 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: accessibility-report
+          # Replace anything the analyse job may have uploaded under this name.
+          overwrite: true
           path: |
             reports/report.md
             reports/report.json
@@ -731,7 +917,7 @@ jobs:
           REPO_NAME:       ${{ github.event.repository.name }}
           RUN_ID:          ${{ github.run_id }}
           CRAWL_RUN_ID:    ${{ steps.source.outputs.crawl_run_id }}
-          PDF_OUTCOME:     ${{ steps.download_pdfs.outcome }}
+          PDF_OUTCOME:     ${{ needs.analyse.outputs.pdf_outcome }}
           META_OUTCOME:    ${{ steps.download_meta.outcome }}
         run: |
           CRAWL_URL="${CRAWL_URL:-unknown}"
@@ -780,12 +966,24 @@ jobs:
             echo "analysis job ran instead."
           } >> "$GITHUB_STEP_SUMMARY"
 
+  # ---------------------------------------------------------------------------
+  # Job 4: say so on the issue when analysis or publishing was cancelled
+  # ---------------------------------------------------------------------------
+  note_cancellation:
+    needs: [analyse, publish]
+    if: >-
+      always() &&
+      (needs.analyse.result == 'cancelled' || needs.publish.result == 'cancelled') &&
+      needs.analyse.outputs.issue_number != ''
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
       - name: Handle analysis cancellation
-        if: cancelled() && steps.meta.outputs.issue_number != ''
         uses: actions/github-script@v9
         env:
-          ISSUE_NUMBER: ${{ steps.meta.outputs.issue_number }}
-          CRAWL_URL: ${{ steps.meta.outputs.crawl_url }}
+          ISSUE_NUMBER: ${{ needs.analyse.outputs.issue_number }}
+          CRAWL_URL: ${{ needs.analyse.outputs.crawl_url }}
           RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
         with:
           script: |
@@ -797,6 +995,8 @@ jobs:
               issue_number: issueNumber,
             });
             if (issue.state !== 'open') return;
+            // Only ever update scan requests.
+            if (!/^(SCAN|PDF-CRAWL):/.test(issue.title)) return;
 
             const labelName = 'scan-cancelled';
             try {
@@ -846,7 +1046,7 @@ jobs:
             });
 
   # ---------------------------------------------------------------------------
-  # Job 3: retry publication from an existing analysis-report artifact only
+  # Job 5: retry publication from an existing analysis-report artifact only
   # ---------------------------------------------------------------------------
   publish_retry:
     if: >-
@@ -854,6 +1054,10 @@ jobs:
       github.event.inputs.publication_retry_run_id != ''
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions:
+      contents: write
+      issues: write
+      actions: write
 
     steps:
       - name: Validate publication retry run ID
@@ -877,7 +1081,7 @@ jobs:
         uses: astral-sh/setup-uv@v7
         with:
           python-version: "3.13"
-          enable-cache: true
+          enable-cache: false
 
       - name: Install Python dependencies
         run: |

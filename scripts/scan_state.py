@@ -919,6 +919,24 @@ def sync_command(args: argparse.Namespace) -> int:
     return 0
 
 
+def observe_command(args: argparse.Namespace) -> int:
+    """Record changed content that a separate analysis job saw while refetching."""
+    state = load_state(args.state_dir, args.scan_id)
+    observations = _read_json(args.observations)["observations"]
+    if observations:
+        state = record_content_observations(
+            state,
+            observations,
+            worker_run_id=args.worker_run_id,
+            attempt=args.attempt,
+            expected_revision=args.expected_revision,
+        )
+        save_state(state, args.state_dir)
+    print(f"Recorded {len(observations)} content observation(s) for {state['scan_id']}")
+    _github_outputs(args.github_output, {"revision": state["revision"]})
+    return 0
+
+
 def apply_decision_command(args: argparse.Namespace) -> int:
     state = load_state(args.state_dir, args.scan_id)
     decision = _read_json(args.decision)
@@ -1031,6 +1049,18 @@ def build_parser() -> argparse.ArgumentParser:
     sync.add_argument("--expected-revision", type=int, default=None)
     sync.add_argument("--github-output", default=None)
     sync.set_defaults(func=sync_command)
+
+    observe = subparsers.add_parser(
+        "observe", help="Record content observations from the analysis job"
+    )
+    observe.add_argument("--state-dir", default=str(DEFAULT_STATE_DIR))
+    observe.add_argument("--scan-id", required=True)
+    observe.add_argument("--observations", required=True)
+    observe.add_argument("--worker-run-id", required=True)
+    observe.add_argument("--attempt", required=True, type=int)
+    observe.add_argument("--expected-revision", type=int, default=None)
+    observe.add_argument("--github-output", default=None)
+    observe.set_defaults(func=observe_command)
 
     apply_decision = subparsers.add_parser(
         "apply-decision", help="Apply the shared lifecycle outcome to scan state"

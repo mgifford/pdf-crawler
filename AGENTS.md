@@ -51,6 +51,7 @@ pdf-crawler/
 │   ├── crawl.py                  # Crawl wrapper + manifest update
 │   ├── manifest.py               # YAML manifest management (MD5 dedup)
 │   ├── pdf_analyser.py           # Accessibility checks (pikepdf-based)
+│   ├── analysis_handoff.py       # Passes results from the read-only job to publishing
 │   ├── analyse_files.py          # Same checks on given files, no manifest (used by vital-core)
 │   └── generate_report.py        # Markdown + JSON report generator
 ├── tests/                        # pytest test suite
@@ -138,6 +139,10 @@ patterns in `tests/`.
 - **Crawl limits:** default `max_pages=2500` (URLs visited), default
   `max_pdfs=200` (PDFs analysed).  Both are saved to `scan-meta/` for the
   analysis workflow to read.
+- **Job separation:** in `analyse.yml`, the `analyse` job opens untrusted PDFs
+  and must stay read-only.  The `publish` job can write, so it must never open
+  a PDF or use a shared cache.  `scripts/analysis_handoff.py` passes results
+  between them and treats them as untrusted data.
 - **Timeout handling:** `pdf_analyser.py` uses `multiprocessing.Process` with a
   fork context for per-file analysis timeouts.  `SIGALRM` was removed because
   it cannot interrupt C-extension calls in pdfminer/pikepdf.

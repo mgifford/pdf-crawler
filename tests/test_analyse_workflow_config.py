@@ -86,7 +86,7 @@ def test_frozen_work_list_is_validated_before_analysis():
 
 def test_analysis_and_closure_use_shared_lifecycle_not_site_totals():
     text = _workflow_text()
-    steps = _steps("analyse")
+    steps = _steps("publish")
     assert "Classify scan lifecycle" in steps
     assert "Apply lifecycle decision to the issue" in steps
     assert "scripts/scan_lifecycle.py classify" in steps["Classify scan lifecycle"]["run"]
@@ -98,7 +98,7 @@ def test_analysis_and_closure_use_shared_lifecycle_not_site_totals():
 
 
 def test_report_generation_carries_scan_identity_and_issue_link():
-    step = _steps("analyse")["Generate accessibility reports"]
+    step = _steps("publish")["Generate accessibility reports"]
     assert '--scan-id "$SCAN_ID"' in step["run"]
     assert '--issue-url "$ISSUE_URL"' in step["run"]
     assert step["env"]["SCAN_ID"] == "${{ steps.meta.outputs.scan_id }}"
@@ -106,9 +106,9 @@ def test_report_generation_carries_scan_identity_and_issue_link():
 
 
 def test_publication_failure_is_reported_to_closure_decision_without_ours_merge():
-    step = _steps("analyse")["Commit updated manifest and reports"]
+    step = _steps("publish")["Commit updated manifest and reports"]
     assert "published=$PUBLISHED" in step["run"]
-    classify = _steps("analyse")["Classify scan lifecycle"]
+    classify = _steps("publish")["Classify scan lifecycle"]
     assert "steps.publish_reports.outputs.published" in classify["env"]["PUBLICATION_STATUS"]
     assert "merge --no-edit -X ours" not in step["run"]
     assert "git rebase \"origin/$GIT_BRANCH\"" in step["run"]
@@ -117,7 +117,7 @@ def test_publication_failure_is_reported_to_closure_decision_without_ours_merge(
 
 
 def test_artifacts_are_uploaded_even_when_publication_or_finalisation_fails():
-    step = _steps("analyse")["Upload accessibility report as artifact"]
+    step = _steps("publish")["Upload accessibility report as artifact"]
     assert step["if"] == "always()"
     assert "scan-meta/" in step["with"]["path"]
 
@@ -177,13 +177,14 @@ def test_concurrency_serializes_initial_and_continued_analysis_by_crawl_run():
 
 
 def test_analyse_acquires_syncs_and_publishes_durable_scan_state():
-    steps = _steps("analyse")
-    lease = steps["Acquire durable scan-state lease"]
-    assert "scripts/scan_state.py acquire" in lease["run"]
-    assert "steps.meta.outputs.scan_id" in lease["run"]
+    for job in ("analyse", "publish"):
+        lease = _steps(job)["Acquire durable scan-state lease"]
+        assert "scripts/scan_state.py acquire" in lease["run"]
+        assert "steps.meta.outputs.scan_id" in lease["run"]
+    steps = _steps("publish")
     sync = steps["Sync durable scan progress"]
     assert "scripts/scan_state.py sync" in sync["run"]
-    assert "steps.refetch_inputs.outputs.revision" in sync["run"]
+    assert "steps.observe.outputs.revision" in sync["run"]
     prep = steps["Prepare durable lifecycle state for publication"]
     assert "prepublication_decision.json" in prep["run"]
     assert "scripts/scan_state.py apply-decision" in prep["run"]
@@ -223,7 +224,7 @@ def test_publication_retry_restores_and_updates_durable_state():
 
 
 def test_analysis_recovery_artifacts_follow_seven_day_retention():
-    steps = _steps("analyse")
+    steps = _steps("publish")
     assert steps["Upload accessibility report as artifact"]["with"]["retention-days"] == 7
     retry_steps = {
         step["name"]: step
@@ -234,7 +235,7 @@ def test_analysis_recovery_artifacts_follow_seven_day_retention():
 
 
 def test_status_comment_uses_durable_state_and_exact_report_links():
-    step = _steps("analyse")["Apply lifecycle decision to the issue"]
+    step = _steps("publish")["Apply lifecycle decision to the issue"]
     for option in ("--state-dir", "--manifest", "--report-index", "--pages-base"):
         assert option in step["run"]
     assert "reports/scan-state" in step["run"]
@@ -256,3 +257,79 @@ def test_report_integrity_manifest_is_verified_before_classification():
     assert text.count("--integrity-manifest reports/report_manifest.json") == 4
     uploads = _workflow_text()
     assert uploads.count("reports/report_manifest.json") >= 6
+
+
+# ---------------------------------------------------------------------------
+# The job that opens untrusted PDFs must stay separate from the one that writes
+# ---------------------------------------------------------------------------
+
+
+def _runs(job: str) -> str:
+    return "\n".join(step.get("run", "") for step in _workflow()["jobs"][job]["steps"])
+
+
+def _uses(job: str, action: str) -> list:
+    return [
+        step
+        for step in _workflow()["jobs"][job]["steps"]
+        if step.get("uses", "").startswith(f"{action}@")
+    ]
+
+
+def test_every_job_declares_its_own_permissions():
+    data = _workflow()
+    assert data["permissions"] == {}
+    for name, job in data["jobs"].items():
+        if name != "note_crawl_skipped":
+            assert job.get("permissions"), name
+
+
+def test_job_that_opens_pdfs_is_read_only():
+    data = _workflow()
+    analysing = [name for name in data["jobs"] if "scripts/pdf_analyser.py" in _runs(name)]
+    assert analysing == ["analyse"]
+    assert set(data["jobs"]["analyse"]["permissions"].values()) == {"read"}
+    for checkout in _uses("analyse", "actions/checkout"):
+        assert checkout["with"]["persist-credentials"] is False
+    assert "git push" not in _runs("analyse")
+    assert "scan_lifecycle.py apply" not in _runs("analyse")
+
+
+def test_jobs_that_write_never_download_pdfs_or_use_shared_caches():
+    for job in ("publish", "publish_retry"):
+        assert "scripts/refetch_pending.py" not in _runs(job)
+        assert not _uses(job, "actions/cache")
+        for step in _uses(job, "actions/download-artifact"):
+            assert not step["with"]["name"].startswith("crawled-pdfs")
+        for step in _uses(job, "astral-sh/setup-uv"):
+            assert step["with"]["enable-cache"] is False
+
+
+def test_publish_takes_the_request_from_the_crawl_and_checks_the_results():
+    job = _workflow()["jobs"]["publish"]
+    assert job["needs"] == "analyse"
+    assert "if" not in job  # runs only when analysis succeeded
+    steps = _steps("publish")
+    request = steps["Download scan metadata artifact"]["with"]
+    assert request["run-id"] == "${{ steps.source.outputs.crawl_run_id }}"
+    names = list(steps)
+    order = [
+        "Validate scan request metadata",
+        "Validate frozen scan work list",
+        "Download analysis results",
+        "Check analysis results against this scan",
+        "Merge analysis results into the current manifest",
+        "Sync durable scan progress",
+        "Commit updated manifest and reports",
+    ]
+    assert [names.index(name) for name in order] == sorted(names.index(name) for name in order)
+    assert "needs.analyse.outputs" not in _runs("publish")
+
+
+def test_cancellation_notice_covers_both_jobs():
+    job = _workflow()["jobs"]["note_cancellation"]
+    assert job["needs"] == ["analyse", "publish"]
+    assert "always()" in job["if"]
+    assert "needs.analyse.result == 'cancelled'" in job["if"]
+    assert "needs.publish.result == 'cancelled'" in job["if"]
+    assert job["permissions"] == {"issues": "write"}
