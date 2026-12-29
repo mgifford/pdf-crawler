@@ -378,3 +378,8 @@ def test_cancellation_notice_covers_both_jobs():
     assert "needs.analyse.result == 'cancelled'" in job["if"]
     assert "needs.publish.result == 'cancelled'" in job["if"]
     assert job["permissions"] == {"issues": "write"}
+
+
+def test_publish_jobs_check_out_only_the_latest_commit():
+    for job in ("publish", "publish_retry"):
+        assert _steps(job)["Checkout repository"]["with"]["fetch-depth"] == 1

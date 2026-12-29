@@ -566,7 +566,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
-          fetch-depth: 0
+          # Publishing only needs the latest commit; later fetches add the rest.
+          fetch-depth: 1
 
       # Caches are shared between jobs, so a cache could carry files changed by
       # the analyse job.  Jobs that can write install from the lockfile instead.
@@ -1075,7 +1076,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
-          fetch-depth: 0
+          # Publishing only needs the latest commit; later fetches add the rest.
+          fetch-depth: 1
 
       - name: Set up uv & Python 3.13
         uses: astral-sh/setup-uv@v7
