@@ -416567,215 +416567,9 @@
   filename: USDS-2024-Impact-Report.pdf
   site: usds.gov
   crawled_at: '2026-07-06T14:28:46.954489+00:00'
-  status: error
-  report:
-    Site: usds.gov
-    File: USDS-2024-Impact-Report.pdf
-    Accessible: false
-    TotallyInaccessible: false
-    BrokenFile: false
-    TaggedTest: Pass
-    EmptyTextTest: Pass
-    ProtectedTest: Pass
-    TitleTest: Fail
-    LanguageTest: Pass
-    BookmarksTest: Fail
-    ImageAltTextTest: Pass
-    TaggedContentTest: Pass
-    UntaggedContentCount: 0
-    UntaggedContentSummary: ''
-    UntaggedWhitespaceContentCount: 0
-    UntaggedWhitespaceContentSummary: ''
-    FormsTest: NotApplicable
-    FormFieldCount: 0
-    FormFieldSummary: null
-    FieldsWithoutDescription: ''
-    TaggedFormFieldsTest: NotApplicable
-    TaggedFormFieldIssues: ''
-    AnnotationsFound: true
-    AnnotationCount: 62
-    AnnotationSubtypeCounts: Link=62
-    LinkAnnotationCount: 62
-    WidgetAnnotationCount: 0
-    TaggedAnnotationsTest: Fail
-    TaggedAnnotationIssues: '(1313, 0): page=23 dest=''https://www.usds.gov/impact-report/2024/'':
-      link annotation has no /StructParent'
-    AnnotationSummary: '(1411, 0): page=3 subtype=Link flags=None rect=[157.68, 632.1,
-      561.0, 618.81] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26656:345''
-      widget=False field=None struct_parent=4 | (1412, 0): page=3 subtype=Link flags=None
-      rect=[93.0876, 548.42, 237.0, 535.82] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26660:346''
-      widget=False field=None struct_parent=5 | (1413, 0): page=3 subtype=Link flags=None
-      rect=[93.1908, 537.3, 561.0, 524.01] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26664:347''
-      widget=False field=None struct_parent=6 | (1414, 0): page=3 subtype=Link flags=None
-      rect=[93.1308, 504.62, 309.0, 492.02] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26672:349''
-      widget=False field=None struct_parent=7 | (1415, 0): page=3 subtype=Link flags=None
-      rect=[93.2604, 493.5, 561.0, 480.21] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26676:350''
-      widget=False field=None struct_parent=8 | (1416, 0): page=3 subtype=Link flags=None
-      rect=[92.478, 460.82, 489.0, 448.22] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26684:352''
-      widget=False field=None struct_parent=9 | (1417, 0): page=3 subtype=Link flags=None
-      rect=[93.5004, 449.7, 561.0, 436.41] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26688:353''
-      widget=False field=None struct_parent=10 | (1418, 0): page=3 subtype=Link flags=None
-      rect=[92.478, 417.02, 370.187, 404.42] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26696:355''
-      widget=False field=None struct_parent=11 | (1419, 0): page=3 subtype=Link flags=None
-      rect=[93.4104, 405.02, 417.0, 392.42] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26696:355''
-      widget=False field=None struct_parent=12 | (1420, 0): page=3 subtype=Link flags=None
-      rect=[92.928, 393.9, 561.0, 380.42] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26700:356''
-      widget=False field=None struct_parent=13 | (1421, 0): page=3 subtype=Link flags=None
-      rect=[92.478, 361.22, 273.0, 348.62] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26708:358''
-      widget=False field=None struct_parent=14 | (1422, 0): page=3 subtype=Link flags=None
-      rect=[93.27, 350.1, 561.0, 336.81] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26713:359''
-      widget=False field=None struct_parent=15 | (1423, 0): page=3 subtype=Link flags=None
-      rect=[92.478, 317.42, 453.0, 304.82] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26717:360''
-      widget=False field=None struct_parent=16 | (1424, 0): page=3 subtype=Link flags=None
-      rect=[93.2604, 306.3, 561.0, 293.01] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26721:361''
-      widget=False field=None struct_parent=17 | (1425, 0): page=3 subtype=Link flags=None
-      rect=[92.478, 273.62, 309.0, 261.02] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26725:362''
-      widget=False field=None struct_parent=18 | (1426, 0): page=3 subtype=Link flags=None
-      rect=[93.5004, 262.5, 561.0, 249.21] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26729:363''
-      widget=False field=None struct_parent=19 | (1427, 0): page=3 subtype=Link flags=None
-      rect=[93.2976, 229.82, 273.0, 217.22] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26733:364''
-      widget=False field=None struct_parent=20 | (1428, 0): page=3 subtype=Link flags=None
-      rect=[93.5004, 218.7, 561.0, 205.41] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26737:365''
-      widget=False field=None struct_parent=21 | (1429, 0): page=3 subtype=Link flags=None
-      rect=[93.1308, 186.02, 277.637, 173.42] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26741:366''
-      widget=False field=None struct_parent=22 | (1430, 0): page=3 subtype=Link flags=None
-      rect=[93.1908, 174.9, 561.0, 161.61] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26745:367''
-      widget=False field=None struct_parent=23 | (1431, 0): page=3 subtype=Link flags=None
-      rect=[92.478, 142.22, 309.0, 129.62] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26749:368''
-      widget=False field=None struct_parent=24 | (1432, 0): page=3 subtype=Link flags=None
-      rect=[93.2604, 131.1, 561.0, 117.81] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26754:369''
-      widget=False field=None struct_parent=25 | (1433, 0): page=3 subtype=Link flags=None
-      rect=[93.318, 99.3001, 561.0, 86.0101] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26758:370''
-      widget=False field=None struct_parent=26 | (1434, 0): page=3 subtype=Link flags=None
-      rect=[75.4566, 632.12, 81.5066, 618.83] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26829:375''
-      widget=False field=None struct_parent=27 | (1435, 0): page=3 subtype=Link flags=None
-      rect=[0.0, 593.12, 81.6976, 579.83] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26833:377''
-      widget=False field=None struct_parent=28 | (1436, 0): page=3 subtype=Link flags=None
-      rect=[75.4467, 581.12, 82.0566, 567.83] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26833:377''
-      widget=False field=None struct_parent=29 | (1437, 0): page=3 subtype=Link flags=None
-      rect=[0.0, 549.32, 81.6976, 536.03] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26825:373''
-      widget=False field=None struct_parent=30 | (1438, 0): page=3 subtype=Link flags=None
-      rect=[75.0717, 537.32, 81.7816, 524.03] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26825:373''
-      widget=False field=None struct_parent=31 | (1439, 0): page=3 subtype=Link flags=None
-      rect=[75.0357, 493.52, 81.4456, 480.23] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26839:380''
-      widget=False field=None struct_parent=32 | (1440, 0): page=3 subtype=Link flags=None
-      rect=[70.3457, 449.72, 81.4956, 436.24] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26841:381''
-      widget=False field=None struct_parent=33 | (1441, 0): page=3 subtype=Link flags=None
-      rect=[70.8767, 393.92, 81.5066, 380.63] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26847:384''
-      widget=False field=None struct_parent=34 | (1442, 0): page=3 subtype=Link flags=None
-      rect=[0.0, 362.12, 81.6976, 348.83] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26849:385''
-      widget=False field=None struct_parent=35 | (1443, 0): page=3 subtype=Link flags=None
-      rect=[71.2397, 350.12, 81.4796, 336.83] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26849:385''
-      widget=False field=None struct_parent=36 | (1444, 0): page=3 subtype=Link flags=None
-      rect=[70.8667, 306.32, 82.0566, 293.03] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26855:388''
-      widget=False field=None struct_parent=37 | (1445, 0): page=3 subtype=Link flags=None
-      rect=[70.9377, 262.52, 81.6376, 249.23] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26857:389''
-      widget=False field=None struct_parent=38 | (1446, 0): page=3 subtype=Link flags=None
-      rect=[0.0, 230.72, 81.6976, 217.43] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26861:391''
-      widget=False field=None struct_parent=39 | (1447, 0): page=3 subtype=Link flags=None
-      rect=[70.4918, 218.72, 81.7816, 205.43] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26861:391''
-      widget=False field=None struct_parent=40 | (1448, 0): page=3 subtype=Link flags=None
-      rect=[0.0, 186.92, 81.6976, 173.63] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26865:393''
-      widget=False field=None struct_parent=41 | (1449, 0): page=3 subtype=Link flags=None
-      rect=[0.0, 174.92, 81.6026, 161.63] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26865:393''
-      widget=False field=None struct_parent=42 | (1450, 0): page=3 subtype=Link flags=None
-      rect=[70.4558, 131.12, 81.4456, 117.83] action=''/GoTo'' dest=''USDS-Impact-Report-2024-draft-8.10.24.indd:.26863:392''
-      widget=False field=None struct_parent=43 | (1391, 0): page=5 subtype=Link flags=None
-      rect=[108.248, 564.68, 192.953, 552.08] action=''/URI'' dest=''https://www.irs.gov/pub/irs-pdf/i1040gi.pdf#page=107''
-      widget=False field=None struct_parent=46 | (1392, 0): page=5 subtype=Link flags=None
-      rect=[141.196, 418.88, 284.854, 406.28] action=''/URI'' dest=''https://www.usds.gov/projects/direct-file''
-      widget=False field=None struct_parent=47 | (1393, 0): page=5 subtype=Link flags=None
-      rect=[81.0876, 405.38, 114.191, 392.78] action=''/URI'' dest=''https://www.usds.gov/projects/direct-file''
-      widget=False field=None struct_parent=48 | (1394, 0): page=5 subtype=Link flags=None
-      rect=[379.83, 387.38, 439.781, 374.78] action=''/URI'' dest=''https://www.section508.gov/manage/section-508-assessment/''
-      widget=False field=None struct_parent=49 | (1384, 0): page=6 subtype=Link flags=None
-      rect=[149.087, 378.38, 274.591, 365.78] action=''/URI'' dest=''https://www.irs.gov/newsroom/irs-makes-direct-file-a-permanent-option-to-file-federal-tax-returns-expanded-access-for-more-taxpayers-planned-for-the-2025-filing-season''
-      widget=False field=None struct_parent=51 | (1385, 0): page=6 subtype=Link flags=None
-      rect=[81.1908, 364.88, 111.039, 352.28] action=''/URI'' dest=''https://www.irs.gov/newsroom/irs-makes-direct-file-a-permanent-option-to-file-federal-tax-returns-expanded-access-for-more-taxpayers-planned-for-the-2025-filing-season''
-      widget=False field=None struct_parent=52 | (1377, 0): page=8 subtype=Link flags=None
-      rect=[102.677, 460.89, 136.686, 448.37] action=''/URI'' dest=''http://SSA.gov''
-      widget=False field=None struct_parent=55 | (1399, 0): page=9 subtype=Link flags=None
-      rect=[179.759, 564.68, 266.551, 552.08] action=''/URI'' dest=''https://www.cdc.gov/museum/timeline/covid19.html''
-      widget=False field=None struct_parent=57 | (1400, 0): page=9 subtype=Link flags=None
-      rect=[81.1908, 551.18, 194.185, 538.58] action=''/URI'' dest=''https://www.cdc.gov/museum/timeline/covid19.html''
-      widget=False field=None struct_parent=58 | (1359, 0): page=10 subtype=Link flags=None
-      rect=[100.767, 289.164, 178.079, 276.644] action=''/URI'' dest=''http://USDS.gov/projects''
-      widget=False field=None struct_parent=60 | (1343, 0): page=12 subtype=Link flags=None
-      rect=[217.798, 93.9899, 253.223, 81.47] action=''/URI'' dest=''http://CMS.gov''
-      widget=False field=None struct_parent=63 | (1338, 0): page=13 subtype=Link flags=None
-      rect=[379.235, 249.64, 478.214, 237.04] action=''/URI'' dest=''https://www.whitehouse.gov/formula/''
-      widget=False field=None struct_parent=65 | (1304, 0): page=17 subtype=Link flags=None
-      rect=[80.4324, 343.21, 149.064, 330.736] action=''/URI'' dest=''https://www.performance.gov/cx/life-experiences/having-a-child-and-early-childhood/''
-      widget=False field=None struct_parent=70 | (1280, 0): page=19 subtype=Link flags=None
-      rect=[82.9945, 85.032, 278.344, 75.016] action=''/URI'' dest=''https://www.cms.gov/newsroom/fact-sheets/marketplace-2024-open-enrollment-period-report-final-national-snapshot''
-      widget=False field=None struct_parent=73 | (1281, 0): page=19 subtype=Link flags=None
-      rect=[76.0828, 75.4319, 279.603, 65.416] action=''/URI'' dest=''https://www.cms.gov/newsroom/fact-sheets/marketplace-2024-open-enrollment-period-report-final-national-snapshot''
-      widget=False field=None struct_parent=74 | (1256, 0): page=20 subtype=Link flags=None
-      rect=[493.467, 429.14, 532.074, 416.54] action=''/URI'' dest=''https://www.whitehouse.gov/briefing-room/statements-releases/2023/07/11/fact-sheet-vice-president-harris-announces-actions-to-lower-child-care-costs-and-support-child-care-providers/''
-      widget=False field=None struct_parent=79 | (1257, 0): page=20 subtype=Link flags=None
-      rect=[347.878, 415.64, 438.292, 403.04] action=''/URI'' dest=''https://www.whitehouse.gov/briefing-room/statements-releases/2023/07/11/fact-sheet-vice-president-harris-announces-actions-to-lower-child-care-costs-and-support-child-care-providers/''
-      widget=False field=None struct_parent=80 | (1258, 0): page=20 subtype=Link flags=None
-      rect=[237.954, 391.34, 277.365, 378.74] action=''/URI'' dest=''https://childcareta.acf.hhs.gov/creating-family-friendly-child-care-assistance-application?guestaccesstoken=NE5x%2BKGTKsFp9EzK%2F3nkSmYyKq1ztYwcTboI90Z1FcI%3D&docid=2_192c704b9228b4e2abf1ff42bdbf72da7&rev=1''
-      widget=False field=None struct_parent=76 | (1259, 0): page=20 subtype=Link flags=None
-      rect=[82.1308, 377.84, 284.21, 365.24] action=''/URI'' dest=''https://childcareta.acf.hhs.gov/creating-family-friendly-child-care-assistance-application?guestaccesstoken=NE5x%2BKGTKsFp9EzK%2F3nkSmYyKq1ztYwcTboI90Z1FcI%3D&docid=2_192c704b9228b4e2abf1ff42bdbf72da7&rev=1''
-      widget=False field=None struct_parent=77 | (1260, 0): page=20 subtype=Link flags=None
-      rect=[81.8824, 364.34, 130.198, 351.74] action=''/URI'' dest=''https://childcareta.acf.hhs.gov/creating-family-friendly-child-care-assistance-application?guestaccesstoken=NE5x%2BKGTKsFp9EzK%2F3nkSmYyKq1ztYwcTboI90Z1FcI%3D&docid=2_192c704b9228b4e2abf1ff42bdbf72da7&rev=1''
-      widget=False field=None struct_parent=78 | (1313, 0): page=23 subtype=Link flags=None
-      rect=[-2.0, 175.52, 614.0, 136.96] action=''/URI'' dest=''https://www.usds.gov/impact-report/2024/''
-      widget=False field=None struct_parent=None | (1314, 0): page=23 subtype=Link
-      flags=None rect=[260.328, 125.006, 352.672, 79.0] action=''/URI'' dest=''https://www.usds.gov/impact-report/2024/''
-      widget=False field=None struct_parent=83'
-    LinkStructureCount: 48
-    ExternalLinkAnnotationCount: 22
-    InternalLinkAnnotationCount: 40
-    AnnotationPagesWithLinks: 12
-    HidesAnnotationTest: Pass
-    HidesAnnotationIssues: ''
-    NestedAltTextTest: Pass
-    NestedAltTextIssues: ''
-    HeadingsTest: Warn
-    HeadingCount: 0
-    HeadingSequence: ''
-    HeadingIssues: No headings found in tagged document
-    ListsTest: Pass
-    ListCount: 24
-    InvalidListItemParents: ''
-    InvalidListChildren: ''
-    MalformedListNodes: ''
-    TablesTest: NotApplicable
-    TableCount: 0
-    InvalidTRParents: ''
-    InvalidCellParents: ''
-    TablesWithoutHeaders: ''
-    IrregularTables: ''
-    FiguresAltTextTest: Pass
-    FiguresAltTextIssues: ''
-    Exempt: false
-    Date: '2024-08-12 21:18:03+00:00'
-    hasTitle: true
-    hasDisplayDocTitle: false
-    hasLang: true
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: false
-    hasXmp: true
-    PDFVersion: '1.6'
-    Creator: Adobe InDesign 18.4 (Macintosh)
-    Producer: Adobe PDF Library 17.0
-    Title: United States Digital Service 2024 Impact Report
-    Author: United States Digital Service
-    Subject: null
-    Keywords: null
-    Description: null
-    Pages: 23
-    Words: 6960
-    Images: 16
-    fonts: 9
-    numTxtObjects: 740
-    DocCategory: Report
-  errors:
-  - No module named 'simpla11ypdf'
+  status: pending
+  report: null
+  errors: []
   analyses:
     original:
       status: analysed
@@ -416989,13 +416783,13 @@
       - 'title, no bookmarks and more than 20 pages, headings-none, annotations-tagging-fail, '
       analysed_at: '2026-07-06T14:31:11.381958+00:00'
     bloom:
-      status: error
+      status: pending
       report: null
-      errors:
-      - No module named 'simpla11ypdf'
-      analysed_at: '2026-07-08T12:57:10.682555+00:00'
+      errors: []
+      analysed_at: null
   notes: What happens to the notes?
   link_text: Download thefull report (PDF)
+  file_size_bytes: 1216179
 - url: https://www.usds.gov/resources/USDS-Impact-Report-2020.pdf
   md5: 52bf1b287e0bd2990ecb4bfb73ba0b1a
   file_hash: d54d316dfdbed3c606506498d79a6f444a94d6c0a1cd6c8728189734af5b03ec
@@ -417339,99 +417133,9 @@
   filename: USDS-Overview.pdf
   site: usds.gov
   crawled_at: '2026-07-06T14:28:46.963982+00:00'
-  status: error
-  report:
-    Site: usds.gov
-    File: USDS-Overview.pdf
-    Accessible: false
-    TotallyInaccessible: false
-    BrokenFile: false
-    TaggedTest: Pass
-    EmptyTextTest: Pass
-    ProtectedTest: Pass
-    TitleTest: Fail
-    LanguageTest: Pass
-    BookmarksTest: Pass
-    ImageAltTextTest: Fail
-    TaggedContentTest: Pass
-    UntaggedContentCount: 0
-    UntaggedContentSummary: ''
-    UntaggedWhitespaceContentCount: 0
-    UntaggedWhitespaceContentSummary: ''
-    FormsTest: NotApplicable
-    FormFieldCount: 0
-    FormFieldSummary: null
-    FieldsWithoutDescription: ''
-    TaggedFormFieldsTest: NotApplicable
-    TaggedFormFieldIssues: ''
-    AnnotationsFound: true
-    AnnotationCount: 4
-    AnnotationSubtypeCounts: Link=4
-    LinkAnnotationCount: 4
-    WidgetAnnotationCount: 0
-    TaggedAnnotationsTest: Fail
-    TaggedAnnotationIssues: '(279, 0): page=1 dest=''mailto:USDS%40omb.eop.gov?subject='':
-      link annotation has no /StructParent | (3, 0): page=2 dest=''http://www.usds.gov'':
-      link annotation has no /StructParent'
-    AnnotationSummary: '(278, 0): page=1 subtype=Link flags=None rect=[44.08, 762.32,
-      138.08, 695.32] action=''/URI'' dest=''https://www.usds.gov/'' widget=False
-      field=None struct_parent=1 | (279, 0): page=1 subtype=Link flags=None rect=[49.0,
-      52.4, 403.04, -2.0] action=''/URI'' dest=''mailto:USDS%40omb.eop.gov?subject=''
-      widget=False field=None struct_parent=None | (26, 0): page=2 subtype=Link flags=None
-      rect=[501.125, 760.05, 573.375, 715.1] action=''/URI'' dest=''http://www.usds.gov''
-      widget=False field=None struct_parent=3 | (3, 0): page=2 subtype=Link flags=None
-      rect=[49.0, 52.4, 403.04, -2.0] action=''/URI'' dest=''http://www.usds.gov''
-      widget=False field=None struct_parent=None'
-    LinkStructureCount: 2
-    ExternalLinkAnnotationCount: 4
-    InternalLinkAnnotationCount: 0
-    AnnotationPagesWithLinks: 2
-    HidesAnnotationTest: Pass
-    HidesAnnotationIssues: ''
-    NestedAltTextTest: NotApplicable
-    NestedAltTextIssues: ''
-    HeadingsTest: Warn
-    HeadingCount: 0
-    HeadingSequence: ''
-    HeadingIssues: No headings found in tagged document
-    ListsTest: Pass
-    ListCount: 1
-    InvalidListItemParents: ''
-    InvalidListChildren: ''
-    MalformedListNodes: ''
-    TablesTest: NotApplicable
-    TableCount: 0
-    InvalidTRParents: ''
-    InvalidCellParents: ''
-    TablesWithoutHeaders: ''
-    IrregularTables: ''
-    FiguresAltTextTest: Fail
-    FiguresAltTextIssues: Figures missing alt text (count=2)
-    Exempt: false
-    Date: '2023-04-05 21:07:12+00:00'
-    hasTitle: false
-    hasDisplayDocTitle: null
-    hasLang: true
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: false
-    hasXmp: true
-    PDFVersion: '1.4'
-    Creator: Adobe InDesign 15.1 (Macintosh)
-    Producer: Adobe PDF Library 15.0
-    Title: null
-    Author: null
-    Subject: null
-    Keywords: null
-    Description: null
-    Pages: 2
-    Words: 645
-    Images: 2
-    fonts: 6
-    numTxtObjects: 68
-  errors:
-  - No module named 'simpla11ypdf'
+  status: pending
+  report: null
+  errors: []
   analyses:
     original:
       status: analysed
@@ -417529,13 +417233,13 @@
       - 'title, figures missing alt text (count=2), headings-none, annotations-tagging-fail, '
       analysed_at: '2026-07-06T14:31:42.187405+00:00'
     bloom:
-      status: error
+      status: pending
       report: null
-      errors:
-      - No module named 'simpla11ypdf'
-      analysed_at: '2026-07-08T12:57:47.789928+00:00'
+      errors: []
+      analysed_at: null
   notes: What happens to the notes?
   link_text: Press sheet [PDF, 2 pages]
+  file_size_bytes: 124878
 - url: https://www.usds.gov/assets/files/USDS-Press-Sheet.pdf
   md5: a8a638f3ef507207551cf42efdab5daa
   file_hash: 4ddeb10122c2821c83bed1fe62253e294140e61dc447f789c4fff4825bdb40aa
@@ -418699,10 +418403,9 @@
   filename: fac_c_digital_services_05_12_18.pdf
   site: usds.gov
   crawled_at: '2026-07-06T15:29:05.161336+00:00'
-  status: error
+  status: pending
   report: null
-  errors:
-  - No module named 'simpla11ypdf'
+  errors: []
   analyses:
     original:
       status: pending
@@ -418710,23 +418413,22 @@
       errors: []
       analysed_at: null
     bloom:
-      status: error
+      status: pending
       report: null
-      errors:
-      - No module named 'simpla11ypdf'
-      analysed_at: '2026-07-08T12:59:19.898231+00:00'
+      errors: []
+      analysed_at: null
   notes: What happens to the notes?
   link_text: May 2018 memo
+  file_size_bytes: 207129
 - url: https://www.irs.gov/pub/irs-pdf/i1040gi.pdf
   md5: 893c14b1fac3150d23866380a91f6016
   file_hash: 482e9c487c608f1bbeaceef35bc3c0933e8b35443cfff447e4279d590468364a
   filename: i1040gi.pdf
   site: usds.gov
   crawled_at: '2026-07-06T15:29:05.173452+00:00'
-  status: error
+  status: pending
   report: null
-  errors:
-  - No module named 'simpla11ypdf'
+  errors: []
   analyses:
     original:
       status: pending
@@ -418734,13 +418436,13 @@
       errors: []
       analysed_at: null
     bloom:
-      status: error
+      status: pending
       report: null
-      errors:
-      - No module named 'simpla11ypdf'
-      analysed_at: '2026-07-08T12:59:38.222890+00:00'
+      errors: []
+      analysed_at: null
   notes: What happens to the notes?
   link_text: nine hours and $150
+  file_size_bytes: 4434643
 - url: https://www.energy.gov/documents/10-cfr-1021-nofr-fed-reg-2020-12-04pdf
   md5: 0089e2c1edfb09436c9f5f60ae912394
   file_hash: 9fc0962ab8f0149202fb66f840137b73ba31fe07efc865b87e2ff48bae0550cf
