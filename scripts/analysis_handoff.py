@@ -40,21 +40,21 @@ MAX_PAGES = 1_000_000
 _HASH_LENGTHS = {"md5": 32, "sha256": 64}
 
 
-def _read_json(path: Path) -> Any:
+def read_json(path: Path) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def _write_json(path: Path, value: Any) -> None:
+def write_json(path: Path, value: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 def _load_scope(args: argparse.Namespace) -> tuple[Dict[str, Any], Dict[str, Any]]:
-    request = validate_request(_read_json(Path(args.request)))
-    return request, validate_work_snapshot(_read_json(Path(args.work)), request)
+    request = validate_request(read_json(Path(args.request)))
+    return request, validate_work_snapshot(read_json(Path(args.work)), request)
 
 
-def _handoff_file(root: Path, name: str, *, required: bool = True) -> Optional[Path]:
+def handoff_file(root: Path, name: str, *, required: bool = True) -> Optional[Path]:
     """Return a regular, reasonably sized handoff file."""
     path = root / name
     if not path.exists() and not path.is_symlink():
@@ -85,7 +85,7 @@ def export_command(args: argparse.Namespace) -> int:
 
     pages_crawled = None
     try:
-        pages = _read_json(site_dir / PAGES_NAME)
+        pages = read_json(site_dir / PAGES_NAME)
         if isinstance(pages, list):
             pages_crawled = len(pages)
     except (OSError, ValueError):
@@ -97,7 +97,7 @@ def export_command(args: argparse.Namespace) -> int:
             if (site_dir / item["filename"]).is_file()
         }
     )
-    _write_json(
+    write_json(
         output / INPUTS_NAME,
         {
             "schema_version": SCHEMA_VERSION,
@@ -137,9 +137,9 @@ def restore_command(args: argparse.Namespace) -> int:
     request, snapshot = _load_scope(args)
     root = Path(args.handoff_dir)
     # merge-results reads this file later and copies only this scan's documents.
-    _handoff_file(root, MANIFEST_NAME)
-    _handoff_file(root, INPUTS_NAME)
-    inputs = _read_json(root / INPUTS_NAME)
+    handoff_file(root, MANIFEST_NAME)
+    handoff_file(root, INPUTS_NAME)
+    inputs = read_json(root / INPUTS_NAME)
     if not isinstance(inputs, dict) or inputs.get("schema_version") != SCHEMA_VERSION:
         raise LifecycleError("analysis handoff has an unsupported schema")
     if inputs.get("scan_id") != scan_id_for_request(request):
@@ -164,17 +164,17 @@ def restore_command(args: argparse.Namespace) -> int:
         (site_dir / name).touch()
     if pages is not None:
         # Later steps only count these records.
-        _write_json(site_dir / PAGES_NAME, [None] * pages)
-    csv_path = _handoff_file(root, CSV_NAME, required=False)
+        write_json(site_dir / PAGES_NAME, [None] * pages)
+    csv_path = handoff_file(root, CSV_NAME, required=False)
     if csv_path is not None:
         shutil.copyfile(csv_path, site_dir / CSV_NAME)
 
-    refetch_path = _handoff_file(root, REFETCH_NAME, required=False)
+    refetch_path = handoff_file(root, REFETCH_NAME, required=False)
     observations = _valid_observations(
-        _read_json(refetch_path) if refetch_path else {},
+        read_json(refetch_path) if refetch_path else {},
         {item["url"] for item in snapshot["items"]},
     )
-    _write_json(Path(args.observations), {"observations": observations})
+    write_json(Path(args.observations), {"observations": observations})
     print(f"Restored handoff for {inputs['scan_id']}: {len(remaining)} input(s) remain.")
     return 0
 

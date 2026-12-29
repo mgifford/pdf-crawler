@@ -4,6 +4,7 @@ crawled_files/
 # Runtime scan metadata (temporary CI artifacts)
 scan-meta/
 handoff/
+crawl-handoff/
 
 # Python virtual environments
 env/
