@@ -1,11 +1,11 @@
 [
   {
-    "date": "2026-12-29T16:52:29.214372+00:00",
+    "date": "2026-12-29T16:56:45.564212+00:00",
     "site": "volstate.edu",
     "crawl_url": "https://www.volstate.edu/about-us",
-    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52567202021",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52568521817",
     "issue_url": "https://github.com/mgifford/pdf-crawler/issues/245",
-    "archive_file": "2026-12-29_16-52-29-214_volstate.edu.html",
+    "archive_file": "2026-12-29_16-56-45-564_volstate.edu.html",
     "total": 10,
     "analysed": 8,
     "accessible": 6,

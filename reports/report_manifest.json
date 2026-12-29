@@ -1,73 +1,73 @@
 {
   "schema_version": 1,
   "report_id": "issue-245-crawl-52554073732",
-  "generated_at": "2026-12-29T16:52:29.214372+00:00",
+  "generated_at": "2026-12-29T16:56:45.564212+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 63099300,
-      "sha256": "b76116474f52d593a0925d7045c6e4876cca3e605afdefee90e8c36ef917dc8b"
+      "size_bytes": 63099296,
+      "sha256": "3beb025e7537dbe065ccf52b601f5ea99f379a2bf38b16e818ef39842faa193b"
     },
     {
-      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu.html",
-      "size_bytes": 154071,
-      "sha256": "88ae1e709c8966dcee4ba5898a79b0d64dc1345e3739fd2ea4ca767527804043"
+      "path": "docs/reports/2026-12-29_16-56-45-564_volstate.edu.html",
+      "size_bytes": 154067,
+      "sha256": "9a41d946deb62d362f7f4bee948b9f576952fb78048040b64f2a0e00e10f7601"
     },
     {
-      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/20261229-165229-volstate.edu_bundle.zip",
+      "path": "docs/reports/2026-12-29_16-56-45-564_volstate.edu/20261229-165645-volstate.edu_bundle.zip",
       "size_bytes": 40257,
-      "sha256": "2497f2a1bb28b3ea297c7c3f957c38ad207ddc6073679d85c95540a20ce363d3"
+      "sha256": "66ca39d0aaa3c2c669cec30fa0019be08da9965b92c24206aca95f97c8f60e40"
     },
     {
-      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/20261229-165229-volstate.edu_crawled_urls.csv",
+      "path": "docs/reports/2026-12-29_16-56-45-564_volstate.edu/20261229-165645-volstate.edu_crawled_urls.csv",
       "size_bytes": 18,
       "sha256": "10e7af138eedbf36017bf03615a27c9fd2cceaff095a0c79629d1780518e66dc"
     },
     {
-      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/20261229-165229-volstate.edu_manifest.yaml",
+      "path": "docs/reports/2026-12-29_16-56-45-564_volstate.edu/20261229-165645-volstate.edu_manifest.yaml",
       "size_bytes": 108047,
       "sha256": "946936b824af7a33c3eadcc91c54fdbade4498c2fa690208c142bf53f69c643b"
     },
     {
-      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/20261229-165229-volstate.edu_report.csv",
+      "path": "docs/reports/2026-12-29_16-56-45-564_volstate.edu/20261229-165645-volstate.edu_report.csv",
       "size_bytes": 5084,
       "sha256": "ca3e34f360ec0d8e5d0b44a14512e6d9cd231a6ed9f42ce49dd0cd073abf1dee"
     },
     {
-      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/20261229-165229-volstate.edu_report.json",
-      "size_bytes": 110097,
-      "sha256": "522cef880e28a78c164e7f54115be49454b5316a11af031c36446e93764a68bf"
+      "path": "docs/reports/2026-12-29_16-56-45-564_volstate.edu/20261229-165645-volstate.edu_report.json",
+      "size_bytes": 110093,
+      "sha256": "fb6ae1af8570619c7733075ca11f175ea256f8809bd688a344e46028416cb329"
     },
     {
-      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/20261229-165229-volstate.edu_report_structured.json",
-      "size_bytes": 94023,
-      "sha256": "21aaa0ad389d18c061ba19b8a542d2f926e0c109044f856eeaa43cab11877533"
+      "path": "docs/reports/2026-12-29_16-56-45-564_volstate.edu/20261229-165645-volstate.edu_report_structured.json",
+      "size_bytes": 94019,
+      "sha256": "04a2fea1de8580b610a2da3deb328fe9801705dae3fb8270fbfdcbbd462d7268"
     },
     {
-      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/crawled_urls.csv",
+      "path": "docs/reports/2026-12-29_16-56-45-564_volstate.edu/crawled_urls.csv",
       "size_bytes": 17,
       "sha256": "614d1dc87518be68d409df8641462b4c6e9f24296d1bd72dd149b14737f7ae37"
     },
     {
-      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/manifest.yaml",
+      "path": "docs/reports/2026-12-29_16-56-45-564_volstate.edu/manifest.yaml",
       "size_bytes": 108047,
       "sha256": "946936b824af7a33c3eadcc91c54fdbade4498c2fa690208c142bf53f69c643b"
     },
     {
-      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/report.csv",
+      "path": "docs/reports/2026-12-29_16-56-45-564_volstate.edu/report.csv",
       "size_bytes": 5084,
       "sha256": "ca3e34f360ec0d8e5d0b44a14512e6d9cd231a6ed9f42ce49dd0cd073abf1dee"
     },
     {
-      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/report.json",
-      "size_bytes": 110097,
-      "sha256": "522cef880e28a78c164e7f54115be49454b5316a11af031c36446e93764a68bf"
+      "path": "docs/reports/2026-12-29_16-56-45-564_volstate.edu/report.json",
+      "size_bytes": 110093,
+      "sha256": "fb6ae1af8570619c7733075ca11f175ea256f8809bd688a344e46028416cb329"
     },
     {
-      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/report_structured.json",
-      "size_bytes": 94023,
-      "sha256": "21aaa0ad389d18c061ba19b8a542d2f926e0c109044f856eeaa43cab11877533"
+      "path": "docs/reports/2026-12-29_16-56-45-564_volstate.edu/report_structured.json",
+      "size_bytes": 94019,
+      "sha256": "04a2fea1de8580b610a2da3deb328fe9801705dae3fb8270fbfdcbbd462d7268"
     },
     {
       "path": "reports/report.csv",
@@ -76,20 +76,20 @@
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 62949774,
-      "sha256": "f89cbaed257d4a3ead551f53ce9e3d4f856e17313d4f8cac63a73b2c233e4884"
+      "size_bytes": 62949770,
+      "sha256": "9ab2046a1dc45d7671f11c1d93d1ecc71664e43a867c758a6de9335a0686dc47"
     },
     {
       "path": "reports/report.md",
       "size_bytes": 6039568,
-      "sha256": "678b1d53a7e82e8ade4cb032d0051503010b37e921d285df403b800f1b05d694"
+      "sha256": "6dce53ed07cef3aab5d3df020f4f99a58e988a7b32b05f81e45acb7fe52ba78d"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 85526615,
-      "sha256": "99081a0d8efca064fb62c3cbbfbad6c3cdcad96c8f42838903e35ace9857dc4f"
+      "size_bytes": 85526611,
+      "sha256": "41aed5bc028572109fb39cec8b7447819e7356d11724631fb48fd2c135d68906"
     }
   ],
   "file_count": 17,
-  "total_bytes": 229184476
+  "total_bytes": 229184444
 }

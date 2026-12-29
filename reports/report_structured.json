@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:52:29.214372+00:00",
+  "generated_at": "2026-12-29T16:56:45.564212+00:00",
   "summary": {
     "total_files": 33751,
     "analysed": 7410,
@@ -2623475,7 +2623475,7 @@
   "schema_version": 2,
   "coverage": {
     "schema_version": 1,
-    "generated_at": "2026-12-29T16:52:29.236553+00:00",
+    "generated_at": "2026-12-29T16:56:45.582330+00:00",
     "scan_id": "issue-245-crawl-52554073732",
     "issue_number": 245,
     "scope": {
@@ -2623525,10 +2623525,10 @@
       "unknown": 2
     },
     "state": {
-      "status": "retry_scheduled",
-      "revision": 17,
-      "attempt": 4,
-      "updated_at": "2026-12-29T16:49:44.307166+00:00"
+      "status": "in_progress",
+      "revision": 19,
+      "attempt": 5,
+      "updated_at": "2026-12-29T16:56:34.930030+00:00"
     },
     "publication": {
       "status": "published",
