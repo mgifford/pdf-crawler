@@ -3970,3 +3970,82 @@ def test_manifest_upsert_entry_updates_link_text_on_existing(tmp_path):
         [entry], "https://a.com/doc.pdf", p, "a.com", link_text="New Text"
     )
     assert entries[0].get("link_text") == "New Text"
+
+
+# ---------------------------------------------------------------------------
+# Batched manifest saves
+# ---------------------------------------------------------------------------
+
+def _run_batched(tmp_path, monkeypatch, analyse, count=3, **kwargs):
+    """Run main() on *count* files with *analyse* as the checker."""
+    import pdf_analyser
+    from manifest import save_manifest
+
+    entries = [
+        _pending_entry(f"https://a.com/{i}.pdf", "a.com", tmp_path)
+        for i in range(count)
+    ]
+    manifest_path = tmp_path / "manifest.yaml"
+    save_manifest(entries, manifest_path)
+    saves = []
+
+    def counting_save(data, path):
+        saves.append(sum(e["status"] == "analysed" for e in data))
+        save_manifest(data, path)
+
+    monkeypatch.setattr(pdf_analyser, "save_manifest", counting_save)
+    monkeypatch.setattr(pdf_analyser, "_analyse_with_process_timeout", analyse)
+    try:
+        analyser_main(
+            manifest_path=str(manifest_path), crawled_dir=str(tmp_path), **kwargs
+        )
+    except KeyboardInterrupt:
+        pass
+    return manifest_path, saves
+
+
+def test_manifest_is_saved_once_for_a_short_run(tmp_path, monkeypatch):
+    _, saves = _run_batched(tmp_path, monkeypatch, lambda *a: {"Accessible": True})
+    assert saves == [3]
+    assert not list((tmp_path / "a.com").glob("*.pdf"))
+
+
+def test_manifest_is_saved_when_the_interval_passes(tmp_path, monkeypatch):
+    import pdf_analyser
+    monkeypatch.setattr(pdf_analyser, "SAVE_INTERVAL_SECONDS", 0)
+    _, saves = _run_batched(tmp_path, monkeypatch, lambda *a: {"Accessible": True})
+    assert saves == [1, 2, 3]
+
+
+def test_interrupted_analysis_keeps_finished_results(tmp_path, monkeypatch):
+    from manifest import load_manifest
+
+    def analyse(path, *args):
+        if path.endswith("2.pdf"):
+            raise KeyboardInterrupt
+        return {"Accessible": True}
+
+    manifest_path, saves = _run_batched(tmp_path, monkeypatch, analyse)
+    assert saves == [2]
+    statuses = [e["status"] for e in load_manifest(manifest_path)]
+    assert statuses == ["analysed", "analysed", "pending"]
+    # Only the file without a saved result is still there to retry.
+    assert [p.name for p in (tmp_path / "a.com").glob("*.pdf")] == ["2.pdf"]
+
+
+def test_files_are_kept_until_their_results_are_saved(tmp_path, monkeypatch):
+    present = []
+
+    def analyse(path, *args):
+        present.append(len(list(Path(path).parent.glob("*.pdf"))))
+        return {"Accessible": True}
+
+    _run_batched(tmp_path, monkeypatch, analyse)
+    assert present == [3, 3, 3]
+
+
+def test_no_save_when_nothing_was_analysed(tmp_path, monkeypatch):
+    _, saves = _run_batched(
+        tmp_path, monkeypatch, lambda *a: {"Accessible": True}, max_files=0
+    )
+    assert saves == []

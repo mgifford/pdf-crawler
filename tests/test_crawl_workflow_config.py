@@ -169,3 +169,13 @@ def test_cancellation_notice_covers_every_job():
     for name in ("prepare", "crawl", "publish"):
         assert name in job["needs"]
         assert f"needs.{name}.result == 'cancelled'" in job["if"]
+
+
+def test_publish_checks_out_only_the_latest_commit():
+    assert _steps("publish")["Checkout repository"]["with"]["fetch-depth"] == 1
+
+
+def test_crawl_stats_use_the_shared_manifest_reader():
+    run = _steps("publish")["Collect crawl completion stats"]["run"]
+    assert "from manifest import load_manifest" in run
+    assert "yaml.safe_load" not in run

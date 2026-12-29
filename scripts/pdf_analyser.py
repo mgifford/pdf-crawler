@@ -73,6 +73,9 @@ from pdf_checks.alt_text import check_nested_alt_text, check_hides_annotation
 # the simplified monitoring requirements under Commission Decision 2018/1524.
 DEADLINE_DATE_STR = "2018-09-23T00:00:00+02:00"
 
+# Longest time main() holds finished results before saving them to the manifest.
+SAVE_INTERVAL_SECONDS = 120
+
 # Path where main() writes the stale entry count after each run, so that the
 # calling workflow can check it without parsing stdout.
 STALE_COUNT_FILE = "/tmp/pdf_analyser_stale.txt"
@@ -1052,241 +1055,253 @@ def main(
     now_utc = datetime.now(timezone.utc)
     t_run_start = time.monotonic()
 
-    for entry in pending:
-        # Check the total wall-clock budget before starting each new file.
-        if total_timeout is not None:
-            elapsed_total = time.monotonic() - t_run_start
-            if elapsed_total >= total_timeout:
+    # Saving rewrites the whole manifest, so results are saved in batches.  A
+    # local file is deleted only once its result is saved, so work lost to an
+    # interruption can be repeated.
+    analysed_files: List[Path] = []
+    last_save = time.monotonic()
+
+    def save_results() -> None:
+        nonlocal last_save
+        if not analysed_files:
+            return
+        save_manifest(entries, manifest_path)
+        if not keep_files:
+            for path in analysed_files:
+                try:
+                    path.unlink()
+                    print(f"    → Deleted local file: {path}")
+                except OSError as exc:
+                    print(f"    → Could not delete {path}: {exc}")
+        analysed_files.clear()
+        last_save = time.monotonic()
+
+    def checkpoint(path: Path) -> None:
+        analysed_files.append(path)
+        if time.monotonic() - last_save >= SAVE_INTERVAL_SECONDS:
+            save_results()
+
+    try:
+        for entry in pending:
+            # Check the total wall-clock budget before starting each new file.
+            if total_timeout is not None:
+                elapsed_total = time.monotonic() - t_run_start
+                if elapsed_total >= total_timeout:
+                    print(
+                        f"  STOP: total time budget of {total_timeout}s exceeded "
+                        f"({elapsed_total:.0f}s elapsed). "
+                        "Remaining pending entries will be processed in the next run."
+                    )
+                    break
+
+            url = entry["url"]
+            site = entry.get("site", "")
+            filename = entry.get("filename", "")
+            crawled_at = entry.get("crawled_at", "")
+            local_path = Path(crawled_dir) / site / filename
+
+            # A file waiting for deletion has been used, so treat it as gone.
+            if local_path in analysed_files or not local_path.exists():
+                crawled_dt = _parse_crawled_at(crawled_at)
+                age_str = ""
+                if crawled_dt:
+                    age = now_utc - crawled_dt
+                    age_days = age.total_seconds() / 86400
+                    if age_days < 1:
+                        age_str = f" (crawled {age_days:.1f} day(s) ago at {crawled_at})"
+                    else:
+                        age_str = f" (crawled {int(age_days)} day(s) ago at {crawled_at})"
+                else:
+                    age_str = f" (crawled_at: {crawled_at!r})" if crawled_at else ""
+
+                # Decide whether this is a stale entry (older than max_age_days).
+                is_stale = (
+                    max_age_days is not None
+                    and crawled_dt is not None
+                    and (now_utc - crawled_dt).total_seconds() / 86400 > max_age_days
+                )
+
+                if is_stale:
+                    print(
+                        f"  SKIP (stale – file not found): {local_path}{age_str}\n"
+                        f"    → This pending entry is older than {max_age_days} day(s) and "
+                        "its file is no longer on disk.\n"
+                        "    → It remains pending: a missing input is not an analysis error."
+                    )
+                else:
+                    print(
+                        f"  SKIP (file not found): {local_path}{age_str}\n"
+                        f"    → The file is listed as pending in the manifest but is not "
+                        "present on disk.\n"
+                        "    → It remains pending; this is a missing input, not an "
+                        "accessibility result or an analysis failure."
+                    )
+                missing_inputs.append(
+                    {
+                        "url": url,
+                        "site": site,
+                        "filename": filename,
+                        "crawled_at": crawled_at,
+                        "stale": is_stale,
+                    }
+                )
+                file_not_found_count += 1
+                if is_stale:
+                    stale_count += 1
+                continue
+
+            # Skip non-PDF files – pikepdf can only analyse PDF documents.
+            if local_path.suffix.lower() != ".pdf":
+                ext = local_path.suffix or "(no extension)"
+                print(f"  SKIP (not a PDF – {ext}): {url}")
+                entries = mark_error(
+                    entries,
+                    url,
+                    [f"Not a PDF file: {ext}"],
+                    crawler_version=crawler_version,
+                    error_kind="unsupported_file_type",
+                    profile_fingerprint=profile_fingerprint,
+                )
+                checkpoint(local_path)
+                skipped_count += 1
+                continue
+
+            # Skip files that exceed the size limit.
+            file_size_bytes = local_path.stat().st_size
+            file_size_mb = file_size_bytes / (1024 * 1024)
+            if file_size_mb > max_file_size_mb:
                 print(
-                    f"  STOP: total time budget of {total_timeout}s exceeded "
-                    f"({elapsed_total:.0f}s elapsed). "
-                    "Remaining pending entries will be processed in the next run."
+                    f"  SKIP (file too large – {file_size_mb:.1f} MB > {max_file_size_mb:.0f} MB limit): {url}"
+                )
+                entries = mark_error(
+                    entries,
+                    url,
+                    [f"File too large to analyse: {file_size_mb:.1f} MB (limit: {max_file_size_mb:.0f} MB)"],
+                    crawler_version=crawler_version,
+                    error_kind="oversized_file",
+                    profile_fingerprint=profile_fingerprint,
+                )
+                checkpoint(local_path)
+                skipped_count += 1
+                continue
+
+            # Enforce the per-run file analysis limit.
+            if max_files is not None and files_analysed_count >= max_files:
+                print(
+                    f"  STOP: reached the --max-files limit of {max_files} "
+                    f"analysed file(s). Remaining pending entries will be "
+                    "processed in the next run."
                 )
                 break
 
-        url = entry["url"]
-        site = entry.get("site", "")
-        filename = entry.get("filename", "")
-        crawled_at = entry.get("crawled_at", "")
-        local_path = Path(crawled_dir) / site / filename
+            print(f"  Checking: {url}")
+            print(f"    File: {local_path}  [{file_size_mb:.2f} MB]")
+            t_start = time.monotonic()
 
-        if not local_path.exists():
-            crawled_dt = _parse_crawled_at(crawled_at)
-            age_str = ""
-            if crawled_dt:
-                age = now_utc - crawled_dt
-                age_days = age.total_seconds() / 86400
-                if age_days < 1:
-                    age_str = f" (crawled {age_days:.1f} day(s) ago at {crawled_at})"
-                else:
-                    age_str = f" (crawled {int(age_days)} day(s) ago at {crawled_at})"
-            else:
-                age_str = f" (crawled_at: {crawled_at!r})" if crawled_at else ""
-
-            # Decide whether this is a stale entry (older than max_age_days).
-            is_stale = (
-                max_age_days is not None
-                and crawled_dt is not None
-                and (now_utc - crawled_dt).total_seconds() / 86400 > max_age_days
-            )
-
-            if is_stale:
-                print(
-                    f"  SKIP (stale – file not found): {local_path}{age_str}\n"
-                    f"    → This pending entry is older than {max_age_days} day(s) and "
-                    "its file is no longer on disk.\n"
-                    "    → It remains pending: a missing input is not an analysis error."
-                )
-            else:
-                print(
-                    f"  SKIP (file not found): {local_path}{age_str}\n"
-                    f"    → The file is listed as pending in the manifest but is not "
-                    "present on disk.\n"
-                    "    → It remains pending; this is a missing input, not an "
-                    "accessibility result or an analysis failure."
-                )
-            missing_inputs.append(
-                {
-                    "url": url,
-                    "site": site,
-                    "filename": filename,
-                    "crawled_at": crawled_at,
-                    "stale": is_stale,
-                }
-            )
-            file_not_found_count += 1
-            if is_stale:
-                stale_count += 1
-            continue
-
-        # Skip non-PDF files – pikepdf can only analyse PDF documents.
-        if local_path.suffix.lower() != ".pdf":
-            ext = local_path.suffix or "(no extension)"
-            print(f"  SKIP (not a PDF – {ext}): {url}")
-            entries = mark_error(
-                entries,
-                url,
-                [f"Not a PDF file: {ext}"],
-                crawler_version=crawler_version,
-                error_kind="unsupported_file_type",
-                profile_fingerprint=profile_fingerprint,
-            )
-            save_manifest(entries, manifest_path)
-            if not keep_files:
-                try:
-                    local_path.unlink()
-                    print(f"    → Deleted local file: {local_path}")
-                except OSError as exc:
-                    print(f"    → Could not delete {local_path}: {exc}")
-            skipped_count += 1
-            continue
-
-        # Skip files that exceed the size limit.
-        file_size_bytes = local_path.stat().st_size
-        file_size_mb = file_size_bytes / (1024 * 1024)
-        if file_size_mb > max_file_size_mb:
-            print(
-                f"  SKIP (file too large – {file_size_mb:.1f} MB > {max_file_size_mb:.0f} MB limit): {url}"
-            )
-            entries = mark_error(
-                entries,
-                url,
-                [f"File too large to analyse: {file_size_mb:.1f} MB (limit: {max_file_size_mb:.0f} MB)"],
-                crawler_version=crawler_version,
-                error_kind="oversized_file",
-                profile_fingerprint=profile_fingerprint,
-            )
-            save_manifest(entries, manifest_path)
-            if not keep_files:
-                try:
-                    local_path.unlink()
-                    print(f"    → Deleted local file: {local_path}")
-                except OSError as exc:
-                    print(f"    → Could not delete {local_path}: {exc}")
-            skipped_count += 1
-            continue
-
-        # Enforce the per-run file analysis limit.
-        if max_files is not None and files_analysed_count >= max_files:
-            print(
-                f"  STOP: reached the --max-files limit of {max_files} "
-                f"analysed file(s). Remaining pending entries will be "
-                "processed in the next run."
-            )
-            break
-
-        print(f"  Checking: {url}")
-        print(f"    File: {local_path}  [{file_size_mb:.2f} MB]")
-        t_start = time.monotonic()
-
-        try:
-            report = _analyse_with_process_timeout(
-                str(local_path), site, per_file_timeout, run_verapdf_check, crawler_version
-            )
-
-            # Classify the document type from URL, filename, and anchor text.
-            # This mirrors the approach of Code for America's asap_pdf project
-            # (https://github.com/codeforamerica/asap_pdf) using rule-based
-            # keyword matching rather than a trained ML model.
-            link_text = entry.get("link_text", "")
-            doc_category = classify_document_category(url, filename, link_text)
-            if doc_category is not None:
-                report["DocCategory"] = doc_category
-
-            elapsed = time.monotonic() - t_start
-            log_msg = report.pop("_log", "")
-            errors = [log_msg] if log_msg else []
-            entries = mark_analysed(
-                entries,
-                url,
-                report,
-                errors,
-                crawler_version=crawler_version,
-                profile_fingerprint=profile_fingerprint,
-            )
-
-            # Print per-check results for transparency
-            checks = {
-                "Tagged":    report.get("TaggedTest"),
-                "EmptyText": report.get("EmptyTextTest"),
-                "Protected": report.get("ProtectedTest"),
-                "Title":     report.get("TitleTest"),
-                "Language":  report.get("LanguageTest"),
-                "Bookmarks": report.get("BookmarksTest"),
-            }
-            check_str = " | ".join(
-                f"{name}: {val if val is not None else '—'}"
-                for name, val in checks.items()
-            )
-            print(f"    Checks: {check_str}")
-            if run_verapdf_check and "veraPDF" in report:
-                vp = report["veraPDF"]
-                if vp is None:
-                    vp_str = "veraPDF: not available (not on PATH)"
-                elif vp.get("error"):
-                    vp_str = f"veraPDF: error – {vp['error']}"
-                else:
-                    label = (
-                        "Pass" if vp.get("compliant") is True
-                        else "Fail" if vp.get("compliant") is False
-                        else "—"
-                    )
-                    failed = vp.get("failed_checks", "?")
-                    passed = vp.get("passed_checks", "?")
-                    vp_str = (
-                        f"veraPDF (PDF/UA-1): {label} "
-                        f"(failed: {failed}, passed: {passed})"
-                    )
-                print(f"    {vp_str}")
-            print(f"    Elapsed: {elapsed:.1f}s")
-
-            if report.get("BrokenFile"):
-                status = "broken file"
-                broken_count += 1
-            elif report.get("Accessible"):
-                status = "accessible"
-                accessible_count += 1
-            else:
-                status = "issues found"
-                if log_msg:
-                    # log_msg entries are comma-separated (e.g. "title, tagged, ")
-                    status += f" ({log_msg.strip().rstrip(',')})"
-                issues_count += 1
-            print(f"    → {status}")
-        except TimeoutError as exc:
-            elapsed = time.monotonic() - t_start
-            entries = mark_error(
-                entries,
-                url,
-                [str(exc)],
-                crawler_version=crawler_version,
-                error_kind="timeout",
-                profile_fingerprint=profile_fingerprint,
-            )
-            print(f"    → TIMEOUT after {elapsed:.1f}s: {exc}")
-            error_count += 1
-        except Exception as exc:
-            elapsed = time.monotonic() - t_start
-            entries = mark_error(
-                entries,
-                url,
-                [str(exc)],
-                crawler_version=crawler_version,
-                error_kind="analysis_exception",
-                profile_fingerprint=profile_fingerprint,
-            )
-            print(f"    → ERROR after {elapsed:.1f}s: {exc}")
-            error_count += 1
-
-        save_manifest(entries, manifest_path)
-        files_analysed_count += 1
-
-        if not keep_files:
             try:
-                local_path.unlink()
-                print(f"    → Deleted local file: {local_path}")
-            except OSError as exc:
-                print(f"    → Could not delete {local_path}: {exc}")
+                report = _analyse_with_process_timeout(
+                    str(local_path), site, per_file_timeout, run_verapdf_check, crawler_version
+                )
+
+                # Classify the document type from URL, filename, and anchor text.
+                # This mirrors the approach of Code for America's asap_pdf project
+                # (https://github.com/codeforamerica/asap_pdf) using rule-based
+                # keyword matching rather than a trained ML model.
+                link_text = entry.get("link_text", "")
+                doc_category = classify_document_category(url, filename, link_text)
+                if doc_category is not None:
+                    report["DocCategory"] = doc_category
+
+                elapsed = time.monotonic() - t_start
+                log_msg = report.pop("_log", "")
+                errors = [log_msg] if log_msg else []
+                entries = mark_analysed(
+                    entries,
+                    url,
+                    report,
+                    errors,
+                    crawler_version=crawler_version,
+                    profile_fingerprint=profile_fingerprint,
+                )
+
+                # Print per-check results for transparency
+                checks = {
+                    "Tagged":    report.get("TaggedTest"),
+                    "EmptyText": report.get("EmptyTextTest"),
+                    "Protected": report.get("ProtectedTest"),
+                    "Title":     report.get("TitleTest"),
+                    "Language":  report.get("LanguageTest"),
+                    "Bookmarks": report.get("BookmarksTest"),
+                }
+                check_str = " | ".join(
+                    f"{name}: {val if val is not None else '—'}"
+                    for name, val in checks.items()
+                )
+                print(f"    Checks: {check_str}")
+                if run_verapdf_check and "veraPDF" in report:
+                    vp = report["veraPDF"]
+                    if vp is None:
+                        vp_str = "veraPDF: not available (not on PATH)"
+                    elif vp.get("error"):
+                        vp_str = f"veraPDF: error – {vp['error']}"
+                    else:
+                        label = (
+                            "Pass" if vp.get("compliant") is True
+                            else "Fail" if vp.get("compliant") is False
+                            else "—"
+                        )
+                        failed = vp.get("failed_checks", "?")
+                        passed = vp.get("passed_checks", "?")
+                        vp_str = (
+                            f"veraPDF (PDF/UA-1): {label} "
+                            f"(failed: {failed}, passed: {passed})"
+                        )
+                    print(f"    {vp_str}")
+                print(f"    Elapsed: {elapsed:.1f}s")
+
+                if report.get("BrokenFile"):
+                    status = "broken file"
+                    broken_count += 1
+                elif report.get("Accessible"):
+                    status = "accessible"
+                    accessible_count += 1
+                else:
+                    status = "issues found"
+                    if log_msg:
+                        # log_msg entries are comma-separated (e.g. "title, tagged, ")
+                        status += f" ({log_msg.strip().rstrip(',')})"
+                    issues_count += 1
+                print(f"    → {status}")
+            except TimeoutError as exc:
+                elapsed = time.monotonic() - t_start
+                entries = mark_error(
+                    entries,
+                    url,
+                    [str(exc)],
+                    crawler_version=crawler_version,
+                    error_kind="timeout",
+                    profile_fingerprint=profile_fingerprint,
+                )
+                print(f"    → TIMEOUT after {elapsed:.1f}s: {exc}")
+                error_count += 1
+            except Exception as exc:
+                elapsed = time.monotonic() - t_start
+                entries = mark_error(
+                    entries,
+                    url,
+                    [str(exc)],
+                    crawler_version=crawler_version,
+                    error_kind="analysis_exception",
+                    profile_fingerprint=profile_fingerprint,
+                )
+                print(f"    → ERROR after {elapsed:.1f}s: {exc}")
+                error_count += 1
+
+            files_analysed_count += 1
+
+            checkpoint(local_path)
+    finally:
+        save_results()
 
     print(
         f"Analysis pass finished. "

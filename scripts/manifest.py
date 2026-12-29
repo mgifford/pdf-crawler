@@ -30,7 +30,12 @@ import yaml
 DEFAULT_MANIFEST_PATH = Path("reports") / "manifest.yaml"
 
 
-class _NoAliasDumper(yaml.SafeDumper):
+# The manifest is tens of megabytes, so use libyaml when PyYAML was built with it.
+_SafeLoader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+_SafeDumper = getattr(yaml, "CSafeDumper", yaml.SafeDumper)
+
+
+class _NoAliasDumper(_SafeDumper):
     """YAML dumper that never emits anchors/aliases."""
 
     def ignore_aliases(self, data):  # type: ignore[override]
@@ -145,7 +150,7 @@ def load_manifest(manifest_path: str | Path = DEFAULT_MANIFEST_PATH) -> List[Dic
     with open(path, "r", encoding="utf-8") as fh:
         raw_yaml = fh.read()
     try:
-        data = yaml.safe_load(raw_yaml)
+        data = yaml.load(raw_yaml, Loader=_SafeLoader)
     except yaml.composer.ComposerError as exc:
         if "duplicate anchor" not in str(exc):
             raise
@@ -154,7 +159,7 @@ def load_manifest(manifest_path: str | Path = DEFAULT_MANIFEST_PATH) -> List[Dic
             raise
         # Self-heal malformed manifests so crawl/analyse can continue.
         path.write_text(rewritten, encoding="utf-8")
-        data = yaml.safe_load(rewritten)
+        data = yaml.load(rewritten, Loader=_SafeLoader)
     return data if isinstance(data, list) else []
 
 
