@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-29T15:34:57.906915+00:00",
+    "site": "usds.gov",
+    "crawl_url": "https://www.usds.gov/",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52552833156",
+    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/262",
+    "archive_file": "2026-12-29_15-34-57-906_usds.gov.html",
+    "total": 11,
+    "analysed": 10,
+    "accessible": 0,
+    "analysis_engines": [
+      "bloom",
+      "original"
+    ],
+    "verapdf": false,
+    "vp_checked_files": 0,
+    "vp_pass_files": 0,
+    "vp_fail_files": 0,
+    "vp_error_files": 0,
+    "scan_id": "issue-262-crawl-52457952971",
+    "schema_version": 2,
+    "coverage": {
+      "unique_pdf_urls": 11,
+      "unique_content_identities": 11,
+      "content_identity_unknown": 0,
+      "planned_evaluations": 11,
+      "completed_evaluations": 10,
+      "reused_evaluations": 0,
+      "pending_evaluations": 0,
+      "retryable_errors": 0,
+      "terminal_errors": 1,
+      "excluded_evaluations": 0,
+      "missing_from_manifest": 0,
+      "evaluated": 10,
+      "not_evaluated": 1,
+      "coverage_ratio": 0.9091
+    }
+  },
+  {
     "date": "2026-12-29T15:22:20.244357+00:00",
     "site": "ottawa.ca",
     "crawl_url": "https://ottawa.ca",
@@ -72,44 +110,6 @@
       "evaluated": 75,
       "not_evaluated": 0,
       "coverage_ratio": 1.0
-    }
-  },
-  {
-    "date": "2026-12-29T06:19:49.410901+00:00",
-    "site": "usds.gov",
-    "crawl_url": "https://www.usds.gov/",
-    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52461766324",
-    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/262",
-    "archive_file": "2026-12-29_06-19-49-410_usds.gov.html",
-    "total": 11,
-    "analysed": 10,
-    "accessible": 0,
-    "analysis_engines": [
-      "bloom",
-      "original"
-    ],
-    "verapdf": false,
-    "vp_checked_files": 0,
-    "vp_pass_files": 0,
-    "vp_fail_files": 0,
-    "vp_error_files": 0,
-    "scan_id": "issue-262-crawl-52457952971",
-    "schema_version": 2,
-    "coverage": {
-      "unique_pdf_urls": 11,
-      "unique_content_identities": 11,
-      "content_identity_unknown": 0,
-      "planned_evaluations": 11,
-      "completed_evaluations": 10,
-      "reused_evaluations": 0,
-      "pending_evaluations": 0,
-      "retryable_errors": 0,
-      "terminal_errors": 1,
-      "excluded_evaluations": 0,
-      "missing_from_manifest": 0,
-      "evaluated": 10,
-      "not_evaluated": 1,
-      "coverage_ratio": 0.9091
     }
   },
   {

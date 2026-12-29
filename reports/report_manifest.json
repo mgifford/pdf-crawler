@@ -1,95 +1,95 @@
 {
   "schema_version": 1,
-  "report_id": "issue-336-crawl-52547857987",
-  "generated_at": "2026-12-29T15:22:20.244357+00:00",
+  "report_id": "issue-262-crawl-52457952971",
+  "generated_at": "2026-12-29T15:34:57.906915+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 55300800,
-      "sha256": "7bf8e53caf40ee868e0f9d5c998ebeb734698203d466614540c2623ecb873a3d"
+      "size_bytes": 45897676,
+      "sha256": "2f47dbe4ac6a39228d431390b6ccb0e1069a2abc233a912d238cb7a0369a0911"
     },
     {
-      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca.html",
-      "size_bytes": 45831,
-      "sha256": "a431ae78e2186c4a9e77d23ce274c55674a44f790e3052dd47d27a0e7b0e9c31"
+      "path": "docs/reports/2026-12-29_15-34-57-906_usds.gov.html",
+      "size_bytes": 320708,
+      "sha256": "b448be1856f159169d0aa1b25b985b680b57b8dbdbd6c9db3add0081dfb08d9f"
     },
     {
-      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/20261229-152220-ottawa.ca_bundle.zip",
-      "size_bytes": 2787,
-      "sha256": "9e8b99bd4a88671a2b5df624b9a06ab639ea33381c8a2b2be426df742fe67b0c"
+      "path": "docs/reports/2026-12-29_15-34-57-906_usds.gov/20261229-153457-usds.gov_bundle.zip",
+      "size_bytes": 51870,
+      "sha256": "1d0495980fc290368dd8a4ae014ab17df0bc7d61e835e7dbf751bd6424929bae"
     },
     {
-      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/20261229-152220-ottawa.ca_crawled_urls.csv",
-      "size_bytes": 263,
-      "sha256": "aeb72efac7618986937f9e325b6f83d64adfa56969f21b33aa6fd734bd0b0239"
+      "path": "docs/reports/2026-12-29_15-34-57-906_usds.gov/20261229-153457-usds.gov_crawled_urls.csv",
+      "size_bytes": 1968,
+      "sha256": "aa14025b42b6099b394c78ab17b1644c877cab43333e55b4812fc99db0aa6ec3"
     },
     {
-      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/20261229-152220-ottawa.ca_manifest.yaml",
-      "size_bytes": 3,
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      "path": "docs/reports/2026-12-29_15-34-57-906_usds.gov/20261229-153457-usds.gov_manifest.yaml",
+      "size_bytes": 227936,
+      "sha256": "8fcd77b70bd198808b6972350699577aa731a1bacac47fe2d3a92346ecd27d2a"
     },
     {
-      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/20261229-152220-ottawa.ca_report.csv",
-      "size_bytes": 441,
-      "sha256": "13ca48c3160446b42fcaaba23dad179a282d87220d8764461cd84bec9ea1a8c2"
+      "path": "docs/reports/2026-12-29_15-34-57-906_usds.gov/20261229-153457-usds.gov_report.csv",
+      "size_bytes": 6754,
+      "sha256": "d1a4b5dd57ea53bb371f74dcf5b7ae5e7d715fb33c5d919b5ca5cae3ef624d7e"
     },
     {
-      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/20261229-152220-ottawa.ca_report.json",
-      "size_bytes": 2388,
-      "sha256": "d42138b40e673cad44de9769071bad5cd8930baa94753d5663d76891b0104076"
+      "path": "docs/reports/2026-12-29_15-34-57-906_usds.gov/20261229-153457-usds.gov_report.json",
+      "size_bytes": 277194,
+      "sha256": "ce8071dbbd6c0c019e57fe501788d128544c9d908306397770eb77820a30259d"
     },
     {
-      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/20261229-152220-ottawa.ca_report_structured.json",
-      "size_bytes": 2008,
-      "sha256": "f25facba8de016a39f029b231b2a1501ee610dea9d5793df963b2b4d2c61ab7e"
+      "path": "docs/reports/2026-12-29_15-34-57-906_usds.gov/20261229-153457-usds.gov_report_structured.json",
+      "size_bytes": 117248,
+      "sha256": "3abbe3907ecf4a08be8b00677467b0af81c931d473ee7c26c89c541d8093a041"
     },
     {
-      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/crawled_urls.csv",
-      "size_bytes": 258,
-      "sha256": "5a87fb8cc85a93980a84fd1a52c2b5667c63ecb622cbcf5db10d28b9b5809ef3"
+      "path": "docs/reports/2026-12-29_15-34-57-906_usds.gov/crawled_urls.csv",
+      "size_bytes": 1932,
+      "sha256": "70f700fe57018f7e1c975f10b055a77ef938f42fb7013f8a2d49c6ed2c05a10d"
     },
     {
-      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/manifest.yaml",
-      "size_bytes": 3,
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      "path": "docs/reports/2026-12-29_15-34-57-906_usds.gov/manifest.yaml",
+      "size_bytes": 227936,
+      "sha256": "8fcd77b70bd198808b6972350699577aa731a1bacac47fe2d3a92346ecd27d2a"
     },
     {
-      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/report.csv",
-      "size_bytes": 441,
-      "sha256": "13ca48c3160446b42fcaaba23dad179a282d87220d8764461cd84bec9ea1a8c2"
+      "path": "docs/reports/2026-12-29_15-34-57-906_usds.gov/report.csv",
+      "size_bytes": 6754,
+      "sha256": "d1a4b5dd57ea53bb371f74dcf5b7ae5e7d715fb33c5d919b5ca5cae3ef624d7e"
     },
     {
-      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/report.json",
-      "size_bytes": 2388,
-      "sha256": "d42138b40e673cad44de9769071bad5cd8930baa94753d5663d76891b0104076"
+      "path": "docs/reports/2026-12-29_15-34-57-906_usds.gov/report.json",
+      "size_bytes": 277194,
+      "sha256": "ce8071dbbd6c0c019e57fe501788d128544c9d908306397770eb77820a30259d"
     },
     {
-      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/report_structured.json",
-      "size_bytes": 2008,
-      "sha256": "f25facba8de016a39f029b231b2a1501ee610dea9d5793df963b2b4d2c61ab7e"
+      "path": "docs/reports/2026-12-29_15-34-57-906_usds.gov/report_structured.json",
+      "size_bytes": 117248,
+      "sha256": "3abbe3907ecf4a08be8b00677467b0af81c931d473ee7c26c89c541d8093a041"
     },
     {
       "path": "reports/report.csv",
-      "size_bytes": 10652486,
-      "sha256": "a643d0a703d8977ebb4a6e1371f18fbf250f411060be19c43d73f85347022c75"
+      "size_bytes": 9351894,
+      "sha256": "41dcd5c54ec5f26c6ab4c85ecaefd68917dd797363376f7b46e602c37b66a968"
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 55184571,
-      "sha256": "7459232fe7b4d06b952ac005852ba35eeaceea0cc5a6c45fd68e6bf38f6bb678"
+      "size_bytes": 45812113,
+      "sha256": "fa5b3dc5970262ea0d63b5e3543d2cfcb8533d506a950bd0eea754c40e4549ce"
     },
     {
       "path": "reports/report.md",
-      "size_bytes": 5854160,
-      "sha256": "7adf9032e4504763b0b943eb54d44073f135e0b4ab526e62eb1639e201e8ba47"
+      "size_bytes": 1699766,
+      "sha256": "86946d13cd59fd1126b68eda7e5a439fcd99ea2cb2b9019ddd2b4d0fcc415194"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 81715583,
-      "sha256": "b94f23a5a2e804d603a804bb4a2a45ee5136cc1b54258e435b0a580c1b212add"
+      "size_bytes": 17873877,
+      "sha256": "9186bcf0d63e8a64aa01676ae6e43563fe797dc82ebe90f6536bd2a4b0677252"
     }
   ],
   "file_count": 17,
-  "total_bytes": 208766419
+  "total_bytes": 122270068
 }
