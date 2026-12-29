@@ -1,95 +1,95 @@
 {
   "schema_version": 1,
-  "report_id": "issue-245-crawl-52554073732",
-  "generated_at": "2026-12-29T16:45:18.242661+00:00",
+  "report_id": "issue-307-crawl-52554308178",
+  "generated_at": "2026-12-29T16:48:12.589112+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 60132475,
-      "sha256": "397515ad4149882520619663e477359417e2334e145841d97f953de8d65dc13b"
+      "size_bytes": 53946049,
+      "sha256": "0bb339271f292f8a776b3f3c3772aeef51b0c654b5db3f5486de66a521cdb123"
     },
     {
-      "path": "docs/reports/2026-12-29_16-45-18-242_volstate.edu.html",
-      "size_bytes": 154071,
-      "sha256": "435045cf83968f7c91a1b663a43752cf7b1d5f5306924873cc443a336085b860"
+      "path": "docs/reports/2026-12-29_16-48-12-589_torcnm.gov.html",
+      "size_bytes": 15982779,
+      "sha256": "c8b970d6d807d5e65a1033e16fffd10d498697a85ed0e18ffbc5e1526761d0ac"
     },
     {
-      "path": "docs/reports/2026-12-29_16-45-18-242_volstate.edu/20261229-164518-volstate.edu_bundle.zip",
-      "size_bytes": 40256,
-      "sha256": "917816c83bd39d845a2567fc0d849162bc22f98777ea8d72a5d1b90bf55646c2"
+      "path": "docs/reports/2026-12-29_16-48-12-589_torcnm.gov/20261229-164812-torcnm.gov_bundle.zip",
+      "size_bytes": 2568045,
+      "sha256": "2a15baa08f7d93b8689e0a5f5171e20a34d9023b49365b851bb0edb803744423"
     },
     {
-      "path": "docs/reports/2026-12-29_16-45-18-242_volstate.edu/20261229-164518-volstate.edu_crawled_urls.csv",
-      "size_bytes": 18,
-      "sha256": "10e7af138eedbf36017bf03615a27c9fd2cceaff095a0c79629d1780518e66dc"
+      "path": "docs/reports/2026-12-29_16-48-12-589_torcnm.gov/20261229-164812-torcnm.gov_crawled_urls.csv",
+      "size_bytes": 144306,
+      "sha256": "a1e9c38b3fb4e908bc2850dc2e2de49dfa1c238d9e0e3b4931b4a8c92bfec876"
     },
     {
-      "path": "docs/reports/2026-12-29_16-45-18-242_volstate.edu/20261229-164518-volstate.edu_manifest.yaml",
-      "size_bytes": 108047,
-      "sha256": "946936b824af7a33c3eadcc91c54fdbade4498c2fa690208c142bf53f69c643b"
+      "path": "docs/reports/2026-12-29_16-48-12-589_torcnm.gov/20261229-164812-torcnm.gov_manifest.yaml",
+      "size_bytes": 11397955,
+      "sha256": "c59ffd403e8f88b6fbd1e88562f7097513c368fed55402b893709fa77bec7b2e"
     },
     {
-      "path": "docs/reports/2026-12-29_16-45-18-242_volstate.edu/20261229-164518-volstate.edu_report.csv",
-      "size_bytes": 5084,
-      "sha256": "ca3e34f360ec0d8e5d0b44a14512e6d9cd231a6ed9f42ce49dd0cd073abf1dee"
+      "path": "docs/reports/2026-12-29_16-48-12-589_torcnm.gov/20261229-164812-torcnm.gov_report.csv",
+      "size_bytes": 992523,
+      "sha256": "c2235fddbf0b527886e6a51d3773fc18ca10fdd1c45a442a4cd78ea125940007"
     },
     {
-      "path": "docs/reports/2026-12-29_16-45-18-242_volstate.edu/20261229-164518-volstate.edu_report.json",
-      "size_bytes": 110097,
-      "sha256": "e2d7cd170b72ac901404be67b53e4580a1dbc427c39cb5c9210f9a6ef8b06167"
+      "path": "docs/reports/2026-12-29_16-48-12-589_torcnm.gov/20261229-164812-torcnm.gov_report.json",
+      "size_bytes": 15916348,
+      "sha256": "de340dc154e3e49f0f46af329087ce22673fd23778154d71f41a62ac05f87841"
     },
     {
-      "path": "docs/reports/2026-12-29_16-45-18-242_volstate.edu/20261229-164518-volstate.edu_report_structured.json",
-      "size_bytes": 94023,
-      "sha256": "52373c193b9dc29c54df6ec2ab22a5d6c56edbb8cfce44756eece950b610bf5b"
+      "path": "docs/reports/2026-12-29_16-48-12-589_torcnm.gov/20261229-164812-torcnm.gov_report_structured.json",
+      "size_bytes": 16709700,
+      "sha256": "61ff700f549b0ce813975cd602a6eaca35a31164b7f42d66eb9fbe924379d70c"
     },
     {
-      "path": "docs/reports/2026-12-29_16-45-18-242_volstate.edu/crawled_urls.csv",
-      "size_bytes": 17,
-      "sha256": "614d1dc87518be68d409df8641462b4c6e9f24296d1bd72dd149b14737f7ae37"
+      "path": "docs/reports/2026-12-29_16-48-12-589_torcnm.gov/crawled_urls.csv",
+      "size_bytes": 143210,
+      "sha256": "57b5c7e5bf24eb2989320915b086acdd55e19afcf6e36d58a5b7535dbdab000d"
     },
     {
-      "path": "docs/reports/2026-12-29_16-45-18-242_volstate.edu/manifest.yaml",
-      "size_bytes": 108047,
-      "sha256": "946936b824af7a33c3eadcc91c54fdbade4498c2fa690208c142bf53f69c643b"
+      "path": "docs/reports/2026-12-29_16-48-12-589_torcnm.gov/manifest.yaml",
+      "size_bytes": 11397955,
+      "sha256": "c59ffd403e8f88b6fbd1e88562f7097513c368fed55402b893709fa77bec7b2e"
     },
     {
-      "path": "docs/reports/2026-12-29_16-45-18-242_volstate.edu/report.csv",
-      "size_bytes": 5084,
-      "sha256": "ca3e34f360ec0d8e5d0b44a14512e6d9cd231a6ed9f42ce49dd0cd073abf1dee"
+      "path": "docs/reports/2026-12-29_16-48-12-589_torcnm.gov/report.csv",
+      "size_bytes": 992523,
+      "sha256": "c2235fddbf0b527886e6a51d3773fc18ca10fdd1c45a442a4cd78ea125940007"
     },
     {
-      "path": "docs/reports/2026-12-29_16-45-18-242_volstate.edu/report.json",
-      "size_bytes": 110097,
-      "sha256": "e2d7cd170b72ac901404be67b53e4580a1dbc427c39cb5c9210f9a6ef8b06167"
+      "path": "docs/reports/2026-12-29_16-48-12-589_torcnm.gov/report.json",
+      "size_bytes": 15916348,
+      "sha256": "de340dc154e3e49f0f46af329087ce22673fd23778154d71f41a62ac05f87841"
     },
     {
-      "path": "docs/reports/2026-12-29_16-45-18-242_volstate.edu/report_structured.json",
-      "size_bytes": 94023,
-      "sha256": "52373c193b9dc29c54df6ec2ab22a5d6c56edbb8cfce44756eece950b610bf5b"
+      "path": "docs/reports/2026-12-29_16-48-12-589_torcnm.gov/report_structured.json",
+      "size_bytes": 16709700,
+      "sha256": "61ff700f549b0ce813975cd602a6eaca35a31164b7f42d66eb9fbe924379d70c"
     },
     {
       "path": "reports/report.csv",
-      "size_bytes": 10720706,
-      "sha256": "2be93723fd81bd67a579c45c622cc4b28dbbf32fa68a43bb3a9529619bdd137d"
+      "size_bytes": 9629868,
+      "sha256": "bfaf6ba4442369fc6084d10cea6efde357f94a679c085ebf8e6bf2c9223212ea"
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 59993039,
-      "sha256": "78e1e217c247214ba253e6ecf8869e7e460d3fded15aaf7b621c22b2ae787a0b"
+      "size_bytes": 53832518,
+      "sha256": "c48b26c3762f4adfa19fc77086a64b8f289390623abe6e257ead199406531ee2"
     },
     {
       "path": "reports/report.md",
-      "size_bytes": 6005716,
-      "sha256": "b98349cc81d7858f45a9f6760e04e4542fd685a0f93532b7b6e529d76f85db5a"
+      "size_bytes": 2146640,
+      "sha256": "c12d2e3f46b0e85d4b9c99347dd443a147fc40462917b5e13e1f1775e226d833"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 85002789,
-      "sha256": "38b6e71bf377997f9e7f8b0313eb112f8653109a8ca13fe2af2c418fa4ad790b"
+      "size_bytes": 24454643,
+      "sha256": "c68c9f7b436867c7d2cce3cb60fce86cff0cbeb1704b8ca746c05446f88cb36b"
     }
   ],
   "file_count": 17,
-  "total_bytes": 222683589
+  "total_bytes": 252881110
 }

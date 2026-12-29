@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-29T16:48:12.589112+00:00",
+    "site": "torcnm.gov",
+    "crawl_url": "https://www.torcnm.gov",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52564035596",
+    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/307",
+    "archive_file": "2026-12-29_16-48-12-589_torcnm.gov.html",
+    "total": 1679,
+    "analysed": 1456,
+    "accessible": 13,
+    "analysis_engines": [
+      "bloom",
+      "original"
+    ],
+    "verapdf": false,
+    "vp_checked_files": 0,
+    "vp_pass_files": 0,
+    "vp_fail_files": 0,
+    "vp_error_files": 0,
+    "scan_id": "issue-307-crawl-52554308178",
+    "schema_version": 2,
+    "coverage": {
+      "unique_pdf_urls": 797,
+      "unique_content_identities": 539,
+      "content_identity_unknown": 0,
+      "planned_evaluations": 797,
+      "completed_evaluations": 394,
+      "reused_evaluations": 180,
+      "pending_evaluations": 220,
+      "retryable_errors": 0,
+      "terminal_errors": 3,
+      "excluded_evaluations": 0,
+      "missing_from_manifest": 0,
+      "evaluated": 574,
+      "not_evaluated": 223,
+      "coverage_ratio": 0.7202
+    }
+  },
+  {
     "date": "2026-12-29T16:45:18.242661+00:00",
     "site": "volstate.edu",
     "crawl_url": "https://www.volstate.edu/about-us",
@@ -109,44 +147,6 @@
       "evaluated": 1,
       "not_evaluated": 0,
       "coverage_ratio": 1.0
-    }
-  },
-  {
-    "date": "2026-12-29T16:28:20.586081+00:00",
-    "site": "torcnm.gov",
-    "crawl_url": "https://www.torcnm.gov",
-    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52561389501",
-    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/307",
-    "archive_file": "2026-12-29_16-28-20-586_torcnm.gov.html",
-    "total": 1679,
-    "analysed": 1079,
-    "accessible": 9,
-    "analysis_engines": [
-      "bloom",
-      "original"
-    ],
-    "verapdf": false,
-    "vp_checked_files": 0,
-    "vp_pass_files": 0,
-    "vp_fail_files": 0,
-    "vp_error_files": 0,
-    "scan_id": "issue-307-crawl-52554308178",
-    "schema_version": 2,
-    "coverage": {
-      "unique_pdf_urls": 797,
-      "unique_content_identities": 539,
-      "content_identity_unknown": 0,
-      "planned_evaluations": 797,
-      "completed_evaluations": 197,
-      "reused_evaluations": 0,
-      "pending_evaluations": 597,
-      "retryable_errors": 3,
-      "terminal_errors": 0,
-      "excluded_evaluations": 0,
-      "missing_from_manifest": 0,
-      "evaluated": 197,
-      "not_evaluated": 600,
-      "coverage_ratio": 0.2472
     }
   },
   {
