@@ -1,20 +1,21 @@
 # PDF Accessibility Scan Report
 
-Generated: 2026-12-29T17:09:33.055142+00:00
+Generated: 2026-12-29T17:12:09.986883+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
+| URLs crawled | 123 |
 | Total files tracked | 33751 |
-| Analysed | 7509 |
-| Pending analysis | 20602 |
-| Errors during analysis | 5640 |
-| Accessible | 2192 |
-| Issues found | 5317 |
+| Analysed | 7588 |
+| Pending analysis | 20521 |
+| Errors during analysis | 5642 |
+| Accessible | 2210 |
+| Issues found | 5378 |
 | Totally inaccessible subset | 328 |
-| Broken / unreadable | 32 |
-| Exempt (pre-2018) | 1717 |
+| Broken / unreadable | 33 |
+| Exempt (pre-2018) | 1724 |
 
 ## Files per Site
 
@@ -4436,6 +4437,55 @@ Generated: 2026-12-29T17:09:33.055142+00:00
 | [sports.pdf](https://www.access-board.gov/files/ada/guides/sports.pdf) | access-board.gov | 2012-02-08 | •ADA_sportsREV.qxd | edc | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 17 | 2.0 MB | 4436 | 20 |
 | [stairs-ABA.pdf](https://www.access-board.gov/files/aba/guides/stairs-ABA.pdf) | access-board.gov | 2016-06-17 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | NotApplicable | NotApplicable | ✅ Pass | 8 | 735.8 KB | 1762 | 23 |
 | [stairs.pdf](https://www.access-board.gov/files/ada/guides/stairs.pdf) | access-board.gov | 2016-06-17 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | NotApplicable | NotApplicable | ✅ Pass | 8 | 732.1 KB | 1765 | 23 |
+| [state-local-rule.pdf](https://www.access-board.gov/files/ada/federal-register/state-local-rule.pdf) | access-board.gov | 1998-01-12 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 60 | 4.1 MB | 18283 | 43 |
+| [surfaces-ABA.pdf](https://www.access-board.gov/files/aba/guides/surfaces-ABA.pdf) | access-board.gov | 2014-02-11 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 6 | 826.3 KB | 1296 | 16 |
+| [surfaces.pdf](https://www.access-board.gov/files/ada/guides/surfaces.pdf) | access-board.gov | 2014-02-11 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 6 | 826.7 KB | 1297 | 16 |
+| [toilet-rooms-ABA.pdf](https://www.access-board.gov/files/aba/guides/toilet-rooms-ABA.pdf) | access-board.gov | 2020-09-18 | Chapter 6 - Toilet Rooms - ABA | U.S. Access-Board | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ✅ Pass | ❌ Fail | 40 | 6.4 MB | 9717 | 74 |
+| [toilet-rooms.pdf](https://www.access-board.gov/files/ada/guides/toilet-rooms.pdf) | access-board.gov | 2020-09-10 | Chapter 6 - Toilet Rooms | U.S. Access-Board | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ✅ Pass | ❌ Fail | 40 | 6.4 MB | 9680 | 74 |
+| [trail_exemption_notice.pdf](https://www.access-board.gov/files/aba/guides/outdoor/trail_exemption_notice.pdf) | access-board.gov | 2014-08-08 | Entire Trail Exemption Notice Form (1017.2 Exception 2) | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 2 | 117.1 KB | 296 | 1 |
+| [trb-final-report-sept2021.pdf](https://www.access-board.gov/files/research/trb-final-report-sept2021.pdf) | access-board.gov | 2021-09-21 | Technical Feasibility of a Wheelchair Securement Concept for Airline Travel: A Preliminary Assessment | {'The National Academies of Sciences, Engineering, and Medicine'} | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | Warn | ❌ Fail | 160 | 5.7 MB | 54161 | 40 |
+| [ufas.pdf](https://www.access-board.gov/files/ufas/ufas.pdf) | access-board.gov | 2010-11-13 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 89 | 4.3 MB | 1726 | 88 |
+| [usab-anti-harassment-policy.pdf](https://www.access-board.gov/files/usab-anti-harassment-policy.pdf) | access-board.gov | 2026-11-10 | USAB Anti-Harrassment Policy Version 2.0 (October 13, 2022) | Wendy Marshall | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | Warn | ✅ Pass | ✅ Pass | ❌ Fail | 9 | 468.3 KB | 3657 | 1 |
+| [usab-av-forum-2021-04-07.pdf](https://www.access-board.gov/files/presentations/usab-av-forum-2021-04-07.pdf) | access-board.gov | 2021-04-07 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | Warn | ❌ Fail | 54 | 5.3 MB | 2202 | 68 |
+| [usab-av-forum-2021-04-21.pdf](https://www.access-board.gov/files/presentations/usab-av-forum-2021-04-21.pdf) | access-board.gov | 2021-04-21 | USAB AV Forum, Session 4 | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 46 | 2.3 MB | 2611 | 80 |
+| [usab-av-forum-summary-report.pdf](https://www.access-board.gov/files/usab-av-forum-summary-report.pdf) | access-board.gov | 2021-07-27 | — | Dave Yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 35 | 1.2 MB | 10657 | 52 |
+| [usab-designing-for-inclusion-2021-11-10.pdf](https://www.access-board.gov/files/presentations/usab-designing-for-inclusion-2021-11-10.pdf) | access-board.gov | 2021-11-08 | The event will begin momentarily. | Randall Duchesneau | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 45 | 5.7 MB | 657 | 134 |
+| [usab-eeo-complaint-procedures.pdf](https://www.access-board.gov/files/usab-eeo-complaint-procedures.pdf) | access-board.gov | 2025-07-18 | USAB EEO Complaint Procedures Version 2.0 (October 13, 2022) | OGC | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | Warn | ✅ Pass | ✅ Pass | ❌ Fail | 12 | 473.6 KB | 4798 | 1 |
+| [usab-eeo-statement.pdf](https://www.access-board.gov/files/usab-eeo-statement.pdf) | access-board.gov | 2026-11-10 | USAB EEO Statement July 2024 | Dru Gordon | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | NotApplicable | ❌ Fail | Warn | NotApplicable | NotApplicable | ❌ Fail | 1 | 151.5 KB | 449 | 1 |
+| [usab-evse-guide-0.pdf](https://www.access-board.gov/files/usab-evse-guide.pdf) | access-board.gov | 2023-07-17 | — | Randall Duchesneau | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | 38 | 3.5 MB | 9007 | 39 |
+| [usab-evse-guide.pdf](https://www.access-board.gov/ta/tad/ev/usab-evse-guide.pdf) | access-board.gov | 2022-08-11 | EV Charging Stations Guidance | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 38 | 3.5 MB | 9007 | 39 |
+| [usab-foia-fy2017.pdf](https://www.access-board.gov/foia/usab-foia-fy2017.pdf) | access-board.gov | 2023-02-23 | USAB FY17 (Final) | Farace, Jessica (OIP) | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | ✅ Pass | ✅ Pass | ❌ Fail | 39 | 761.4 KB | 3304 | 1 |
+| [usab-foia-fy2018.pdf](https://www.access-board.gov/foia/usab-foia-fy2018.pdf) | access-board.gov | 2023-02-23 | USAB FY 18 | Hopkins, Karen N | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | ✅ Pass | ✅ Pass | ❌ Fail | 39 | 771.6 KB | 3203 | 1 |
+| [usab-foia-fy2019.pdf](https://www.access-board.gov/foia/usab-foia-fy2019.pdf) | access-board.gov | 2023-02-23 | — | PHPDocX | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | ✅ Pass | Warn | ❌ Fail | 20 | 431.4 KB | 3622 | 1 |
+| [usab-foia-fy2020.pdf](https://www.access-board.gov/foia/usab-foia-fy2020.pdf) | access-board.gov | 2023-02-24 | FY20 Report Final | PHPDocX | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | ✅ Pass | ✅ Pass | ❌ Fail | 18 | 398.9 KB | 3404 | 1 |
+| [usab-foia-fy2021.pdf](https://www.access-board.gov/foia/usab-foia-fy2021.pdf) | access-board.gov | 2023-02-24 | — | PHPDocX | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | ✅ Pass | Warn | ❌ Fail | 19 | 418.9 KB | 3306 | 1 |
+| [usab-foia-fy2022.pdf](https://www.access-board.gov/foia/usab-foia-fy2022.pdf) | access-board.gov | 2023-01-25 | USAB FY 22 Annual FOIA Report | OGC USAB | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | ✅ Pass | ✅ Pass | ❌ Fail | 21 | 735.3 KB | 3701 | 1 |
+| [usab-foia-fy2023.pdf](https://www.access-board.gov/foia/usab-foia-fy2023.pdf) | access-board.gov | 2023-12-28 | FY 2023 Annual FOIA Report | PHPDocX | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 20 | 452.5 KB | 3602 | 1 |
+| [usab-foia-fy2024.pdf](https://www.access-board.gov/foia/usab-foia-fy2024.pdf) | access-board.gov | 2024-12-31 | FY2024 Annual FOIA Report | PHPDocX | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 19 | 466.4 KB | 3664 | 1 |
+| [usab-foia-fy2025.pdf](https://www.access-board.gov/foia/usab-foia-fy2025.pdf) | access-board.gov | 2026-01-22 | — | PHPDocX | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | 19 | 464.5 KB | 3664 | 1 |
+| [usab-fy-2023-cj.pdf](https://www.access-board.gov/files/usab-fy-2023-cj.pdf) | access-board.gov | 2022-04-07 | — | Jeff Sargent | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | Warn | ❌ Fail | 47 | 482.9 KB | 18181 | 1 |
+| [usab-fy-2024-cj.pdf](https://www.access-board.gov/files/usab-fy-2024-cj.pdf) | access-board.gov | 2023-03-16 | Access Board Fical Year 2024 Congressional Justification | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | ✅ Pass | Warn | ❌ Fail | 48 | 521.7 KB | 18457 | 1 |
+| [usab-healthcare-equity-presentation-2022-01-12.pdf](https://www.access-board.gov/files/presentations/usab-healthcare-equity-presentation-2022-01-12.pdf) | access-board.gov | 2022-01-11 | The event will begin momentarily. | Randall Duchesneau | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 89 | 4.6 MB | 2227 | 143 |
+| [usab-inclusive-fitness-2021-07-14.pdf](https://www.access-board.gov/files/presentations/usab-inclusive-fitness-2021-07-14.pdf) | access-board.gov | 2021-07-14 | Inclusive Fitness, July 14, 2021 | {'U.S. Access Board'} | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 135 | 6.9 MB | 3853 | 234 |
+| [usab-mde-transfer-info-meeting-2022-05-12.pdf](https://www.access-board.gov/files/presentations/usab-mde-transfer-info-meeting-2022-05-12.pdf) | access-board.gov | 2022-05-11 | The event will begin momentarily. | Randall Duchesneau | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | Warn | ❌ Fail | 31 | 1.3 MB | 1393 | 52 |
+| [usab-nfa-report-fy2022.pdf](https://www.access-board.gov/files/nfa/usab-nfa-report-fy2022.pdf) | access-board.gov | 2024-03-06 | USAB NFA FY2022 | USAB OGC | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | NotApplicable | ✅ Pass | ❌ Fail | 13 | 350.6 KB | 2756 | 0 |
+| [usab-nfa-report-fy2023.pdf](https://www.access-board.gov/files/nfa/usab-nfa-report-fy2023.pdf) | access-board.gov | 2024-03-20 | — | USAB OGC | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | NotApplicable | Warn | ❌ Fail | 14 | 402.4 KB | 2759 | 0 |
+| [usab-par-fy2021.pdf](https://www.access-board.gov/files/usab-par-fy2021.pdf) | access-board.gov | 2021-12-23 | — | Lisa Farmer | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | 46 | 1.2 MB | 15299 | 31 |
+| [usab-par-fy2022.pdf](https://www.access-board.gov/files/usab-par-fy2022.pdf) | access-board.gov | 2022-11-11 | — | Lisa Farmer | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | 50 | 1.0 MB | 18345 | 52 |
+| [usab-par-fy2023.pdf](https://www.access-board.gov/files/usab-par-fy2023.pdf) | access-board.gov | 2023-11-14 | Access Board FY2023 Financial Statement Audit Final | Lisa Farmer | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | 46 | 1.0 MB | 19240 | 25 |
+| [usab-par-fy2024.pdf](https://www.access-board.gov/files/usab-par-fy2024.pdf) | access-board.gov | 2024-11-18 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | Warn | ❌ Fail | 51 | 1.1 MB | 21185 | 31 |
+| [usab-pas-policy.pdf](https://www.access-board.gov/files/usab-pas-policy.pdf) | access-board.gov | 2024-02-22 | Procedures for Providing Personal Assistance Services | Wendy Marshall | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 3 | 305.1 KB | 787 | 1 |
+| [usab-sm-pia-facebook.pdf](https://www.access-board.gov/files/pia/usab-sm-pia-facebook.pdf) | access-board.gov | 2021-10-25 | USAB Social Media PIA_Facebook | vkaiser | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 5 | 313.9 KB | 1447 | 4 |
+| [usab-sm-pia-linkedin.pdf](https://www.access-board.gov/files/pia/usab-sm-pia-linkedin.pdf) | access-board.gov | 2021-10-25 | Microsoft Word - Fact Sheet Safeguarding Sensitive PII v4 | vkaiser | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 5 | 314.1 KB | 1452 | 4 |
+| [usab-sm-pia-twitter.pdf](https://www.access-board.gov/files/pia/usab-sm-pia-twitter.pdf) | access-board.gov | 2021-10-27 | USAB Social Media PIA_Twitter_Final for posting | Marshall | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 5 | 262.6 KB | 1535 | 4 |
+| [usab-sm-pia-youtube.pdf](https://www.access-board.gov/files/pia/usab-sm-pia-youtube.pdf) | access-board.gov | 2021-10-27 | USAB Social Media PIA_YouTube_Form Fix for posting | marshall | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 5 | 256.1 KB | 1492 | 4 |
+| [usab-sstm-presentation-2021-05-19.pdf](https://www.access-board.gov/files/presentations/usab-sstm-presentation-2021-05-19.pdf) | access-board.gov | 2021-05-19 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 80 | 1.7 MB | 3796 | 87 |
+| [usab-trb-public-briefing-2021-09-22.pdf](https://www.access-board.gov/files/presentations/usab-trb-public-briefing-2021-09-22.pdf) | access-board.gov | 2021-09-23 | Public Briefing Slides, 2021 September 22, U.S. Access Board | {'Technical Research Board'} | Technical Feasibility of a Wheelchair Securement Concept for Airline Travel | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 32 | 481.1 KB | 1962 | 28 |
+| [using-ABA-standards.pdf](https://www.access-board.gov/files/aba/guides/using-ABA-standards.pdf) | access-board.gov | 2018-03-08 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 10 | 363.0 KB | 3397 | 17 |
+| [using-ADAstandards.pdf](https://www.access-board.gov/files/ada/guides/using-ADAstandards.pdf) | access-board.gov | 2014-01-30 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ✅ Pass | 12 | 809.2 KB | 4256 | 27 |
+| [vehicle-guidelines.pdf](https://www.access-board.gov/files/vehicles/vehicle-guidelines.pdf) | access-board.gov | 1999-09-24 | Document | U.S. Government Printing Office | Extracted Pages | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 35 | 310.6 KB | 21775 | 4 |
+| [washers-0.pdf](https://www.access-board.gov/files/aba/guides/washers.pdf) | access-board.gov | 2021-10-05 | Chapter 6 - Washing Machines and Clothes Dryers | US Access Board | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 5 | 4.8 MB | 923 | 8 |
+| [washers.pdf](https://www.access-board.gov/files/ada/guides/washers.pdf) | access-board.gov | 2021-10-12 | Chapter 6 - Washing Machines and Clothes Dryers | US Access Board | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 5 | 4.8 MB | 922 | 8 |
 | [march-2023-thank-you.pdf](https://www.dnr.state.mn.us/sites/default/files/assets/mcv/pages/march-2023-thank-you.pdf) | dnr.state.mn.us | 2023-03-13 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 27 | — | 25097 | 26 |
 | [march_2024_thank_you.pdf](https://www.dnr.state.mn.us/sites/default/files/assets/mcv/pages/march_2024_thank_you.pdf) | dnr.state.mn.us | 2024-02-28 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 24 | — | 23147 | 23 |
 | [sep-oct-2022-thank-you.pdf](https://www.dnr.state.mn.us/sites/default/files/assets/mcv/pages/sep-oct-2022-thank-you.pdf) | dnr.state.mn.us | 2022-08-18 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 32 | — | 31103 | 32 |
@@ -7627,6 +7677,36 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 | [dtn_trans_report.pdf](https://www.princegeorge.ca/sites/default/files/2023-01/dtn_trans_report.pdf) | princegeorge.ca | 2007-12-12 | Microsoft Word - PG Downtown Transportation Plan Draft FINAL REPORT_12_07.doc | vaser0 | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 283 | 7.7 MB | 62584 | 890 |
 | [posmp_fulldocument.pdf](https://www.princegeorge.ca/sites/default/files/2023-06/posmp_fulldocument.pdf) | princegeorge.ca | 2008-09-12 | untitled | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 114 | 12.6 MB | 38939 | 291 |
 | [rhf-bc-grants-program-press-release-final-remediated.pdf](https://www.rickhansen.com/sites/default/files/press-release/2023-03/rhf-bc-grants-program-press-release-final-remediated.pdf?fbclid=IwAR2_eOUYo_yQfoXggtxTWHvPZ-3BrEZy4M8usO7Djnt297f7Y_bEvNrS6J8) | princegeorge.ca *(ext: rickhansen.com)* | 2023-03-08 | Eight B.C. Municipalities Awarded with Funding to Advance Accessibility | — | Eight B.C. Municipalities Awarded with Funding to Advance Accessibility | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 3 | 91.7 KB | 651 | 3 |
+| [03-1101.pdf](https://www.govinfo.gov/content/pkg/FR-2003-01-22/pdf/03-1101.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-07 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 12 | 165.6 KB | 11982 | 0 |
+| [03-11416.pdf](https://www.govinfo.gov/content/pkg/FR-2003-05-08/pdf/03-11416.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-07 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 126.5 KB | 994 | 0 |
+| [05-5823.pdf](https://www.govinfo.gov/content/pkg/FR-2005-03-24/pdf/05-5823.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-06 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 3 | 150.5 KB | 2922 | 0 |
+| [06-5459.pdf](https://www.govinfo.gov/content/pkg/FR-2006-06-19/pdf/06-5459.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-06 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 22 | 216.7 KB | 23538 | 0 |
+| [2010-14838.pdf](https://www.govinfo.gov/content/pkg/FR-2010-06-21/pdf/2010-14838.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-04 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 153.6 KB | 4665 | 0 |
+| [2012-26241.pdf](https://www.govinfo.gov/content/pkg/FR-2012-10-25/pdf/2012-26241.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 3 | 197.3 KB | 3302 | 0 |
+| [2012-29777.pdf](https://www.govinfo.gov/content/pkg/FR-2012-12-11/pdf/2012-29777.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 6 | 191.9 KB | 6444 | 0 |
+| [2013-03743.pdf](https://www.govinfo.gov/content/pkg/FR-2013-02-19/pdf/2013-03743.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 3 | 177.6 KB | 3370 | 0 |
+| [2013-07669.pdf](https://www.govinfo.gov/content/pkg/FR-2013-04-03/pdf/2013-07669.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 2 | 173.4 KB | 1957 | 0 |
+| [2013-23839.pdf](https://www.govinfo.gov/content/pkg/FR-2013-10-01/pdf/2013-23839.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 184.2 KB | 4245 | 0 |
+| [2014-06593.pdf](https://www.govinfo.gov/content/pkg/FR-2014-03-26/pdf/2014-06593.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 206.8 KB | 5321 | 0 |
+| [2015-26940.pdf](https://www.govinfo.gov/content/pkg/FR-2015-10-23/pdf/2015-26940.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 3 | 177.5 KB | 3110 | 0 |
+| [2016-09510.pdf](https://www.govinfo.gov/content/pkg/FR-2016-04-29/pdf/2016-09510.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 120 | 736.0 KB | 116039 | 0 |
+| [2016-27702.pdf](https://www.govinfo.gov/content/pkg/FR-2016-11-17/pdf/2016-27702.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-01 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 22 | 285.0 KB | 22575 | 0 |
+| [2017-04037.pdf](https://www.govinfo.gov/content/pkg/FR-2017-03-02/pdf/2017-04037.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-01 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 3 | 196.9 KB | 3201 | 0 |
+| [2017-20596.pdf](https://www.govinfo.gov/content/pkg/FR-2017-09-27/pdf/2017-20596.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-01 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 181.7 KB | 4564 | 0 |
+| [CFR-2016-title36-vol3-part1121.pdf](https://www.govinfo.gov/content/pkg/CFR-2016-title36-vol3/pdf/CFR-2016-title36-vol3-part1121.pdf) | access-board.gov *(ext: govinfo.gov)* | 2020-01-17 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 3 | 258.9 KB | 2022 | 0 |
+| [CFR-2016-title36-vol3-part1193.pdf](https://www.govinfo.gov/content/pkg/CFR-2016-title36-vol3/pdf/CFR-2016-title36-vol3-part1193.pdf) | access-board.gov *(ext: govinfo.gov)* | 2020-01-17 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 20 | 336.2 KB | 16470 | 0 |
+| [E8-8883.pdf](https://www.govinfo.gov/content/pkg/FR-2008-04-25/pdf/E8-8883.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-05 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 2 | 144.2 KB | 1960 | 0 |
+| [E9-12951.pdf](https://www.govinfo.gov/content/pkg/FR-2009-06-03/pdf/E9-12951.pdf) | access-board.gov *(ext: govinfo.gov)* | 2024-06-04 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 3 | 146.3 KB | 2839 | 0 |
+| [GSA%20Accessibility%20Guide_2026_508.pdf](https://www.gsa.gov/system/files/GSA%20Accessibility%20Guide_2026_508.pdf) | access-board.gov *(ext: gsa.gov)* | 2026-11-16 | National Accessibility Program Standards, Policies, and Procedures | {'U.S. General Services Administration'} | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 68 | 13.1 MB | 11274 | 10 |
+| [HAWK-and-RRFB-study-2011-PDF.pdf](https://www.rcocweb.org/DocumentCenter/View/99/HAWK-and-RRFB-study-2011-PDF?bidId=) | access-board.gov *(ext: rcocweb.org)* | 2011-11-22 | Road Commission for Oakland County HAWK and RRFB Study | Bastian Schroeder | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | 120 | 3.5 MB | 38099 | 48 |
+| [PLAW-107publ347.pdf](https://www.govinfo.gov/content/pkg/PLAW-107publ347/pdf/PLAW-107publ347.pdf) | access-board.gov *(ext: govinfo.gov)* | 2026-01-04 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 72 | 304.2 KB | 31454 | 0 |
+| [USCODE-2015-title5-partI-chap5-subchapII-sec552a.pdf](https://www.govinfo.gov/content/pkg/USCODE-2015-title5/pdf/USCODE-2015-title5-partI-chap5-subchapII-sec552a.pdf) | access-board.gov *(ext: govinfo.gov)* | 2026-09-09 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 13 | 202.1 KB | 13688 | 0 |
+| [about-us-fact-sheet-2023.pdf](https://www.access-board.gov/files/about-us-fact-sheet-2023.pdf) | access-board.gov | 2023-09-06 | — | Phillip Johnson | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 2 | 315.6 KB | 540 | 2 |
+| [doc-c1238c92.pdf](https://www.monmouthhumanservices.org/) | access-board.gov *(ext: monmouthhumanservices.org)* | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | 77.0 KB | — | — |
+| [usab-aap-fy2025.pdf](https://www.access-board.gov/files/usab-aap-fy2025.pdf) | access-board.gov | 2026-04-22 | Affirmative Action Plan for the Recruitment, Hiring, Advancement, and Retention of Persons with Disabilities | EEOC Report Team - Redesigned by Nelson Rodriguez v1 | {None} | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | Warn | ❌ Fail | ❌ Fail | 16 | 75.5 KB | 5127 | 0 |
+| [usab-cbj-fy2027.pdf](https://www.access-board.gov/files/usab-cbj-fy2027.pdf) | access-board.gov | 2026-03-19 | FY 2027 - Budget Justification & Agency Performance Plan | Jeff Sargent | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | Warn | ❌ Fail | 55 | 495.9 KB | 21004 | 1 |
+| [usab-par-fy2026.pdf](https://www.access-board.gov/files/usab-par-fy2026.pdf) | access-board.gov | 2026-11-13 | — | Benjamin M. Sandy | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | Warn | ❌ Fail | 48 | 952.1 KB | 19897 | 15 |
+| [usab-pregnancy-childbirth-policy.pdf](https://www.access-board.gov/files/usab-pregnancy-childbirth-policy.pdf) | access-board.gov | 2026-11-13 | — | Earlene Sesker | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 3 | 349.4 KB | 784 | 1 |
 
 ## Files with Errors or Notes
 
@@ -53548,6 +53628,258 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 - **Status**: analysed
 - title, figures missing alt text (count=28), headings-none, 
 
+### state-local-rule.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/federal-register/state-local-rule.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### surfaces-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/surfaces-ABA.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=15), headings-none, 
+
+### surfaces.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/surfaces.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=9), headings-none, 
+
+### toilet-rooms-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/toilet-rooms-ABA.pdf
+- **Status**: analysed
+- headings-none, 
+
+### toilet-rooms.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/toilet-rooms.pdf
+- **Status**: analysed
+- headings-none, 
+
+### trb-final-report-sept2021.pdf
+
+- **URL**: https://www.access-board.gov/files/research/trb-final-report-sept2021.pdf
+- **Status**: analysed
+- tables-warn, 
+
+### ufas.pdf
+
+- **URL**: https://www.access-board.gov/files/ufas/ufas.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, no bookmarks and more than 20 pages, 
+
+### usab-anti-harassment-policy.pdf
+
+- **URL**: https://www.access-board.gov/files/usab-anti-harassment-policy.pdf
+- **Status**: analysed
+- tagged-content-fail, forms-fail, forms-tagging-fail, headings-warn, 
+
+### usab-av-forum-2021-03-10.pdf
+
+- **URL**: https://www.access-board.gov/files/presentations/usab-av-forum-2021-03-10.pdf
+- **Status**: error
+- maximum recursion depth exceeded
+
+### usab-av-forum-2021-03-24.pdf
+
+- **URL**: https://www.access-board.gov/files/presentations/usab-av-forum-2021-03-24.pdf
+- **Status**: error
+- maximum recursion depth exceeded
+
+### usab-av-forum-2021-04-07.pdf
+
+- **URL**: https://www.access-board.gov/files/presentations/usab-av-forum-2021-04-07.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=57), tables-warn, 
+
+### usab-av-forum-2021-04-21.pdf
+
+- **URL**: https://www.access-board.gov/files/presentations/usab-av-forum-2021-04-21.pdf
+- **Status**: analysed
+- figures missing alt text (count=9), 
+
+### usab-av-forum-summary-report.pdf
+
+- **URL**: https://www.access-board.gov/files/usab-av-forum-summary-report.pdf
+- **Status**: analysed
+- title, no bookmarks and more than 20 pages, figures missing alt text (count=11), 
+
+### usab-designing-for-inclusion-2021-11-10.pdf
+
+- **URL**: https://www.access-board.gov/files/presentations/usab-designing-for-inclusion-2021-11-10.pdf
+- **Status**: analysed
+- title, 
+
+### usab-eeo-complaint-procedures.pdf
+
+- **URL**: https://www.access-board.gov/files/usab-eeo-complaint-procedures.pdf
+- **Status**: analysed
+- tagged-content-fail, forms-tagging-fail, headings-warn, 
+
+### usab-eeo-statement.pdf
+
+- **URL**: https://www.access-board.gov/files/usab-eeo-statement.pdf
+- **Status**: analysed
+- forms-fail, forms-tagging-fail, figures missing alt text (count=2), headings-none, 
+
+### usab-evse-guide-0.pdf
+
+- **URL**: https://www.access-board.gov/files/usab-evse-guide.pdf
+- **Status**: analysed
+- title, headings-skip, 
+
+### usab-foia-fy2017.pdf
+
+- **URL**: https://www.access-board.gov/foia/usab-foia-fy2017.pdf
+- **Status**: analysed
+- headings-none, 
+
+### usab-foia-fy2018.pdf
+
+- **URL**: https://www.access-board.gov/foia/usab-foia-fy2018.pdf
+- **Status**: analysed
+- headings-none, 
+
+### usab-foia-fy2019.pdf
+
+- **URL**: https://www.access-board.gov/foia/usab-foia-fy2019.pdf
+- **Status**: analysed
+- title, headings-none, tables-warn, 
+
+### usab-foia-fy2020.pdf
+
+- **URL**: https://www.access-board.gov/foia/usab-foia-fy2020.pdf
+- **Status**: analysed
+- headings-none, 
+
+### usab-foia-fy2021.pdf
+
+- **URL**: https://www.access-board.gov/foia/usab-foia-fy2021.pdf
+- **Status**: analysed
+- title, headings-none, tables-warn, 
+
+### usab-foia-fy2022.pdf
+
+- **URL**: https://www.access-board.gov/foia/usab-foia-fy2022.pdf
+- **Status**: analysed
+- headings-none, 
+
+### usab-foia-fy2025.pdf
+
+- **URL**: https://www.access-board.gov/foia/usab-foia-fy2025.pdf
+- **Status**: analysed
+- title, headings-skip, 
+
+### usab-fy-2023-cj.pdf
+
+- **URL**: https://www.access-board.gov/files/usab-fy-2023-cj.pdf
+- **Status**: analysed
+- title, tables-warn, 
+
+### usab-fy-2024-cj.pdf
+
+- **URL**: https://www.access-board.gov/files/usab-fy-2024-cj.pdf
+- **Status**: analysed
+- title, headings-none, tables-warn, 
+
+### usab-healthcare-equity-presentation-2022-01-12.pdf
+
+- **URL**: https://www.access-board.gov/files/presentations/usab-healthcare-equity-presentation-2022-01-12.pdf
+- **Status**: analysed
+- title, 
+
+### usab-inclusive-fitness-2021-07-14.pdf
+
+- **URL**: https://www.access-board.gov/files/presentations/usab-inclusive-fitness-2021-07-14.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=18), alt-nested-fail, 
+
+### usab-mde-transfer-info-meeting-2022-05-12.pdf
+
+- **URL**: https://www.access-board.gov/files/presentations/usab-mde-transfer-info-meeting-2022-05-12.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=10), tables-warn, 
+
+### usab-nfa-report-fy2023.pdf
+
+- **URL**: https://www.access-board.gov/files/nfa/usab-nfa-report-fy2023.pdf
+- **Status**: analysed
+- title, lang, tables-warn, 
+
+### usab-par-fy2021.pdf
+
+- **URL**: https://www.access-board.gov/files/usab-par-fy2021.pdf
+- **Status**: analysed
+- title, no bookmarks and more than 20 pages, figures missing alt text (count=34), headings-skip, 
+
+### usab-par-fy2022.pdf
+
+- **URL**: https://www.access-board.gov/files/usab-par-fy2022.pdf
+- **Status**: analysed
+- title, no bookmarks and more than 20 pages, figures missing alt text (count=74), headings-skip, tables-fail, 
+
+### usab-par-fy2023.pdf
+
+- **URL**: https://www.access-board.gov/files/usab-par-fy2023.pdf
+- **Status**: analysed
+- figures missing alt text (count=28), headings-skip, tables-fail, 
+
+### usab-par-fy2024.pdf
+
+- **URL**: https://www.access-board.gov/files/usab-par-fy2024.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=29), headings-skip, tables-warn, 
+
+### usab-sm-pia-facebook.pdf
+
+- **URL**: https://www.access-board.gov/files/pia/usab-sm-pia-facebook.pdf
+- **Status**: analysed
+- tagged-content-fail, forms-fail, forms-tagging-fail, 
+
+### usab-sm-pia-linkedin.pdf
+
+- **URL**: https://www.access-board.gov/files/pia/usab-sm-pia-linkedin.pdf
+- **Status**: analysed
+- title, tagged-content-fail, forms-fail, forms-tagging-fail, figures missing alt text (count=1), 
+
+### usab-sm-pia-twitter.pdf
+
+- **URL**: https://www.access-board.gov/files/pia/usab-sm-pia-twitter.pdf
+- **Status**: analysed
+- title, tagged-content-fail, 
+
+### usab-sm-pia-youtube.pdf
+
+- **URL**: https://www.access-board.gov/files/pia/usab-sm-pia-youtube.pdf
+- **Status**: analysed
+- title, tagged-content-fail, 
+
+### usab-sstm-presentation-2021-05-19.pdf
+
+- **URL**: https://www.access-board.gov/files/presentations/usab-sstm-presentation-2021-05-19.pdf
+- **Status**: analysed
+- title, annotations-tagging-fail, 
+
+### using-ABA-standards.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/using-ABA-standards.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=13), headings-none, 
+
+### using-ADAstandards.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/using-ADAstandards.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=13), headings-none, tables-fail, 
+
+### vehicle-guidelines.pdf
+
+- **URL**: https://www.access-board.gov/files/vehicles/vehicle-guidelines.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
 ### september-2024-thank-you.pdf
 
 - **URL**: https://www.dnr.state.mn.us/sites/default/files/assets/mcv/pages/september-2024-thank-you.pdf
@@ -74229,3 +74561,177 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 - **URL**: https://www.princegeorge.ca/sites/default/files/2023-06/posmp_fulldocument.pdf
 - **Status**: analysed
 - title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### 03-1101.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2003-01-22/pdf/03-1101.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, 
+
+### 03-11416.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2003-05-08/pdf/03-11416.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, 
+
+### 05-5823.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2005-03-24/pdf/05-5823.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, 
+
+### 06-5459.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2006-06-19/pdf/06-5459.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, no bookmarks and more than 20 pages, 
+
+### 2010-14838.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2010-06-21/pdf/2010-14838.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, 
+
+### 2012-26241.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2012-10-25/pdf/2012-26241.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, annotations-untagged, 
+
+### 2012-29777.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2012-12-11/pdf/2012-29777.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, annotations-untagged, 
+
+### 2013-03743.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2013-02-19/pdf/2013-03743.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, annotations-untagged, 
+
+### 2013-07669.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2013-04-03/pdf/2013-07669.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, annotations-untagged, 
+
+### 2013-23839.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2013-10-01/pdf/2013-23839.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, annotations-untagged, 
+
+### 2014-06593.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2014-03-26/pdf/2014-06593.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, annotations-untagged, 
+
+### 2015-26940.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2015-10-23/pdf/2015-26940.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, annotations-untagged, 
+
+### 2016-09510.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2016-04-29/pdf/2016-09510.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, no bookmarks and more than 20 pages, annotations-untagged, 
+
+### 2016-27702.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2016-11-17/pdf/2016-27702.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, no bookmarks and more than 20 pages, annotations-untagged, 
+
+### 2017-04037.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2017-03-02/pdf/2017-04037.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, annotations-untagged, 
+
+### 2017-20596.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2017-09-27/pdf/2017-20596.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, annotations-untagged, 
+
+### CFR-2016-title36-vol3-part1121.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/CFR-2016-title36-vol3/pdf/CFR-2016-title36-vol3-part1121.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, 
+
+### CFR-2016-title36-vol3-part1193.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/CFR-2016-title36-vol3/pdf/CFR-2016-title36-vol3-part1193.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, 
+
+### E8-8883.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2008-04-25/pdf/E8-8883.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, 
+
+### E9-12951.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/FR-2009-06-03/pdf/E9-12951.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, 
+
+### HAWK-and-RRFB-study-2011-PDF.pdf
+
+- **URL**: https://www.rcocweb.org/DocumentCenter/View/99/HAWK-and-RRFB-study-2011-PDF?bidId=
+- **Status**: analysed
+- title, no bookmarks and more than 20 pages, figures missing alt text (count=89), tables-fail, 
+
+### PLAW-107publ347.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/PLAW-107publ347/pdf/PLAW-107publ347.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, no bookmarks and more than 20 pages, 
+
+### USCODE-2015-title5-partI-chap5-subchapII-sec552a.pdf
+
+- **URL**: https://www.govinfo.gov/content/pkg/USCODE-2015-title5/pdf/USCODE-2015-title5-partI-chap5-subchapII-sec552a.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, 
+
+### about-us-fact-sheet-2023.pdf
+
+- **URL**: https://www.access-board.gov/files/about-us-fact-sheet-2023.pdf
+- **Status**: analysed
+- title, 
+
+### doc-c1238c92.pdf
+
+- **URL**: https://www.monmouthhumanservices.org/
+- **Status**: analysed
+- PdfError: crawled_files/access-board.gov/doc-c1238c92.pdf: unable to find trailer dictionary while recovering damaged file
+
+### usab-aap-fy2025.pdf
+
+- **URL**: https://www.access-board.gov/files/usab-aap-fy2025.pdf
+- **Status**: analysed
+- lists-warn, tables-fail, 
+
+### usab-cbj-fy2027.pdf
+
+- **URL**: https://www.access-board.gov/files/usab-cbj-fy2027.pdf
+- **Status**: analysed
+- tables-warn, 
+
+### usab-par-fy2026.pdf
+
+- **URL**: https://www.access-board.gov/files/usab-par-fy2026.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=30), headings-skip, tables-warn, 
+
+### usab-pregnancy-childbirth-policy.pdf
+
+- **URL**: https://www.access-board.gov/files/usab-pregnancy-childbirth-policy.pdf
+- **Status**: analysed
+- title, forms-tagging-fail, 
