@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "scan_id": "issue-265-crawl-52554039455",
+  "issue_number": 265,
+  "crawl_run_id": "52554039455",
+  "request": {
+    "schema_version": 1,
+    "crawl_run_id": "52554039455",
+    "issue_number": 265,
+    "crawl_url": "https://www.govcms.gov.au",
+    "site": "govcms.gov.au",
+    "max_pages": 2500,
+    "max_pdfs": 200,
+    "run_verapdf": false,
+    "crawler_version": "bloom",
+    "scan_language": "en",
+    "notes": "",
+    "source": "crawl.yml"
+  },
+  "request_fingerprint": "6c9586baf49b980032c0057d8faffac09d3bcb075f3ae15174a1c9d99ccc7d7a",
+  "scope": {
+    "seed_url": "https://www.govcms.gov.au",
+    "site": "govcms.gov.au",
+    "crawler": "bloom"
+  },
+  "limits": {
+    "max_discovery_pages": 2500,
+    "batch_pdf_limit": 200
+  },
+  "profile": {
+    "engine": "bloom",
+    "run_verapdf": false,
+    "rules_sha256": "24aadc96fff1e870d7d5d7fb2c65669df23c4e458534bf56b6f66c907b779b9c",
+    "fingerprint": "ce2f28239b99f94057310286b4a7062d3887b4b2d8da12414c5eff137fff7b33"
+  },
+  "status": "queued",
+  "revision": 0,
+  "attempt": 0,
+  "next_retry_at": null,
+  "lease": null,
+  "discovery": {
+    "pages_crawled": 0,
+    "status": "no_pages_visited",
+    "spot_check": {
+      "seed_status": null,
+      "robots_blocked": false,
+      "robots_disallows": [],
+      "sitemap_pdf_count": 0,
+      "sitemap_pdf_samples": []
+    },
+    "finished": true,
+    "coverage_limitations": []
+  },
+  "work": {
+    "total": 0,
+    "counts": {
+      "total": 0,
+      "pending": 0,
+      "running": 0,
+      "completed": 0,
+      "retryable_errors": 0,
+      "terminal_errors": 0,
+      "excluded": 0,
+      "reused": 0,
+      "missing_from_manifest": 0
+    },
+    "items": {}
+  },
+  "publication": {
+    "status": "pending",
+    "report_id": null
+  },
+  "terminal_reason": null,
+  "last_reason": null,
+  "created_at": "2026-12-29T15:53:04.552022+00:00",
+  "updated_at": "2026-12-29T15:53:04.552022+00:00"
+}
