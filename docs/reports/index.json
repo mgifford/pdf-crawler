@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-29T06:04:46.190094+00:00",
+    "site": "usds.gov",
+    "crawl_url": "https://www.usds.gov/",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52459109418",
+    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/262",
+    "archive_file": "2026-12-29_06-04-46-190_usds.gov.html",
+    "total": 11,
+    "analysed": 10,
+    "accessible": 0,
+    "analysis_engines": [
+      "bloom",
+      "original"
+    ],
+    "verapdf": false,
+    "vp_checked_files": 0,
+    "vp_pass_files": 0,
+    "vp_fail_files": 0,
+    "vp_error_files": 0,
+    "scan_id": "issue-262-crawl-52457952971",
+    "schema_version": 2,
+    "coverage": {
+      "unique_pdf_urls": 11,
+      "unique_content_identities": 11,
+      "content_identity_unknown": 0,
+      "planned_evaluations": 11,
+      "completed_evaluations": 10,
+      "reused_evaluations": 0,
+      "pending_evaluations": 0,
+      "retryable_errors": 1,
+      "terminal_errors": 0,
+      "excluded_evaluations": 0,
+      "missing_from_manifest": 0,
+      "evaluated": 10,
+      "not_evaluated": 1,
+      "coverage_ratio": 0.9091
+    }
+  },
+  {
     "date": "2026-12-29T05:41:05.985802+00:00",
     "site": "ottawa.ca",
     "crawl_url": "https://ottawa.ca",
