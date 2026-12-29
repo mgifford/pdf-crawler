@@ -1,16 +1,16 @@
 # PDF Accessibility Scan Report
 
-Generated: 2026-12-29T16:30:13.660170+00:00
+Generated: 2026-12-29T16:32:42.705868+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
 | Total files tracked | 33721 |
-| Analysed | 7364 |
-| Pending analysis | 20720 |
+| Analysed | 7365 |
+| Pending analysis | 20719 |
 | Errors during analysis | 5637 |
-| Accessible | 2167 |
+| Accessible | 2168 |
 | Issues found | 5197 |
 | Totally inaccessible subset | 327 |
 | Broken / unreadable | 32 |
@@ -4475,6 +4475,7 @@ Generated: 2026-12-29T16:30:13.660170+00:00
 | [GCI_Winter_2020.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Winter_2020.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | 1.8 MB | 4384 | 62 |
 | [GCI_Winter_2021.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Winter_2021.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | 21.0 MB | 3452 | 84 |
 | [GCI_Winter_2022.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Winter_2022.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | 1.3 MB | 3651 | 84 |
+| [GCI_Winter_2023.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Winter_2023.pdf) | gci-ga.com | 2026-09-08 | GCI Have You Heard - Winter 2023 | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 20 | 17.5 MB | 4146 | 107 |
 | [IGA_FINAL_Rev1.pdf](https://www.gci-ga.com/pub/media/pdf/IGA_FINAL_Rev1.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | 217.5 KB | 454 | 0 |
 | [NAIA_Fall_2019.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Fall_2019.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 16 | 16.7 MB | 2382 | 49 |
 | [NAIA_Fall_2020.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Fall_2020.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | 4.8 MB | 2856 | 46 |

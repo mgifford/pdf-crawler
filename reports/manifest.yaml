@@ -295283,18 +295283,193 @@
   filename: GCI_Winter_2023.pdf
   site: gci-ga.com
   crawled_at: '2026-12-29T15:42:43.618971+00:00'
-  status: pending
-  report: null
+  status: analysed
+  report:
+    Site: gci-ga.com
+    File: GCI_Winter_2023.pdf
+    Accessible: true
+    TotallyInaccessible: false
+    BrokenFile: false
+    TaggedTest: Pass
+    EmptyTextTest: Pass
+    ProtectedTest: Pass
+    TitleTest: Pass
+    LanguageTest: Pass
+    BookmarksTest: Pass
+    ImageAltTextTest: Pass
+    TaggedContentTest: Pass
+    UntaggedContentCount: 0
+    UntaggedContentSummary: ''
+    UntaggedWhitespaceContentCount: 0
+    UntaggedWhitespaceContentSummary: ''
+    FormsTest: NotApplicable
+    FormFieldCount: 0
+    FormFieldSummary: null
+    FieldsWithoutDescription: ''
+    TaggedFormFieldsTest: NotApplicable
+    TaggedFormFieldIssues: ''
+    AnnotationsFound: true
+    AnnotationCount: 1
+    AnnotationSubtypeCounts: Link=1
+    LinkAnnotationCount: 1
+    WidgetAnnotationCount: 0
+    TaggedAnnotationsTest: Pass
+    TaggedAnnotationIssues: ''
+    AnnotationSummary: '(1194, 0): page=20 subtype=Link flags=None rect=[470.021,
+      43.5905, 569.137, 57.1499] action=''/URI'' dest=''mailto:gciprint@gci-ga.com''
+      widget=False field=None struct_parent=23'
+    LinkStructureCount: 1
+    ExternalLinkAnnotationCount: 1
+    InternalLinkAnnotationCount: 0
+    AnnotationPagesWithLinks: 1
+    HidesAnnotationTest: Pass
+    HidesAnnotationIssues: ''
+    NestedAltTextTest: Pass
+    NestedAltTextIssues: ''
+    HeadingsTest: Pass
+    HeadingCount: 94
+    HeadingSequence: H1 > H2 > H2 > H2 > H2 > H3 > H3 > H3 > H2 > H3 > H2 > H2 > H3
+      > H3 > H3 > H3 > H3 > H3 > H2 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H3 >
+      H4 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H3
+      > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H2 > H3 > H3 > H2 > H3 > H3 >
+      H2 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H4 > H4 > H4 > H1 > H2
+      > H1 > H2 > H3 > H3 > H2 > H3 > H3 > H3 > H3 > H3 > H3 > H3 > H3 > H2 > H2 >
+      H2 > H2 > H3 > H3
+    HeadingIssues: ''
+    ListsTest: Pass
+    ListCount: 4
+    InvalidListItemParents: ''
+    InvalidListChildren: ''
+    MalformedListNodes: ''
+    TablesTest: Pass
+    TableCount: 1
+    InvalidTRParents: ''
+    InvalidCellParents: ''
+    TablesWithoutHeaders: ''
+    IrregularTables: ''
+    FiguresAltTextTest: Pass
+    FiguresAltTextIssues: ''
+    Exempt: false
+    Date: '2026-09-08 17:32:23+00:00'
+    hasTitle: true
+    hasDisplayDocTitle: true
+    hasLang: true
+    InvalidLang: null
+    Form: null
+    xfa: null
+    hasBookmarks: false
+    hasXmp: true
+    PDFVersion: '1.7'
+    Creator: Adobe InDesign 17.4 (Windows)
+    Producer: Adobe PDF Library 16.0.7
+    Title: GCI Have You Heard - Winter 2023
+    Author: null
+    Subject: null
+    Keywords: null
+    Description: null
+    Pages: 20
+    Words: 4146
+    Images: 107
+    fonts: 22
+    numTxtObjects: 338
   errors: []
   notes: GCI main website.
   file_size_bytes: 18391440
   file_hash: 8831ac97ffa0fd75e31bd67f96c9f767567d026d752f33dc37143cfa16325e68
   analyses:
     original:
-      status: pending
-      report: null
+      status: analysed
+      report:
+        Site: gci-ga.com
+        File: GCI_Winter_2023.pdf
+        Accessible: true
+        TotallyInaccessible: false
+        BrokenFile: false
+        TaggedTest: Pass
+        EmptyTextTest: Pass
+        ProtectedTest: Pass
+        TitleTest: Pass
+        LanguageTest: Pass
+        BookmarksTest: Pass
+        ImageAltTextTest: Pass
+        TaggedContentTest: Pass
+        UntaggedContentCount: 0
+        UntaggedContentSummary: ''
+        UntaggedWhitespaceContentCount: 0
+        UntaggedWhitespaceContentSummary: ''
+        FormsTest: NotApplicable
+        FormFieldCount: 0
+        FormFieldSummary: null
+        FieldsWithoutDescription: ''
+        TaggedFormFieldsTest: NotApplicable
+        TaggedFormFieldIssues: ''
+        AnnotationsFound: true
+        AnnotationCount: 1
+        AnnotationSubtypeCounts: Link=1
+        LinkAnnotationCount: 1
+        WidgetAnnotationCount: 0
+        TaggedAnnotationsTest: Pass
+        TaggedAnnotationIssues: ''
+        AnnotationSummary: '(1194, 0): page=20 subtype=Link flags=None rect=[470.021,
+          43.5905, 569.137, 57.1499] action=''/URI'' dest=''mailto:gciprint@gci-ga.com''
+          widget=False field=None struct_parent=23'
+        LinkStructureCount: 1
+        ExternalLinkAnnotationCount: 1
+        InternalLinkAnnotationCount: 0
+        AnnotationPagesWithLinks: 1
+        HidesAnnotationTest: Pass
+        HidesAnnotationIssues: ''
+        NestedAltTextTest: Pass
+        NestedAltTextIssues: ''
+        HeadingsTest: Pass
+        HeadingCount: 94
+        HeadingSequence: H1 > H2 > H2 > H2 > H2 > H3 > H3 > H3 > H2 > H3 > H2 > H2
+          > H3 > H3 > H3 > H3 > H3 > H3 > H2 > H3 > H4 > H3 > H4 > H3 > H4 > H3 >
+          H4 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4
+          > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H2 > H3 >
+          H3 > H2 > H3 > H3 > H2 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4 > H3 > H4
+          > H4 > H4 > H4 > H1 > H2 > H1 > H2 > H3 > H3 > H2 > H3 > H3 > H3 > H3 >
+          H3 > H3 > H3 > H3 > H2 > H2 > H2 > H2 > H3 > H3
+        HeadingIssues: ''
+        ListsTest: Pass
+        ListCount: 4
+        InvalidListItemParents: ''
+        InvalidListChildren: ''
+        MalformedListNodes: ''
+        TablesTest: Pass
+        TableCount: 1
+        InvalidTRParents: ''
+        InvalidCellParents: ''
+        TablesWithoutHeaders: ''
+        IrregularTables: ''
+        FiguresAltTextTest: Pass
+        FiguresAltTextIssues: ''
+        Exempt: false
+        Date: '2026-09-08 17:32:23+00:00'
+        hasTitle: true
+        hasDisplayDocTitle: true
+        hasLang: true
+        InvalidLang: null
+        Form: null
+        xfa: null
+        hasBookmarks: false
+        hasXmp: true
+        PDFVersion: '1.7'
+        Creator: Adobe InDesign 17.4 (Windows)
+        Producer: Adobe PDF Library 16.0.7
+        Title: GCI Have You Heard - Winter 2023
+        Author: null
+        Subject: null
+        Keywords: null
+        Description: null
+        Pages: 20
+        Words: 4146
+        Images: 107
+        fonts: 22
+        numTxtObjects: 338
       errors: []
-      analysed_at: null
+      analysed_at: '2026-12-29T15:44:47.961105+00:00'
+      profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
 - url: https://www.gci-ga.com/pub/media/pdf/IGA_FINAL_Rev1.pdf
   md5: d09c3749cabeda792aee3ae484462e77
   filename: IGA_FINAL_Rev1.pdf

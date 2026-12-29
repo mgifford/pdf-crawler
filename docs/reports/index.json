@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-29T16:32:42.705868+00:00",
+    "site": "gci-ga.com",
+    "crawl_url": "https://www.gci-ga.com/",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52564524267",
+    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/152",
+    "archive_file": "2026-12-29_16-32-42-705_gci-ga.com.html",
+    "total": 61,
+    "analysed": 61,
+    "accessible": 46,
+    "analysis_engines": [
+      "original"
+    ],
+    "verapdf": false,
+    "vp_checked_files": 0,
+    "vp_pass_files": 0,
+    "vp_fail_files": 0,
+    "vp_error_files": 0,
+    "scan_id": "issue-152-crawl-52554481010",
+    "schema_version": 2,
+    "coverage": {
+      "unique_pdf_urls": 1,
+      "unique_content_identities": 1,
+      "content_identity_unknown": 0,
+      "planned_evaluations": 1,
+      "completed_evaluations": 1,
+      "reused_evaluations": 0,
+      "pending_evaluations": 0,
+      "retryable_errors": 0,
+      "terminal_errors": 0,
+      "excluded_evaluations": 0,
+      "missing_from_manifest": 0,
+      "evaluated": 1,
+      "not_evaluated": 0,
+      "coverage_ratio": 1.0
+    }
+  },
+  {
     "date": "2026-12-29T16:30:13.660170+00:00",
     "site": "volstate.edu",
     "crawl_url": "https://www.volstate.edu/about-us",
