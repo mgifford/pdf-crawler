@@ -1,95 +1,95 @@
 {
   "schema_version": 1,
-  "report_id": "issue-290-crawl-52456451386",
-  "generated_at": "2026-12-29T06:43:12.226880+00:00",
+  "report_id": "issue-336-crawl-52547857987",
+  "generated_at": "2026-12-29T15:22:20.244357+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 45897621,
-      "sha256": "44ecc610bd8842870f31d6eaadafbb57b82ae9296bdb36331666081aae054a1d"
+      "size_bytes": 55300800,
+      "sha256": "7bf8e53caf40ee868e0f9d5c998ebeb734698203d466614540c2623ecb873a3d"
     },
     {
-      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie.html",
-      "size_bytes": 1086845,
-      "sha256": "89a06598f491a3731522cb438f5f774a38339273b6b62bb368f435e909f5a289"
+      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca.html",
+      "size_bytes": 45831,
+      "sha256": "a431ae78e2186c4a9e77d23ce274c55674a44f790e3052dd47d27a0e7b0e9c31"
     },
     {
-      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/20261229-064312-librariesireland.ie_bundle.zip",
-      "size_bytes": 146035,
-      "sha256": "d275947337d8fba7e32a52f74304efb21fc6ef7baf094d90ba651201d7f4f8fb"
+      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/20261229-152220-ottawa.ca_bundle.zip",
+      "size_bytes": 2787,
+      "sha256": "9e8b99bd4a88671a2b5df624b9a06ab639ea33381c8a2b2be426df742fe67b0c"
     },
     {
-      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/20261229-064312-librariesireland.ie_crawled_urls.csv",
-      "size_bytes": 30340,
-      "sha256": "fdfad14c94f79d82c78553ba548ec767b8daacf855fad9baf898f15933eabe94"
+      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/20261229-152220-ottawa.ca_crawled_urls.csv",
+      "size_bytes": 263,
+      "sha256": "aeb72efac7618986937f9e325b6f83d64adfa56969f21b33aa6fd734bd0b0239"
     },
     {
-      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/20261229-064312-librariesireland.ie_manifest.yaml",
-      "size_bytes": 702053,
-      "sha256": "1695f87d16fc11a8e2fa0e2b6684c512c33e9c4f16de6ac569b3a55809a33d29"
+      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/20261229-152220-ottawa.ca_manifest.yaml",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
     },
     {
-      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/20261229-064312-librariesireland.ie_report.csv",
-      "size_bytes": 60507,
-      "sha256": "54c5080ce3fb3ac6115a7f9c290b60924306cd3445ce185487050ac82687e134"
+      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/20261229-152220-ottawa.ca_report.csv",
+      "size_bytes": 441,
+      "sha256": "13ca48c3160446b42fcaaba23dad179a282d87220d8764461cd84bec9ea1a8c2"
     },
     {
-      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/20261229-064312-librariesireland.ie_report.json",
-      "size_bytes": 1043280,
-      "sha256": "82d13c35b929d62cc1255b85ddc0223b00e55b43616d3dee0b93263c0ed81549"
+      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/20261229-152220-ottawa.ca_report.json",
+      "size_bytes": 2388,
+      "sha256": "d42138b40e673cad44de9769071bad5cd8930baa94753d5663d76891b0104076"
     },
     {
-      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/20261229-064312-librariesireland.ie_report_structured.json",
-      "size_bytes": 1189353,
-      "sha256": "b3017c2a58c6bf08591b51cf56746df35aa0f3ccd2af25a2a8d60f2972f72162"
+      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/20261229-152220-ottawa.ca_report_structured.json",
+      "size_bytes": 2008,
+      "sha256": "f25facba8de016a39f029b231b2a1501ee610dea9d5793df963b2b4d2c61ab7e"
     },
     {
-      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/crawled_urls.csv",
-      "size_bytes": 30115,
-      "sha256": "06c56ab355b4ec02a694dbb5f0cb64efb0f801fc0ffe95643d355be38777bcf9"
+      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/crawled_urls.csv",
+      "size_bytes": 258,
+      "sha256": "5a87fb8cc85a93980a84fd1a52c2b5667c63ecb622cbcf5db10d28b9b5809ef3"
     },
     {
-      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/manifest.yaml",
-      "size_bytes": 702053,
-      "sha256": "1695f87d16fc11a8e2fa0e2b6684c512c33e9c4f16de6ac569b3a55809a33d29"
+      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/manifest.yaml",
+      "size_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
     },
     {
-      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/report.csv",
-      "size_bytes": 60507,
-      "sha256": "54c5080ce3fb3ac6115a7f9c290b60924306cd3445ce185487050ac82687e134"
+      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/report.csv",
+      "size_bytes": 441,
+      "sha256": "13ca48c3160446b42fcaaba23dad179a282d87220d8764461cd84bec9ea1a8c2"
     },
     {
-      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/report.json",
-      "size_bytes": 1043280,
-      "sha256": "82d13c35b929d62cc1255b85ddc0223b00e55b43616d3dee0b93263c0ed81549"
+      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/report.json",
+      "size_bytes": 2388,
+      "sha256": "d42138b40e673cad44de9769071bad5cd8930baa94753d5663d76891b0104076"
     },
     {
-      "path": "docs/reports/2026-12-29_06-43-12-226_librariesireland.ie/report_structured.json",
-      "size_bytes": 1189353,
-      "sha256": "b3017c2a58c6bf08591b51cf56746df35aa0f3ccd2af25a2a8d60f2972f72162"
+      "path": "docs/reports/2026-12-29_15-22-20-244_ottawa.ca/report_structured.json",
+      "size_bytes": 2008,
+      "sha256": "f25facba8de016a39f029b231b2a1501ee610dea9d5793df963b2b4d2c61ab7e"
     },
     {
       "path": "reports/report.csv",
-      "size_bytes": 9351894,
-      "sha256": "f319628d57dbe2b1326857708ba7453da44eaa1951755c7e5d274db12818e12e"
+      "size_bytes": 10652486,
+      "sha256": "a643d0a703d8977ebb4a6e1371f18fbf250f411060be19c43d73f85347022c75"
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 45812069,
-      "sha256": "ecc58407af1d8339bedcdc39d63b8d55f812b5230c7e6d62c1e3b95555f21dc6"
+      "size_bytes": 55184571,
+      "sha256": "7459232fe7b4d06b952ac005852ba35eeaceea0cc5a6c45fd68e6bf38f6bb678"
     },
     {
       "path": "reports/report.md",
-      "size_bytes": 1699789,
-      "sha256": "761fd6fb549d5511eeb9cbb6c5a5f3d569dde9a3278a919bc1d8f3a5547a4c13"
+      "size_bytes": 5854160,
+      "sha256": "7adf9032e4504763b0b943eb54d44073f135e0b4ab526e62eb1639e201e8ba47"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 17873831,
-      "sha256": "cc19b44e2bf2a2e6b650793cf3a59d956f6ee742643dbb05af9e68875ceecc5e"
+      "size_bytes": 81715583,
+      "sha256": "b94f23a5a2e804d603a804bb4a2a45ee5136cc1b54258e435b0a580c1b212add"
     }
   ],
   "file_count": 17,
-  "total_bytes": 127918925
+  "total_bytes": 208766419
 }
