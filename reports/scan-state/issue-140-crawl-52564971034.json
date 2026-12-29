@@ -1,0 +1,2968 @@
+{
+  "schema_version": 1,
+  "scan_id": "issue-140-crawl-52564971034",
+  "issue_number": 140,
+  "crawl_run_id": "52564971034",
+  "request": {
+    "schema_version": 1,
+    "crawl_run_id": "52564971034",
+    "issue_number": 140,
+    "crawl_url": "https://www.access-board.gov/",
+    "site": "access-board.gov",
+    "max_pages": 500,
+    "max_pdfs": 100,
+    "run_verapdf": false,
+    "crawler_version": "original",
+    "scan_language": "en",
+    "notes": "",
+    "source": "crawl.yml"
+  },
+  "request_fingerprint": "54f24edc7ea5a8b0347f6c0e54e457286ea323eb096326b975de0e0bead3e2e0",
+  "scope": {
+    "seed_url": "https://www.access-board.gov/",
+    "site": "access-board.gov",
+    "crawler": "original"
+  },
+  "limits": {
+    "max_discovery_pages": 500,
+    "batch_pdf_limit": 100
+  },
+  "profile": {
+    "engine": "original",
+    "run_verapdf": false,
+    "rules_sha256": "24aadc96fff1e870d7d5d7fb2c65669df23c4e458534bf56b6f66c907b779b9c",
+    "fingerprint": "be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081"
+  },
+  "status": "queued",
+  "revision": 0,
+  "attempt": 0,
+  "next_retry_at": null,
+  "lease": null,
+  "discovery": {
+    "pages_crawled": 123,
+    "status": "pages_visited",
+    "spot_check": null,
+    "finished": true,
+    "coverage_limitations": []
+  },
+  "work": {
+    "total": 181,
+    "counts": {
+      "total": 181,
+      "pending": 181,
+      "running": 0,
+      "completed": 0,
+      "retryable_errors": 0,
+      "terminal_errors": 0,
+      "excluded": 0,
+      "reused": 0,
+      "missing_from_manifest": 0
+    },
+    "items": {
+      "doc-9088eb91eafbc26e416970c5": {
+        "document_id": "doc-9088eb91eafbc26e416970c5",
+        "url": "https://www.access-board.gov/files/Performance_and_Accountability_Report_FY_2019.pdf",
+        "filename": "Performance_and_Accountability_Report_FY_2019.pdf",
+        "crawled_at": "2026-03-20T16:07:25.846300+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "74ab4f109bb366df0734226004caf1f0"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-82b03e324f97cee082189274": {
+        "document_id": "doc-82b03e324f97cee082189274",
+        "url": "https://www.access-board.gov/files/aba/ABAstandards.pdf",
+        "filename": "ABAstandards.pdf",
+        "crawled_at": "2026-03-20T16:07:25.739309+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "867e17f60d0235efd5ee394f454fb89d"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-4ce86018d035b4676b21bec8": {
+        "document_id": "doc-4ce86018d035b4676b21bec8",
+        "url": "https://www.access-board.gov/files/aba/dod_memo_aba.pdf",
+        "filename": "dod_memo_aba.pdf",
+        "crawled_at": "2026-03-20T16:07:25.978736+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "69c5ae4e81a5ebd10991923cca9e4f93"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-2e8cc401a3e153902aea1e83": {
+        "document_id": "doc-2e8cc401a3e153902aea1e83",
+        "url": "https://www.access-board.gov/files/aba/dod_memo_aba_2008-10-31.pdf",
+        "filename": "dod_memo_aba_2008-10-31.pdf",
+        "crawled_at": "2026-03-20T16:07:25.980405+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "2fc8f6ba834dbb5e5ed7f1e776b2088f"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-c599c8392c62e88be0f72fd4": {
+        "document_id": "doc-c599c8392c62e88be0f72fd4",
+        "url": "https://www.access-board.gov/files/aba/guides/ABA-Standards-Guide_Chapters1-5.pdf",
+        "filename": "ABA-Standards-Guide_Chapters1-5.pdf",
+        "crawled_at": "2026-03-20T16:07:25.731333+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "a903a2a64e2f8840fcfe9605b89bfaa0"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-9beb8948a3177000095896fe": {
+        "document_id": "doc-9beb8948a3177000095896fe",
+        "url": "https://www.access-board.gov/files/aba/guides/ISA-guidance.pdf",
+        "filename": "ISA-guidance-0.pdf",
+        "crawled_at": "2026-03-20T16:07:25.833212+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "d031ed3d614f107d4234a09e40f4bb7e"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-4296f08af522e8a8ecf7e4df": {
+        "document_id": "doc-4296f08af522e8a8ecf7e4df",
+        "url": "https://www.access-board.gov/files/aba/guides/aba-guide-about.pdf",
+        "filename": "aba-guide-about.pdf",
+        "crawled_at": "2026-03-20T16:07:25.854268+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "e907e0bae72fad587a32e795cd58a652"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-41c6325cf8ea5166e9191e0a": {
+        "document_id": "doc-41c6325cf8ea5166e9191e0a",
+        "url": "https://www.access-board.gov/files/aba/guides/accessible-routes-ABA.pdf",
+        "filename": "accessible-routes-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:25.858205+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "01b85a0cebaaa0bfb477caf8c5102efa"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-6f54d2d04def2f55225709de": {
+        "document_id": "doc-6f54d2d04def2f55225709de",
+        "url": "https://www.access-board.gov/files/aba/guides/alterations-ABA.pdf",
+        "filename": "alterations-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:25.871927+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "9fdaf65d209797e7ea7fe1abd7f01f8d"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-8a1cd793d2de8d853dc4c237": {
+        "document_id": "doc-8a1cd793d2de8d853dc4c237",
+        "url": "https://www.access-board.gov/files/aba/guides/amoe-ABA.pdf",
+        "filename": "amoe-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:25.878573+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "f1f41a52346a49a2ffeacc5bca29d7cc"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-7dfc89a2ca1ee33755f17e60": {
+        "document_id": "doc-7dfc89a2ca1ee33755f17e60",
+        "url": "https://www.access-board.gov/files/aba/guides/bathrooms-ABA.pdf",
+        "filename": "bathrooms-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:25.914755+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "457cf24891f2153f0db2f141d2e862c6"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-297d326a6966f52f95a12147": {
+        "document_id": "doc-297d326a6966f52f95a12147",
+        "url": "https://www.access-board.gov/files/aba/guides/clear-floor-space-ABA.pdf",
+        "filename": "clear-floor-space-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:25.968656+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "d1d780729972edd47d4fdca8b38b56f5"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-a361131f88579725cd1d6a31": {
+        "document_id": "doc-a361131f88579725cd1d6a31",
+        "url": "https://www.access-board.gov/files/aba/guides/drinking-fountains-ABA.pdf",
+        "filename": "drinking-fountains-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:25.991766+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "a523dac7a118fa5b3a884d8734945351"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-a2d5f106eea27aa3e43bd1fa": {
+        "document_id": "doc-a2d5f106eea27aa3e43bd1fa",
+        "url": "https://www.access-board.gov/files/aba/guides/elevators-ABA.pdf",
+        "filename": "elevators-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:26.016676+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "a2bf560de1216ca68345a64a25da4349"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-3685c7a6ade81067005c6a03": {
+        "document_id": "doc-3685c7a6ade81067005c6a03",
+        "url": "https://www.access-board.gov/files/aba/guides/entrances-ABA.pdf",
+        "filename": "entrances-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:26.025998+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "97d6a79adf8f00ab28e743b009cf4023"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-19cd6daf0a01e91579e13ee5": {
+        "document_id": "doc-19cd6daf0a01e91579e13ee5",
+        "url": "https://www.access-board.gov/files/aba/guides/lavs-sinks.pdf",
+        "filename": "lavs-sinks-0.pdf",
+        "crawled_at": "2026-03-20T16:07:26.098830+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "3dcb79a556b77286e1ff93bd45036efb"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-8d0cd8f1cdb6dc0d66d4e180": {
+        "document_id": "doc-8d0cd8f1cdb6dc0d66d4e180",
+        "url": "https://www.access-board.gov/files/aba/guides/new-construction-ABA.pdf",
+        "filename": "new-construction-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:26.145294+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "cafcc505bb1f7bdff9f612c92686177f"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-11085e4384b69027820a23f8": {
+        "document_id": "doc-11085e4384b69027820a23f8",
+        "url": "https://www.access-board.gov/files/aba/guides/operable-parts-ABA.pdf",
+        "filename": "operable-parts-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:26.154890+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "dafe766e2986c26f19de7df4925241ff"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-11606e622ea9f94e4f0a7abb": {
+        "document_id": "doc-11606e622ea9f94e4f0a7abb",
+        "url": "https://www.access-board.gov/files/aba/guides/outdoor-guide.pdf",
+        "filename": "outdoor-guide-0.pdf",
+        "crawled_at": "2026-03-20T16:07:26.171226+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "f9e4f8e3c302df2318ba8fe68b7616b1"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-9cf5df73e996fe3b767a771d": {
+        "document_id": "doc-9cf5df73e996fe3b767a771d",
+        "url": "https://www.access-board.gov/files/aba/guides/outdoor/beach_route_exemption_notice.pdf",
+        "filename": "beach_route_exemption_notice.pdf",
+        "crawled_at": "2026-03-20T16:07:25.936874+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "6bb571511bdfb61b9a08ec7cb331aa05"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-096aae0ad1f4e73fb95239b8": {
+        "document_id": "doc-096aae0ad1f4e73fb95239b8",
+        "url": "https://www.access-board.gov/files/aba/guides/outdoor/outdoor-guide.pdf",
+        "filename": "outdoor-guide.pdf",
+        "crawled_at": "2026-03-20T16:07:26.184712+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "f9e4f8e3c302df2318ba8fe68b7616b1"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-163d432f8226d616331458e7": {
+        "document_id": "doc-163d432f8226d616331458e7",
+        "url": "https://www.access-board.gov/files/aba/guides/outdoor/trail_exemption_notice.pdf",
+        "filename": "trail_exemption_notice.pdf",
+        "crawled_at": "2026-03-20T16:07:26.408019+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "dbea819193713503ee1e1b36894c9162"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-632f600f9454f7546f9a3e04": {
+        "document_id": "doc-632f600f9454f7546f9a3e04",
+        "url": "https://www.access-board.gov/files/aba/guides/parking-ABA.pdf",
+        "filename": "parking-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:26.192799+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "70d3ef76988c576ff99873822bfaffe4"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-6de8a61f79b669115bb727b5": {
+        "document_id": "doc-6de8a61f79b669115bb727b5",
+        "url": "https://www.access-board.gov/files/aba/guides/plz-ABA.pdf",
+        "filename": "plz-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:26.226624+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "fb4dab8bd90fa3f0996c6dac24687285"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-33c54dbf746f7d4fccd6b698": {
+        "document_id": "doc-33c54dbf746f7d4fccd6b698",
+        "url": "https://www.access-board.gov/files/aba/guides/protruding-objects-ABA.pdf",
+        "filename": "protruding-objects-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:26.239037+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "6873acc801db2e28789764c51f22ba56"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-a0e0e1dcf339176bcd6620b8": {
+        "document_id": "doc-a0e0e1dcf339176bcd6620b8",
+        "url": "https://www.access-board.gov/files/aba/guides/ramps-ABA.pdf",
+        "filename": "ramps-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:26.272881+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "fe2f3cd1922fe0320a9e4dfc936659d9"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-f58f60a211a41535c83298ef": {
+        "document_id": "doc-f58f60a211a41535c83298ef",
+        "url": "https://www.access-board.gov/files/aba/guides/saunas-ABA.pdf",
+        "filename": "saunas-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:26.299704+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "57c0e28103ab0a01e86d09c4e467187f"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-f76cc9d8329f0b82b9aac3a4": {
+        "document_id": "doc-f76cc9d8329f0b82b9aac3a4",
+        "url": "https://www.access-board.gov/files/aba/guides/signs-ABA.pdf",
+        "filename": "signs-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:26.334164+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "96aa21b633f78593a7237d924824447d"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-663bf3d830dc546c26846e84": {
+        "document_id": "doc-663bf3d830dc546c26846e84",
+        "url": "https://www.access-board.gov/files/aba/guides/stairs-ABA.pdf",
+        "filename": "stairs-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:26.360072+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "9203d178e6273ab99f115631650cd9c0"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-0e00925a7a820609aba93017": {
+        "document_id": "doc-0e00925a7a820609aba93017",
+        "url": "https://www.access-board.gov/files/aba/guides/surfaces-ABA.pdf",
+        "filename": "surfaces-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:26.377304+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "b420895767f0eb42eb9ba7a84bc3e24c"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-d1a48f10045ed2a7873f8126": {
+        "document_id": "doc-d1a48f10045ed2a7873f8126",
+        "url": "https://www.access-board.gov/files/aba/guides/toilet-rooms-ABA.pdf",
+        "filename": "toilet-rooms-ABA.pdf",
+        "crawled_at": "2026-03-20T16:07:26.393192+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "540bf8ff0de95dbf7bc113e929e1d625"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-07493475659808079bdb1a4a": {
+        "document_id": "doc-07493475659808079bdb1a4a",
+        "url": "https://www.access-board.gov/files/aba/guides/using-ABA-standards.pdf",
+        "filename": "using-ABA-standards.pdf",
+        "crawled_at": "2026-03-20T16:07:26.589454+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "fd2d438cf3a096573d4ae23c0c770d9d"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-257225d82470e4920832b1c6": {
+        "document_id": "doc-257225d82470e4920832b1c6",
+        "url": "https://www.access-board.gov/files/aba/guides/washers.pdf",
+        "filename": "washers-0.pdf",
+        "crawled_at": "2026-03-20T16:07:26.602948+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "eb5bd9a26e679b31956d414c2c21ac6a"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-a6c65fc8d7cdc88f30b92ae5": {
+        "document_id": "doc-a6c65fc8d7cdc88f30b92ae5",
+        "url": "https://www.access-board.gov/files/about-us-fact-sheet-2023.pdf",
+        "filename": "about-us-fact-sheet-2023.pdf",
+        "crawled_at": "2026-12-29T16:46:50.423633+00:00",
+        "content": {
+          "sha256": "f0faa95240d403a5eb1a2f7813155f7d5cfca1e7dbd4a91b017740dbbe7f579b",
+          "md5": "a4dd2795bef55caf298e342dae5b315d"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-3eeb370ad8bed952b7984cc0": {
+        "document_id": "doc-3eeb370ad8bed952b7984cc0",
+        "url": "https://www.access-board.gov/files/ada/ADA-Standards.pdf",
+        "filename": "ADA-Standards.pdf",
+        "crawled_at": "2026-03-20T16:07:25.773613+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "bb662396c1520755d87d77502740cc62"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-b5f6dcc0cea9ae27375d4e95": {
+        "document_id": "doc-b5f6dcc0cea9ae27375d4e95",
+        "url": "https://www.access-board.gov/files/ada/ADA-Standards_ES.pdf",
+        "filename": "ADA-Standards_ES.pdf",
+        "crawled_at": "2026-03-20T16:07:25.786363+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "2004242a987948051e16e2f1f8b020aa"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-257e7636a09b80a3ab8bc576": {
+        "document_id": "doc-257e7636a09b80a3ab8bc576",
+        "url": "https://www.access-board.gov/files/ada/ADAdotstandards.pdf",
+        "filename": "ADAdotstandards.pdf",
+        "crawled_at": "2026-03-20T16:07:25.793644+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "2bbf59d29cbb203dc887558c3a904177"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-cf32ce92b09e98293eb3a08f": {
+        "document_id": "doc-cf32ce92b09e98293eb3a08f",
+        "url": "https://www.access-board.gov/files/ada/IBCcomparison.pdf",
+        "filename": "IBCcomparison.pdf",
+        "crawled_at": "2026-03-20T16:07:25.826739+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "a08c7cbc53698dcd96e720d91077aebf"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-74dccd6223b0d0965ed1d258": {
+        "document_id": "doc-74dccd6223b0d0965ed1d258",
+        "url": "https://www.access-board.gov/files/ada/adaag-2002.pdf",
+        "filename": "adaag-2002.pdf",
+        "crawled_at": "2026-03-20T16:07:25.868577+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "157d69dc4e566bf43ee342b7032b3c40"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-c2e91a14708b4176cd48b277": {
+        "document_id": "doc-c2e91a14708b4176cd48b277",
+        "url": "https://www.access-board.gov/files/ada/federal-register/childrens-elements.pdf",
+        "filename": "childrens-elements.pdf",
+        "crawled_at": "2026-03-20T16:07:25.965125+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "6897520f8d5a8c63a304a746d28fd402"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-1c9d801125a39f63e2f1424a": {
+        "document_id": "doc-1c9d801125a39f63e2f1424a",
+        "url": "https://www.access-board.gov/files/ada/federal-register/state-local-rule.pdf",
+        "filename": "state-local-rule.pdf",
+        "crawled_at": "2026-03-20T16:07:26.373721+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "b5d24c19508212ce73be9149a996cdb1"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-5103684e055c6924c27e6fd4": {
+        "document_id": "doc-5103684e055c6924c27e6fd4",
+        "url": "https://www.access-board.gov/files/ada/guides/ADA-Standards-Guide_Chapters1-5.pdf",
+        "filename": "ADA-Standards-Guide_Chapters1-5.pdf",
+        "crawled_at": "2026-03-20T16:07:25.764673+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "ef87afc93d2f5e62498a9644429402c8"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-a5454b0d11dab1146ea4c09b": {
+        "document_id": "doc-a5454b0d11dab1146ea4c09b",
+        "url": "https://www.access-board.gov/files/ada/guides/ISA-guidance.pdf",
+        "filename": "ISA-guidance.pdf",
+        "crawled_at": "2026-03-20T16:07:25.835970+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "d031ed3d614f107d4234a09e40f4bb7e"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-d9be099180ba35236d939c4b": {
+        "document_id": "doc-d9be099180ba35236d939c4b",
+        "url": "https://www.access-board.gov/files/ada/guides/accessible-routes.pdf",
+        "filename": "accessible-routes.pdf",
+        "crawled_at": "2026-03-20T16:07:25.862506+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "285f477cd7bc84c29d608d7c18276e53"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-6aaf7d0cfce90225192f2ff0": {
+        "document_id": "doc-6aaf7d0cfce90225192f2ff0",
+        "url": "https://www.access-board.gov/files/ada/guides/ada-guide-about.pdf",
+        "filename": "ada-guide-about.pdf",
+        "crawled_at": "2026-03-20T16:07:25.864118+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "e28fb2e92cdaa3f08199c89e547593b5"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-cd3f173b0fd342509a37f794": {
+        "document_id": "doc-cd3f173b0fd342509a37f794",
+        "url": "https://www.access-board.gov/files/ada/guides/alterations.pdf",
+        "filename": "alterations.pdf",
+        "crawled_at": "2026-03-20T16:07:25.874580+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "0b9a84810bed980abbc3374215281713"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-40510a93cd18fef27008a358": {
+        "document_id": "doc-40510a93cd18fef27008a358",
+        "url": "https://www.access-board.gov/files/ada/guides/amoe.pdf",
+        "filename": "amoe.pdf",
+        "crawled_at": "2026-03-20T16:07:25.882596+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "1380c1754b4e39c7680d1107340e0ae5"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-f2b8af4c0b163eb4f391a6cb": {
+        "document_id": "doc-f2b8af4c0b163eb4f391a6cb",
+        "url": "https://www.access-board.gov/files/ada/guides/amusement.pdf",
+        "filename": "amusement.pdf",
+        "crawled_at": "2026-03-20T16:07:25.886336+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "dba53c8674b197c5a7b9d2af6a6d7e23"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-caf14b5b28ff5c5befe18075": {
+        "document_id": "doc-caf14b5b28ff5c5befe18075",
+        "url": "https://www.access-board.gov/files/ada/guides/bathrooms.pdf",
+        "filename": "bathrooms.pdf",
+        "crawled_at": "2026-03-20T16:07:25.934440+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "44e8150ff41f838303d9ac41a3b57fcc"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-416f5c102b3998cf28712b7e": {
+        "document_id": "doc-416f5c102b3998cf28712b7e",
+        "url": "https://www.access-board.gov/files/ada/guides/boating.pdf",
+        "filename": "boating.pdf",
+        "crawled_at": "2026-03-20T16:07:25.942538+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "451dcded54e2ec101306ea3b42eabc10"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-97af663edf35775fcfbc181e": {
+        "document_id": "doc-97af663edf35775fcfbc181e",
+        "url": "https://www.access-board.gov/files/ada/guides/clear-floor-space.pdf",
+        "filename": "clear-floor-space.pdf",
+        "crawled_at": "2026-03-20T16:07:25.972111+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "ef415d4b5b6c86d6d11a86035bdc3580"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-bcb6bf5370a5402fa381e627": {
+        "document_id": "doc-bcb6bf5370a5402fa381e627",
+        "url": "https://www.access-board.gov/files/ada/guides/drinking-fountains.pdf",
+        "filename": "drinking-fountains.pdf",
+        "crawled_at": "2026-03-20T16:07:26.003569+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "b4b66cbaea81e5330c0e0e71c44699dd"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-c469c6cc2779e36c2f0db33e": {
+        "document_id": "doc-c469c6cc2779e36c2f0db33e",
+        "url": "https://www.access-board.gov/files/ada/guides/elevators.pdf",
+        "filename": "elevators.pdf",
+        "crawled_at": "2026-03-20T16:07:26.020856+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "0f260995220c9b5c69aa394f706eb4ee"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-8f1f4bd4706ca31f20d0bb22": {
+        "document_id": "doc-8f1f4bd4706ca31f20d0bb22",
+        "url": "https://www.access-board.gov/files/ada/guides/entrances.pdf",
+        "filename": "entrances.pdf",
+        "crawled_at": "2026-03-20T16:07:26.031236+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "76002dee8d29852268bbb1a8562216f2"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-ac7a3016701f7444e0463543": {
+        "document_id": "doc-ac7a3016701f7444e0463543",
+        "url": "https://www.access-board.gov/files/ada/guides/fishing.pdf",
+        "filename": "fishing.pdf",
+        "crawled_at": "2026-03-20T16:07:26.049861+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "a8cc89c2fd1faeb54029b70df65c348e"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-ef65e687ccb92db05bfc4f01": {
+        "document_id": "doc-ef65e687ccb92db05bfc4f01",
+        "url": "https://www.access-board.gov/files/ada/guides/golf.pdf",
+        "filename": "golf.pdf",
+        "crawled_at": "2026-03-20T16:07:26.056387+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "095b61423be7648efe4cf91aec8e9741"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-3ce6433d49476afb01c71306": {
+        "document_id": "doc-3ce6433d49476afb01c71306",
+        "url": "https://www.access-board.gov/files/ada/guides/lavs-sinks.pdf",
+        "filename": "lavs-sinks.pdf",
+        "crawled_at": "2026-03-20T16:07:26.128849+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "b61f11082751dc0bd3d306befaec72b4"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-d159dbb3c70600af6208fb7e": {
+        "document_id": "doc-d159dbb3c70600af6208fb7e",
+        "url": "https://www.access-board.gov/files/ada/guides/minigolf.pdf",
+        "filename": "minigolf.pdf",
+        "crawled_at": "2026-03-20T16:07:26.141333+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "e186754fae3c6586a6d80cc61b04a4a5"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-8ff32da07b7374ef1a324a63": {
+        "document_id": "doc-8ff32da07b7374ef1a324a63",
+        "url": "https://www.access-board.gov/files/ada/guides/new-construction.pdf",
+        "filename": "new-construction.pdf",
+        "crawled_at": "2026-03-20T16:07:26.151356+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "35d310cb31d415d161895a8392828b58"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-71376ff3c94c133d096cdda8": {
+        "document_id": "doc-71376ff3c94c133d096cdda8",
+        "url": "https://www.access-board.gov/files/ada/guides/operable-parts.pdf",
+        "filename": "operable-parts.pdf",
+        "crawled_at": "2026-03-20T16:07:26.158205+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "5e5b46305bc8a5b9de4c808648da105b"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-3621a7d09e649fa77eb512cb": {
+        "document_id": "doc-3621a7d09e649fa77eb512cb",
+        "url": "https://www.access-board.gov/files/ada/guides/parking.pdf",
+        "filename": "parking.pdf",
+        "crawled_at": "2026-03-20T16:07:26.196992+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "066d37e292582d4397cf8cc1d66773bc"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-1fd580a110b1b64240a68885": {
+        "document_id": "doc-1fd580a110b1b64240a68885",
+        "url": "https://www.access-board.gov/files/ada/guides/play-areas.pdf",
+        "filename": "play-areas.pdf",
+        "crawled_at": "2026-03-20T16:07:26.219876+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "30b1eec4826d3f2fdd8300d83e014b06"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-a848dd27f5477898fc7b5eef": {
+        "document_id": "doc-a848dd27f5477898fc7b5eef",
+        "url": "https://www.access-board.gov/files/ada/guides/play-surfaces.pdf",
+        "filename": "play-surfaces.pdf",
+        "crawled_at": "2026-03-20T16:07:26.224056+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "e15e0fad75e486015ed0cb2f18a71354"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-4a5cb16bd384cc37702782a6": {
+        "document_id": "doc-4a5cb16bd384cc37702782a6",
+        "url": "https://www.access-board.gov/files/ada/guides/plz.pdf",
+        "filename": "plz.pdf",
+        "crawled_at": "2026-03-20T16:07:26.229076+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "be06d47bb31b22cf5e5b191f59594849"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-4369b61e95b3e311d656aa8f": {
+        "document_id": "doc-4369b61e95b3e311d656aa8f",
+        "url": "https://www.access-board.gov/files/ada/guides/pools.pdf",
+        "filename": "pools.pdf",
+        "crawled_at": "2026-03-20T16:07:26.234023+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "81b29f88faaf6447b4953b8b4c886526"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-c2551f7d10d98dba178b948e": {
+        "document_id": "doc-c2551f7d10d98dba178b948e",
+        "url": "https://www.access-board.gov/files/ada/guides/protruding-objects.pdf",
+        "filename": "protruding-objects.pdf",
+        "crawled_at": "2026-03-20T16:07:26.241591+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "269af59602e4c7f99adbc74a1dd244fd"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-e4b72d0742a9f874cd688678": {
+        "document_id": "doc-e4b72d0742a9f874cd688678",
+        "url": "https://www.access-board.gov/files/ada/guides/ramps.pdf",
+        "filename": "ramps.pdf",
+        "crawled_at": "2026-03-20T16:07:26.278084+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "5fc923c2219a2e3a82b563a2aaec31a0"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-2fe776508dfb708afaa1c56f": {
+        "document_id": "doc-2fe776508dfb708afaa1c56f",
+        "url": "https://www.access-board.gov/files/ada/guides/saunas-ADA.pdf",
+        "filename": "saunas-ADA.pdf",
+        "crawled_at": "2026-03-20T16:07:26.318400+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "2aa78e51f4a1b1f263adb3b8d419c462"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-46cb14c61e54602e6f0ba273": {
+        "document_id": "doc-46cb14c61e54602e6f0ba273",
+        "url": "https://www.access-board.gov/files/ada/guides/signs-ADA.pdf",
+        "filename": "signs-ADA.pdf",
+        "crawled_at": "2026-03-20T16:07:26.350053+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "bb6cbf6d33083dbf62c790fbb613326a"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-f6c54bd8b7b2885ea3a3ab9e": {
+        "document_id": "doc-f6c54bd8b7b2885ea3a3ab9e",
+        "url": "https://www.access-board.gov/files/ada/guides/sports.pdf",
+        "filename": "sports.pdf",
+        "crawled_at": "2026-03-20T16:07:26.356387+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "c4c6cfb5a7ef6f52c97d4a6d5783f319"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-91cba82d9f6569e9b33997f9": {
+        "document_id": "doc-91cba82d9f6569e9b33997f9",
+        "url": "https://www.access-board.gov/files/ada/guides/stairs.pdf",
+        "filename": "stairs.pdf",
+        "crawled_at": "2026-03-20T16:07:26.364113+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "b4321159ebb730f8fc7f12343a416eb0"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-643f639c72d612080f9898eb": {
+        "document_id": "doc-643f639c72d612080f9898eb",
+        "url": "https://www.access-board.gov/files/ada/guides/surfaces.pdf",
+        "filename": "surfaces.pdf",
+        "crawled_at": "2026-03-20T16:07:26.380709+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "ab9674a7e5d6346851b9a75b8bfd3bdc"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-9d2f04b9808df510c4ee3607": {
+        "document_id": "doc-9d2f04b9808df510c4ee3607",
+        "url": "https://www.access-board.gov/files/ada/guides/toilet-rooms.pdf",
+        "filename": "toilet-rooms.pdf",
+        "crawled_at": "2026-03-20T16:07:26.405729+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "c7c6d8a454369f4e3191fe5fd90a9560"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-355914e85cb70eaf9fa231d0": {
+        "document_id": "doc-355914e85cb70eaf9fa231d0",
+        "url": "https://www.access-board.gov/files/ada/guides/using-ADAstandards.pdf",
+        "filename": "using-ADAstandards.pdf",
+        "crawled_at": "2026-03-20T16:07:26.592022+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "0d5db37392153bd2d9aec5e59f3531cc"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-1cdd712ce1260777d6ae0328": {
+        "document_id": "doc-1cdd712ce1260777d6ae0328",
+        "url": "https://www.access-board.gov/files/ada/guides/washers.pdf",
+        "filename": "washers.pdf",
+        "crawled_at": "2026-03-20T16:07:26.612430+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "a7e23b38915b75d268d198f0d6a199c9"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-f5ccc2f5f0b5f6175279f632": {
+        "document_id": "doc-f5ccc2f5f0b5f6175279f632",
+        "url": "https://www.access-board.gov/files/advisory-committee-reports/caac-report.pdf",
+        "filename": "caac-report.pdf",
+        "crawled_at": "2026-03-20T16:07:25.960583+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "1fbc91e6b050b3953f898b652b3ddea3"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-8528935592a61f62c26a4083": {
+        "document_id": "doc-8528935592a61f62c26a4083",
+        "url": "https://www.access-board.gov/files/advisory-committee-reports/prow-report.pdf",
+        "filename": "prow-report.pdf",
+        "crawled_at": "2026-03-20T16:07:26.246897+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "45451fde1f3291d62f8bece24c9f4d60"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-9c0824a040b4770e6e4b098c": {
+        "document_id": "doc-9c0824a040b4770e6e4b098c",
+        "url": "https://www.access-board.gov/files/advisory-committee-reports/rvaac-report.pdf",
+        "filename": "rvaac-report.pdf",
+        "crawled_at": "2026-03-20T16:07:26.281712+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "ce0222dd0131d60f41cec6e080197c5f"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-b651cc4d5e590abbbe6bba78": {
+        "document_id": "doc-b651cc4d5e590abbbe6bba78",
+        "url": "https://www.access-board.gov/files/ict/ict-final-rule.pdf",
+        "filename": "ict-final-rule.pdf",
+        "crawled_at": "2026-03-20T16:07:26.070032+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "e0b9b197c52f3649301d8bc7da27ff7f"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-15fafec25b11da9277e18fcb": {
+        "document_id": "doc-15fafec25b11da9277e18fcb",
+        "url": "https://www.access-board.gov/files/mde/Best-Practices-for-the-Design-of-Accessible-COVID-19-Home-Tests-June-2023.pdf",
+        "filename": "Best-Practices-for-the-Design-of-Accessible-COVID-19-Home-Tests-June-2023.pdf",
+        "crawled_at": "2026-03-20T16:07:25.816307+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "4eaf0c4edd7404103307b06b4fdca36f"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-81cb29adb851f0775f168469": {
+        "document_id": "doc-81cb29adb851f0775f168469",
+        "url": "https://www.access-board.gov/files/mde/BestPracticesWebinar_2023-02-28_Outline.pdf",
+        "filename": "BestPracticesWebinar_2023-02-28_Outline.pdf",
+        "crawled_at": "2026-03-20T16:07:25.820512+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "e9903539f4d1e1e66f0f09af0f35f8db"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-577050fe6ffade474abcfb52": {
+        "document_id": "doc-577050fe6ffade474abcfb52",
+        "url": "https://www.access-board.gov/files/mde/mde-assessment.pdf",
+        "filename": "mde-assessment.pdf",
+        "crawled_at": "2026-03-20T16:07:26.133169+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "04d1853679b335db1b32cb2a4481923d"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-dba92d2b2e8491a72de62e86": {
+        "document_id": "doc-dba92d2b2e8491a72de62e86",
+        "url": "https://www.access-board.gov/files/mde/mde-rule.pdf",
+        "filename": "mde-rule.pdf",
+        "crawled_at": "2026-03-20T16:07:26.136480+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "a4d15083cc914e6ccc9ba5e01533e9f1"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-88d4a49e95888fee331c546e": {
+        "document_id": "doc-88d4a49e95888fee331c546e",
+        "url": "https://www.access-board.gov/files/mde/radx-bp.pdf",
+        "filename": "radx-bp.pdf",
+        "crawled_at": "2026-03-20T16:07:26.263045+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "9e2430850e1b8f480ed68f94d7636740"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-fbb96b48f18c463118ce9b93": {
+        "document_id": "doc-fbb96b48f18c463118ce9b93",
+        "url": "https://www.access-board.gov/files/mde/radx-webinar.pdf",
+        "filename": "radx-webinar.pdf",
+        "crawled_at": "2026-03-20T16:07:26.267727+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "eef5c37de58c00f98f0098b107366806"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-7f355df088a0fbf7de87c763": {
+        "document_id": "doc-7f355df088a0fbf7de87c763",
+        "url": "https://www.access-board.gov/files/nfa/usab-nfa-report-fy2022.pdf",
+        "filename": "usab-nfa-report-fy2022.pdf",
+        "crawled_at": "2026-03-20T16:07:26.556490+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "3a2e60be7d504590843f032b922f1521"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-22bf6a9fa46b8766093507b5": {
+        "document_id": "doc-22bf6a9fa46b8766093507b5",
+        "url": "https://www.access-board.gov/files/nfa/usab-nfa-report-fy2023.pdf",
+        "filename": "usab-nfa-report-fy2023.pdf",
+        "crawled_at": "2026-03-20T16:07:26.558744+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "cf181b8f8bfc75d8599874a9be42ed3d"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-bc933509f53cdce1bc8b6a07": {
+        "document_id": "doc-bc933509f53cdce1bc8b6a07",
+        "url": "https://www.access-board.gov/files/par-fy2020.pdf",
+        "filename": "par-fy2020.pdf",
+        "crawled_at": "2026-03-20T16:07:26.188391+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "e0088dda01d242b1d190b211f4d030b3"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-c130b04aadae1fb9fe98e375": {
+        "document_id": "doc-c130b04aadae1fb9fe98e375",
+        "url": "https://www.access-board.gov/files/pia/usab-sm-pia-facebook.pdf",
+        "filename": "usab-sm-pia-facebook.pdf",
+        "crawled_at": "2026-03-20T16:07:26.576112+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "05a08ff67b611c72a19acd72163b735d"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-8f217f6d434f21185d1969c9": {
+        "document_id": "doc-8f217f6d434f21185d1969c9",
+        "url": "https://www.access-board.gov/files/pia/usab-sm-pia-linkedin.pdf",
+        "filename": "usab-sm-pia-linkedin.pdf",
+        "crawled_at": "2026-03-20T16:07:26.577978+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "20e426a3bee9d2da8fc7163feeb88bdd"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-0f433e0c43b8489782d8f495": {
+        "document_id": "doc-0f433e0c43b8489782d8f495",
+        "url": "https://www.access-board.gov/files/pia/usab-sm-pia-twitter.pdf",
+        "filename": "usab-sm-pia-twitter.pdf",
+        "crawled_at": "2026-03-20T16:07:26.579711+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "bd66f664c58eef3839982ece14286173"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-0bd0f0634ee8e0e85eaf2bd5": {
+        "document_id": "doc-0bd0f0634ee8e0e85eaf2bd5",
+        "url": "https://www.access-board.gov/files/pia/usab-sm-pia-youtube.pdf",
+        "filename": "usab-sm-pia-youtube.pdf",
+        "crawled_at": "2026-03-20T16:07:26.581391+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "1a1ef6f24a20d4430568f82295d2f1b2"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-51443291dd59facb39c1d2c7": {
+        "document_id": "doc-51443291dd59facb39c1d2c7",
+        "url": "https://www.access-board.gov/files/presentations/USAB_2021-01-13_Accessible_Virtual_Meetings.pdf",
+        "filename": "USAB_2021-01-13_Accessible_Virtual_Meetings.pdf",
+        "crawled_at": "2026-03-20T16:07:25.852250+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "bef6cea4cd4285ad8cfcf00065bbbd43"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-a37631476d254bacd87ec455": {
+        "document_id": "doc-a37631476d254bacd87ec455",
+        "url": "https://www.access-board.gov/files/presentations/usab-av-forum-2021-03-10.pdf",
+        "filename": "usab-av-forum-2021-03-10.pdf",
+        "crawled_at": "2026-03-20T16:07:26.439778+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "4d7269480355234757f1d505cfc70f85"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-9d7f4b7a38a6a4ef7f726a8d": {
+        "document_id": "doc-9d7f4b7a38a6a4ef7f726a8d",
+        "url": "https://www.access-board.gov/files/presentations/usab-av-forum-2021-03-24.pdf",
+        "filename": "usab-av-forum-2021-03-24.pdf",
+        "crawled_at": "2026-03-20T16:07:26.451378+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "d4ce1dc61d73d7ce8347d91d7965b344"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-e3b137d1a9a4e50c1bb93c61": {
+        "document_id": "doc-e3b137d1a9a4e50c1bb93c61",
+        "url": "https://www.access-board.gov/files/presentations/usab-av-forum-2021-04-07.pdf",
+        "filename": "usab-av-forum-2021-04-07.pdf",
+        "crawled_at": "2026-03-20T16:07:26.462313+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "b94ecd10bd219f270371136ade2af065"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-315cd5d6108fb8a83670e86c": {
+        "document_id": "doc-315cd5d6108fb8a83670e86c",
+        "url": "https://www.access-board.gov/files/presentations/usab-av-forum-2021-04-21.pdf",
+        "filename": "usab-av-forum-2021-04-21.pdf",
+        "crawled_at": "2026-03-20T16:07:26.468133+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "19ad903c48c3f8dbb41af13a13449bb1"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-f9f92044b26d08cee8e48a3b": {
+        "document_id": "doc-f9f92044b26d08cee8e48a3b",
+        "url": "https://www.access-board.gov/files/presentations/usab-designing-for-inclusion-2021-11-10.pdf",
+        "filename": "usab-designing-for-inclusion-2021-11-10.pdf",
+        "crawled_at": "2026-03-20T16:07:26.483239+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "808c4b62b4f7ca3f0a0a49929800241c"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-525bbf50f9fc5c39de406512": {
+        "document_id": "doc-525bbf50f9fc5c39de406512",
+        "url": "https://www.access-board.gov/files/presentations/usab-healthcare-equity-presentation-2022-01-12.pdf",
+        "filename": "usab-healthcare-equity-presentation-2022-01-12.pdf",
+        "crawled_at": "2026-03-20T16:07:26.537426+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "85d6f80102458a1ac9a96c58a8477ed4"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-e763992a2731f695675720d5": {
+        "document_id": "doc-e763992a2731f695675720d5",
+        "url": "https://www.access-board.gov/files/presentations/usab-inclusive-fitness-2021-07-14.pdf",
+        "filename": "usab-inclusive-fitness-2021-07-14.pdf",
+        "crawled_at": "2026-03-20T16:07:26.550266+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "b7b758d435558b68d01b8305999e4669"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-16efb30f80e77005c0af631d": {
+        "document_id": "doc-16efb30f80e77005c0af631d",
+        "url": "https://www.access-board.gov/files/presentations/usab-mde-transfer-info-meeting-2022-05-12.pdf",
+        "filename": "usab-mde-transfer-info-meeting-2022-05-12.pdf",
+        "crawled_at": "2026-03-20T16:07:26.554215+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "49f2cadc23462a4acea976991f21e864"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-23f33fe42f9f7d137029337b": {
+        "document_id": "doc-23f33fe42f9f7d137029337b",
+        "url": "https://www.access-board.gov/files/presentations/usab-sstm-presentation-2021-05-19.pdf",
+        "filename": "usab-sstm-presentation-2021-05-19.pdf",
+        "crawled_at": "2026-03-20T16:07:26.585565+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "f684dd3b9b30fba1ec26909846613700"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-c32f18df96ee1e10378a54c4": {
+        "document_id": "doc-c32f18df96ee1e10378a54c4",
+        "url": "https://www.access-board.gov/files/presentations/usab-trb-public-briefing-2021-09-22.pdf",
+        "filename": "usab-trb-public-briefing-2021-09-22.pdf",
+        "crawled_at": "2026-03-20T16:07:26.587641+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "62375d9159bb66c5237dcc8f9cc3339c"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-5e55fbbe5331735be4739401": {
+        "document_id": "doc-5e55fbbe5331735be4739401",
+        "url": "https://www.access-board.gov/files/prowag/2023-16149.pdf",
+        "filename": "2023-16149.pdf",
+        "crawled_at": "2026-03-20T16:07:25.707760+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "8a9977a0e06e17ba2b5d935f0dbb6d8e"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-b5c1002be9745807d2ff3644": {
+        "document_id": "doc-b5c1002be9745807d2ff3644",
+        "url": "https://www.access-board.gov/files/prowag/PROW-SUP-SNPRM-2013.pdf",
+        "filename": "PROW-SUP-SNPRM-2013.pdf",
+        "crawled_at": "2026-03-20T16:07:25.843298+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "ed2dc89d291086867342679448ed3268"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-c47483b93469f529843dbd6f": {
+        "document_id": "doc-c47483b93469f529843dbd6f",
+        "url": "https://www.access-board.gov/files/prowag/planning-and-design-for-alterations.pdf",
+        "filename": "planning-and-design-for-alterations.pdf",
+        "crawled_at": "2026-03-20T16:07:26.212280+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "256b91048a7ef2db6ece9409b58abcae"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-bd390fc00214015ab2ed5ad0": {
+        "document_id": "doc-bd390fc00214015ab2ed5ad0",
+        "url": "https://www.access-board.gov/files/research/APS-common-problems.pdf",
+        "filename": "APS-common-problems.pdf",
+        "crawled_at": "2026-03-20T16:07:25.797919+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "f997fe2eadca7f7d8d7e9ebf582e575c"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-ac9417432ad90f2bbf5a6083": {
+        "document_id": "doc-ac9417432ad90f2bbf5a6083",
+        "url": "https://www.access-board.gov/files/research/IEQ-Report.pdf",
+        "filename": "IEQ-Report.pdf",
+        "crawled_at": "2026-03-20T16:07:25.830338+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "57654c2e21f1778ad15955b6160815f1"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-adcdc2e6248bff188d8b0f16": {
+        "document_id": "doc-adcdc2e6248bff188d8b0f16",
+        "url": "https://www.access-board.gov/files/research/aps-interface.pdf",
+        "filename": "aps-interface.pdf",
+        "crawled_at": "2026-03-20T16:07:25.891323+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "ac07ecf1a3c543b96d85ee86d2a09848"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-5d75230ccbb0582d9b8757f5": {
+        "document_id": "doc-5d75230ccbb0582d9b8757f5",
+        "url": "https://www.access-board.gov/files/research/assistive-listening-systems.pdf",
+        "filename": "assistive-listening-systems.pdf",
+        "crawled_at": "2026-03-20T16:07:25.894414+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "6c918b0899a3a41b9c0089772f1a72d6"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-81ca46a365d04d9957ae3475": {
+        "document_id": "doc-81ca46a365d04d9957ae3475",
+        "url": "https://www.access-board.gov/files/research/dw-visual-detection.pdf",
+        "filename": "dw-visual-detection.pdf",
+        "crawled_at": "2026-03-20T16:07:26.007286+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "7f65365d73a57f2aff819297cd2e6bbe"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-fb6d98a67ae7b2f59df51054": {
+        "document_id": "doc-fb6d98a67ae7b2f59df51054",
+        "url": "https://www.access-board.gov/files/research/ewf-2003.pdf",
+        "filename": "ewf-2003.pdf",
+        "crawled_at": "2026-03-20T16:07:26.034280+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "b2d77e44cd8d79957f1dc330bcb06d1a"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-1b92bbf4d1b407e359a896fa": {
+        "document_id": "doc-1b92bbf4d1b407e359a896fa",
+        "url": "https://www.access-board.gov/files/research/ewf-2004.pdf",
+        "filename": "ewf-2004.pdf",
+        "crawled_at": "2026-03-20T16:07:26.037987+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "5045ea850bc8fc4a9aab73d2316b1f3b"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-788182296042cfda03aebb22": {
+        "document_id": "doc-788182296042cfda03aebb22",
+        "url": "https://www.access-board.gov/files/research/ewf-trails.pdf",
+        "filename": "ewf-trails.pdf",
+        "crawled_at": "2026-03-20T16:07:26.041288+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "fddf250b740c00235a596816653a7e63"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-bd4ad077e3484d5bcffca720": {
+        "document_id": "doc-bd4ad077e3484d5bcffca720",
+        "url": "https://www.access-board.gov/files/research/exterior-surfaces.pdf",
+        "filename": "exterior-surfaces.pdf",
+        "crawled_at": "2026-03-20T16:07:26.043000+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "1b06a1964fd9a32049deddcecfd94ea1"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-0438ce40f64a22ed3c1baded": {
+        "document_id": "doc-0438ce40f64a22ed3c1baded",
+        "url": "https://www.access-board.gov/files/research/passenger-vessels-weathertight-doors.pdf",
+        "filename": "passenger-vessels-weathertight-doors.pdf",
+        "crawled_at": "2026-03-20T16:07:26.206562+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "13a0e0da400074feb99c9f119c0be1c9"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-351d0675fc0e5cd1b9bdd364": {
+        "document_id": "doc-351d0675fc0e5cd1b9bdd364",
+        "url": "https://www.access-board.gov/files/research/poolsreport.pdf",
+        "filename": "poolsreport.pdf",
+        "crawled_at": "2026-03-20T16:07:26.236441+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "4222b91bc5102b98f682e20a19273906"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-3788da87781efef60430c4d4": {
+        "document_id": "doc-3788da87781efef60430c4d4",
+        "url": "https://www.access-board.gov/files/research/trb-final-report-sept2021.pdf",
+        "filename": "trb-final-report-sept2021.pdf",
+        "crawled_at": "2026-03-20T16:07:26.419428+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "a3ad91cdbf195b1367f47991cef55c32"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-766c143bb782c1311cf7bb92": {
+        "document_id": "doc-766c143bb782c1311cf7bb92",
+        "url": "https://www.access-board.gov/files/ufas/ufas.pdf",
+        "filename": "ufas.pdf",
+        "crawled_at": "2026-03-20T16:07:26.428615+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "ca8940ba3093684aed5eb9e1bdc4d05f"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-29bc0dca350908f698adc981": {
+        "document_id": "doc-29bc0dca350908f698adc981",
+        "url": "https://www.access-board.gov/files/usab-aap-fy2025.pdf",
+        "filename": "usab-aap-fy2025.pdf",
+        "crawled_at": "2026-12-29T16:46:50.881740+00:00",
+        "content": {
+          "sha256": "888fc17b48dd3fd87a2479ca29fe246b40c2369702debaa664a63c757f1d0613",
+          "md5": "49625c73e3ec080f39ff7056e525f683"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-c6ce1a79b88589910934ab80": {
+        "document_id": "doc-c6ce1a79b88589910934ab80",
+        "url": "https://www.access-board.gov/files/usab-anti-harassment-policy.pdf",
+        "filename": "usab-anti-harassment-policy.pdf",
+        "crawled_at": "2026-12-29T16:46:50.885057+00:00",
+        "content": {
+          "sha256": "38c9981d3f4db98623df82b5c94620f8a99e57088be556ca0cf8af1860e4ec22",
+          "md5": "9f039c4b3b169436af2874118134a876"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-9ae60a05354c90c3036dbe78": {
+        "document_id": "doc-9ae60a05354c90c3036dbe78",
+        "url": "https://www.access-board.gov/files/usab-av-forum-summary-report.pdf",
+        "filename": "usab-av-forum-summary-report.pdf",
+        "crawled_at": "2026-03-20T16:07:26.472076+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "e7a4b07af0a1df8651692d5687085365"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-c48c86408ec42906b70c041b": {
+        "document_id": "doc-c48c86408ec42906b70c041b",
+        "url": "https://www.access-board.gov/files/usab-cbj-fy2027.pdf",
+        "filename": "usab-cbj-fy2027.pdf",
+        "crawled_at": "2026-12-29T16:46:50.923061+00:00",
+        "content": {
+          "sha256": "813df328462dba586c95aa23aea7d1632cf37a3f26f5b88ff4f5533cdb389b97",
+          "md5": "72276e6b0dc3fee694f059712379d9fd"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-604c0b56ce0ee834a054257a": {
+        "document_id": "doc-604c0b56ce0ee834a054257a",
+        "url": "https://www.access-board.gov/files/usab-eeo-complaint-procedures.pdf",
+        "filename": "usab-eeo-complaint-procedures.pdf",
+        "crawled_at": "2026-03-20T16:07:26.485827+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "3c80264ff9858f5dee8fb0e538081006"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-adac06211382e6c7bd0c4256": {
+        "document_id": "doc-adac06211382e6c7bd0c4256",
+        "url": "https://www.access-board.gov/files/usab-eeo-statement.pdf",
+        "filename": "usab-eeo-statement.pdf",
+        "crawled_at": "2026-12-29T16:46:50.935494+00:00",
+        "content": {
+          "sha256": "edbdbcfa4960c414cd650565e44d5a98a172ebcc7482414a623a236f899efb5d",
+          "md5": "60171b20eb607952ce055f3a6323ed94"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-4fdbf15056e29a69de1c645f": {
+        "document_id": "doc-4fdbf15056e29a69de1c645f",
+        "url": "https://www.access-board.gov/files/usab-evse-guide.pdf",
+        "filename": "usab-evse-guide-0.pdf",
+        "crawled_at": "2026-03-20T16:07:26.495287+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "e5ac81df375b36cd1257301f9f498f1d"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-316e0d3dabcaf091fd48524b": {
+        "document_id": "doc-316e0d3dabcaf091fd48524b",
+        "url": "https://www.access-board.gov/files/usab-fy-2023-cj.pdf",
+        "filename": "usab-fy-2023-cj.pdf",
+        "crawled_at": "2026-03-20T16:07:26.526509+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "46ced362594b0a55a708031c3259aea8"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-d0911d89bf2e47bc5ebfbd43": {
+        "document_id": "doc-d0911d89bf2e47bc5ebfbd43",
+        "url": "https://www.access-board.gov/files/usab-fy-2024-cj.pdf",
+        "filename": "usab-fy-2024-cj.pdf",
+        "crawled_at": "2026-03-20T16:07:26.528622+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "42d91577c351a40dc80fb1c0c04398f1"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-bb203d7ab6b7f2665736d553": {
+        "document_id": "doc-bb203d7ab6b7f2665736d553",
+        "url": "https://www.access-board.gov/files/usab-par-fy2021.pdf",
+        "filename": "usab-par-fy2021.pdf",
+        "crawled_at": "2026-03-20T16:07:26.562303+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "e05d0ef084416f5c2897ea4a59a83260"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-d0f66e7b3885a0fea0379505": {
+        "document_id": "doc-d0f66e7b3885a0fea0379505",
+        "url": "https://www.access-board.gov/files/usab-par-fy2022.pdf",
+        "filename": "usab-par-fy2022.pdf",
+        "crawled_at": "2026-03-20T16:07:26.565573+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "cf5747874024af07fc2ab9adafb6b988"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-c3c35957db1d70e7299ed70b": {
+        "document_id": "doc-c3c35957db1d70e7299ed70b",
+        "url": "https://www.access-board.gov/files/usab-par-fy2023.pdf",
+        "filename": "usab-par-fy2023.pdf",
+        "crawled_at": "2026-03-20T16:07:26.568899+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "692f913061dd0296404f625717dd6fef"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-68605dc98dc02c198863c94e": {
+        "document_id": "doc-68605dc98dc02c198863c94e",
+        "url": "https://www.access-board.gov/files/usab-par-fy2024.pdf",
+        "filename": "usab-par-fy2024.pdf",
+        "crawled_at": "2026-03-20T16:07:26.572255+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "138a8c45d7dfc638af94a4d7638b829d"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-fe23738d6375e6e8c24624dc": {
+        "document_id": "doc-fe23738d6375e6e8c24624dc",
+        "url": "https://www.access-board.gov/files/usab-par-fy2026.pdf",
+        "filename": "usab-par-fy2026.pdf",
+        "crawled_at": "2026-12-29T16:46:51.002780+00:00",
+        "content": {
+          "sha256": "2a6fb69c0dfd6140508fa0db0595210aeb9114eb9d9c6dd8847a5b7ec5315445",
+          "md5": "b7e0028e24f39d32856c210701793f35"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-2081afb5c02e1937435f83ee": {
+        "document_id": "doc-2081afb5c02e1937435f83ee",
+        "url": "https://www.access-board.gov/files/usab-pas-policy.pdf",
+        "filename": "usab-pas-policy.pdf",
+        "crawled_at": "2026-03-20T16:07:26.574212+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "ca29b7669dd78af53c1501077f045c97"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-6fbd826f87733f15a56e082f": {
+        "document_id": "doc-6fbd826f87733f15a56e082f",
+        "url": "https://www.access-board.gov/files/usab-pregnancy-childbirth-policy.pdf",
+        "filename": "usab-pregnancy-childbirth-policy.pdf",
+        "crawled_at": "2026-12-29T16:46:51.008505+00:00",
+        "content": {
+          "sha256": "43efa5b3e5f650b546d6a47f0383201beb6cc4f8101db968744ace67c4b6d0cd",
+          "md5": "b12deee5a2670693aee8b52860890f75"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-20b9eaba310d23dde899fe4a": {
+        "document_id": "doc-20b9eaba310d23dde899fe4a",
+        "url": "https://www.access-board.gov/files/vehicles/guides/b-buses-vans.pdf",
+        "filename": "b-buses-vans.pdf",
+        "crawled_at": "2026-03-20T16:07:25.896166+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "0978f0f446a28fb397df9ecbed39d038"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-dc1ffff5d09dc5d7ea244f02": {
+        "document_id": "doc-dc1ffff5d09dc5d7ea244f02",
+        "url": "https://www.access-board.gov/files/vehicles/guides/c-rapid-rail.pdf",
+        "filename": "c-rapid-rail.pdf",
+        "crawled_at": "2026-03-20T16:07:25.952503+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "3096d82560d7452d92be62c0a40f2693"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-224973bce64360c7bc5031dd": {
+        "document_id": "doc-224973bce64360c7bc5031dd",
+        "url": "https://www.access-board.gov/files/vehicles/guides/d-light-rail.pdf",
+        "filename": "d-light-rail.pdf",
+        "crawled_at": "2026-03-20T16:07:25.976642+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "231c39bfba210e86c1a41be6d15841d9"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-f9cf3d5b6f85661f247c948f": {
+        "document_id": "doc-f9cf3d5b6f85661f247c948f",
+        "url": "https://www.access-board.gov/files/vehicles/guides/e-commuter-rail.pdf",
+        "filename": "e-commuter-rail.pdf",
+        "crawled_at": "2026-03-20T16:07:26.012369+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "4f858981a319c9d1e51a175dccfae0bd"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-6cb9f0512beda642832bc059": {
+        "document_id": "doc-6cb9f0512beda642832bc059",
+        "url": "https://www.access-board.gov/files/vehicles/guides/f-inner-city-rail.pdf",
+        "filename": "f-inner-city-rail.pdf",
+        "crawled_at": "2026-03-20T16:07:26.047560+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "e2f8358bf0b3cb005196b662df32a199"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-66d30d2bb89c1f9cc5626d29": {
+        "document_id": "doc-66d30d2bb89c1f9cc5626d29",
+        "url": "https://www.access-board.gov/files/vehicles/guides/g-over-the-road-buses.pdf",
+        "filename": "g-over-the-road-buses.pdf",
+        "crawled_at": "2026-03-20T16:07:26.053652+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "43d7f35fd8d8b2dfe6740dd261e5a076"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-adc4efb7df23e676c3f3466b": {
+        "document_id": "doc-adc4efb7df23e676c3f3466b",
+        "url": "https://www.access-board.gov/files/vehicles/guides/h-automated-guideway-transit-systems.pdf",
+        "filename": "h-automated-guideway-transit-systems.pdf",
+        "crawled_at": "2026-03-20T16:07:26.059361+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "4eedd607617feb716a25ee1ac6096bed"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-fe94582a2015b8c445739478": {
+        "document_id": "doc-fe94582a2015b8c445739478",
+        "url": "https://www.access-board.gov/files/vehicles/guides/h-high-speed-rail.pdf",
+        "filename": "h-high-speed-rail.pdf",
+        "crawled_at": "2026-03-20T16:07:26.063402+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "8162195d4e248564b28871345dfce07a"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-5b90a0e61598f7ad0a397559": {
+        "document_id": "doc-5b90a0e61598f7ad0a397559",
+        "url": "https://www.access-board.gov/files/vehicles/guides/h-trams.pdf",
+        "filename": "h-trams.pdf",
+        "crawled_at": "2026-03-20T16:07:26.068029+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "1b42c1e93a7d66c48ba386473d79f80e"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-ba197c47a87ae4744df5eea6": {
+        "document_id": "doc-ba197c47a87ae4744df5eea6",
+        "url": "https://www.access-board.gov/files/vehicles/update-buses-vans/bus_rule_fria.pdf",
+        "filename": "bus_rule_fria.pdf",
+        "crawled_at": "2026-03-20T16:07:25.948661+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "085f6712ba8e9176de1ae7cc9fb4bd2d"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-4b92345a907d725a67bfb16d": {
+        "document_id": "doc-4b92345a907d725a67bfb16d",
+        "url": "https://www.access-board.gov/files/vehicles/vehicle-guidelines.pdf",
+        "filename": "vehicle-guidelines.pdf",
+        "crawled_at": "2026-03-20T16:07:26.593760+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "afab7887477d849c90c5a0f73277d765"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-42083962cf354d7f7e47e230": {
+        "document_id": "doc-42083962cf354d7f7e47e230",
+        "url": "https://www.access-board.gov/foia/usab-foia-fy2017.pdf",
+        "filename": "usab-foia-fy2017.pdf",
+        "crawled_at": "2026-03-20T16:07:26.505926+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "fe69b7ca53b8847291b39523a83beae3"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-7a939e6127f12251055be71d": {
+        "document_id": "doc-7a939e6127f12251055be71d",
+        "url": "https://www.access-board.gov/foia/usab-foia-fy2018.pdf",
+        "filename": "usab-foia-fy2018.pdf",
+        "crawled_at": "2026-03-20T16:07:26.508877+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "3d5667c45cceeab674676a092a002527"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-3b76fbfd040c7255e5a33a58": {
+        "document_id": "doc-3b76fbfd040c7255e5a33a58",
+        "url": "https://www.access-board.gov/foia/usab-foia-fy2019.pdf",
+        "filename": "usab-foia-fy2019.pdf",
+        "crawled_at": "2026-03-20T16:07:26.511173+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "fd52a208473ae38f6dee2a518055a1ff"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-80f5bd1076468ff57a13f4e3": {
+        "document_id": "doc-80f5bd1076468ff57a13f4e3",
+        "url": "https://www.access-board.gov/foia/usab-foia-fy2020.pdf",
+        "filename": "usab-foia-fy2020.pdf",
+        "crawled_at": "2026-03-20T16:07:26.513338+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "55911ac9a189d55956ddfbcd2d3bda66"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-1780450c89a58b9a89e98657": {
+        "document_id": "doc-1780450c89a58b9a89e98657",
+        "url": "https://www.access-board.gov/foia/usab-foia-fy2021.pdf",
+        "filename": "usab-foia-fy2021.pdf",
+        "crawled_at": "2026-03-20T16:07:26.515486+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "2fdfaeab9ec4be88cb44f38ea9339d6b"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-c2cb1128a1f7d0b880aa3a6c": {
+        "document_id": "doc-c2cb1128a1f7d0b880aa3a6c",
+        "url": "https://www.access-board.gov/foia/usab-foia-fy2022.pdf",
+        "filename": "usab-foia-fy2022.pdf",
+        "crawled_at": "2026-03-20T16:07:26.518131+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "1a9e5909fe15624af4f2ba82f87fa7a5"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-52455074fe8518cc1d98de0d": {
+        "document_id": "doc-52455074fe8518cc1d98de0d",
+        "url": "https://www.access-board.gov/foia/usab-foia-fy2023.pdf",
+        "filename": "usab-foia-fy2023.pdf",
+        "crawled_at": "2026-03-20T16:07:26.520269+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "c06d78f92bdbcbfb6da47cf7e0e4c801"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-12a12487bc7278cfdd062321": {
+        "document_id": "doc-12a12487bc7278cfdd062321",
+        "url": "https://www.access-board.gov/foia/usab-foia-fy2024.pdf",
+        "filename": "usab-foia-fy2024.pdf",
+        "crawled_at": "2026-03-20T16:07:26.522383+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "806ab512861bbb0a022b31ae6886c02b"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-1c30f9e3f62747f139f2fc19": {
+        "document_id": "doc-1c30f9e3f62747f139f2fc19",
+        "url": "https://www.access-board.gov/foia/usab-foia-fy2025.pdf",
+        "filename": "usab-foia-fy2025.pdf",
+        "crawled_at": "2026-03-20T16:07:26.524454+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "93169157a933e75d927a1c3092fd74ec"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-0b2269f65b08403e166518ec": {
+        "document_id": "doc-0b2269f65b08403e166518ec",
+        "url": "https://www.access-board.gov/ta/tad/ev/usab-evse-guide.pdf",
+        "filename": "usab-evse-guide.pdf",
+        "crawled_at": "2026-03-20T16:07:26.502834+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "82be73699bcd7451962c1ee519f1c445"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-5ee27f2b755ec125802fe1fb": {
+        "document_id": "doc-5ee27f2b755ec125802fe1fb",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2016-title36-vol3/pdf/CFR-2016-title36-vol3-part1121.pdf",
+        "filename": "CFR-2016-title36-vol3-part1121.pdf",
+        "crawled_at": "2026-12-29T16:46:50.329022+00:00",
+        "content": {
+          "sha256": "b1de52bcff0d1443a8c25a25a89ad80166ff546323dc19ad72338a83e92907bf",
+          "md5": "873907b05cc6071e0532070969acce74"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-14fc73301b68d7194c47b212": {
+        "document_id": "doc-14fc73301b68d7194c47b212",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2016-title36-vol3/pdf/CFR-2016-title36-vol3-part1193.pdf",
+        "filename": "CFR-2016-title36-vol3-part1193.pdf",
+        "crawled_at": "2026-12-29T16:46:50.333597+00:00",
+        "content": {
+          "sha256": "952f5a4835fb48dd7b82c8f1f9273e46794d350f05a4c08e1407b67db1d6c1a9",
+          "md5": "542767efe4e4a297752bb9d293323378"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-2f2bb634b70638fd43927832": {
+        "document_id": "doc-2f2bb634b70638fd43927832",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2003-01-22/pdf/03-1101.pdf",
+        "filename": "03-1101.pdf",
+        "crawled_at": "2026-12-29T16:46:50.162059+00:00",
+        "content": {
+          "sha256": "c2d53f55fb14f5dc4cf6dbb54eb1817402ec3fad5da986abc73df0dbbce84cad",
+          "md5": "8b72d68c6c06df7db75b65c3de3a2cda"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-e90151dc43f607ea18b66bfb": {
+        "document_id": "doc-e90151dc43f607ea18b66bfb",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2003-05-08/pdf/03-11416.pdf",
+        "filename": "03-11416.pdf",
+        "crawled_at": "2026-12-29T16:46:50.168072+00:00",
+        "content": {
+          "sha256": "d03f7946373920227f362698fa4ff411dfbf36c65654d77b676a8673a9f462f1",
+          "md5": "9710c7dabedae1e5c8051c40d983259d"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-fc7505e9b628bd70d5463363": {
+        "document_id": "doc-fc7505e9b628bd70d5463363",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2005-03-24/pdf/05-5823.pdf",
+        "filename": "05-5823.pdf",
+        "crawled_at": "2026-12-29T16:46:50.173940+00:00",
+        "content": {
+          "sha256": "9d0ad952bd7ab5ff277bf1d1125ac54cf88ca3c5bfec73f7e8a28a464368ef18",
+          "md5": "a540b14820d8334ad858db3e19041d8f"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-7d1a76b28cc33f30701d229d": {
+        "document_id": "doc-7d1a76b28cc33f30701d229d",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2006-06-19/pdf/06-5459.pdf",
+        "filename": "06-5459.pdf",
+        "crawled_at": "2026-12-29T16:46:50.179676+00:00",
+        "content": {
+          "sha256": "779191bf6bc785c9cb615a6658b80b481dbab72b7d75684b1d597a1ac23638e5",
+          "md5": "c8186b74be5cda2327f11128b284de08"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-53f6560531bdd2ebcc4c23ae": {
+        "document_id": "doc-53f6560531bdd2ebcc4c23ae",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2008-04-25/pdf/E8-8883.pdf",
+        "filename": "E8-8883.pdf",
+        "crawled_at": "2026-12-29T16:46:50.336957+00:00",
+        "content": {
+          "sha256": "579cb0f34203ada87031933eba5825565d1b6d2cfbc132d7983ffaee07232687",
+          "md5": "904185bd64becf4e098817e439e63f14"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-248f746ecc0f6385b75ff887": {
+        "document_id": "doc-248f746ecc0f6385b75ff887",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2009-06-03/pdf/E9-12951.pdf",
+        "filename": "E9-12951.pdf",
+        "crawled_at": "2026-12-29T16:46:50.339851+00:00",
+        "content": {
+          "sha256": "22e879f093fc574294770d76db7abb988ebffb421638a6711d2c410b5e5872fd",
+          "md5": "afa5b79bdadface757495dd23e5d4587"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-1ab106ae07125c9c6aca0c33": {
+        "document_id": "doc-1ab106ae07125c9c6aca0c33",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2010-06-21/pdf/2010-14838.pdf",
+        "filename": "2010-14838.pdf",
+        "crawled_at": "2026-12-29T16:46:50.184917+00:00",
+        "content": {
+          "sha256": "c96251d02bf65dd50d8f77004edd79ffcdf2b4b93aca83ff3c1249fe7f9115f1",
+          "md5": "92d6a72a32d2ed903355d21cb4d89c12"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-b3baa1e39fa829f065fe1b94": {
+        "document_id": "doc-b3baa1e39fa829f065fe1b94",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2012-10-25/pdf/2012-26241.pdf",
+        "filename": "2012-26241.pdf",
+        "crawled_at": "2026-12-29T16:46:50.188849+00:00",
+        "content": {
+          "sha256": "f39b322fa870ce50d3ce9882b3b9e4d2bcda3d4055410f275ae2e79926d873df",
+          "md5": "d4ca62114ccf8088a62f40b6a967b328"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-b607a73a5c8c365c7190d04c": {
+        "document_id": "doc-b607a73a5c8c365c7190d04c",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2012-12-11/pdf/2012-29777.pdf",
+        "filename": "2012-29777.pdf",
+        "crawled_at": "2026-12-29T16:46:50.192290+00:00",
+        "content": {
+          "sha256": "61ed20c72381488e763f2d42181179b1e64955361279237239556a914a65bb4b",
+          "md5": "27ad3713270319f762b88b049afbbaf1"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-71c3f43c081576a5b4bc9c9f": {
+        "document_id": "doc-71c3f43c081576a5b4bc9c9f",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2013-02-19/pdf/2013-03743.pdf",
+        "filename": "2013-03743.pdf",
+        "crawled_at": "2026-12-29T16:46:50.195692+00:00",
+        "content": {
+          "sha256": "e33785fc8ffe33f61f29f7912caa2416f2a7928bf0fcadb59559416c78d940dd",
+          "md5": "d811a37efcac3ead5cfc58dbe60031b6"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-ace57063665dd5b28e3c716f": {
+        "document_id": "doc-ace57063665dd5b28e3c716f",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2013-04-03/pdf/2013-07669.pdf",
+        "filename": "2013-07669.pdf",
+        "crawled_at": "2026-12-29T16:46:50.199242+00:00",
+        "content": {
+          "sha256": "2fd8d6a66c86707b225fe06156cf8ea30a8ad2cf60feb1df5a1db78e0b7bed12",
+          "md5": "7f58dc51a8d5d0188f002c46b9afbce6"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-68bb77db644a98709607ef77": {
+        "document_id": "doc-68bb77db644a98709607ef77",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2013-10-01/pdf/2013-23839.pdf",
+        "filename": "2013-23839.pdf",
+        "crawled_at": "2026-12-29T16:46:50.202743+00:00",
+        "content": {
+          "sha256": "8a5aa75022583f0d385c43bf6333049d7a9d27229603e4e88f73919eaa811816",
+          "md5": "eb4a0c49b0bad0df01688494cbbc829d"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-836c1e0dabcbd9efa31023ec": {
+        "document_id": "doc-836c1e0dabcbd9efa31023ec",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2014-03-26/pdf/2014-06593.pdf",
+        "filename": "2014-06593.pdf",
+        "crawled_at": "2026-12-29T16:46:50.205778+00:00",
+        "content": {
+          "sha256": "b78c16f3d4b3ba494fe8017273849c9268e53bc8d34f8d5787b01266267d88e2",
+          "md5": "d8ee5ffa9a5029189cbf1f7e772d04dc"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-c45279ff10a9207c362ab024": {
+        "document_id": "doc-c45279ff10a9207c362ab024",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2015-10-23/pdf/2015-26940.pdf",
+        "filename": "2015-26940.pdf",
+        "crawled_at": "2026-12-29T16:46:50.208333+00:00",
+        "content": {
+          "sha256": "e2a80ec58a1844fcc36e395229ef3c4d420bf7c3c50999f90df93a1e1f19f8ad",
+          "md5": "489a33fc1ea6189d6b7bc0694d95f5e0"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-1713189b80f859d772f3e209": {
+        "document_id": "doc-1713189b80f859d772f3e209",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2016-04-29/pdf/2016-09510.pdf",
+        "filename": "2016-09510.pdf",
+        "crawled_at": "2026-12-29T16:46:50.211943+00:00",
+        "content": {
+          "sha256": "6dff60cc82f9ce71dba56d23ff57c8842f7521123ddafe16524dfd11ca15e17e",
+          "md5": "b00bc49cd783ad45e22119a308cefa77"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-ad29aec84d469b2ee20c2b32": {
+        "document_id": "doc-ad29aec84d469b2ee20c2b32",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2016-11-17/pdf/2016-27702.pdf",
+        "filename": "2016-27702.pdf",
+        "crawled_at": "2026-12-29T16:46:50.215633+00:00",
+        "content": {
+          "sha256": "fa5484fd62c415cfb60e50f51d9b461e68a205a82d05c24ec0de98912c75da4a",
+          "md5": "9d562ff3258e9574e93bb3ea6ec0f380"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-7d8730eed89f77546c386ff1": {
+        "document_id": "doc-7d8730eed89f77546c386ff1",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2017-03-02/pdf/2017-04037.pdf",
+        "filename": "2017-04037.pdf",
+        "crawled_at": "2026-12-29T16:46:50.219604+00:00",
+        "content": {
+          "sha256": "a53f7a6b81e133f66a68212c0928ecc284e0171fcd5be43319f50f0de07c975a",
+          "md5": "6c329140fef2afd1f6a446e34c8ac9c9"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-b0fae79c9ef1a3e7fa955913": {
+        "document_id": "doc-b0fae79c9ef1a3e7fa955913",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2017-09-27/pdf/2017-20596.pdf",
+        "filename": "2017-20596.pdf",
+        "crawled_at": "2026-12-29T16:46:50.223706+00:00",
+        "content": {
+          "sha256": "51b58e03000a69c1b7a615668bbc93a573ac168457ea533fa8837ea22018e3bc",
+          "md5": "e7f47cdb865a7e256569c823631d22fd"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-efc96107496f41f589af04e3": {
+        "document_id": "doc-efc96107496f41f589af04e3",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ347/pdf/PLAW-107publ347.pdf",
+        "filename": "PLAW-107publ347.pdf",
+        "crawled_at": "2026-12-29T16:46:50.402278+00:00",
+        "content": {
+          "sha256": "1eec72dc1f004c04be63c78eb850321592881cbf10bca889301f109dc5c9650e",
+          "md5": "96a45c6b2b2163d9025858d96b0664d9"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-80a68f4b959700e1008e688f": {
+        "document_id": "doc-80a68f4b959700e1008e688f",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2015-title5/pdf/USCODE-2015-title5-partI-chap5-subchapII-sec552a.pdf",
+        "filename": "USCODE-2015-title5-partI-chap5-subchapII-sec552a.pdf",
+        "crawled_at": "2026-12-29T16:46:50.418614+00:00",
+        "content": {
+          "sha256": "fe7ae5169e692ccedd8d201885939eed88245b738231ecf9d01309ddd63de369",
+          "md5": "672bd6f8a302edaf83ce7f0383d3b47d"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-d8ff6d9621485b4e13e44e6c": {
+        "document_id": "doc-d8ff6d9621485b4e13e44e6c",
+        "url": "https://www.gsa.gov/system/files/GSA%20Accessibility%20Guide_2026_508.pdf",
+        "filename": "GSA%20Accessibility%20Guide_2026_508.pdf",
+        "crawled_at": "2026-12-29T16:46:50.369599+00:00",
+        "content": {
+          "sha256": "7bb4ed431a698cf6904e9594b3d5d81a944ad323283f56e7b94c16a35258d5ae",
+          "md5": "3122568b87800cfeea18e21fab7454c3"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-2f653de7731243ec962b341f": {
+        "document_id": "doc-2f653de7731243ec962b341f",
+        "url": "https://www.monmouthhumanservices.org/",
+        "filename": "doc-c1238c92.pdf",
+        "crawled_at": "2026-12-29T16:46:50.525282+00:00",
+        "content": {
+          "sha256": "68940ceb3ca57c816d15ad0390d7661ada3193d767c6c16373db3bff1275b7bb",
+          "md5": "c1a6e09e2bd4bb652bfdb42da0dd4ce6"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      },
+      "doc-c085f6c1aecbf0884cecb2f9": {
+        "document_id": "doc-c085f6c1aecbf0884cecb2f9",
+        "url": "https://www.rcocweb.org/DocumentCenter/View/99/HAWK-and-RRFB-study-2011-PDF?bidId=",
+        "filename": "HAWK-and-RRFB-study-2011-PDF.pdf",
+        "crawled_at": "2026-12-29T16:46:50.382747+00:00",
+        "content": {
+          "sha256": "6d0e5eda8a3adb5f22f27a8326fcb355b31845a2d2e435f3a3c69ef8466a78f5",
+          "md5": "95d466e14dafd5daf8997544a9a0cf6f"
+        },
+        "state": "pending",
+        "attempts": 0,
+        "last_error_kind": null,
+        "result": null,
+        "updated_at": null,
+        "missing_from_manifest": false
+      }
+    }
+  },
+  "publication": {
+    "status": "pending",
+    "report_id": null
+  },
+  "terminal_reason": null,
+  "last_reason": null,
+  "created_at": "2026-12-29T16:47:19.642822+00:00",
+  "updated_at": "2026-12-29T16:47:19.642822+00:00"
+}
