@@ -210,6 +210,13 @@ analysis errors.  After the automatic continuation budget is used, submit a
 fresh scan request (or get a maintainer to recover it) rather than repeatedly
 closing and reopening the issue.
 
+#### Publishing takes turns
+
+Scans can crawl and analyse at the same time, but they publish one at a time,
+because they update the same report files.  A scan that is waiting its turn shows
+its publish job as pending in Actions.  Leave it to run; it does not need to be
+restarted.
+
 #### Publication pending (`scan-publication-pending`)
 
 If a report was generated but its commit or push did not finish, the scan is
@@ -603,7 +610,7 @@ to have been applied to this repository:
 | GitHub Copilot (GPT-4-class) | GitHub / OpenAI | Code suggestions, CI workflow improvements, PR support |
 | GPT-4-class models via Copilot Chat | GitHub / OpenAI | Content drafting, structural editing, documentation |
 | Claude (Anthropic) | Anthropic via GitHub Copilot Coding Agent | Automated issue resolution and code changes via the GitHub Copilot coding agent |
-| Claude Code | Anthropic | Diagnosing and fixing report bugs, and separating crawling and PDF analysis from publishing in the workflows, keeping publication retries from undoing other scans, and reducing the time each scan needs, with tests, reviewed in pull requests |
+| Claude Code | Anthropic | Diagnosing and fixing report bugs, and separating crawling and PDF analysis from publishing in the workflows, keeping publication retries from undoing other scans, reducing the time each scan needs, and making scans publish in turn, with tests, reviewed in pull requests |
 | DeepSeek Harness (deepseek-flash) | DeepSeek | Phase 0–3 lifecycle, recovery, reporting, tests and documentation |
 
 Each use involved human review and editing before the output was merged.

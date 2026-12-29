@@ -161,6 +161,9 @@ patterns in `tests/`.
   committed and pushed successfully.  Pending inputs, analysis errors, missing
   artifacts, mismatched reports, failed publication, and unreachable discovery
   are not completion.  See the issue lifecycle table in `README.md`.
+- **Publishing in turn:** Every job that commits scan results to the default
+  branch must use the `publish-scan-results` concurrency group with
+  `queue: max`, and check out the latest branch commit.
 - **Publication retry:** When an analysis run leaves
   `scan-publication-pending`, manually dispatch `analyse.yml` with
   `publication_retry_run_id` set to that run's ID.  The retry restores the

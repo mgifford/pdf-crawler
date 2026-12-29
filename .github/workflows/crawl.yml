@@ -494,6 +494,12 @@ jobs:
     # Also runs after a failed crawl, to save the metadata used to report it.
     if: always() && needs.prepare.result == 'success'
     runs-on: ubuntu-latest
+    # Publishing jobs rewrite the same files, so they take turns.  "queue: max"
+    # keeps every waiting job; the default cancels all but the newest.
+    concurrency:
+      group: publish-scan-results
+      queue: max
+      cancel-in-progress: false
     timeout-minutes: 30
     permissions:
       contents: write
@@ -503,6 +509,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
+          # Start from the newest results, not the commit that queued this run.
+          ref: ${{ github.ref_name }}
           # Publishing only needs the latest commit; later fetches add the rest.
           fetch-depth: 1
 

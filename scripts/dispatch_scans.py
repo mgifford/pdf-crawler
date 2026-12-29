@@ -71,7 +71,8 @@ def active_analysis_crawl_ids(
     """Return crawl IDs from active analyse runs and whether unknown runs exist."""
     active_ids: set[str] = set()
     unknown = False
-    for status in ("queued", "in_progress"):
+    # "pending" and "waiting" cover runs held back until another job finishes.
+    for status in ("queued", "in_progress", "pending", "waiting"):
         data = client.request(
             "GET",
             f"/repos/{repository}/actions/workflows/analyse.yml/runs"

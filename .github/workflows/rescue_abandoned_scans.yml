@@ -102,7 +102,7 @@ jobs:
             // fails closed by deferring.
             let activeScanWorkers = 0;
             try {
-              for (const status of ['queued', 'in_progress']) {
+              for (const status of ['queued', 'in_progress', 'pending', 'waiting']) {
                 const { data } = await github.rest.actions.listWorkflowRunsForRepo({
                   owner: context.repo.owner,
                   repo: context.repo.repo,
