@@ -410497,6 +410497,15 @@
     (crawled 0.0 day(s) ago at 2026-05-17T07:51:00.935190+00:00). Possible causes:
     failed download, incomplete artifact transfer, or stale manifest entry from a
     previous run.'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'File not found: crawled_files/volstate.edu/Current_Annual_Campus_Safety_and_Security_Report.pdf
+        (crawled 0.0 day(s) ago at 2026-05-17T07:51:00.935190+00:00). Possible causes:
+        failed download, incomplete artifact transfer, or stale manifest entry from
+        a previous run.'
 - url: https://www.volstate.edu/sites/default/files/documents/dms/DMS-Information-Packet.pdf
   md5: 4207cf7c20ec9d39710a2eb44ac3e162
   filename: DMS-Information-Packet.pdf
@@ -410606,6 +410615,15 @@
   - 'File not found: crawled_files/volstate.edu/EnrollmentFunnelFinal.pdf (crawled
     0.0 day(s) ago at 2026-05-17T07:51:00.941542+00:00). Possible causes: failed download,
     incomplete artifact transfer, or stale manifest entry from a previous run.'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'File not found: crawled_files/volstate.edu/EnrollmentFunnelFinal.pdf (crawled
+        0.0 day(s) ago at 2026-05-17T07:51:00.941542+00:00). Possible causes: failed
+        download, incomplete artifact transfer, or stale manifest entry from a previous
+        run.'
 - url: https://my.volstate.edu/files/documents/FacultyHandbook2025-2026.pdf
   md5: d16841924a74b2cfa3a8a52afd6b8b05
   filename: FacultyHandbook2025-2026.pdf
