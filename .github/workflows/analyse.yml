@@ -756,23 +756,27 @@ jobs:
           if [ -n "$ISSUE_NUMBER" ]; then
             ISSUE_URL="https://github.com/${REPO_OWNER}/${REPO_NAME}/issues/${ISSUE_NUMBER}"
           fi
-          python scripts/generate_report.py \
-            --manifest reports/manifest.yaml \
-            --report-dir reports \
-            $SITE_FLAG \
-            $COMMENT_FLAG \
-            $CRAWLED_DIR_FLAG \
-            $SPOT_CHECK_FLAG \
-            $ENGINE_FLAG \
-            --html-dir docs \
-            --archive-dir docs/reports \
-            --pages-base "$PAGES_BASE" \
-            --run-url "$RUN_URL" \
-            --crawl-url "$CRAWL_URL" \
-            --scan-id "$SCAN_ID" \
-            --state-file "reports/scan-state/${SCAN_ID}.json" \
-            --issue-url "$ISSUE_URL" \
+          REPORT_ARGS=(
+            --manifest reports/manifest.yaml
+            --report-dir reports
+            $SITE_FLAG
+            $COMMENT_FLAG
+            $CRAWLED_DIR_FLAG
+            $SPOT_CHECK_FLAG
+            $ENGINE_FLAG
+            --html-dir docs
+            --archive-dir docs/reports
+            --pages-base "$PAGES_BASE"
+            --run-url "$RUN_URL"
+            --crawl-url "$CRAWL_URL"
+            --scan-id "$SCAN_ID"
+            --state-file "reports/scan-state/${SCAN_ID}.json"
+            --issue-url "$ISSUE_URL"
             --default-lang "$SCAN_LANGUAGE"
+          )
+          # Kept so the reports can be rebuilt if another scan publishes first.
+          printf '%s\0' "${REPORT_ARGS[@]}" > "$RUNNER_TEMP/report_args"
+          python scripts/generate_report.py "${REPORT_ARGS[@]}"
 
       - name: Prepare durable lifecycle state for publication
         env:
@@ -799,6 +803,7 @@ jobs:
         id: publish_reports
         env:
           GIT_BRANCH: ${{ github.ref_name }}
+          SCAN_ID: ${{ steps.meta.outputs.scan_id }}
         run: |
           set +e
           git config user.name  "github-actions[bot]"
@@ -818,7 +823,7 @@ jobs:
           elif ! git commit -m "chore: update accessibility reports"; then
             echo "::warning::Could not commit generated reports; publication is pending."
           else
-            for attempt in 1 2 3; do
+            for attempt in 1 2 3 4 5; do
               if git push; then
                 PUBLISHED=true
                 break
@@ -829,9 +834,15 @@ jobs:
                 break
               fi
               if ! git rebase "origin/$GIT_BRANCH"; then
-                echo "::warning::Rebase conflict while publishing reports; preserving local work and leaving publication pending."
                 git rebase --abort 2>/dev/null || true
-                break
+                echo "Another scan published first. Rebuilding the reports from the latest results..."
+                if ! python scripts/rebuild_publication.py \
+                  --onto "origin/$GIT_BRANCH" \
+                  --scan-id "$SCAN_ID" \
+                  --report-args "$RUNNER_TEMP/report_args"; then
+                  echo "::warning::Could not combine this scan with newer results; preserving local work and leaving publication pending."
+                  break
+                fi
               fi
             done
           fi
@@ -1173,21 +1184,25 @@ jobs:
           if [ "$CRAWLER_VERSION" = "bloom" ]; then
             ENGINE_FLAG="--engine bloom"
           fi
-          python scripts/generate_report.py \
-            --manifest reports/manifest.yaml \
-            --report-dir reports \
-            --site "$CRAWL_SITE" \
-            --issue-comment-file scan-meta/issue_comment.md \
-            $ENGINE_FLAG \
-            --crawl-url "$CRAWL_URL" \
-            --scan-id "$SCAN_ID" \
-            --state-file "reports/scan-state/${SCAN_ID}.json" \
-            --issue-url "$ISSUE_URL" \
-            --default-lang "$SCAN_LANGUAGE" \
-            --pages-base "$PAGES_BASE" \
-            --run-url "$RUN_URL" \
-            --html-dir docs \
+          REPORT_ARGS=(
+            --manifest reports/manifest.yaml
+            --report-dir reports
+            --site "$CRAWL_SITE"
+            --issue-comment-file scan-meta/issue_comment.md
+            $ENGINE_FLAG
+            --crawl-url "$CRAWL_URL"
+            --scan-id "$SCAN_ID"
+            --state-file "reports/scan-state/${SCAN_ID}.json"
+            --issue-url "$ISSUE_URL"
+            --default-lang "$SCAN_LANGUAGE"
+            --pages-base "$PAGES_BASE"
+            --run-url "$RUN_URL"
+            --html-dir docs
             --archive-dir docs/reports
+          )
+          # Kept so the reports can be rebuilt if another scan publishes first.
+          printf '%s\0' "${REPORT_ARGS[@]}" > "$RUNNER_TEMP/report_args"
+          python scripts/generate_report.py "${REPORT_ARGS[@]}"
 
       - name: Prepare durable state for publication retry
         env:
@@ -1216,6 +1231,7 @@ jobs:
         id: publish_reports
         env:
           GIT_BRANCH: ${{ github.ref_name }}
+          SCAN_ID: ${{ steps.retry_meta.outputs.scan_id }}
         run: |
           set +e
           git config user.name  "github-actions[bot]"
@@ -1228,7 +1244,7 @@ jobs:
           elif ! git commit -m "chore: publish accessibility reports (publication retry)"; then
             echo "::warning::Could not commit regenerated reports; publication is pending."
           else
-            for attempt in 1 2 3; do
+            for attempt in 1 2 3 4 5; do
               if git push; then
                 PUBLISHED=true
                 break
@@ -1239,9 +1255,15 @@ jobs:
                 break
               fi
               if ! git rebase "origin/$GIT_BRANCH"; then
-                echo "::warning::Rebase conflict while publishing reports; preserving local work and leaving publication pending."
                 git rebase --abort 2>/dev/null || true
-                break
+                echo "Another scan published first. Rebuilding the reports from the latest results..."
+                if ! python scripts/rebuild_publication.py \
+                  --onto "origin/$GIT_BRANCH" \
+                  --scan-id "$SCAN_ID" \
+                  --report-args "$RUNNER_TEMP/report_args"; then
+                  echo "::warning::Could not combine this scan with newer results; preserving local work and leaving publication pending."
+                  break
+                fi
               fi
             done
           fi

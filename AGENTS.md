@@ -52,6 +52,7 @@ pdf-crawler/
 │   ├── pdf_analyser.py           # Accessibility checks (pikepdf-based)
 │   ├── crawl_handoff.py          # Checks crawl results before they are published
 │   ├── analysis_handoff.py       # Passes results from the read-only job to publishing
+│   ├── rebuild_publication.py    # Rebuilds a publication when another scan pushed first
 │   ├── analyse_files.py          # Same checks on given files, no manifest (used by vital-core)
 │   └── generate_report.py        # Markdown + JSON report generator
 ├── tests/                        # pytest test suite
@@ -159,6 +160,11 @@ patterns in `tests/`.
   committed and pushed successfully.  Pending inputs, analysis errors, missing
   artifacts, mismatched reports, failed publication, and unreachable discovery
   are not completion.  See the issue lifecycle table in `README.md`.
+- **Publishing at the same time:** Every scan rewrites the same shared report
+  files.  If another scan pushes first and Git cannot combine the two, the
+  publishing jobs run `scripts/rebuild_publication.py`.  It merges this scan's
+  results into the latest manifest, rebuilds the reports and pushes again, up to
+  five attempts.  If that fails, the scan is left publication-pending.
 - **Publication retry:** When an analysis run leaves
   `scan-publication-pending`, manually dispatch `analyse.yml` with
   `publication_retry_run_id` set to that run's ID.  The retry restores the
