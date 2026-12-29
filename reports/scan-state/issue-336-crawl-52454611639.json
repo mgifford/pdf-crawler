@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "scan_id": "issue-336-crawl-52454611639",
+  "issue_number": 336,
+  "crawl_run_id": "52454611639",
+  "request": {
+    "schema_version": 1,
+    "crawl_run_id": "52454611639",
+    "issue_number": 336,
+    "crawl_url": "https://ottawa.ca",
+    "site": "ottawa.ca",
+    "max_pages": 20,
+    "max_pdfs": 5,
+    "run_verapdf": false,
+    "crawler_version": "original",
+    "scan_language": "en",
+    "notes": "Small test of the separated crawl, analysis and publish jobs (#334 and #335).",
+    "source": "crawl.yml"
+  },
+  "request_fingerprint": "6d57546f07ee365f2406ff0bc489d6879581f96cb8ead65ca4cbf24a84092af0",
+  "scope": {
+    "seed_url": "https://ottawa.ca",
+    "site": "ottawa.ca",
+    "crawler": "original"
+  },
+  "limits": {
+    "max_discovery_pages": 20,
+    "batch_pdf_limit": 5
+  },
+  "profile": {
+    "engine": "original",
+    "run_verapdf": false,
+    "rules_sha256": "bf1af327c87c6851061191f870649443d6da06b56ebb5da546650c76f5cc11fc",
+    "fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563"
+  },
+  "status": "failed",
+  "revision": 3,
+  "attempt": 0,
+  "next_retry_at": null,
+  "lease": null,
+  "discovery": {
+    "pages_crawled": 4,
+    "status": "pages_visited",
+    "spot_check": null,
+    "pages_blocked": 22,
+    "finished": true,
+    "coverage_limitations": []
+  },
+  "work": {
+    "total": 0,
+    "counts": {
+      "total": 0,
+      "pending": 0,
+      "running": 0,
+      "completed": 0,
+      "retryable_errors": 0,
+      "terminal_errors": 0,
+      "excluded": 0,
+      "reused": 0,
+      "missing_from_manifest": 0
+    },
+    "items": {}
+  },
+  "publication": {
+    "status": "published",
+    "report_id": "issue-336-crawl-52454611639"
+  },
+  "terminal_reason": "discovery_blocked",
+  "last_reason": "discovery_blocked",
+  "created_at": "2026-12-29T05:19:23.352597+00:00",
+  "updated_at": "2026-12-29T05:29:27.129049+00:00"
+}

@@ -163,7 +163,8 @@ patterns in `tests/`.
   `scan-publication-pending`, manually dispatch `analyse.yml` with
   `publication_retry_run_id` set to that run's ID.  The retry restores the
   uploaded `accessibility-report` artifact, merges this scan's engine results
-  into the latest manifest, and republishes without reanalysis.
+  into the latest manifest, and republishes without reanalysis.  It restores
+  only this scan's own state, so newer results from other scans are kept.
 - **Durable scan state:** Crawl commits a versioned state record under
   `reports/scan-state/` for the logical scan (issue + original crawl run).
   Analysis acquires a revision/attempt lease, syncs per-document progress from

@@ -566,7 +566,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
-          fetch-depth: 0
+          # Publishing only needs the latest commit; later fetches add the rest.
+          fetch-depth: 1
 
       # Caches are shared between jobs, so a cache could carry files changed by
       # the analyse job.  Jobs that can write install from the lockfile instead.
@@ -1075,7 +1076,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
-          fetch-depth: 0
+          # Publishing only needs the latest commit; later fetches add the rest.
+          fetch-depth: 1
 
       - name: Set up uv & Python 3.13
         uses: astral-sh/setup-uv@v7
@@ -1105,7 +1107,6 @@ jobs:
           cp reports/manifest.yaml retry_artifact/current_manifest.yaml
           rm -rf scan-meta
           cp -a retry_artifact/scan-meta scan-meta
-          cp -a retry_artifact/reports/. reports/
 
       - name: Validate publication-only retry state
         id: retry_meta
@@ -1125,6 +1126,24 @@ jobs:
             --request scan-meta/request.json \
             --attempt "$ATTEMPT" \
             --github-output "$GITHUB_OUTPUT"
+
+      # The artifact also holds older copies of other scans' state. Restoring
+      # those would undo work published since then. The crawled URL list belongs
+      # to this scan, and its report links to it.
+      - name: Restore only this scan's saved files
+        env:
+          SCAN_ID: ${{ steps.retry_meta.outputs.scan_id }}
+        run: |
+          mkdir -p reports/scan-state
+          for suffix in json json.bak checkpoints.jsonl; do
+            SAVED="retry_artifact/reports/scan-state/${SCAN_ID}.${suffix}"
+            if [ -f "$SAVED" ]; then
+              cp -a "$SAVED" "reports/scan-state/"
+            fi
+          done
+          if [ -f retry_artifact/reports/crawled_urls.csv ]; then
+            cp -a retry_artifact/reports/crawled_urls.csv reports/
+          fi
 
       - name: Merge saved results into the current manifest
         run: |

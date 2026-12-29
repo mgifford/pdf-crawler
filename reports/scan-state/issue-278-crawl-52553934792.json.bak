@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "scan_id": "issue-278-crawl-52553934792",
+  "issue_number": 278,
+  "crawl_run_id": "52553934792",
+  "request": {
+    "schema_version": 1,
+    "crawl_run_id": "52553934792",
+    "issue_number": 278,
+    "crawl_url": "https://www.irishimmigration.ie/",
+    "site": "irishimmigration.ie",
+    "max_pages": 2500,
+    "max_pdfs": 200,
+    "run_verapdf": false,
+    "crawler_version": "original",
+    "scan_language": "en",
+    "notes": "",
+    "source": "crawl.yml"
+  },
+  "request_fingerprint": "eba6c3a2a67f2d55792c31b310bc1fb1ac0ef64602bdd307355f323421aabe40",
+  "scope": {
+    "seed_url": "https://www.irishimmigration.ie/",
+    "site": "irishimmigration.ie",
+    "crawler": "original"
+  },
+  "limits": {
+    "max_discovery_pages": 2500,
+    "batch_pdf_limit": 200
+  },
+  "profile": {
+    "engine": "original",
+    "run_verapdf": false,
+    "rules_sha256": "24aadc96fff1e870d7d5d7fb2c65669df23c4e458534bf56b6f66c907b779b9c",
+    "fingerprint": "be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081"
+  },
+  "status": "in_progress",
+  "revision": 2,
+  "attempt": 0,
+  "next_retry_at": null,
+  "lease": {
+    "worker_run_id": "52554417111",
+    "attempt": 0,
+    "revision": 2,
+    "acquired_at": "2026-12-29T15:39:43.027436+00:00",
+    "expires_at": "2026-12-29T16:49:43.027436+00:00"
+  },
+  "discovery": {
+    "pages_crawled": 0,
+    "status": "no_pages_visited",
+    "spot_check": {
+      "seed_status": 403,
+      "robots_blocked": false,
+      "robots_disallows": [],
+      "sitemap_pdf_count": 0,
+      "sitemap_pdf_samples": []
+    },
+    "finished": true,
+    "coverage_limitations": []
+  },
+  "work": {
+    "total": 0,
+    "counts": {
+      "total": 0,
+      "pending": 0,
+      "running": 0,
+      "completed": 0,
+      "retryable_errors": 0,
+      "terminal_errors": 0,
+      "excluded": 0,
+      "reused": 0,
+      "missing_from_manifest": 0
+    },
+    "items": {}
+  },
+  "publication": {
+    "status": "pending",
+    "report_id": null
+  },
+  "terminal_reason": null,
+  "last_reason": null,
+  "created_at": "2026-12-29T15:37:43.342096+00:00",
+  "updated_at": "2026-12-29T15:40:11.509821+00:00"
+}

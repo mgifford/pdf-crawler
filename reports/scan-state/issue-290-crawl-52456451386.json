@@ -1,0 +1,1722 @@
+{
+  "schema_version": 1,
+  "scan_id": "issue-290-crawl-52456451386",
+  "issue_number": 290,
+  "crawl_run_id": "52456451386",
+  "request": {
+    "schema_version": 1,
+    "crawl_run_id": "52456451386",
+    "issue_number": 290,
+    "crawl_url": "https://www.librariesireland.ie/",
+    "site": "librariesireland.ie",
+    "max_pages": 500,
+    "max_pdfs": 200,
+    "run_verapdf": false,
+    "crawler_version": "bloom",
+    "scan_language": "en",
+    "notes": "Libraries Ireland",
+    "source": "crawl.yml"
+  },
+  "request_fingerprint": "8e3e2cd05fc64cfc7321e413dab20352c27b2e8374a58e8670ab6d5dc16026ff",
+  "scope": {
+    "seed_url": "https://www.librariesireland.ie/",
+    "site": "librariesireland.ie",
+    "crawler": "bloom"
+  },
+  "limits": {
+    "max_discovery_pages": 500,
+    "batch_pdf_limit": 200
+  },
+  "profile": {
+    "engine": "bloom",
+    "run_verapdf": false,
+    "rules_sha256": "bf1af327c87c6851061191f870649443d6da06b56ebb5da546650c76f5cc11fc",
+    "fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d"
+  },
+  "status": "complete",
+  "revision": 6,
+  "attempt": 1,
+  "next_retry_at": null,
+  "lease": null,
+  "discovery": {
+    "pages_crawled": 145,
+    "status": "pages_visited",
+    "spot_check": null,
+    "finished": true,
+    "coverage_limitations": []
+  },
+  "work": {
+    "total": 75,
+    "counts": {
+      "total": 75,
+      "pending": 0,
+      "running": 0,
+      "completed": 75,
+      "retryable_errors": 0,
+      "terminal_errors": 0,
+      "excluded": 0,
+      "reused": 0,
+      "missing_from_manifest": 0
+    },
+    "items": {
+      "doc-467415f1006cf84b1c008454": {
+        "document_id": "doc-467415f1006cf84b1c008454",
+        "url": "https://careersportal.ie/pdfs/effective_interview_skills.pdf",
+        "filename": "effective_interview_skills.pdf",
+        "crawled_at": "2026-12-29T05:37:37.360549+00:00",
+        "content": {
+          "sha256": "0ca172101269a7a13a7f0a344525adcd47974ee097d24d94df0d6932ea49624b",
+          "md5": "c2e73e15d298f563bff17ac903577979"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:46:30.036492+00:00",
+          "cache_key": "sha256:0ca172101269a7a13a7f0a344525adcd47974ee097d24d94df0d6932ea49624b|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-947915509925bcd326ba7d89": {
+        "document_id": "doc-947915509925bcd326ba7d89",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/An-Bradan-Feasa-sinsir.pdf",
+        "filename": "An-Bradan-Feasa-sinsir.pdf",
+        "crawled_at": "2026-12-29T05:37:36.846703+00:00",
+        "content": {
+          "sha256": "e11342cc5eb72032bd9ed0658e4c18d5161979fd9886e962bddbabd7dbd2f152",
+          "md5": "af22f3133805d76cf86d9d6473639774"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:47:04.005541+00:00",
+          "cache_key": "sha256:e11342cc5eb72032bd9ed0658e4c18d5161979fd9886e962bddbabd7dbd2f152|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-24b82f7bb5c0bcc3aab11072": {
+        "document_id": "doc-24b82f7bb5c0bcc3aab11072",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/An-Bradan-Feasa-soisir.pdf",
+        "filename": "An-Bradan-Feasa-soisir.pdf",
+        "crawled_at": "2026-12-29T05:37:36.853392+00:00",
+        "content": {
+          "sha256": "c0b13c1772f3723e630eb4c134b0a8ed48b1c0a2e9acae8fed3f60dd26b816b7",
+          "md5": "d06a77e20b1de8998b04ae3603893936"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:47:38.442670+00:00",
+          "cache_key": "sha256:c0b13c1772f3723e630eb4c134b0a8ed48b1c0a2e9acae8fed3f60dd26b816b7|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-855c8a9b539dd865f56f8c70": {
+        "document_id": "doc-855c8a9b539dd865f56f8c70",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/An-Siofra.pdf",
+        "filename": "An-Siofra.pdf",
+        "crawled_at": "2026-12-29T05:37:36.859830+00:00",
+        "content": {
+          "sha256": "2e1ea2003883658e8d595f4f66f6860ae7d7a7d5a8587d6495be51d9726f85f0",
+          "md5": "f2d47f45667212eb54610b0effc1b7fc"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:48:12.317577+00:00",
+          "cache_key": "sha256:2e1ea2003883658e8d595f4f66f6860ae7d7a7d5a8587d6495be51d9726f85f0|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-5e5aa3309a5b9635d120a9c0": {
+        "document_id": "doc-5e5aa3309a5b9635d120a9c0",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/An-Tain-Bo-Cuailgne-2.pdf",
+        "filename": "An-Tain-Bo-Cuailgne-2.pdf",
+        "crawled_at": "2026-12-29T05:37:36.866373+00:00",
+        "content": {
+          "sha256": "5af628b5078c1cce0523d691987f7cf08022f2d90d6dd2c5e97fc9c1aaa3f751",
+          "md5": "f439495f3f4c6cbaaf1ec612464aa5f5"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:48:46.662560+00:00",
+          "cache_key": "sha256:5af628b5078c1cce0523d691987f7cf08022f2d90d6dd2c5e97fc9c1aaa3f751|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-9fdc60ab77d68049dcfddaea": {
+        "document_id": "doc-9fdc60ab77d68049dcfddaea",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Broga-Draiochta.pdf",
+        "filename": "Broga-Draiochta.pdf",
+        "crawled_at": "2026-12-29T05:37:36.885471+00:00",
+        "content": {
+          "sha256": "8753a3fd00fd032de761c0138b5f3efb9c35c7c59de8cef5283541c4c725188c",
+          "md5": "8f150b70b028a8865187710693bdc6af"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:49:20.534907+00:00",
+          "cache_key": "sha256:8753a3fd00fd032de761c0138b5f3efb9c35c7c59de8cef5283541c4c725188c|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-b8bb22c2c788f3b2a3c8cc32": {
+        "document_id": "doc-b8bb22c2c788f3b2a3c8cc32",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Clann-Lir-sinsir.pdf",
+        "filename": "Clann-Lir-sinsir.pdf",
+        "crawled_at": "2026-12-29T05:37:36.916861+00:00",
+        "content": {
+          "sha256": "7ac053f2078b91a7047f836628d27464e0050c9def904937d5da64cff24f23a5",
+          "md5": "7ecdc8e4607a6c9c3821511fe5b3e99a"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:50:29.111807+00:00",
+          "cache_key": "sha256:7ac053f2078b91a7047f836628d27464e0050c9def904937d5da64cff24f23a5|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-605f5af8bca0adbfbe96e700": {
+        "document_id": "doc-605f5af8bca0adbfbe96e700",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Mac-Ri-na-hEireann.pdf",
+        "filename": "Mac-Ri-na-hEireann.pdf",
+        "crawled_at": "2026-12-29T05:37:37.024600+00:00",
+        "content": {
+          "sha256": "3a2ddb20516cd72e5817c0c5605396563000cccfef04ee11be3bf96da46898a9",
+          "md5": "dca644fa1905c403ff23952947aa8eed"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:54:28.566303+00:00",
+          "cache_key": "sha256:3a2ddb20516cd72e5817c0c5605396563000cccfef04ee11be3bf96da46898a9|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-87573dcdb3486ef208d1c655": {
+        "document_id": "doc-87573dcdb3486ef208d1c655",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Post-primary-schools-and-partner-library-branches.pdf",
+        "filename": "Post-primary-schools-and-partner-library-branches.pdf",
+        "crawled_at": "2026-12-29T05:37:37.064645+00:00",
+        "content": {
+          "sha256": "92fd1a369bf294542631b698a9d9fa34994a2452e9cd34c110a1b14dfbe7a52e",
+          "md5": "2aeb857e04bb5dc1506d69a84126239e"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:55:38.191297+00:00",
+          "cache_key": "sha256:92fd1a369bf294542631b698a9d9fa34994a2452e9cd34c110a1b14dfbe7a52e|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-427e323e02da66f16c98b005": {
+        "document_id": "doc-427e323e02da66f16c98b005",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Cavan-County.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Cavan-County.pdf",
+        "crawled_at": "2026-12-29T05:37:37.070802+00:00",
+        "content": {
+          "sha256": "1b3a5118ed54a86cdb0e21354bc4f67c8b22ac4f4b1159b7cc5ceb487af8cb71",
+          "md5": "655ebf3aff522c2dd37314369510143a"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:56:12.405422+00:00",
+          "cache_key": "sha256:1b3a5118ed54a86cdb0e21354bc4f67c8b22ac4f4b1159b7cc5ceb487af8cb71|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-56382d9023b956a5505845e5": {
+        "document_id": "doc-56382d9023b956a5505845e5",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Clare.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Clare.pdf",
+        "crawled_at": "2026-12-29T05:37:37.076421+00:00",
+        "content": {
+          "sha256": "d8d63c002ac233a6e7ea9496412d8b73ce76b508b018d3f9586ab3d5e2f5b94d",
+          "md5": "45669cb5558c44dfe6b09e6e75d42346"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:56:46.764424+00:00",
+          "cache_key": "sha256:d8d63c002ac233a6e7ea9496412d8b73ce76b508b018d3f9586ab3d5e2f5b94d|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-d74c2401e883c99410847fec": {
+        "document_id": "doc-d74c2401e883c99410847fec",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Cork.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Cork.pdf",
+        "crawled_at": "2026-12-29T05:37:37.081986+00:00",
+        "content": {
+          "sha256": "b10d0eac06ed03bd20ed67ab0f5ce5774f2f59eeca248650d88d1fa5d3f654c5",
+          "md5": "7e621927b935a716f3b6cfd0c8140def"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:57:20.730674+00:00",
+          "cache_key": "sha256:b10d0eac06ed03bd20ed67ab0f5ce5774f2f59eeca248650d88d1fa5d3f654c5|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-cc585388693b141df6f3e533": {
+        "document_id": "doc-cc585388693b141df6f3e533",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-County-Carlow.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-County-Carlow.pdf",
+        "crawled_at": "2026-12-29T05:37:37.087018+00:00",
+        "content": {
+          "sha256": "ec580884fa2cbed164baeb9935b2ba95070170c253c484ed82adfeaaddc143b3",
+          "md5": "15a3eccfc91116b4007e4accdf60332d"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:57:55.025135+00:00",
+          "cache_key": "sha256:ec580884fa2cbed164baeb9935b2ba95070170c253c484ed82adfeaaddc143b3|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-de8c632bf60efe92ce6e6113": {
+        "document_id": "doc-de8c632bf60efe92ce6e6113",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-County-Carlow_0.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-County-Carlow_0.pdf",
+        "crawled_at": "2026-12-29T05:37:37.091633+00:00",
+        "content": {
+          "sha256": "ec580884fa2cbed164baeb9935b2ba95070170c253c484ed82adfeaaddc143b3",
+          "md5": "15a3eccfc91116b4007e4accdf60332d"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:58:29.465125+00:00",
+          "cache_key": "sha256:ec580884fa2cbed164baeb9935b2ba95070170c253c484ed82adfeaaddc143b3|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-6d4727b4050eb29a5a6baa4b": {
+        "document_id": "doc-6d4727b4050eb29a5a6baa4b",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Donegal.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Donegal.pdf",
+        "crawled_at": "2026-12-29T05:37:37.096246+00:00",
+        "content": {
+          "sha256": "05b47e49903d4c1c4d062a9981293e5e2512ae66ba7a7bcf5743097ce2937e6d",
+          "md5": "c3712bac81114ed0666217af9d096322"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:59:03.375943+00:00",
+          "cache_key": "sha256:05b47e49903d4c1c4d062a9981293e5e2512ae66ba7a7bcf5743097ce2937e6d|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-79cdb4fa62318f4da4e36c6d": {
+        "document_id": "doc-79cdb4fa62318f4da4e36c6d",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Dublin-City.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Dublin-City.pdf",
+        "crawled_at": "2026-12-29T05:37:37.101037+00:00",
+        "content": {
+          "sha256": "66e073236d6d42d81bfb9098b6b10de94b100837db4db12b4d0491613274d9fd",
+          "md5": "b90727769756c101ec89593491bbd0f0"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:59:37.926301+00:00",
+          "cache_key": "sha256:66e073236d6d42d81bfb9098b6b10de94b100837db4db12b4d0491613274d9fd|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-ae8ff5eb24b5259b05028f0f": {
+        "document_id": "doc-ae8ff5eb24b5259b05028f0f",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Dublin-County.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Dublin-County.pdf",
+        "crawled_at": "2026-12-29T05:37:37.105743+00:00",
+        "content": {
+          "sha256": "3f897c14f920d3846d61d805ee6e456c01ddc67b0763021926241177336aa9c6",
+          "md5": "7556fd16eb27421d36f358159ebafddf"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:00:12.372564+00:00",
+          "cache_key": "sha256:3f897c14f920d3846d61d805ee6e456c01ddc67b0763021926241177336aa9c6|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-a70427449d376dbcb9273c9e": {
+        "document_id": "doc-a70427449d376dbcb9273c9e",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Galway.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Galway.pdf",
+        "crawled_at": "2026-12-29T05:37:37.110575+00:00",
+        "content": {
+          "sha256": "2053ca2c82e0aeae7ca0900f50b95bd8e3103da5a3584b77f2df27a05605823b",
+          "md5": "b48c51ac5c9e9077d8e83054e3f4ed2e"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:00:46.399278+00:00",
+          "cache_key": "sha256:2053ca2c82e0aeae7ca0900f50b95bd8e3103da5a3584b77f2df27a05605823b|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-9abf85ba358b3b5f8fca2651": {
+        "document_id": "doc-9abf85ba358b3b5f8fca2651",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Kerry.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Kerry.pdf",
+        "crawled_at": "2026-12-29T05:37:37.115725+00:00",
+        "content": {
+          "sha256": "e4fe6079054d2da3d171e354e0cf73978e35efb386277754c83eb059d73a7861",
+          "md5": "978b887bb92bb13430eb437c58600ced"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:01:20.831357+00:00",
+          "cache_key": "sha256:e4fe6079054d2da3d171e354e0cf73978e35efb386277754c83eb059d73a7861|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-e28b27fadd837b7f1c288fe3": {
+        "document_id": "doc-e28b27fadd837b7f1c288fe3",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Kildare.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Kildare.pdf",
+        "crawled_at": "2026-12-29T05:37:37.120779+00:00",
+        "content": {
+          "sha256": "660924172ce6a9abdb38661ad12eff6f7d355b3df4b6c594698779c894b53b42",
+          "md5": "29613345dc6a777dd48b2f61e00336cc"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:01:55.240193+00:00",
+          "cache_key": "sha256:660924172ce6a9abdb38661ad12eff6f7d355b3df4b6c594698779c894b53b42|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-4dae48dded3a827018ac13a4": {
+        "document_id": "doc-4dae48dded3a827018ac13a4",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Kilkenny.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Kilkenny.pdf",
+        "crawled_at": "2026-12-29T05:37:37.125691+00:00",
+        "content": {
+          "sha256": "f9dce8e460ab47cec75c634b5cfbd47ae145bcdb1b1acfb35724b2e9591c6375",
+          "md5": "c8ba3cf30a708ed1638aa7192c487d9d"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:02:29.566908+00:00",
+          "cache_key": "sha256:f9dce8e460ab47cec75c634b5cfbd47ae145bcdb1b1acfb35724b2e9591c6375|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-0b74ead44db5fd8f46641c1b": {
+        "document_id": "doc-0b74ead44db5fd8f46641c1b",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Laois.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Laois.pdf",
+        "crawled_at": "2026-12-29T05:37:37.130573+00:00",
+        "content": {
+          "sha256": "e776fa5587c4fc3624a6b65b02ba699fd764a52a85e6c7eade52ed5b554d616f",
+          "md5": "1b579d67b9c50c40bbc7989406158960"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:03:03.963000+00:00",
+          "cache_key": "sha256:e776fa5587c4fc3624a6b65b02ba699fd764a52a85e6c7eade52ed5b554d616f|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-bb28cd2a2925ced4e63ef532": {
+        "document_id": "doc-bb28cd2a2925ced4e63ef532",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Leitrim.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Leitrim.pdf",
+        "crawled_at": "2026-12-29T05:37:37.135455+00:00",
+        "content": {
+          "sha256": "6fde2ac4c7be20369183bc9d1f5a9bc5aec5b404003b702cf52900a883fc4a86",
+          "md5": "6c68a152a9359a3a39a38f987bc62916"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:03:37.916059+00:00",
+          "cache_key": "sha256:6fde2ac4c7be20369183bc9d1f5a9bc5aec5b404003b702cf52900a883fc4a86|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-fea06b8db1dead578d6b20f1": {
+        "document_id": "doc-fea06b8db1dead578d6b20f1",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Longford.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Longford.pdf",
+        "crawled_at": "2026-12-29T05:37:37.145136+00:00",
+        "content": {
+          "sha256": "b701c6f1a81f0b4630fb2609f5e7aa34a83da5231796c8f44093d43dd8b3ee14",
+          "md5": "b302cef2a7720ce55da725fb3e039d13"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:04:46.307717+00:00",
+          "cache_key": "sha256:b701c6f1a81f0b4630fb2609f5e7aa34a83da5231796c8f44093d43dd8b3ee14|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-14aee75c0f15df9c4cd373b8": {
+        "document_id": "doc-14aee75c0f15df9c4cd373b8",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Louth.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Louth.pdf",
+        "crawled_at": "2026-12-29T05:37:37.150062+00:00",
+        "content": {
+          "sha256": "4821f9c382b401f2df946330ac3324d8b64f6a5a2f67cff17e02b27364154480",
+          "md5": "e1826f37355368b55c1ffd60887d4bfb"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:05:21.249397+00:00",
+          "cache_key": "sha256:4821f9c382b401f2df946330ac3324d8b64f6a5a2f67cff17e02b27364154480|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-be43779defebe2c597074591": {
+        "document_id": "doc-be43779defebe2c597074591",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Mayo.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Mayo.pdf",
+        "crawled_at": "2026-12-29T05:37:37.155092+00:00",
+        "content": {
+          "sha256": "c141dcc6b3e0e92c1762937728ef19f06c24fcc5819fb1075bf223792d1d303a",
+          "md5": "a1da48b4c6837e025d381a77f0da6915"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:05:55.715361+00:00",
+          "cache_key": "sha256:c141dcc6b3e0e92c1762937728ef19f06c24fcc5819fb1075bf223792d1d303a|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-3d8dec5b07b23a2043fab3cf": {
+        "document_id": "doc-3d8dec5b07b23a2043fab3cf",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Meath.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Meath.pdf",
+        "crawled_at": "2026-12-29T05:37:37.160170+00:00",
+        "content": {
+          "sha256": "f87ae6176c604a8770f2b584111093c1fc5e7b4927b697745272c358bb0f6c41",
+          "md5": "41828584a93c190f816f323733c348ec"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:06:30.280425+00:00",
+          "cache_key": "sha256:f87ae6176c604a8770f2b584111093c1fc5e7b4927b697745272c358bb0f6c41|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-8db6d3e5886a172c2729e3b5": {
+        "document_id": "doc-8db6d3e5886a172c2729e3b5",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Monaghan.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Monaghan.pdf",
+        "crawled_at": "2026-12-29T05:37:37.165410+00:00",
+        "content": {
+          "sha256": "7c03e25c1ca7e39e82835078f04a4c8a0f331b4e71b08e5e7896853d4c5664e9",
+          "md5": "bd0de7e0013ccba450825e405c873961"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:07:04.487865+00:00",
+          "cache_key": "sha256:7c03e25c1ca7e39e82835078f04a4c8a0f331b4e71b08e5e7896853d4c5664e9|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-644edc890d04630101032013": {
+        "document_id": "doc-644edc890d04630101032013",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Offaly.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Offaly.pdf",
+        "crawled_at": "2026-12-29T05:37:37.170906+00:00",
+        "content": {
+          "sha256": "3a022e50a10f8dd51d530e65c63867c32be4f011c2c67cc645ae37157169e2f5",
+          "md5": "65e4fb766586a8786b7a20fa32d48b19"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:07:39.010161+00:00",
+          "cache_key": "sha256:3a022e50a10f8dd51d530e65c63867c32be4f011c2c67cc645ae37157169e2f5|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-8121e03deb613271640df6e7": {
+        "document_id": "doc-8121e03deb613271640df6e7",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Roscommon.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Roscommon.pdf",
+        "crawled_at": "2026-12-29T05:37:37.176305+00:00",
+        "content": {
+          "sha256": "5dc191935e1aa3cb69739717fa282d276d25c390178079db8fb4d7e4be2bc585",
+          "md5": "fa5a691517415da49b5c84225fc00601"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:08:13.410059+00:00",
+          "cache_key": "sha256:5dc191935e1aa3cb69739717fa282d276d25c390178079db8fb4d7e4be2bc585|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-976463ac4928572f24fe579f": {
+        "document_id": "doc-976463ac4928572f24fe579f",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Sligo.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Sligo.pdf",
+        "crawled_at": "2026-12-29T05:37:37.181478+00:00",
+        "content": {
+          "sha256": "b57fc1d0998ab2c33913533a5d027d005026faa1e0821cfa05b52dbf32d95936",
+          "md5": "8d06b304c755c3c1d6a0f9a6fa809eac"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:08:48.001980+00:00",
+          "cache_key": "sha256:b57fc1d0998ab2c33913533a5d027d005026faa1e0821cfa05b52dbf32d95936|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-4c1a87283c2675bc92c3795a": {
+        "document_id": "doc-4c1a87283c2675bc92c3795a",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Tipperary.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Tipperary.pdf",
+        "crawled_at": "2026-12-29T05:37:37.186884+00:00",
+        "content": {
+          "sha256": "8772deba4a6e38906a3333cd38de06e634ffa867592658deec790edd9423ce23",
+          "md5": "92ce80bee6279cc5f4cdc62ac5c52341"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:09:22.818057+00:00",
+          "cache_key": "sha256:8772deba4a6e38906a3333cd38de06e634ffa867592658deec790edd9423ce23|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-92199ff883fa94cdc8fb28c9": {
+        "document_id": "doc-92199ff883fa94cdc8fb28c9",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Waterford.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Waterford.pdf",
+        "crawled_at": "2026-12-29T05:37:37.192076+00:00",
+        "content": {
+          "sha256": "7f621b85059939888195c3ac8ffdad4d659a050563abf774092bb4d4cee24403",
+          "md5": "e1ab6ec089d43c8febd86d81e998889c"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:09:57.282416+00:00",
+          "cache_key": "sha256:7f621b85059939888195c3ac8ffdad4d659a050563abf774092bb4d4cee24403|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-3f83897475f79b1e123c9eb6": {
+        "document_id": "doc-3f83897475f79b1e123c9eb6",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Westmeath.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Westmeath.pdf",
+        "crawled_at": "2026-12-29T05:37:37.197449+00:00",
+        "content": {
+          "sha256": "6a58184848683b2294db7d1e7b881bffde180f2d26b4afcf522f547185307c7c",
+          "md5": "3edad70d6c5a833bc61ecf6ef1b7435e"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:10:32.109468+00:00",
+          "cache_key": "sha256:6a58184848683b2294db7d1e7b881bffde180f2d26b4afcf522f547185307c7c|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-f256ce53ebd7f4d6d5fe8852": {
+        "document_id": "doc-f256ce53ebd7f4d6d5fe8852",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Wexford.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Wexford.pdf",
+        "crawled_at": "2026-12-29T05:37:37.203316+00:00",
+        "content": {
+          "sha256": "6c53c4dad3c5ee9755b8a5a477753cb9479f5e4c7cda08c422b752624bfd324b",
+          "md5": "9de30db58a7f98b9c6ce0725b2acab50"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:11:06.562920+00:00",
+          "cache_key": "sha256:6c53c4dad3c5ee9755b8a5a477753cb9479f5e4c7cda08c422b752624bfd324b|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-ef54a6ad3e0457b51ffd59d1": {
+        "document_id": "doc-ef54a6ad3e0457b51ffd59d1",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Public-Libraries-and-Partner-Primary-Schools-Wicklow.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Wicklow.pdf",
+        "crawled_at": "2026-12-29T05:37:37.208879+00:00",
+        "content": {
+          "sha256": "9c08fdb070aedca24cfa000008cd094f5ba7572a7a4e32f0a20eebcc7d105a7d",
+          "md5": "ce810ff04ad239682ce80b5e841a5ac5"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:11:41.349146+00:00",
+          "cache_key": "sha256:9c08fdb070aedca24cfa000008cd094f5ba7572a7a4e32f0a20eebcc7d105a7d|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-34a84a32d740d6d3be521171": {
+        "document_id": "doc-34a84a32d740d6d3be521171",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/St-Brigid-Junior-English-text.pdf",
+        "filename": "St-Brigid-Junior-English-text.pdf",
+        "crawled_at": "2026-12-29T05:37:37.249554+00:00",
+        "content": {
+          "sha256": "df337f1b33cc4ef318a293eddc1ccbc9928178c5069c0d914d086980a297f530",
+          "md5": "92b00226a6b744fb2c5bf484c366fda7"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:15:41.790069+00:00",
+          "cache_key": "sha256:df337f1b33cc4ef318a293eddc1ccbc9928178c5069c0d914d086980a297f530|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-f9808773ba2b064c33a50a33": {
+        "document_id": "doc-f9808773ba2b064c33a50a33",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/St-Brigid-Junior-Irish-text.pdf",
+        "filename": "St-Brigid-Junior-Irish-text.pdf",
+        "crawled_at": "2026-12-29T05:37:37.255631+00:00",
+        "content": {
+          "sha256": "a483c8a6cc7789a354509912d3a42767f05a76f6d1db5f38f9922f074c5b8e5a",
+          "md5": "22a58606297c367f04e152a87d02dc98"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:16:16.305940+00:00",
+          "cache_key": "sha256:a483c8a6cc7789a354509912d3a42767f05a76f6d1db5f38f9922f074c5b8e5a|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-80365c33f32761c6f3cd50db": {
+        "document_id": "doc-80365c33f32761c6f3cd50db",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/St-Brigid-Senior-English-text.pdf",
+        "filename": "St-Brigid-Senior-English-text.pdf",
+        "crawled_at": "2026-12-29T05:37:37.262007+00:00",
+        "content": {
+          "sha256": "adeff0be8560cf73b81b8733b2122fc69f26ad2fd45eb0eeae7bacfe102dcd3f",
+          "md5": "84fa20b61b83d73ba4be83946eadbdeb"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:16:51.334398+00:00",
+          "cache_key": "sha256:adeff0be8560cf73b81b8733b2122fc69f26ad2fd45eb0eeae7bacfe102dcd3f|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-894868d580fbabdd4f6ccf7d": {
+        "document_id": "doc-894868d580fbabdd4f6ccf7d",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/St-Brigid-Senior-Irish-text.pdf",
+        "filename": "St-Brigid-Senior-Irish-text.pdf",
+        "crawled_at": "2026-12-29T05:37:37.268092+00:00",
+        "content": {
+          "sha256": "50e8092c340ace43ef22e37ca7bfba046ce19de729bd71c14a8bca79b7fa1d65",
+          "md5": "883d9d882cdd6f78c48324bed6a68811"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:17:25.465859+00:00",
+          "cache_key": "sha256:50e8092c340ace43ef22e37ca7bfba046ce19de729bd71c14a8bca79b7fa1d65|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-b92dc418171ef6bdee913dae": {
+        "document_id": "doc-b92dc418171ef6bdee913dae",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Tain-Bo-Cuailgne-doc-eng-2_0.pdf",
+        "filename": "Tain-Bo-Cuailgne-doc-eng-2_0.pdf",
+        "crawled_at": "2026-12-29T05:37:37.274454+00:00",
+        "content": {
+          "sha256": "4194685e41737bd240573123901090932b85b740b3d8a65c39a9c7818caf88bd",
+          "md5": "e3c1a2d528a223ee8242c5a315123cd1"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:17:59.807172+00:00",
+          "cache_key": "sha256:4194685e41737bd240573123901090932b85b740b3d8a65c39a9c7818caf88bd|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-8767d9dea5e1038429cafcfa": {
+        "document_id": "doc-8767d9dea5e1038429cafcfa",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Changeling.pdf",
+        "filename": "The-Changeling.pdf",
+        "crawled_at": "2026-12-29T05:37:37.280382+00:00",
+        "content": {
+          "sha256": "1245fb788d9a7b7e944ea0b647456ad202f97b80e6d3f7652a6b2193ed7c86fd",
+          "md5": "0c649c853b82a7c8a44afed6bbc6ccca"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:18:34.039530+00:00",
+          "cache_key": "sha256:1245fb788d9a7b7e944ea0b647456ad202f97b80e6d3f7652a6b2193ed7c86fd|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-c647f52f1cd796d2fa9c5ec0": {
+        "document_id": "doc-c647f52f1cd796d2fa9c5ec0",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Children-of-Lir-Junior.pdf",
+        "filename": "The-Children-of-Lir-Junior.pdf",
+        "crawled_at": "2026-12-29T05:37:37.286211+00:00",
+        "content": {
+          "sha256": "4f0b36556481550dc1b528aab54c6a80143a08c32a26d33da4b03aaa47131ec0",
+          "md5": "a1cb7541f3f881e54fc25b320e41d375"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:19:08.756526+00:00",
+          "cache_key": "sha256:4f0b36556481550dc1b528aab54c6a80143a08c32a26d33da4b03aaa47131ec0|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-403300d0db3f5a4c09516fdc": {
+        "document_id": "doc-403300d0db3f5a4c09516fdc",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Children-of-Lir-Senior.pdf",
+        "filename": "The-Children-of-Lir-Senior.pdf",
+        "crawled_at": "2026-12-29T05:37:37.292318+00:00",
+        "content": {
+          "sha256": "4fa367c0bbc0520edc9a96415314095681a9fb72b22542005bfca588040c6836",
+          "md5": "b02a35b0235baa4fad43c8a5b696ed51"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:19:43.094178+00:00",
+          "cache_key": "sha256:4fa367c0bbc0520edc9a96415314095681a9fb72b22542005bfca588040c6836|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-3d33e890eea3048fdf13fdd2": {
+        "document_id": "doc-3d33e890eea3048fdf13fdd2",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-With-Donkey-Ears-Junior-version-Irish.pdf",
+        "filename": "The-King-With-Donkey-Ears-Junior-version-Irish.pdf",
+        "crawled_at": "2026-12-29T05:37:37.298236+00:00",
+        "content": {
+          "sha256": "5f99336ee197e01860211636e6e85357a62389e46eec711e1434f923ca677dc0",
+          "md5": "786cc6dd14de9ab3355c5f8329905792"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:20:17.562035+00:00",
+          "cache_key": "sha256:5f99336ee197e01860211636e6e85357a62389e46eec711e1434f923ca677dc0|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-7c415df45abdb620581cf663": {
+        "document_id": "doc-7c415df45abdb620581cf663",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-of-Irelands-Son-text.pdf",
+        "filename": "The-King-of-Irelands-Son-text.pdf",
+        "crawled_at": "2026-12-29T05:37:37.304813+00:00",
+        "content": {
+          "sha256": "dafe013adfc12c8827e152965e8a741aeaf094bd51f3e864a6712d16c7894ba8",
+          "md5": "bcb91428416c8062ed3f3c7defc0bf86"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:20:52.191864+00:00",
+          "cache_key": "sha256:dafe013adfc12c8827e152965e8a741aeaf094bd51f3e864a6712d16c7894ba8|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-6e3d171ab70d600e46b98eb2": {
+        "document_id": "doc-6e3d171ab70d600e46b98eb2",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-with-the-Donkey-senior-version-English.pdf",
+        "filename": "The-King-with-the-Donkey-senior-version-English.pdf",
+        "crawled_at": "2026-12-29T05:37:37.311593+00:00",
+        "content": {
+          "sha256": "aa7545a36c776cecdd2d15d7d267529614c235d8ebbf227840ac47ea15a8f495",
+          "md5": "acb5c37adab5d2810afdf84827965b02"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:21:26.895886+00:00",
+          "cache_key": "sha256:aa7545a36c776cecdd2d15d7d267529614c235d8ebbf227840ac47ea15a8f495|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-02f147e7b5ccf6c105e7604d": {
+        "document_id": "doc-02f147e7b5ccf6c105e7604d",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-King-with-the-Donkey.pdf",
+        "filename": "The-King-with-the-Donkey.pdf",
+        "crawled_at": "2026-12-29T05:37:37.317909+00:00",
+        "content": {
+          "sha256": "cb19f95dcba16bb42ef4e3e03b29a61081fed0d876093ac0942012ff73320b44",
+          "md5": "857bae4ce0a88d1da7074f5737753a90"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:22:01.197550+00:00",
+          "cache_key": "sha256:cb19f95dcba16bb42ef4e3e03b29a61081fed0d876093ac0942012ff73320b44|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-496547dcc9091f448d77dd66": {
+        "document_id": "doc-496547dcc9091f448d77dd66",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Magic-Shoes.pdf",
+        "filename": "The-Magic-Shoes.pdf",
+        "crawled_at": "2026-12-29T05:37:37.323908+00:00",
+        "content": {
+          "sha256": "1f32045b21a4d4ec2c5aa170da5e4c1dc3a24c1ec3fdbd99a40186a519fbae52",
+          "md5": "cbbf9805a08fd74033484d663ab6150c"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:35:05.383670+00:00",
+          "cache_key": "sha256:1f32045b21a4d4ec2c5aa170da5e4c1dc3a24c1ec3fdbd99a40186a519fbae52|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-686a20ffe622935dd841757b": {
+        "document_id": "doc-686a20ffe622935dd841757b",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Salmon-of-Knowledge-eng-sen.pdf",
+        "filename": "The-Salmon-of-Knowledge-eng-sen.pdf",
+        "crawled_at": "2026-12-29T05:37:37.330152+00:00",
+        "content": {
+          "sha256": "bccc8c77492f224a6d28ee81a36f39e7228e1b5b3a506c33198b7a59e7f016e1",
+          "md5": "861522bcc7154a4e6150fbbc8250ee99"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:35:32.688282+00:00",
+          "cache_key": "sha256:bccc8c77492f224a6d28ee81a36f39e7228e1b5b3a506c33198b7a59e7f016e1|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-799ed6f1d460a4a8f4300e18": {
+        "document_id": "doc-799ed6f1d460a4a8f4300e18",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/The-Salmon-of-Knowledge-jun-eng.pdf",
+        "filename": "The-Salmon-of-Knowledge-jun-eng.pdf",
+        "crawled_at": "2026-12-29T05:37:37.336451+00:00",
+        "content": {
+          "sha256": "51e069230cb8c2322f8ee29b95abd560d8058878ca62b677a86bc1c427ee3e28",
+          "md5": "08089461a7970613551d4d772833c1c4"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:35:59.416074+00:00",
+          "cache_key": "sha256:51e069230cb8c2322f8ee29b95abd560d8058878ca62b677a86bc1c427ee3e28|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-779c971ec8903fd4cbccd226": {
+        "document_id": "doc-779c971ec8903fd4cbccd226",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/clann-lir-soisir.pdf",
+        "filename": "clann-lir-soisir.pdf",
+        "crawled_at": "2026-12-29T05:37:37.354934+00:00",
+        "content": {
+          "sha256": "08e2984d94feed6c9b06d9818d2f58162e31fe8a58c54a28c48445d784caff5c",
+          "md5": "2fa73878b795fd3bb98a9201adc80f52"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:36:26.836014+00:00",
+          "cache_key": "sha256:08e2984d94feed6c9b06d9818d2f58162e31fe8a58c54a28c48445d784caff5c|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-1d4d728fbddc5f6556bee8de": {
+        "document_id": "doc-1d4d728fbddc5f6556bee8de",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/labhrai-Loingseach-Sinsir-Gaeilge.pdf",
+        "filename": "labhrai-Loingseach-Sinsir-Gaeilge.pdf",
+        "crawled_at": "2026-12-29T05:37:37.366635+00:00",
+        "content": {
+          "sha256": "c91bf792f71759ec0ed838672f34a9f8bc10e4a6405a4329096c7090f7233fc0",
+          "md5": "d5873818676ad50ccb12b6c93e9d83a4"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:36:54.403975+00:00",
+          "cache_key": "sha256:c91bf792f71759ec0ed838672f34a9f8bc10e4a6405a4329096c7090f7233fc0|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-a03d2c8e090189b023f00818": {
+        "document_id": "doc-a03d2c8e090189b023f00818",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2019-02/Recommended%20Reads%200%20to%202%20Years.pdf",
+        "filename": "Recommended%20Reads%200%20to%202%20Years.pdf",
+        "crawled_at": "2026-12-29T05:37:37.214519+00:00",
+        "content": {
+          "sha256": "0642ff1e82efecd0376232087f5aefa31e5f5d5bc5373cb8d745a71c875b7a54",
+          "md5": "22c33d242d38cbdf71fc26c41f68c3df"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:12:15.636673+00:00",
+          "cache_key": "sha256:0642ff1e82efecd0376232087f5aefa31e5f5d5bc5373cb8d745a71c875b7a54|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-cbb36d8022fc1dde7960b225": {
+        "document_id": "doc-cbb36d8022fc1dde7960b225",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2019-02/Recommended%20Reads%202%20to%204%20years.pdf",
+        "filename": "Recommended%20Reads%202%20to%204%20years.pdf",
+        "crawled_at": "2026-12-29T05:37:37.220099+00:00",
+        "content": {
+          "sha256": "a764008191a03599e82a11a9cf7931bcb300e6eb6b31663c1d0a315b3752e165",
+          "md5": "0f0ce7b3c7b4bf0c123e71872c1e9dae"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:12:50.073150+00:00",
+          "cache_key": "sha256:a764008191a03599e82a11a9cf7931bcb300e6eb6b31663c1d0a315b3752e165|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-ffa22019b952a3cc559e781a": {
+        "document_id": "doc-ffa22019b952a3cc559e781a",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2019-02/Recommended%20Reads%204%20to%207.pdf",
+        "filename": "Recommended%20Reads%204%20to%207.pdf",
+        "crawled_at": "2026-12-29T05:37:37.225798+00:00",
+        "content": {
+          "sha256": "23f078f5d1af20a07d03f2c9d7779357fe02ef91a47505a69a13835c237efc8e",
+          "md5": "87050c106435408b9160ea66f4c67a05"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:13:24.307946+00:00",
+          "cache_key": "sha256:23f078f5d1af20a07d03f2c9d7779357fe02ef91a47505a69a13835c237efc8e|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-1792319482f9b773f65d9a39": {
+        "document_id": "doc-1792319482f9b773f65d9a39",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2019-02/Recommended%20Reads%207%20to%209%20years.pdf",
+        "filename": "Recommended%20Reads%207%20to%209%20years.pdf",
+        "crawled_at": "2026-12-29T05:37:37.231427+00:00",
+        "content": {
+          "sha256": "9d948a98ae4cca098959fbdb647af7da6ee5a2498f0a63dcbf375820b4b36b7e",
+          "md5": "56d9333d8edae3bc91be6f4f7909adf4"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:13:58.930028+00:00",
+          "cache_key": "sha256:9d948a98ae4cca098959fbdb647af7da6ee5a2498f0a63dcbf375820b4b36b7e|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-b465569fec6490d8e74fe488": {
+        "document_id": "doc-b465569fec6490d8e74fe488",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2019-05/Public-Libraries-and-Partner-Primary-Schools-Limerick.pdf",
+        "filename": "Public-Libraries-and-Partner-Primary-Schools-Limerick.pdf",
+        "crawled_at": "2026-12-29T05:37:37.140327+00:00",
+        "content": {
+          "sha256": "963c573d0cef74a7d6f99b0089ebd0d9fa2692f0b7807223cadcedfe8656f008",
+          "md5": "338a65c6f63a84f1e902025f185eee4e"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:04:12.263112+00:00",
+          "cache_key": "sha256:963c573d0cef74a7d6f99b0089ebd0d9fa2692f0b7807223cadcedfe8656f008|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-7689e16053e60449fdeac023": {
+        "document_id": "doc-7689e16053e60449fdeac023",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-06/LGMA%20-%20Public%20Library%20Resource%20Guide%20for%20Schools%20-%20A4%20Booklet%20-%20FINAL.pdf",
+        "filename": "LGMA%20-%20Public%20Library%20Resource%20Guide%20for%20Schools%20-%20A4%20Booklet%20-%20FINAL.pdf",
+        "crawled_at": "2026-12-29T05:37:36.998087+00:00",
+        "content": {
+          "sha256": "fcd4e666156f735b523400f2e56909d3d7b9885a42a0db09e858ace321107176",
+          "md5": "8965f171009299fffea8ee9625e47195"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:53:54.262936+00:00",
+          "cache_key": "sha256:fcd4e666156f735b523400f2e56909d3d7b9885a42a0db09e858ace321107176|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-830fc3748bf1ded4e704c807": {
+        "document_id": "doc-830fc3748bf1ded4e704c807",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Catherine%20-%20Making%20Room%20for%20Reading.pdf",
+        "filename": "Catherine%20-%20Making%20Room%20for%20Reading.pdf",
+        "crawled_at": "2026-12-29T05:37:36.903993+00:00",
+        "content": {
+          "sha256": "89d1bd1c6989ece7606c7b9a49a55b6f34291b5e70314360a80a1013e2dd502d",
+          "md5": "f173fa03e05f3223add245f0222812d2"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:49:54.902157+00:00",
+          "cache_key": "sha256:89d1bd1c6989ece7606c7b9a49a55b6f34291b5e70314360a80a1013e2dd502d|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-0d863a86374b5067344b1d7f": {
+        "document_id": "doc-0d863a86374b5067344b1d7f",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Elaina%20Ryan%20-%20Reading%20is%20FUNdamental%20-%20School%20library%20grant%20Oct%202022.pdf",
+        "filename": "Elaina%20Ryan%20-%20Reading%20is%20FUNdamental%20-%20School%20library%20grant%20Oct%202022.pdf",
+        "crawled_at": "2026-12-29T05:37:36.934258+00:00",
+        "content": {
+          "sha256": "5c248e97a9d68bf2466c045a3d0cd6792c13ddb62c6f3f39aa5e9d6e4b2f6a45",
+          "md5": "0c4f4e0ab50a90221600546268b14ebc"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:51:02.946565+00:00",
+          "cache_key": "sha256:5c248e97a9d68bf2466c045a3d0cd6792c13ddb62c6f3f39aa5e9d6e4b2f6a45|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-cdc586a2fa45d728db18b162": {
+        "document_id": "doc-cdc586a2fa45d728db18b162",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Joe%20Seminar%202%20Creating%20a%20Reading%20Space%20-No%20Notes.pdf",
+        "filename": "Joe%20Seminar%202%20Creating%20a%20Reading%20Space%20-No%20Notes.pdf",
+        "crawled_at": "2026-12-29T05:37:36.946273+00:00",
+        "content": {
+          "sha256": "76bce4370908a5b78adc763e97753752de0d996802f2f8f664856ac3dcf77830",
+          "md5": "e6292a32d41118709b92c801e9eb49b1"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:51:37.384852+00:00",
+          "cache_key": "sha256:76bce4370908a5b78adc763e97753752de0d996802f2f8f664856ac3dcf77830|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-805ddfbd42de36d7423de9a6": {
+        "document_id": "doc-805ddfbd42de36d7423de9a6",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Karen%20-%20Public%20Procurement_Schools%20presentation%20October%202022.pdf",
+        "filename": "Karen%20-%20Public%20Procurement_Schools%20presentation%20October%202022.pdf",
+        "crawled_at": "2026-12-29T05:37:36.953665+00:00",
+        "content": {
+          "sha256": "62f2ccc0d29d448e805551b105754811f30747c330dbd58160101221440f680b",
+          "md5": "8693d08646f594b9ab8d55b5ee3b50bd"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:52:11.363266+00:00",
+          "cache_key": "sha256:62f2ccc0d29d448e805551b105754811f30747c330dbd58160101221440f680b|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-d3e69cb8dc022d9491a9a4f8": {
+        "document_id": "doc-d3e69cb8dc022d9491a9a4f8",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Kathleen%20-%202022%20-%20October%20-%20Space%20for%20Reading.pdf",
+        "filename": "Kathleen%20-%202022%20-%20October%20-%20Space%20for%20Reading.pdf",
+        "crawled_at": "2026-12-29T05:37:36.966389+00:00",
+        "content": {
+          "sha256": "511629a1b59e2d4ec94d32bf8265acf23e7d97d06740e5f068a7f557abb7c533",
+          "md5": "70d8cb686532dabcdc912e23db38092e"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:52:45.552529+00:00",
+          "cache_key": "sha256:511629a1b59e2d4ec94d32bf8265acf23e7d97d06740e5f068a7f557abb7c533|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-e14441ce74dfab400a39d658": {
+        "document_id": "doc-e14441ce74dfab400a39d658",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Kathleen%20-%202022%20-%20October%20-%20Space%20for%20Reading_0.pdf",
+        "filename": "Kathleen%20-%202022%20-%20October%20-%20Space%20for%20Reading_0.pdf",
+        "crawled_at": "2026-12-29T05:37:36.979108+00:00",
+        "content": {
+          "sha256": "511629a1b59e2d4ec94d32bf8265acf23e7d97d06740e5f068a7f557abb7c533",
+          "md5": "70d8cb686532dabcdc912e23db38092e"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:53:19.882764+00:00",
+          "cache_key": "sha256:511629a1b59e2d4ec94d32bf8265acf23e7d97d06740e5f068a7f557abb7c533|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-e0f76f1ee4fb1069811e3148": {
+        "document_id": "doc-e0f76f1ee4fb1069811e3148",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Maedhbh%20Rogan%20School%20Grant%20Webinar%20Oct%2022.pdf",
+        "filename": "Maedhbh%20Rogan%20School%20Grant%20Webinar%20Oct%2022.pdf",
+        "crawled_at": "2026-12-29T05:37:37.050736+00:00",
+        "content": {
+          "sha256": "7f6d6db05535963e431c3355e9e502f4aae4fb8fc9e90e2cb38a291e90724084",
+          "md5": "ba3967bd21be0cf6f70ad0dd3a794e38"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:55:02.991889+00:00",
+          "cache_key": "sha256:7f6d6db05535963e431c3355e9e502f4aae4fb8fc9e90e2cb38a291e90724084|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-369cf93d49baa8f519ce75db": {
+        "document_id": "doc-369cf93d49baa8f519ce75db",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2022-10/Seminar%201%20Creating%20a%20Reading%20School%20-%20Joseph%20Kelly.pdf",
+        "filename": "Seminar%201%20Creating%20a%20Reading%20School%20-%20Joseph%20Kelly.pdf",
+        "crawled_at": "2026-12-29T05:37:37.242765+00:00",
+        "content": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "md5": "d41d8cd98f00b204e9800998ecf8427e"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:15:07.761788+00:00",
+          "cache_key": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-cc1849927220810a8d2a167a": {
+        "document_id": "doc-cc1849927220810a8d2a167a",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE%20-%20FRAINCIS_1.pdf",
+        "filename": "Single%20Page%20Glossary%20Design%20GAEILGE%20-%20FRAINCIS_1.pdf",
+        "crawled_at": "2026-10-09T11:27:06.602917+00:00",
+        "content": {
+          "sha256": "c803f42176fd9af9851332357b5e453e8b53ef658178d30181d68586b1d70fb2",
+          "md5": "95fbedc6249d7ea44c470ff4f1ec3153"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:42:34.026917+00:00",
+          "cache_key": "sha256:c803f42176fd9af9851332357b5e453e8b53ef658178d30181d68586b1d70fb2|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-224f96c7e7a80245e8b6eecb": {
+        "document_id": "doc-224f96c7e7a80245e8b6eecb",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-%20POLAINNIS_0.pdf",
+        "filename": "Single%20Page%20Glossary%20Design%20GAEILGE-%20POLAINNIS_0.pdf",
+        "crawled_at": "2026-10-09T11:27:06.621155+00:00",
+        "content": {
+          "sha256": "4fbd4a51221e4f5c2406800a8d81299c2164b3b3e2928ac7402a1ccd0a775eb4",
+          "md5": "5f9c01bd368561a27907567249154b37"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:43:07.176412+00:00",
+          "cache_key": "sha256:4fbd4a51221e4f5c2406800a8d81299c2164b3b3e2928ac7402a1ccd0a775eb4|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-dd790055c03e967df6dea490": {
+        "document_id": "doc-dd790055c03e967df6dea490",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-PORTAINGE%E2%95%A0%C3%BCILIS_0.pdf",
+        "filename": "Single%20Page%20Glossary%20Design%20GAEILGE-PORTAINGE%E2%95%A0%C3%BCILIS_0.pdf",
+        "crawled_at": "2026-10-09T11:27:06.640409+00:00",
+        "content": {
+          "sha256": "ac41dcd61209a32675d0f1a860353809ce7d585db388690d028b32bb5341c5b3",
+          "md5": "35187a2d182200186133bc1f7a7927f7"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:43:40.475953+00:00",
+          "cache_key": "sha256:ac41dcd61209a32675d0f1a860353809ce7d585db388690d028b32bb5341c5b3|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-eaf7835f02f5f5eb0438c8e6": {
+        "document_id": "doc-eaf7835f02f5f5eb0438c8e6",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-RU%E2%95%A0%C3%BCISIS_0.pdf",
+        "filename": "Single%20Page%20Glossary%20Design%20GAEILGE-RU%E2%95%A0%C3%BCISIS_0.pdf",
+        "crawled_at": "2026-10-09T11:27:06.659206+00:00",
+        "content": {
+          "sha256": "458149c46083e19cb309fba92d6ee5b09ab56c978684c08ab792b017f263a118",
+          "md5": "ad72f8582f93b6e0b48e7cb770dd171a"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:44:14.637992+00:00",
+          "cache_key": "sha256:458149c46083e19cb309fba92d6ee5b09ab56c978684c08ab792b017f263a118|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-5d1fba4576a46b96c7c05700": {
+        "document_id": "doc-5d1fba4576a46b96c7c05700",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-SPA%E2%95%A0%C3%BCINNIS_0.pdf",
+        "filename": "Single%20Page%20Glossary%20Design%20GAEILGE-SPA%E2%95%A0%C3%BCINNIS_0.pdf",
+        "crawled_at": "2026-10-09T11:27:06.677381+00:00",
+        "content": {
+          "sha256": "0e6b20d339f1f02a6b7aed8ea181450350e4a6ed2fc32ba428983973dbdea343",
+          "md5": "a5d0d7b0663689bfbb86f194f28a1630"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:44:48.375007+00:00",
+          "cache_key": "sha256:0e6b20d339f1f02a6b7aed8ea181450350e4a6ed2fc32ba428983973dbdea343|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-88f56b1749afc8baaad179c4": {
+        "document_id": "doc-88f56b1749afc8baaad179c4",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20GAEILGE-U%E2%95%A0%C3%BCCRA%E2%95%A0%C3%BCINIS_0.pdf",
+        "filename": "Single%20Page%20Glossary%20Design%20GAEILGE-U%E2%95%A0%C3%BCCRA%E2%95%A0%C3%BCINIS_0.pdf",
+        "crawled_at": "2026-10-09T11:27:06.696259+00:00",
+        "content": {
+          "sha256": "de347d76414ec83ad5bf1edd0f306a20396ffb9ee7d6715ec9c8f760e7e5ba35",
+          "md5": "0baaadee8abeb614a671a58f09d46e01"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:45:21.973524+00:00",
+          "cache_key": "sha256:de347d76414ec83ad5bf1edd0f306a20396ffb9ee7d6715ec9c8f760e7e5ba35|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-6d9b8248e2969576d403d54c": {
+        "document_id": "doc-6d9b8248e2969576d403d54c",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-05/Single%20Page%20Glossary%20Design%20Irish%20English%20.pdf",
+        "filename": "Single%20Page%20Glossary%20Design%20Irish%20English%20.pdf",
+        "crawled_at": "2026-10-09T11:27:06.713929+00:00",
+        "content": {
+          "sha256": "135183889084c83a9bb6d5a5c0296efa51e8569fb1cdca6e426e4a3322d496cf",
+          "md5": "a89775d2be5507a6593e7938492b209f"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:45:56.220542+00:00",
+          "cache_key": "sha256:135183889084c83a9bb6d5a5c0296efa51e8569fb1cdca6e426e4a3322d496cf|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-a63a08fce21bb587407e79f1": {
+        "document_id": "doc-a63a08fce21bb587407e79f1",
+        "url": "https://www.librariesireland.ie/sites/default/files/media/file-uploads/2025-08/Recommended%20Reads.pdf",
+        "filename": "Recommended%20Reads.pdf",
+        "crawled_at": "2026-12-29T05:37:37.237115+00:00",
+        "content": {
+          "sha256": "13a791cd4d7095080cf080c7c838d2f3c92a692c36ae313e6aa5affe4a004d7d",
+          "md5": "c771473e9c705633b19446db93e1f57a"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T06:14:33.116052+00:00",
+          "cache_key": "sha256:13a791cd4d7095080cf080c7c838d2f3c92a692c36ae313e6aa5affe4a004d7d|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:42:18.629788+00:00",
+        "missing_from_manifest": false
+      }
+    }
+  },
+  "publication": {
+    "status": "published",
+    "report_id": "issue-290-crawl-52456451386"
+  },
+  "terminal_reason": "all_work_completed",
+  "last_reason": "all_work_completed",
+  "created_at": "2026-12-29T05:39:00.902635+00:00",
+  "updated_at": "2026-12-29T06:44:08.443609+00:00"
+}

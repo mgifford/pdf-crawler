@@ -503,7 +503,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
-          fetch-depth: 0
+          # Publishing only needs the latest commit; later fetches add the rest.
+          fetch-depth: 1
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -772,7 +773,7 @@ jobs:
               if ! echo "$PAGES_CRAWLED" | grep -Eq '^[0-9]+$'; then PAGES_CRAWLED=0; fi
             fi
             if [ -f reports/manifest.yaml ]; then
-              PDF_COUNT=$(SITE_VAR="$CRAWL_SITE" python3 -c "import yaml,os; d=yaml.safe_load(open('reports/manifest.yaml')) or []; print(sum(1 for e in d if isinstance(e,dict) and e.get('site')==os.environ['SITE_VAR']))" 2>&1) \
+              PDF_COUNT=$(SITE_VAR="$CRAWL_SITE" PYTHONPATH=scripts python3 -c "import os; from manifest import load_manifest; d=load_manifest('reports/manifest.yaml'); print(sum(1 for e in d if isinstance(e,dict) and e.get('site')==os.environ['SITE_VAR']))" 2>&1) \
                 || { echo "::warning::Could not parse manifest for PDF count; defaulting to 0." >&2; PDF_COUNT=0; }
               if ! echo "$PDF_COUNT" | grep -Eq '^[0-9]+$'; then PDF_COUNT=0; fi
             fi

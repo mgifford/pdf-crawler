@@ -2,14 +2,17 @@
 # pylint: disable=redefined-outer-name,unused-argument,use-implicit-booleaness-not-comparison
 # pylint: disable=wrong-import-order,unsubscriptable-object
 
+import importlib.util
 from pathlib import Path
 
 import pytest
+import yaml
 
 # Allow importing from scripts/
 import sys
 sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
 
+import manifest as manifest_module
 from manifest import (
     _md5,
     build_entry,
@@ -492,3 +495,65 @@ def test_mark_error_missing_url_returns_unchanged(tmp_pdf):
     result = mark_error(entries, "https://example.com/nonexistent.pdf", ["some error"])
     assert result is entries
     assert entries[0]["status"] == "pending"
+
+
+# ---------------------------------------------------------------------------
+# libyaml and pure Python YAML code
+# ---------------------------------------------------------------------------
+
+@pytest.fixture(params=["default", "pure_python"])
+def yaml_manifest(request, monkeypatch):
+    """A fresh copy of the manifest module, with and without libyaml."""
+    if request.param == "pure_python":
+        for name in ("CSafeLoader", "CSafeDumper"):
+            monkeypatch.delattr(yaml, name, raising=False)
+    spec = importlib.util.spec_from_file_location(
+        "manifest_under_test", manifest_module.__file__
+    )
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    if request.param == "pure_python":
+        assert module._SafeLoader is yaml.SafeLoader
+        assert issubclass(module._NoAliasDumper, yaml.SafeDumper)
+    return module
+
+
+def test_libyaml_is_used_when_available():
+    if not yaml.__with_libyaml__:
+        pytest.skip("PyYAML was built without libyaml")
+    assert manifest_module._SafeLoader is yaml.CSafeLoader
+    assert issubclass(manifest_module._NoAliasDumper, yaml.CSafeDumper)
+
+
+def test_yaml_code_paths_keep_values_and_emit_no_aliases(yaml_manifest, tmp_path):
+    shared = {
+        "Title": "Résumé – 日本語 😀",
+        "Producer": "Engine v7\r\n; modified using iText® 5.5.12 ©2000-2017 " * 3,
+        "Date": "2017-03-01 00:00:00+00:00",
+        "Lang": "no",
+        "Pages": 3,
+        "Form": None,
+        "Rules": [],
+    }
+    entries = [{"url": "https://example.com/a.pdf", "report": shared,
+                "analyses": {"original": {"report": shared}}}]
+    path = tmp_path / "manifest.yaml"
+    yaml_manifest.save_manifest(entries, path)
+
+    assert "id001" not in path.read_text(encoding="utf-8")
+    assert yaml_manifest.load_manifest(path) == entries
+    # Either implementation must be able to read what the other wrote.
+    assert yaml.safe_load(path.read_text(encoding="utf-8")) == entries
+    assert load_manifest(path) == entries
+
+
+def test_yaml_code_paths_repair_duplicate_anchors(yaml_manifest, tmp_path):
+    path = tmp_path / "manifest.yaml"
+    path.write_text(
+        "- report: &id001 {A: 1}\n  copy: *id001\n"
+        "- report: &id001 {A: 2}\n  copy: *id001\n",
+        encoding="utf-8",
+    )
+    loaded = yaml_manifest.load_manifest(path)
+    assert [entry["copy"]["A"] for entry in loaded] == [1, 2]
+    assert "&id001_dup1" in path.read_text(encoding="utf-8")

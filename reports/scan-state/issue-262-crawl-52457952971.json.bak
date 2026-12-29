@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "scan_id": "issue-262-crawl-52457952971",
+  "issue_number": 262,
+  "crawl_run_id": "52457952971",
+  "request": {
+    "schema_version": 1,
+    "crawl_run_id": "52457952971",
+    "issue_number": 262,
+    "crawl_url": "https://www.usds.gov/",
+    "site": "usds.gov",
+    "max_pages": 2500,
+    "max_pdfs": 200,
+    "run_verapdf": false,
+    "crawler_version": "bloom",
+    "scan_language": "en",
+    "notes": "What happens to the notes?",
+    "source": "crawl.yml"
+  },
+  "request_fingerprint": "fd07c2faf121774949966cfcb00e1bad21023bd69f3e2c7f3a8ccc58fad21d5d",
+  "scope": {
+    "seed_url": "https://www.usds.gov/",
+    "site": "usds.gov",
+    "crawler": "bloom"
+  },
+  "limits": {
+    "max_discovery_pages": 2500,
+    "batch_pdf_limit": 200
+  },
+  "profile": {
+    "engine": "bloom",
+    "run_verapdf": false,
+    "rules_sha256": "bf1af327c87c6851061191f870649443d6da06b56ebb5da546650c76f5cc11fc",
+    "fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d"
+  },
+  "status": "publication_pending",
+  "revision": 10,
+  "attempt": 2,
+  "next_retry_at": null,
+  "lease": null,
+  "discovery": {
+    "pages_crawled": 31,
+    "status": "pages_visited",
+    "spot_check": null,
+    "finished": true,
+    "coverage_limitations": []
+  },
+  "work": {
+    "total": 11,
+    "counts": {
+      "total": 11,
+      "pending": 0,
+      "running": 0,
+      "completed": 10,
+      "retryable_errors": 0,
+      "terminal_errors": 1,
+      "excluded": 0,
+      "reused": 0,
+      "missing_from_manifest": 0
+    },
+    "items": {
+      "doc-ae9b4c9e3b9f936a619e86e5": {
+        "document_id": "doc-ae9b4c9e3b9f936a619e86e5",
+        "url": "https://bidenwhitehouse.archives.gov/wp-content/uploads/2018/05/fac_c_digital_services_05_12_18.pdf",
+        "filename": "fac_c_digital_services_05_12_18.pdf",
+        "crawled_at": "2026-07-06T15:29:05.161336+00:00",
+        "content": {
+          "sha256": "cd9f1ec48a1a7e38f89cfedef78da62d63cc0afe7009f2b44d0ff1d5b44b4d80",
+          "md5": "814fdc4fcc260c45f628e8be253798ca"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:55:48.281298+00:00",
+          "cache_key": "sha256:cd9f1ec48a1a7e38f89cfedef78da62d63cc0afe7009f2b44d0ff1d5b44b4d80|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-aafcb4e70dbce63b73818008": {
+        "document_id": "doc-aafcb4e70dbce63b73818008",
+        "url": "https://techfarhub.usds.gov/assets/8(a)/USDS-SBA8a_Brief.pdf",
+        "filename": "USDS-SBA8a_Brief.pdf",
+        "crawled_at": "2026-07-06T14:28:46.968859+00:00",
+        "content": {
+          "sha256": "a77ddf979575ed479b63ff8fda9446a4bb04ce03e549c14ee5cf096d5503ce65",
+          "md5": "27f2fe3ec256d981cd2abe71612f323e"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:53:50.648442+00:00",
+          "cache_key": "sha256:a77ddf979575ed479b63ff8fda9446a4bb04ce03e549c14ee5cf096d5503ce65|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-35e2543626d90e7259ed2b62": {
+        "document_id": "doc-35e2543626d90e7259ed2b62",
+        "url": "https://techfarhub.usds.gov/assets/files/USDS-SBA8a_Detailed.pdf",
+        "filename": "USDS-SBA8a_Detailed.pdf",
+        "crawled_at": "2026-07-06T14:28:46.971648+00:00",
+        "content": {
+          "sha256": "3d58a1abc7170179312dd41d6a4c8e4a7f01affde256023ef7db85bdb2db7ba1",
+          "md5": "492e3aec80a81eac45b238d092b10d9d"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:54:30.016429+00:00",
+          "cache_key": "sha256:3d58a1abc7170179312dd41d6a4c8e4a7f01affde256023ef7db85bdb2db7ba1|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-a235ac9afe5f41a58a507f6a": {
+        "document_id": "doc-a235ac9afe5f41a58a507f6a",
+        "url": "https://www.irs.gov/pub/irs-pdf/i1040gi.pdf",
+        "filename": "i1040gi.pdf",
+        "crawled_at": "2026-07-06T15:29:05.173452+00:00",
+        "content": {
+          "sha256": "482e9c487c608f1bbeaceef35bc3c0933e8b35443cfff447e4279d590468364a",
+          "md5": "893c14b1fac3150d23866380a91f6016"
+        },
+        "state": "terminal_error",
+        "attempts": 3,
+        "last_error_kind": "timeout",
+        "result": null,
+        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-6f1ba28e62bff72e897e0c9b": {
+        "document_id": "doc-6f1ba28e62bff72e897e0c9b",
+        "url": "https://www.usds.gov/assets/files/Exploring-Global-Strategies-to-Support-Families-with-Young-Children-3.14.24.pdf",
+        "filename": "Exploring-Global-Strategies-to-Support-Families-with-Young-Children-3.14.24.pdf",
+        "crawled_at": "2026-07-06T14:28:46.944732+00:00",
+        "content": {
+          "sha256": "85ddf51ed23d5639453266b1ded4eefa30a7afb5312b0524d70ad1b03bf751af",
+          "md5": "b4b8eb7956d581f6c8a78e7f313dbb3f"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:49:54.404210+00:00",
+          "cache_key": "sha256:85ddf51ed23d5639453266b1ded4eefa30a7afb5312b0524d70ad1b03bf751af|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-f741ae4ec46c1251285e1eda": {
+        "document_id": "doc-f741ae4ec46c1251285e1eda",
+        "url": "https://www.usds.gov/assets/files/USDS-Overview.pdf",
+        "filename": "USDS-Overview.pdf",
+        "crawled_at": "2026-07-06T14:28:46.963982+00:00",
+        "content": {
+          "sha256": "581354b87f7f8be44baf34028d273f244f618d7ff778824f4b29e13641b58336",
+          "md5": "4359199fa585b1a479543a2793e8a706"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:52:30.625065+00:00",
+          "cache_key": "sha256:581354b87f7f8be44baf34028d273f244f618d7ff778824f4b29e13641b58336|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-92d20c3a78da3b753e5545c5": {
+        "document_id": "doc-92d20c3a78da3b753e5545c5",
+        "url": "https://www.usds.gov/assets/files/USDS-Press-Sheet.pdf",
+        "filename": "USDS-Press-Sheet.pdf",
+        "crawled_at": "2026-07-06T14:28:46.966116+00:00",
+        "content": {
+          "sha256": "4ddeb10122c2821c83bed1fe62253e294140e61dc447f789c4fff4825bdb40aa",
+          "md5": "a8a638f3ef507207551cf42efdab5daa"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:53:10.403639+00:00",
+          "cache_key": "sha256:4ddeb10122c2821c83bed1fe62253e294140e61dc447f789c4fff4825bdb40aa|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-066c9f69de6de55d5c6ac8f6": {
+        "document_id": "doc-066c9f69de6de55d5c6ac8f6",
+        "url": "https://www.usds.gov/assets/files/usds-di.pdf",
+        "filename": "usds-di.pdf",
+        "crawled_at": "2026-07-06T14:28:46.973626+00:00",
+        "content": {
+          "sha256": "0c4bd28a6b5b7fff540a4dd13ac87076f73597e06752e520c1bce972e84ac156",
+          "md5": "375e4935dd1d4ff355fdce257dad5c0b"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:55:08.714184+00:00",
+          "cache_key": "sha256:0c4bd28a6b5b7fff540a4dd13ac87076f73597e06752e520c1bce972e84ac156|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-e2dcabf3a2a665dda653d1e5": {
+        "document_id": "doc-e2dcabf3a2a665dda653d1e5",
+        "url": "https://www.usds.gov/resources/IMPACT_REPORT-Transforming_Government_Services_through_Technology_and_Innovation.pdf",
+        "filename": "IMPACT_REPORT-Transforming_Government_Services_through_Technology_and_Innovation.pdf",
+        "crawled_at": "2026-07-06T14:28:46.948626+00:00",
+        "content": {
+          "sha256": "5e2480e05704343c0fcce09f795c27dd920b9eb60c7bfe40aa31deb25a50edd0",
+          "md5": "df50ec065c6ba2d62354f896da33252f"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:50:33.231655+00:00",
+          "cache_key": "sha256:5e2480e05704343c0fcce09f795c27dd920b9eb60c7bfe40aa31deb25a50edd0|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-d51114ecc058e2d79988ed3e": {
+        "document_id": "doc-d51114ecc058e2d79988ed3e",
+        "url": "https://www.usds.gov/resources/USDS-2024-Impact-Report.pdf",
+        "filename": "USDS-2024-Impact-Report.pdf",
+        "crawled_at": "2026-07-06T14:28:46.954489+00:00",
+        "content": {
+          "sha256": "1df9c3d4eadd08bc842f68b98044f072a148a77daa32e219bfe83c33637ead6e",
+          "md5": "aa1f6b460bfd12cb744f2ad847f4351a"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:51:12.306212+00:00",
+          "cache_key": "sha256:1df9c3d4eadd08bc842f68b98044f072a148a77daa32e219bfe83c33637ead6e|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-b7cbbe09b8192505621d1b0e": {
+        "document_id": "doc-b7cbbe09b8192505621d1b0e",
+        "url": "https://www.usds.gov/resources/USDS-Impact-Report-2020.pdf",
+        "filename": "USDS-Impact-Report-2020.pdf",
+        "crawled_at": "2026-07-06T14:28:46.961569+00:00",
+        "content": {
+          "sha256": "d54d316dfdbed3c606506498d79a6f444a94d6c0a1cd6c8728189734af5b03ec",
+          "md5": "52bf1b287e0bd2990ecb4bfb73ba0b1a"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "analysed_at": "2026-12-29T05:51:51.473975+00:00",
+          "cache_key": "sha256:d54d316dfdbed3c606506498d79a6f444a94d6c0a1cd6c8728189734af5b03ec|profile:d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-29T06:32:20.871379+00:00",
+        "missing_from_manifest": false
+      }
+    }
+  },
+  "publication": {
+    "status": "pending_retry",
+    "report_id": "issue-262-crawl-52457952971",
+    "reason": "publication_pending"
+  },
+  "terminal_reason": null,
+  "last_reason": "publication_pending",
+  "created_at": "2026-12-29T05:45:52.046207+00:00",
+  "updated_at": "2026-12-29T06:35:46.149643+00:00"
+}
