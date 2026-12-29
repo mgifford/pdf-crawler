@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import os
+import subprocess
 from pathlib import Path
 from typing import Any, Dict
 
@@ -221,6 +223,49 @@ def test_publication_retry_restores_and_updates_durable_state():
     assert "reports/scan-state/${SCAN_ID}.json" in steps["Prepare durable state for publication retry"]["run"]
     assert "Keep publication-pending state with the retry artifact" in steps
     assert "reports/scan-state/" in steps["Upload refreshed accessibility report artifact"]["with"]["path"]
+
+
+def test_publication_retry_restores_only_its_own_scan(tmp_path):
+    steps = _steps("publish_retry")
+    current = tmp_path / "reports"
+    saved = tmp_path / "retry_artifact" / "reports"
+    for root, text in ((current, "current"), (saved, "saved")):
+        (root / "scan-state").mkdir(parents=True)
+        for name in (
+            "report.json",
+            "crawled_urls.csv",
+            "manifest.yaml",
+            "scan-state/retried.json",
+            "scan-state/retried.checkpoints.jsonl",
+            "scan-state/other.json",
+        ):
+            (root / name).write_text(text, encoding="utf-8")
+    saved_meta = tmp_path / "retry_artifact" / "scan-meta"
+    saved_meta.mkdir()
+    for name in ("request.json", "work_items.json", "lifecycle_decision.json"):
+        (saved_meta / name).write_text("{}", encoding="utf-8")
+
+    for name in (
+        "Restore report state without reanalysis",
+        "Restore only this scan's saved files",
+    ):
+        subprocess.run(
+            ["bash", "-e", "-c", steps[name]["run"]],
+            cwd=tmp_path,
+            env={**os.environ, "SCAN_ID": "retried"},
+            check=True,
+        )
+
+    changed = {
+        str(path.relative_to(current))
+        for path in current.rglob("*")
+        if path.is_file() and path.read_text(encoding="utf-8") == "saved"
+    }
+    assert changed == {
+        "crawled_urls.csv",
+        "scan-state/retried.json",
+        "scan-state/retried.checkpoints.jsonl",
+    }
 
 
 def test_analysis_recovery_artifacts_follow_seven_day_retention():
