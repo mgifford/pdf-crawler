@@ -9,16 +9,16 @@ name: "4 - Rescue Abandoned Scans"
 #                Action: mark as scan-failed and comment with retry instructions.
 #
 #   Label-drift – has BOTH "scan-in-progress" AND "scan-complete".
-#                The cleanup step in analyse.yml or process_scan_queue.yml
-#                may have failed to remove the in-progress label.
+#                The cleanup step in analyse.yml may have failed to remove the
+#                in-progress label.
 #                Action: silently remove the stale scan-in-progress label.
 #
 #   Stranded   – has scan-partial, scan-publication-pending, or scan-queued,
 #                is older than stale_hours, and no scan worker is active.
 #                Action: post one non-closing reminder; never claim completion.
 #
-# Classification is deferred whenever a crawl, analysis, or queue run is queued
-# or in progress.  Dry-run is the default; writes require dry_run=false.
+# Classification is deferred whenever a crawl or analysis run is queued or in
+# progress.  Dry-run is the default; writes require dry_run=false.
 
 on:
   workflow_dispatch:
@@ -110,7 +110,7 @@ jobs:
                   per_page: 100,
                 });
                 activeScanWorkers += data.workflow_runs.filter(run =>
-                  /^(1 - Crawl Site for PDFs|2 - Analyse PDFs for Accessibility|3 - Process Scan Queue)$/.test(run.name)
+                  /^(1 - Crawl Site for PDFs|2 - Analyse PDFs for Accessibility)$/.test(run.name)
                 ).length;
               }
             } catch (err) {

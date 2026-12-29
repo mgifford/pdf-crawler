@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-12-29T15:55:48.107982+00:00",
+  "summary": {
+    "total_files": 0,
+    "analysed": 0,
+    "files_with_structured_report": 0
+  },
+  "files": [],
+  "scan": {
+    "id": "issue-265-crawl-52554039455",
+    "engine": "bloom",
+    "site": "govcms.gov.au"
+  },
+  "schema_version": 2,
+  "coverage": {
+    "schema_version": 1,
+    "generated_at": "2026-12-29T15:55:48.106339+00:00",
+    "scan_id": "issue-265-crawl-52554039455",
+    "issue_number": 265,
+    "scope": {
+      "crawl_url": "https://www.govcms.gov.au",
+      "site": "govcms.gov.au",
+      "engine": "bloom",
+      "scan_language": "en",
+      "max_pages": 2500,
+      "max_pdfs": 200,
+      "run_verapdf": false
+    },
+    "discovery": {
+      "pages_crawled": 0,
+      "pages_blocked": null,
+      "status": "no_pages_visited",
+      "started_at": "2026-12-29T15:53:04.552022+00:00"
+    },
+    "profile": {
+      "engine": "bloom",
+      "fingerprint": "ce2f28239b99f94057310286b4a7062d3887b4b2d8da12414c5eff137fff7b33",
+      "rules_sha256": "24aadc96fff1e870d7d5d7fb2c65669df23c4e458534bf56b6f66c907b779b9c",
+      "run_verapdf": false,
+      "checker_version": null
+    },
+    "coverage": {
+      "unique_pdf_urls": 0,
+      "unique_content_identities": 0,
+      "content_identity_unknown": 0,
+      "planned_evaluations": 0,
+      "completed_evaluations": 0,
+      "reused_evaluations": 0,
+      "pending_evaluations": 0,
+      "retryable_errors": 0,
+      "terminal_errors": 0,
+      "excluded_evaluations": 0,
+      "missing_from_manifest": 0,
+      "evaluated": 0,
+      "not_evaluated": 0,
+      "coverage_ratio": null
+    },
+    "outcomes": {
+      "no_automated_issues_detected": 0,
+      "automated_issues_detected": 0,
+      "evaluated_without_readable_report": 0
+    },
+    "errors_by_kind": {},
+    "state": {
+      "status": "in_progress",
+      "revision": 2,
+      "attempt": 0,
+      "updated_at": "2026-12-29T15:55:36.606996+00:00"
+    },
+    "publication": {
+      "status": "pending",
+      "report_id": null
+    }
+  }
+}
