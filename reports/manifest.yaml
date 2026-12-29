@@ -421944,7 +421944,7 @@
       report: null
       errors:
       - Analysis exceeded 120s per-file limit
-      analysed_at: '2026-12-29T15:39:36.287526+00:00'
+      analysed_at: '2026-12-29T16:30:41.713345+00:00'
       error_kind: timeout
       profile_fingerprint: ce2f28239b99f94057310286b4a7062d3887b4b2d8da12414c5eff137fff7b33
   notes: What happens to the notes?
