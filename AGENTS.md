@@ -37,8 +37,7 @@ pdf-crawler/
 │   └── workflows/
 │       ├── crawl.yml             # Step 1 – crawl a site for PDFs
 │       ├── analyse.yml           # Step 2 – analyse PDFs for accessibility
-│       ├── pages.yml             # Deploy GitHub Pages
-│       └── process_scan_queue.yml# Sequential queue processor
+│       └── pages.yml             # Deploy GitHub Pages
 ├── docs/
 │   └── index.html                # GitHub Pages submission form (static HTML)
 ├── reports/
@@ -131,7 +130,6 @@ patterns in `tests/`.
 | Crawl Site for PDFs | `crawl.yml` | Issue opened/reopened with `SCAN:` title, or manual dispatch |
 | Analyse PDFs for Accessibility | `analyse.yml` | After a recognised scan crawl succeeds, or manual dispatch with the original `crawl_run_id` |
 | Deploy GitHub Pages | `pages.yml` | After analysis, or manual dispatch |
-| Process Scan Queue | `process_scan_queue.yml` | Manual dispatch |
 | Rescue Abandoned Scans | `rescue_abandoned_scans.yml` | Manual dispatch (dry-run by default; scheduled trigger currently disabled) |
 | Dispatch Actionable Scans | `dispatch_actionable_scans.yml` | Every 6 hours, or manual dispatch (dry-run by default) |
 

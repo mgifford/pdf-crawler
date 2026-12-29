@@ -419,9 +419,8 @@ Repeat this process until the crawl completes within the time limit.
   not count against the 200-PDF-per-pass limit, and are not recorded as
   analysis errors.  Crawl artifacts are retained for 24 hours.  After that,
   start a fresh scan request rather than retrying an expired artifact.
-* **Sequential queue** – if multiple scans are queued, use
-  **Actions → 3 – Process Scan Queue** to run them one-at-a-time instead of
-  triggering them all simultaneously.
+* **Several sites** – open scan issues one at a time, and wait for each scan to
+  finish before starting the next.
 
 ---
 
@@ -431,7 +430,6 @@ Repeat this process until the crawl completes within the time limit.
 |----------|------|---------|
 | Crawl Site for PDFs | `.github/workflows/crawl.yml` | Manual dispatch or issue opened/reopened with `SCAN:` title (legacy: `PDF-CRAWL:`) |
 | Analyse PDFs for Accessibility | `.github/workflows/analyse.yml` | After a recognised scan crawl succeeds, or manual dispatch with the original `crawl_run_id` |
-| Process Scan Queue | `.github/workflows/process_scan_queue.yml` | Manual dispatch |
 | Rescue Abandoned Scans | `.github/workflows/rescue_abandoned_scans.yml` | Manual dispatch (dry-run by default; scheduled trigger currently disabled) |
 | Dispatch Actionable Scans | `.github/workflows/dispatch_actionable_scans.yml` | Every 6 hours, or manual dispatch (dry-run by default) |
 
@@ -458,8 +456,7 @@ In `analyse.yml`:
   scan request and frozen work list, then updates the reports and the issue.
 
 `scripts/crawl_handoff.py` and `scripts/analysis_handoff.py` check the results
-passed between the jobs.  The manual `3 - Process Scan Queue` workflow still
-crawls, analyses and publishes in one job.
+passed between the jobs.
 
 ---
 
@@ -603,7 +600,7 @@ to have been applied to this repository:
 | GitHub Copilot (GPT-4-class) | GitHub / OpenAI | Code suggestions, CI workflow improvements, PR support |
 | GPT-4-class models via Copilot Chat | GitHub / OpenAI | Content drafting, structural editing, documentation |
 | Claude (Anthropic) | Anthropic via GitHub Copilot Coding Agent | Automated issue resolution and code changes via the GitHub Copilot coding agent |
-| Claude Code | Anthropic | Diagnosing and fixing report bugs, and separating crawling and PDF analysis from publishing in the workflows, keeping publication retries from undoing other scans, and reducing the time each scan needs, with tests, reviewed in pull requests |
+| Claude Code | Anthropic | Diagnosing and fixing report bugs, and separating crawling and PDF analysis from publishing in the workflows, keeping publication retries from undoing other scans, and reducing the time each scan needs, and removing the unused scan queue workflow, with tests, reviewed in pull requests |
 | DeepSeek Harness (deepseek-flash) | DeepSeek | Phase 0–3 lifecycle, recovery, reporting, tests and documentation |
 
 Each use involved human review and editing before the output was merged.
