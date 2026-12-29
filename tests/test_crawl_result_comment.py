@@ -62,7 +62,7 @@ def _posted_comments(script: str, env: dict, cwd: Path) -> list:
     ],
 )
 def test_crawl_workflow_comment(tmp_path, pages, pdfs, downloaded, expected):
-    script = _script("crawl.yml", "crawl", "Comment crawl complete on issue")
+    script = _script("crawl.yml", "publish", "Comment crawl complete on issue")
     env = {
         "CRAWL_URL": f"https://{SITE}/",
         "PAGES_CRAWLED": str(pages),

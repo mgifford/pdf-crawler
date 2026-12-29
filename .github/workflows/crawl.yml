@@ -23,9 +23,9 @@ on:
     #             the issue (no 'edited' to avoid re-triggering on body updates)
     types: [opened, reopened]
 
-permissions:
-  contents: write
-  issues: write
+# Each job asks only for the access it needs.  The crawl job visits arbitrary
+# websites, so it must never be given write access.
+permissions: {}
 
 jobs:
   # ---------------------------------------------------------------------------
@@ -49,9 +49,9 @@ jobs:
           echo "No crawl will be started. To request a scan, open an issue whose title begins with 'SCAN: https://example.com'."
 
   # ---------------------------------------------------------------------------
-  # Job 1: crawl the site for PDFs
+  # Job 1: read the request and acknowledge it on the issue
   # ---------------------------------------------------------------------------
-  crawl:
+  prepare:
     # Run on manual dispatch, or when an issue title starts with "SCAN:" or
     # the legacy "PDF-CRAWL:" prefix.
     if: >-
@@ -60,14 +60,21 @@ jobs:
        (startsWith(github.event.issue.title, 'SCAN:') ||
         startsWith(github.event.issue.title, 'PDF-CRAWL:')))
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 10
+    permissions:
+      issues: write
+    outputs:
+      url: ${{ steps.params.outputs.url }}
+      timeout: ${{ steps.params.outputs.timeout }}
+      max_pages: ${{ steps.params.outputs.max_pages }}
+      max_pdfs: ${{ steps.params.outputs.max_pdfs }}
+      issue_number: ${{ steps.params.outputs.issue_number }}
+      notes: ${{ steps.params.outputs.notes }}
+      verapdf: ${{ steps.params.outputs.verapdf }}
+      crawler_version: ${{ steps.params.outputs.crawler_version }}
+      scan_language: ${{ steps.params.outputs.scan_language }}
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v7
-        with:
-          fetch-depth: 0
-
       - name: Resolve crawl URL and timeout
         id: params
         # Use environment variables instead of inline ${{ }} interpolation to
@@ -393,6 +400,111 @@ jobs:
               labels: ['scan-in-progress']
             });
 
+  # ---------------------------------------------------------------------------
+  # Job 2: crawl the site for PDFs
+  # ---------------------------------------------------------------------------
+  crawl:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    # Read-only: a website that exploits the crawler must not be able to change
+    # the repository or its issues.  The publish job does the writing.
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: 3.13
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      - name: Install Python dependencies
+        run: |
+          uv sync --frozen
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+
+      - name: Run PDF crawler
+        # The publish job updates the real manifest, so this one is thrown away.
+        env:
+          CRAWL_URL: ${{ needs.prepare.outputs.url }}
+          CRAWL_TIMEOUT: ${{ needs.prepare.outputs.timeout }}
+          CRAWL_MAX_PAGES: ${{ needs.prepare.outputs.max_pages }}
+          CRAWL_MAX_PDFS: ${{ needs.prepare.outputs.max_pdfs }}
+          CRAWL_NOTES: ${{ needs.prepare.outputs.notes }}
+        run: |
+          NOTES_ARGS=()
+          if [ -n "$CRAWL_NOTES" ]; then
+            NOTES_ARGS=(--notes "$CRAWL_NOTES")
+          fi
+          MAX_PDFS_ARGS=()
+          if [ -n "$CRAWL_MAX_PDFS" ]; then
+            MAX_PDFS_ARGS=(--max-pdfs "$CRAWL_MAX_PDFS")
+          fi
+          python scripts/crawl.py \
+            --url "$CRAWL_URL" \
+            --manifest "$RUNNER_TEMP/crawl/manifest.yaml" \
+            --output-dir crawled_files \
+            --report-dir "$RUNNER_TEMP/crawl" \
+            --timeout "$CRAWL_TIMEOUT" \
+            --max-pages "$CRAWL_MAX_PAGES" \
+            "${MAX_PDFS_ARGS[@]}" \
+            "${NOTES_ARGS[@]}"
+
+      - name: Summarise the crawl for the publish job
+        run: |
+          python scripts/crawl_handoff.py export \
+            --crawled-dir crawled_files \
+            --spot-check scan-meta/spot_check.json \
+            --handoff-dir crawl-handoff
+
+      - name: Upload crawled files as artifact
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: crawled-pdfs-${{ github.run_id }}
+          path: crawled_files/
+          retention-days: 1
+          if-no-files-found: warn
+          overwrite: true
+
+      - name: Upload crawl summary for the publish job
+        uses: actions/upload-artifact@v7
+        with:
+          name: crawl-handoff
+          path: crawl-handoff/
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 1
+
+  # ---------------------------------------------------------------------------
+  # Job 3: publish the crawl. This job can write, so it never visits the site
+  # ---------------------------------------------------------------------------
+  publish:
+    needs: [prepare, crawl]
+    # Also runs after a failed crawl, to save the metadata used to report it.
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      issues: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
@@ -409,43 +521,114 @@ jobs:
           uv sync --frozen
           echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
 
+      - name: Save scan metadata for the analysis workflow
+        # Saved first, so a failed crawl can still be reported on the issue.
+        env:
+          ISSUE_NUMBER:    ${{ needs.prepare.outputs.issue_number }}
+          CRAWL_URL:       ${{ needs.prepare.outputs.url }}
+          CRAWL_NOTES:     ${{ needs.prepare.outputs.notes }}
+          CRAWL_MAX_PAGES: ${{ needs.prepare.outputs.max_pages }}
+          CRAWL_MAX_PDFS:  ${{ needs.prepare.outputs.max_pdfs }}
+          CRAWL_VERAPDF:   ${{ needs.prepare.outputs.verapdf }}
+          CRAWLER_VERSION: ${{ needs.prepare.outputs.crawler_version }}
+          CRAWL_LANGUAGE:  ${{ needs.prepare.outputs.scan_language }}
+        run: |
+          mkdir -p scan-meta
+          echo "$ISSUE_NUMBER"    > scan-meta/issue_number.txt
+          echo "$CRAWL_URL"       > scan-meta/crawl_url.txt
+          echo "$CRAWL_NOTES"     > scan-meta/notes.txt
+          echo "$CRAWL_MAX_PAGES" > scan-meta/max_pages.txt
+          echo "$CRAWL_MAX_PDFS"  > scan-meta/max_pdfs.txt
+          echo "$CRAWL_VERAPDF"   > scan-meta/verapdf.txt
+          echo "$CRAWLER_VERSION" > scan-meta/crawler_version.txt
+          echo "$CRAWL_LANGUAGE"  > scan-meta/language.txt
+          # Extract and save the site/domain for per-site scoping in the analysis step.
+          # This mirrors the _site_folder() helper in scripts/crawl.py: lowercase the
+          # netloc and strip a leading www. prefix (e.g. www.Ontario.ca → ontario.ca).
+          python3 -c "
+          from urllib.parse import urlparse
+          import os
+          url = os.environ.get('CRAWL_URL', '')
+          netloc = urlparse(url).netloc.lower()
+          print(netloc.removeprefix('www.'))
+          " > scan-meta/crawl_site.txt
+          python scripts/scan_lifecycle.py write-request \
+            --crawl-run-id "$GITHUB_RUN_ID" \
+            --issue-number "$ISSUE_NUMBER" \
+            --crawl-url "$CRAWL_URL" \
+            --site "$(cat scan-meta/crawl_site.txt)" \
+            --max-pages "$CRAWL_MAX_PAGES" \
+            --max-pdfs "$CRAWL_MAX_PDFS" \
+            --run-verapdf "$CRAWL_VERAPDF" \
+            --crawler-version "$CRAWLER_VERSION" \
+            --scan-language "$CRAWL_LANGUAGE" \
+            --notes "$CRAWL_NOTES" \
+            --source crawl.yml \
+            --output scan-meta/request.json
+
+      - name: Stop if the crawl did not succeed
+        env:
+          CRAWL_RESULT: ${{ needs.crawl.result }}
+        run: |
+          if [ "$CRAWL_RESULT" != "success" ]; then
+            echo "::error::The crawl job ended with '$CRAWL_RESULT'. Nothing will be published."
+            exit 1
+          fi
+
+      - name: Download crawl summary
+        uses: actions/download-artifact@v8
+        with:
+          name: crawl-handoff
+          path: crawl-handoff/
+
+      # There is no artifact when a site has no files.  The next step compares the
+      # count, so a failed download is not mistaken for an empty site.
+      - name: Download crawled files
+        continue-on-error: true
+        uses: actions/download-artifact@v8
+        with:
+          name: crawled-pdfs-${{ github.run_id }}
+          path: crawled_files/
+
+      - name: Check the crawled files
+        run: |
+          python scripts/crawl_handoff.py check \
+            --crawled-dir crawled_files \
+            --spot-check scan-meta/spot_check.json \
+            --handoff-dir crawl-handoff
+
       - name: Pull latest manifest
         run: |
           git pull --rebase origin "${{ github.ref_name }}" || true
 
-      - name: Run PDF crawler
+      - name: Update the manifest from the crawled files
         env:
-          CRAWL_URL: ${{ steps.params.outputs.url }}
-          CRAWL_TIMEOUT: ${{ steps.params.outputs.timeout }}
-          CRAWL_MAX_PAGES: ${{ steps.params.outputs.max_pages }}
-          CRAWL_MAX_PDFS: ${{ steps.params.outputs.max_pdfs }}
-          CRAWL_NOTES: ${{ steps.params.outputs.notes }}
+          CRAWL_URL: ${{ needs.prepare.outputs.url }}
+          CRAWL_MAX_PAGES: ${{ needs.prepare.outputs.max_pages }}
+          CRAWL_NOTES: ${{ needs.prepare.outputs.notes }}
+          CRAWLER_VERSION: ${{ needs.prepare.outputs.crawler_version }}
         run: |
           NOTES_ARGS=()
           if [ -n "$CRAWL_NOTES" ]; then
             NOTES_ARGS=(--notes "$CRAWL_NOTES")
-          fi
-          MAX_PDFS_ARGS=()
-          if [ -n "$CRAWL_MAX_PDFS" ]; then
-            MAX_PDFS_ARGS=(--max-pdfs "$CRAWL_MAX_PDFS")
           fi
           python scripts/crawl.py \
             --url "$CRAWL_URL" \
             --manifest reports/manifest.yaml \
             --output-dir crawled_files \
             --report-dir reports \
-            --timeout "$CRAWL_TIMEOUT" \
             --max-pages "$CRAWL_MAX_PAGES" \
-            "${MAX_PDFS_ARGS[@]}" \
+            --crawler-version "$CRAWLER_VERSION" \
+            --skip-crawl \
             "${NOTES_ARGS[@]}"
 
       - name: Commit updated manifest
         id: commit_manifest
         env:
-          CRAWL_URL:       ${{ steps.params.outputs.url }}
-          CRAWL_NOTES:     ${{ steps.params.outputs.notes }}
-          CRAWL_MAX_PAGES: ${{ steps.params.outputs.max_pages }}
-          CRAWLER_VERSION: ${{ steps.params.outputs.crawler_version }}
+          CRAWL_URL:       ${{ needs.prepare.outputs.url }}
+          CRAWL_NOTES:     ${{ needs.prepare.outputs.notes }}
+          CRAWL_MAX_PAGES: ${{ needs.prepare.outputs.max_pages }}
+          CRAWLER_VERSION: ${{ needs.prepare.outputs.crawler_version }}
           GIT_BRANCH:      ${{ github.ref_name }}
         run: |
           git config user.name  "github-actions[bot]"
@@ -513,51 +696,6 @@ jobs:
             fi
           fi
 
-      - name: Save scan metadata for the analysis workflow
-        if: always()
-        env:
-          ISSUE_NUMBER:    ${{ steps.params.outputs.issue_number }}
-          CRAWL_URL:       ${{ steps.params.outputs.url }}
-          CRAWL_NOTES:     ${{ steps.params.outputs.notes }}
-          CRAWL_MAX_PAGES: ${{ steps.params.outputs.max_pages }}
-          CRAWL_MAX_PDFS:  ${{ steps.params.outputs.max_pdfs }}
-          CRAWL_VERAPDF:   ${{ steps.params.outputs.verapdf }}
-          CRAWLER_VERSION: ${{ steps.params.outputs.crawler_version }}
-          CRAWL_LANGUAGE:  ${{ steps.params.outputs.scan_language }}
-        run: |
-          mkdir -p scan-meta
-          echo "$ISSUE_NUMBER"    > scan-meta/issue_number.txt
-          echo "$CRAWL_URL"       > scan-meta/crawl_url.txt
-          echo "$CRAWL_NOTES"     > scan-meta/notes.txt
-          echo "$CRAWL_MAX_PAGES" > scan-meta/max_pages.txt
-          echo "$CRAWL_MAX_PDFS"  > scan-meta/max_pdfs.txt
-          echo "$CRAWL_VERAPDF"   > scan-meta/verapdf.txt
-          echo "$CRAWLER_VERSION" > scan-meta/crawler_version.txt
-          echo "$CRAWL_LANGUAGE"  > scan-meta/language.txt
-          # Extract and save the site/domain for per-site scoping in the analysis step.
-          # This mirrors the _site_folder() helper in scripts/crawl.py: lowercase the
-          # netloc and strip a leading www. prefix (e.g. www.Ontario.ca → ontario.ca).
-          python3 -c "
-          from urllib.parse import urlparse
-          import os
-          url = os.environ.get('CRAWL_URL', '')
-          netloc = urlparse(url).netloc.lower()
-          print(netloc.removeprefix('www.'))
-          " > scan-meta/crawl_site.txt
-          python scripts/scan_lifecycle.py write-request \
-            --crawl-run-id "$GITHUB_RUN_ID" \
-            --issue-number "$ISSUE_NUMBER" \
-            --crawl-url "$CRAWL_URL" \
-            --site "$(cat scan-meta/crawl_site.txt)" \
-            --max-pages "$CRAWL_MAX_PAGES" \
-            --max-pdfs "$CRAWL_MAX_PDFS" \
-            --run-verapdf "$CRAWL_VERAPDF" \
-            --crawler-version "$CRAWLER_VERSION" \
-            --scan-language "$CRAWL_LANGUAGE" \
-            --notes "$CRAWL_NOTES" \
-            --source crawl.yml \
-            --output scan-meta/request.json
-
       - name: Freeze the scan work list for every continuation
         run: |
           python scripts/scan_lifecycle.py build-work \
@@ -603,28 +741,21 @@ jobs:
             fi
           fi
 
-      - name: Upload crawled files as artifact
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: crawled-pdfs-${{ github.run_id }}
-          path: crawled_files/
-          retention-days: 1
-          if-no-files-found: warn
-
       - name: Upload scan metadata as artifact
         if: always()
         uses: actions/upload-artifact@v7
         with:
           name: scan-meta-${{ github.run_id }}
           path: scan-meta/
+          # Replace anything the crawl job may have uploaded under this name.
+          overwrite: true
           retention-days: 1
 
       - name: Collect crawl completion stats
         id: crawl_stats
         if: github.event_name == 'issues'
         env:
-          CRAWL_URL: ${{ steps.params.outputs.url }}
+          CRAWL_URL: ${{ needs.prepare.outputs.url }}
         run: |
           CRAWL_SITE=$(cat scan-meta/crawl_site.txt 2>/dev/null | tr -d '[:space:]' || echo "")
           PAGES_CRAWLED=0
@@ -654,7 +785,7 @@ jobs:
         if: github.event_name == 'issues'
         uses: actions/github-script@v9
         env:
-          CRAWL_URL:     ${{ steps.params.outputs.url }}
+          CRAWL_URL:     ${{ needs.prepare.outputs.url }}
           PAGES_CRAWLED: ${{ steps.crawl_stats.outputs.pages_crawled }}
           PDF_COUNT:     ${{ steps.crawl_stats.outputs.pdf_count }}
           DOWNLOADED:    ${{ steps.crawl_stats.outputs.downloaded }}
@@ -698,12 +829,26 @@ jobs:
               body: `✅ **Crawl complete** for \`${url}\`.${statsSection}\n\nThe manifest has been updated. Accessibility analysis is now running automatically and results will be posted here when ready.`
             });
 
+  # ---------------------------------------------------------------------------
+  # Job 4: say so on the issue when the scan was cancelled or timed out
+  # ---------------------------------------------------------------------------
+  note_cancellation:
+    needs: [prepare, crawl, publish]
+    if: >-
+      always() &&
+      github.event_name == 'issues' &&
+      (needs.prepare.result == 'cancelled' ||
+       needs.crawl.result == 'cancelled' ||
+       needs.publish.result == 'cancelled')
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
       - name: Comment on issue when scan is cancelled or times out
-        if: cancelled() && github.event_name == 'issues'
         uses: actions/github-script@v9
         env:
-          CRAWL_URL:        ${{ steps.params.outputs.url }}
-          CRAWL_MAX_PAGES:  ${{ steps.params.outputs.max_pages }}
+          CRAWL_URL:        ${{ needs.prepare.outputs.url }}
+          CRAWL_MAX_PAGES:  ${{ needs.prepare.outputs.max_pages }}
           RUN_URL:          https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
         with:
           script: |
