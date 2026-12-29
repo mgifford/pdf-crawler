@@ -1,95 +1,95 @@
 {
   "schema_version": 1,
-  "report_id": "issue-265-crawl-52554039455",
-  "generated_at": "2026-12-29T15:55:48.089322+00:00",
+  "report_id": "issue-328-crawl-51831128253",
+  "generated_at": "2026-12-29T16:23:12.132460+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 46521534,
-      "sha256": "1113c3796b71c9add6bf9a0a89f68c2f6ef33bb96451d3c5128be7478a7f592d"
+      "size_bytes": 59120209,
+      "sha256": "099af1afd72f1b381903cd1c899a56adcc1443daf4daf8f54c5ab6a4440f02e4"
     },
     {
-      "path": "docs/reports/2026-12-29_15-55-48-089_govcms.gov.au.html",
-      "size_bytes": 45897,
-      "sha256": "926067b794313aa766fcde8bb95f06a000277ec1096552117fbdb87af185aeda"
+      "path": "docs/reports/2026-12-29_16-23-12-132_princegeorge.ca.html",
+      "size_bytes": 4045058,
+      "sha256": "0fbade664126d0a9b2b80a615dc7a17972a735764a61dd7ac755d28a9c033ec3"
     },
     {
-      "path": "docs/reports/2026-12-29_15-55-48-089_govcms.gov.au/20261229-155548-govcms.gov.au_bundle.zip",
-      "size_bytes": 2740,
-      "sha256": "be3d10cd8e12bbe70b5917a94a281704a5e6104eaeb79630d2adccd950f66ab1"
+      "path": "docs/reports/2026-12-29_16-23-12-132_princegeorge.ca/20261229-162312-princegeorge.ca_bundle.zip",
+      "size_bytes": 778412,
+      "sha256": "3de736709ec9381f84e5f873cfc6f45783b6d7c4e9872da0a0a24e5dd2687ab1"
     },
     {
-      "path": "docs/reports/2026-12-29_15-55-48-089_govcms.gov.au/20261229-155548-govcms.gov.au_crawled_urls.csv",
-      "size_bytes": 18,
-      "sha256": "10e7af138eedbf36017bf03615a27c9fd2cceaff095a0c79629d1780518e66dc"
+      "path": "docs/reports/2026-12-29_16-23-12-132_princegeorge.ca/20261229-162312-princegeorge.ca_crawled_urls.csv",
+      "size_bytes": 144306,
+      "sha256": "a1e9c38b3fb4e908bc2850dc2e2de49dfa1c238d9e0e3b4931b4a8c92bfec876"
     },
     {
-      "path": "docs/reports/2026-12-29_15-55-48-089_govcms.gov.au/20261229-155548-govcms.gov.au_manifest.yaml",
-      "size_bytes": 3,
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      "path": "docs/reports/2026-12-29_16-23-12-132_princegeorge.ca/20261229-162312-princegeorge.ca_manifest.yaml",
+      "size_bytes": 3737577,
+      "sha256": "08b0818aad5591dd6c19d58509959a8d9f146fe5cd1b256f9adbb09a194fbc52"
     },
     {
-      "path": "docs/reports/2026-12-29_15-55-48-089_govcms.gov.au/20261229-155548-govcms.gov.au_report.csv",
-      "size_bytes": 441,
-      "sha256": "13ca48c3160446b42fcaaba23dad179a282d87220d8764461cd84bec9ea1a8c2"
+      "path": "docs/reports/2026-12-29_16-23-12-132_princegeorge.ca/20261229-162312-princegeorge.ca_report.csv",
+      "size_bytes": 145007,
+      "sha256": "26a95d5eada666228451cc8d59c32ac7dd8ab5798665eec15f97f928d618c6aa"
     },
     {
-      "path": "docs/reports/2026-12-29_15-55-48-089_govcms.gov.au/20261229-155548-govcms.gov.au_report.json",
-      "size_bytes": 2403,
-      "sha256": "0074a227ae72ff3eecc2b0d4e9023a3b0b0c9c1141158ac35391886bf65c4a9e"
+      "path": "docs/reports/2026-12-29_16-23-12-132_princegeorge.ca/20261229-162312-princegeorge.ca_report.json",
+      "size_bytes": 3979643,
+      "sha256": "138eb236899f08710caa8b37cbfa694c2d081077803630f22cb7deac962f6957"
     },
     {
-      "path": "docs/reports/2026-12-29_15-55-48-089_govcms.gov.au/20261229-155548-govcms.gov.au_report_structured.json",
-      "size_bytes": 2023,
-      "sha256": "62b7b171afc95709e759b212258e1b3920a67f84ae1a36e71d3f886d1ecda25e"
+      "path": "docs/reports/2026-12-29_16-23-12-132_princegeorge.ca/20261229-162312-princegeorge.ca_report_structured.json",
+      "size_bytes": 3289246,
+      "sha256": "22ea317769b3e931491eaee52eb11e95fa061e1932af614f29bfab06e6d749f6"
     },
     {
-      "path": "docs/reports/2026-12-29_15-55-48-089_govcms.gov.au/crawled_urls.csv",
-      "size_bytes": 17,
-      "sha256": "614d1dc87518be68d409df8641462b4c6e9f24296d1bd72dd149b14737f7ae37"
+      "path": "docs/reports/2026-12-29_16-23-12-132_princegeorge.ca/crawled_urls.csv",
+      "size_bytes": 143210,
+      "sha256": "57b5c7e5bf24eb2989320915b086acdd55e19afcf6e36d58a5b7535dbdab000d"
     },
     {
-      "path": "docs/reports/2026-12-29_15-55-48-089_govcms.gov.au/manifest.yaml",
-      "size_bytes": 3,
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      "path": "docs/reports/2026-12-29_16-23-12-132_princegeorge.ca/manifest.yaml",
+      "size_bytes": 3737577,
+      "sha256": "08b0818aad5591dd6c19d58509959a8d9f146fe5cd1b256f9adbb09a194fbc52"
     },
     {
-      "path": "docs/reports/2026-12-29_15-55-48-089_govcms.gov.au/report.csv",
-      "size_bytes": 441,
-      "sha256": "13ca48c3160446b42fcaaba23dad179a282d87220d8764461cd84bec9ea1a8c2"
+      "path": "docs/reports/2026-12-29_16-23-12-132_princegeorge.ca/report.csv",
+      "size_bytes": 145007,
+      "sha256": "26a95d5eada666228451cc8d59c32ac7dd8ab5798665eec15f97f928d618c6aa"
     },
     {
-      "path": "docs/reports/2026-12-29_15-55-48-089_govcms.gov.au/report.json",
-      "size_bytes": 2403,
-      "sha256": "0074a227ae72ff3eecc2b0d4e9023a3b0b0c9c1141158ac35391886bf65c4a9e"
+      "path": "docs/reports/2026-12-29_16-23-12-132_princegeorge.ca/report.json",
+      "size_bytes": 3979643,
+      "sha256": "138eb236899f08710caa8b37cbfa694c2d081077803630f22cb7deac962f6957"
     },
     {
-      "path": "docs/reports/2026-12-29_15-55-48-089_govcms.gov.au/report_structured.json",
-      "size_bytes": 2023,
-      "sha256": "62b7b171afc95709e759b212258e1b3920a67f84ae1a36e71d3f886d1ecda25e"
+      "path": "docs/reports/2026-12-29_16-23-12-132_princegeorge.ca/report_structured.json",
+      "size_bytes": 3289246,
+      "sha256": "22ea317769b3e931491eaee52eb11e95fa061e1932af614f29bfab06e6d749f6"
     },
     {
       "path": "reports/report.csv",
-      "size_bytes": 9285071,
-      "sha256": "8991bd3208973e2b009b8791910100e2e9590944590498f9f43c3e22ada39b25"
+      "size_bytes": 10855430,
+      "sha256": "8b9c53eb39a86867b6ab7db6173439a14dd0902935c191495ea5674cd3b0a971"
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 46432761,
-      "sha256": "e569558675cc2d5f04e726e5deb1682db2d4fe551c4c53bfadce9e67440be913"
+      "size_bytes": 58982086,
+      "sha256": "04f4683d33da35d77370733b038f49f62f4d871837393e6002a5eb5853ecdb6e"
     },
     {
       "path": "reports/report.md",
-      "size_bytes": 1699766,
-      "sha256": "332153984da5cc9c220a5c96626aa46ba24ca8f37b8a9b2a3abc7dde0b165a63"
+      "size_bytes": 6005339,
+      "sha256": "c705d91176b40ce90ed41231d15b81e8832a9a738a06795b02f77da1f9270a3b"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 17873782,
-      "sha256": "4c09991a93f4976897c92709998ab44bff9241452dcafadd32ed982d0525883e"
+      "size_bytes": 84991411,
+      "sha256": "9a1ad2d49e7f07fff0e5d1782b5d7bec175628f41974ba33affba2c8e39c3094"
     }
   ],
   "file_count": 17,
-  "total_bytes": 121871326
+  "total_bytes": 247368407
 }

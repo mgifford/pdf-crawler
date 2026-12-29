@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-29T16:23:12.132460+00:00",
+    "site": "princegeorge.ca",
+    "crawl_url": "https://www.princegeorge.ca/",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52555954341",
+    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/328",
+    "archive_file": "2026-12-29_16-23-12-132_princegeorge.ca.html",
+    "total": 343,
+    "analysed": 288,
+    "accessible": 1,
+    "analysis_engines": [
+      "original"
+    ],
+    "verapdf": false,
+    "vp_checked_files": 0,
+    "vp_pass_files": 0,
+    "vp_fail_files": 0,
+    "vp_error_files": 0,
+    "scan_id": "issue-328-crawl-51831128253",
+    "schema_version": 2,
+    "coverage": {
+      "unique_pdf_urls": 343,
+      "unique_content_identities": 320,
+      "content_identity_unknown": 0,
+      "planned_evaluations": 343,
+      "completed_evaluations": 288,
+      "reused_evaluations": 0,
+      "pending_evaluations": 49,
+      "retryable_errors": 6,
+      "terminal_errors": 0,
+      "excluded_evaluations": 0,
+      "missing_from_manifest": 0,
+      "evaluated": 288,
+      "not_evaluated": 55,
+      "coverage_ratio": 0.8397
+    }
+  },
+  {
     "date": "2026-12-29T15:55:48.089322+00:00",
     "site": "govcms.gov.au",
     "crawl_url": "https://www.govcms.gov.au",
@@ -34,43 +71,6 @@
       "evaluated": 0,
       "not_evaluated": 0,
       "coverage_ratio": null
-    }
-  },
-  {
-    "date": "2026-12-29T15:45:14.575393+00:00",
-    "site": "princegeorge.ca",
-    "crawl_url": "https://www.princegeorge.ca/",
-    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52555426231",
-    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/328",
-    "archive_file": "2026-12-29_15-45-14-575_princegeorge.ca.html",
-    "total": 343,
-    "analysed": 96,
-    "accessible": 0,
-    "analysis_engines": [
-      "original"
-    ],
-    "verapdf": false,
-    "vp_checked_files": 0,
-    "vp_pass_files": 0,
-    "vp_fail_files": 0,
-    "vp_error_files": 0,
-    "scan_id": "issue-328-crawl-51831128253",
-    "schema_version": 2,
-    "coverage": {
-      "unique_pdf_urls": 343,
-      "unique_content_identities": 320,
-      "content_identity_unknown": 0,
-      "planned_evaluations": 343,
-      "completed_evaluations": 96,
-      "reused_evaluations": 0,
-      "pending_evaluations": 247,
-      "retryable_errors": 0,
-      "terminal_errors": 0,
-      "excluded_evaluations": 0,
-      "missing_from_manifest": 0,
-      "evaluated": 96,
-      "not_evaluated": 247,
-      "coverage_ratio": 0.2799
     }
   },
   {
