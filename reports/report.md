@@ -1,20 +1,20 @@
 # PDF Accessibility Scan Report
 
-Generated: 2026-12-29T15:40:22.383157+00:00
+Generated: 2026-12-29T15:45:14.575393+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
 | Total files tracked | 33721 |
-| Analysed | 7077 |
-| Pending analysis | 21013 |
+| Analysed | 7172 |
+| Pending analysis | 20918 |
 | Errors during analysis | 5631 |
-| Accessible | 2167 |
-| Issues found | 4910 |
+| Accessible | 2166 |
+| Issues found | 5006 |
 | Totally inaccessible subset | 324 |
 | Broken / unreadable | 32 |
-| Exempt (pre-2018) | 1571 |
+| Exempt (pre-2018) | 1601 |
 
 ## Files per Site
 
@@ -4450,64 +4450,63 @@ Generated: 2026-12-29T15:40:22.383157+00:00
 | [accessible-pdfs-an-actionable-guide-for-every-business.pdf](https://s.smallpdf.com/static/cms/f/102628/x/70ab56427d/accessible-pdfs-an-actionable-guide-for-every-business.pdf) | smallpdf.com | 2025-06-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 25 | — | 4222 | 0 |
 | [checklist-for-your-accessible-pdf.pdf](https://s.smallpdf.com/static/cms/f/102628/x/28cc9ed1e6/checklist-for-your-accessible-pdf.pdf) | smallpdf.com | 2025-06-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | 307 | 0 |
 | [new_test_pdf.pdf](https://kjk.umn.edu/sites/kjk.umn.edu/files/2025-07/new_test_pdf.pdf) | kjk.umn.edu | 2019-01-22 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | 304 | 4 |
-| [Agribusiness_Hen%20House.pdf](https://www.gci-ga.com/pub/media/pdf/Agribusiness_Hen%20House.pdf) | gci-ga.com | 2026-02-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 629 | 5 |
-| [Agribusiness_Silage.pdf](https://www.gci-ga.com/pub/media/pdf/Agribusiness_Silage.pdf) | gci-ga.com | 2026-02-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 281 | 2 |
-| [Agribusiness_Student%20Tour.pdf](https://www.gci-ga.com/pub/media/pdf/Agribusiness_Student%20Tour.pdf) | gci-ga.com | 2026-02-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 298 | 2 |
-| [Community_Backpacks.pdf](https://www.gci-ga.com/pub/media/pdf/Community_Backpacks.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 258 | 10 |
-| [Community_Backpacks2.pdf](https://www.gci-ga.com/pub/media/pdf/Community_Backpacks2.pdf) | gci-ga.com | 2026-02-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 144 | 3 |
-| [Community_Youth.pdf](https://www.gci-ga.com/pub/media/pdf/Community_Youth.pdf) | gci-ga.com | 2026-02-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 96 | 1 |
+| [Agribusiness_Hen%20House.pdf](https://www.gci-ga.com/pub/media/pdf/Agribusiness_Hen%20House.pdf) | gci-ga.com | 2026-02-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | 2.8 MB | 629 | 5 |
+| [Agribusiness_Silage.pdf](https://www.gci-ga.com/pub/media/pdf/Agribusiness_Silage.pdf) | gci-ga.com | 2026-02-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | 662.4 KB | 281 | 2 |
+| [Agribusiness_Student%20Tour.pdf](https://www.gci-ga.com/pub/media/pdf/Agribusiness_Student%20Tour.pdf) | gci-ga.com | 2026-02-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | 362.6 KB | 298 | 2 |
+| [Community_Backpacks.pdf](https://www.gci-ga.com/pub/media/pdf/Community_Backpacks.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | 2.5 MB | 258 | 10 |
+| [Community_Backpacks2.pdf](https://www.gci-ga.com/pub/media/pdf/Community_Backpacks2.pdf) | gci-ga.com | 2026-02-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | 640.5 KB | 144 | 3 |
+| [Community_Youth.pdf](https://www.gci-ga.com/pub/media/pdf/Community_Youth.pdf) | gci-ga.com | 2026-02-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | 228.5 KB | 96 | 1 |
 | [Customer%20Showcase_Fire-Station.pdf](https://www.gci-ga.com/pub/media/pdf/Customer%20Showcase_Fire-Station.pdf) | gci-ga.com | 2026-02-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 296 | 5 |
 | [Customer%20Showcase_Judicial-Bldg.pdf](https://www.gci-ga.com/pub/media/pdf/Customer%20Showcase_Judicial-Bldg.pdf) | gci-ga.com | 2026-02-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 273 | 4 |
-| [Food-Service.pdf](https://www.gci-ga.com/pub/media/pdf/Food-Service.pdf) | gci-ga.com | 2026-02-12 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 215 | 4 |
-| [GCI-Dashboard%20User%20Guide.pdf](https://www.gci-ga.com/pub/media/pdf/GCI-Dashboard%20User%20Guide.pdf) | gci-ga.com | 2026-02-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | 337 | 6 |
-| [GCI_Fall_2019.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Fall_2019.pdf) | gci-ga.com | 2026-03-19 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | — | 4348 | 58 |
-| [GCI_Fall_2020.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Fall_2020.pdf) | gci-ga.com | 2026-03-23 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | — | 2853 | 58 |
-| [GCI_Fall_2021.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Fall_2021.pdf) | gci-ga.com | 2026-03-23 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | — | 4373 | 101 |
-| [GCI_Fall_2022.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Fall_2022.pdf) | gci-ga.com | 2026-03-24 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | — | 3890 | 88 |
-| [GCI_Spring_2019.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Spring_2019.pdf) | gci-ga.com | 2026-03-25 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 16 | — | 3182 | 44 |
-| [GCI_Spring_2020.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Spring_2020.pdf) | gci-ga.com | 2026-03-25 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | — | 3438 | 63 |
-| [GCI_Spring_2021.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Spring_2021.pdf) | gci-ga.com | 2026-03-25 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | — | 3682 | 82 |
-| [GCI_Spring_2022.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Spring_2022.pdf) | gci-ga.com | 2026-03-25 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | — | 3792 | 99 |
-| [GCI_Summer_2019.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Summer_2019.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | — | 3327 | 56 |
-| [GCI_Summer_2020.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Summer_2020.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | — | 3441 | 75 |
-| [GCI_Summer_2021.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Summer_2021.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | — | 3704 | 58 |
-| [GCI_Winter_2019.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Winter_2019.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 16 | — | 2512 | 273 |
-| [GCI_Winter_2020.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Winter_2020.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | — | 4384 | 62 |
-| [GCI_Winter_2021.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Winter_2021.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | — | 3452 | 84 |
-| [GCI_Winter_2022.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Winter_2022.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | — | 3651 | 84 |
-| [GCI_Winter_2023.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Winter_2023.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | — | 4146 | 107 |
-| [IGA_FINAL_Rev1.pdf](https://www.gci-ga.com/pub/media/pdf/IGA_FINAL_Rev1.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 454 | 0 |
-| [NAIA_Fall_2019.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Fall_2019.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 16 | — | 2382 | 49 |
-| [NAIA_Fall_2020.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Fall_2020.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | — | 2856 | 46 |
-| [NAIA_Fall_2022.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Fall_2022.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | — | 5765 | 59 |
-| [NAIA_Spring_2019.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Spring_2019.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 16 | — | 3379 | 29 |
-| [NAIA_Spring_2020.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Spring_2020.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | — | 4817 | 40 |
-| [NAIA_Spring_2021.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Spring_2021.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | — | 3452 | 33 |
-| [NAIA_Summer_2019.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Summer_2019.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | — | 3376 | 44 |
-| [NAIA_Summer_2020.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Summer_2020.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | — | 4607 | 40 |
-| [NAIA_Summer_2021.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Summer_2021.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | — | 3026 | 35 |
-| [NAIA_Winter_2021.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Winter_2021.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | — | 4090 | 30 |
-| [NAIA_Winter_2022.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Winter_2022.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | — | 3205 | 38 |
-| [NAIA_Winter_2023.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Winter_2023.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | — | 4702 | 43 |
-| [NCIA_Fall_2019.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Fall_2019.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 52 | — | 14103 | 234 |
-| [NCIA_Fall_2020.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Fall_2020.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 44 | — | 11911 | 275 |
-| [NCIA_Fall_2022.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Fall_2022.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 40 | — | 10114 | 130 |
-| [NCIA_Spring_2019.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Spring_2019.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 52 | — | 16523 | 341 |
-| [NCIA_Spring_2020.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Spring_2020.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 48 | — | 13460 | 266 |
-| [NCIA_Spring_2021.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Spring_2021.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 40 | — | 11186 | 225 |
-| [NCIA_Summer_2019.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Summer_2019.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 56 | — | 11461 | 356 |
-| [NCIA_Summer_2020.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Summer_2020.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 44 | — | 12277 | 333 |
-| [NCIA_Summer_2021.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Summer_2021.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 72 | — | 29358 | 200 |
-| [NCIA_Winter_2020.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Winter_2020.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 40 | — | 13566 | 174 |
-| [NCIA_Winter_2022.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Winter_2022.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 44 | — | 11802 | 146 |
-| [NCIA_Winter_2023.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Winter_2023.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 44 | — | 10769 | 143 |
-| [News_Emergency.pdf](https://www.gci-ga.com/pub/media/pdf/News_Emergency.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 103 | 1 |
-| [News_Toombs.pdf](https://www.gci-ga.com/pub/media/pdf/News_Toombs.pdf) | gci-ga.com | 2026-03-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 199 | 1 |
-| [Op-Highlight-Optics.pdf](https://www.gci-ga.com/pub/media/pdf/Op-Highlight-Optics.pdf) | gci-ga.com | 2026-03-19 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 167 | 10 |
-| [Op-Highlight_Autry.pdf](https://www.gci-ga.com/pub/media/pdf/Op-Highlight_Autry.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 222 | 4 |
-| [Op-Highlight_Engraving.pdf](https://www.gci-ga.com/pub/media/pdf/Op-Highlight_Engraving.pdf) | gci-ga.com | 2026-03-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 285 | 5 |
-| [Op-Highlight_Telfair.pdf](https://www.gci-ga.com/pub/media/pdf/Op-Highlight_Telfair.pdf) | gci-ga.com | 2026-03-18 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 430 | 12 |
-| [SCSC_FINAL_Rev1.pdf](https://www.gci-ga.com/pub/media/pdf/SCSC_FINAL_Rev1.pdf) | gci-ga.com | 2026-03-18 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | 337 | 1 |
+| [Food-Service.pdf](https://www.gci-ga.com/pub/media/pdf/Food-Service.pdf) | gci-ga.com | 2026-02-12 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | 134.5 KB | 215 | 4 |
+| [GCI-Dashboard%20User%20Guide.pdf](https://www.gci-ga.com/pub/media/pdf/GCI-Dashboard%20User%20Guide.pdf) | gci-ga.com | 2026-02-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | 317.4 KB | 337 | 6 |
+| [GCI_Fall_2019.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Fall_2019.pdf) | gci-ga.com | 2026-03-19 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | 23.9 MB | 4348 | 58 |
+| [GCI_Fall_2020.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Fall_2020.pdf) | gci-ga.com | 2026-03-23 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | 20.9 MB | 2853 | 58 |
+| [GCI_Fall_2021.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Fall_2021.pdf) | gci-ga.com | 2026-03-23 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | 11.4 MB | 4373 | 101 |
+| [GCI_Fall_2022.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Fall_2022.pdf) | gci-ga.com | 2026-03-24 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | 22.4 MB | 3890 | 88 |
+| [GCI_Spring_2019.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Spring_2019.pdf) | gci-ga.com | 2026-03-25 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 16 | 5.3 MB | 3182 | 44 |
+| [GCI_Spring_2020.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Spring_2020.pdf) | gci-ga.com | 2026-03-25 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | 21.3 MB | 3438 | 63 |
+| [GCI_Spring_2021.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Spring_2021.pdf) | gci-ga.com | 2026-03-25 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | 10.9 MB | 3682 | 82 |
+| [GCI_Spring_2022.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Spring_2022.pdf) | gci-ga.com | 2026-03-25 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | 9.6 MB | 3792 | 99 |
+| [GCI_Summer_2019.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Summer_2019.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | 6.1 MB | 3327 | 56 |
+| [GCI_Summer_2020.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Summer_2020.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | 31.3 MB | 3441 | 75 |
+| [GCI_Summer_2021.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Summer_2021.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | 8.0 MB | 3704 | 58 |
+| [GCI_Winter_2019.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Winter_2019.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 16 | 19.3 MB | 2512 | 273 |
+| [GCI_Winter_2020.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Winter_2020.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | 1.8 MB | 4384 | 62 |
+| [GCI_Winter_2021.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Winter_2021.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | 21.0 MB | 3452 | 84 |
+| [GCI_Winter_2022.pdf](https://www.gci-ga.com/pub/media/pdf/GCI_Winter_2022.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | 1.3 MB | 3651 | 84 |
+| [IGA_FINAL_Rev1.pdf](https://www.gci-ga.com/pub/media/pdf/IGA_FINAL_Rev1.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | 217.5 KB | 454 | 0 |
+| [NAIA_Fall_2019.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Fall_2019.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 16 | 16.7 MB | 2382 | 49 |
+| [NAIA_Fall_2020.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Fall_2020.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | 4.8 MB | 2856 | 46 |
+| [NAIA_Fall_2022.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Fall_2022.pdf) | gci-ga.com | 2026-03-29 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 11 | 22.0 MB | 5765 | 59 |
+| [NAIA_Spring_2019.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Spring_2019.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 16 | 7.6 MB | 3379 | 29 |
+| [NAIA_Spring_2020.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Spring_2020.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | 19.5 MB | 4817 | 40 |
+| [NAIA_Spring_2021.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Spring_2021.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | 7.2 MB | 3452 | 33 |
+| [NAIA_Summer_2019.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Summer_2019.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 20 | 4.1 MB | 3376 | 44 |
+| [NAIA_Summer_2020.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Summer_2020.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | 17.3 MB | 4607 | 40 |
+| [NAIA_Summer_2021.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Summer_2021.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | 7.3 MB | 3026 | 35 |
+| [NAIA_Winter_2021.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Winter_2021.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | 10.0 MB | 4090 | 30 |
+| [NAIA_Winter_2022.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Winter_2022.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | 964.7 KB | 3205 | 38 |
+| [NAIA_Winter_2023.pdf](https://www.gci-ga.com/pub/media/pdf/NAIA_Winter_2023.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 9 | 18.1 MB | 4702 | 43 |
+| [NCIA_Fall_2019.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Fall_2019.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 52 | 8.1 MB | 14103 | 234 |
+| [NCIA_Fall_2020.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Fall_2020.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 44 | 40.2 MB | 11911 | 275 |
+| [NCIA_Fall_2022.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Fall_2022.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 40 | 4.2 MB | 10114 | 130 |
+| [NCIA_Spring_2019.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Spring_2019.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 52 | 7.4 MB | 16523 | 341 |
+| [NCIA_Spring_2020.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Spring_2020.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 48 | 58.4 MB | 13460 | 266 |
+| [NCIA_Spring_2021.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Spring_2021.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 40 | 34.5 MB | 11186 | 225 |
+| [NCIA_Summer_2019.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Summer_2019.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 56 | 12.6 MB | 11461 | 356 |
+| [NCIA_Summer_2020.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Summer_2020.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 44 | 45.9 MB | 12277 | 333 |
+| [NCIA_Summer_2021.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Summer_2021.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 72 | 6.1 MB | 29358 | 200 |
+| [NCIA_Winter_2020.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Winter_2020.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 40 | 35.0 MB | 13566 | 174 |
+| [NCIA_Winter_2022.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Winter_2022.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 44 | 4.7 MB | 11802 | 146 |
+| [NCIA_Winter_2023.pdf](https://www.gci-ga.com/pub/media/pdf/NCIA_Winter_2023.pdf) | gci-ga.com | 2026-03-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 44 | 6.4 MB | 10769 | 143 |
+| [News_Emergency.pdf](https://www.gci-ga.com/pub/media/pdf/News_Emergency.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | 204.6 KB | 103 | 1 |
+| [News_Toombs.pdf](https://www.gci-ga.com/pub/media/pdf/News_Toombs.pdf) | gci-ga.com | 2026-03-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | 643.5 KB | 199 | 1 |
+| [Op-Highlight-Optics.pdf](https://www.gci-ga.com/pub/media/pdf/Op-Highlight-Optics.pdf) | gci-ga.com | 2026-03-19 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | 944.2 KB | 167 | 10 |
+| [Op-Highlight_Autry.pdf](https://www.gci-ga.com/pub/media/pdf/Op-Highlight_Autry.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | 753.8 KB | 222 | 4 |
+| [Op-Highlight_Engraving.pdf](https://www.gci-ga.com/pub/media/pdf/Op-Highlight_Engraving.pdf) | gci-ga.com | 2026-03-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | 258.3 KB | 285 | 5 |
+| [Op-Highlight_Telfair.pdf](https://www.gci-ga.com/pub/media/pdf/Op-Highlight_Telfair.pdf) | gci-ga.com | 2026-03-18 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | 3.3 MB | 430 | 12 |
+| [SCSC_FINAL_Rev1.pdf](https://www.gci-ga.com/pub/media/pdf/SCSC_FINAL_Rev1.pdf) | gci-ga.com | 2026-03-18 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | 445.4 KB | 337 | 1 |
 | [SkillsTraining_AutoCAD.pdf](https://www.gci-ga.com/pub/media/pdf/SkillsTraining_AutoCAD.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 228 | 6 |
 | [SkillsTraining_COVID-Shields.pdf](https://www.gci-ga.com/pub/media/pdf/SkillsTraining_COVID-Shields.pdf) | gci-ga.com | 2026-03-26 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 339 | 6 |
 | [SkillsTraining_Gowns.pdf](https://www.gci-ga.com/pub/media/pdf/SkillsTraining_Gowns.pdf) | gci-ga.com | 2026-03-18 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 223 | 5 |
@@ -7195,6 +7194,102 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 | [10-21-24-puab-notice-of-meeting-cancellation.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/l01byoxz/10-21-24-puab-notice-of-meeting-cancellation.pdf) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2024-10-17 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ❌ Fail | 1 | 133.3 KB | — | — |
 | [10-22-25-cc-agenda-packet.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/lwmbllax/10-22-25-cc-agenda-packet.pdf?t=202510301416030) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-10-21 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | 148 | 22.3 MB | — | — |
 | [10-22-25-cc-agenda.pdf](https://media-002-us.cdn.govstack.com/torcnm-002-us/media/qjhjddh4/10-22-25-cc-agenda.pdf?t=202510301413160) | torcnm.gov *(ext: media-002-us.cdn.govstack.com)* | 2025-10-17 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 262.2 KB | — | — |
+| [05.08.21_FiresmartBC_TipsToFireSmartYourHome_Poster-compressed.pdf](https://firesmartbc.ca/wp-content/uploads/2020/12/05.08.21_FiresmartBC_TipsToFireSmartYourHome_Poster-compressed.pdf) | princegeorge.ca *(ext: firesmartbc.ca)* | 2021-05-08 | FiresmartBC_TipsToFireSmartYourHome_Poster_New | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 1.8 MB | 204 | 11 |
+| [1131.pdf](https://www.princegeorge.ca/media/1131) | princegeorge.ca | 2022-11-03 | Enterprise Report | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 14 | 240.5 KB | 4960 | 32 |
+| [1132.pdf](https://www.princegeorge.ca/media/1132) | princegeorge.ca | 2022-11-01 | Enterprise Report | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 13 | 238.1 KB | 4795 | 30 |
+| [1133.pdf](https://www.princegeorge.ca/media/1133) | princegeorge.ca | 2022-11-01 | Enterprise Report | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 14 | 241.8 KB | 5283 | 32 |
+| [1134.pdf](https://www.princegeorge.ca/media/1134) | princegeorge.ca | 2022-11-01 | Enterprise Report | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 14 | 242.1 KB | 5274 | 32 |
+| [1295.pdf](https://www.princegeorge.ca/media/1295) | princegeorge.ca | 2022-11-02 | Enterprise Report | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 14 | 240.0 KB | 4887 | 32 |
+| [1297.pdf](https://www.princegeorge.ca/media/1297) | princegeorge.ca | 2021-11-25 | LaboratoryReportView.aspx | kbobbie | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 228.3 KB | 670 | 5 |
+| [1298.pdf](https://www.princegeorge.ca/media/1298) | princegeorge.ca | 2021-11-25 | LaboratoryReportView.aspx | kbobbie | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 224.3 KB | 661 | 5 |
+| [1299.pdf](https://www.princegeorge.ca/media/1299) | princegeorge.ca | 2021-11-25 | LaboratoryReportView.aspx | kbobbie | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 224.3 KB | 673 | 5 |
+| [1300.pdf](https://www.princegeorge.ca/media/1300) | princegeorge.ca | 2021-11-25 | LaboratoryReportView.aspx | kbobbie | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 225.4 KB | 667 | 5 |
+| [1302.pdf](https://www.princegeorge.ca/media/1302) | princegeorge.ca | 2021-11-25 | LaboratoryReportView.aspx | kbobbie | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 221.8 KB | 676 | 5 |
+| [1304.pdf](https://www.princegeorge.ca/media/1304) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 19.8 KB | 1050 | 5 |
+| [1305.pdf](https://www.princegeorge.ca/media/1305) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 19.8 KB | 1047 | 5 |
+| [1306.pdf](https://www.princegeorge.ca/media/1306) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 19.8 KB | 1069 | 5 |
+| [1307.pdf](https://www.princegeorge.ca/media/1307) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 19.7 KB | 1038 | 5 |
+| [1314.pdf](https://www.princegeorge.ca/media/1314) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 19.8 KB | 1055 | 5 |
+| [1316.pdf](https://www.princegeorge.ca/media/1316) | princegeorge.ca | 2021-04-07 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 29.3 KB | 1555 | 7 |
+| [1317.pdf](https://www.princegeorge.ca/media/1317) | princegeorge.ca | 2021-04-07 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 29.2 KB | 1526 | 7 |
+| [1318.pdf](https://www.princegeorge.ca/media/1318) | princegeorge.ca | 2021-04-07 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 29.2 KB | 1544 | 7 |
+| [1319.pdf](https://www.princegeorge.ca/media/1319) | princegeorge.ca | 2021-04-07 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 29.1 KB | 1504 | 7 |
+| [1320.pdf](https://www.princegeorge.ca/media/1320) | princegeorge.ca | 2021-04-07 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 29.2 KB | 1533 | 7 |
+| [1322.pdf](https://www.princegeorge.ca/media/1322) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 19.8 KB | 1043 | 5 |
+| [1323.pdf](https://www.princegeorge.ca/media/1323) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 19.8 KB | 1034 | 5 |
+| [1324.pdf](https://www.princegeorge.ca/media/1324) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 19.9 KB | 1066 | 5 |
+| [1325.pdf](https://www.princegeorge.ca/media/1325) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 19.7 KB | 1025 | 5 |
+| [1326.pdf](https://www.princegeorge.ca/media/1326) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 5 | 19.8 KB | 1040 | 5 |
+| [1327.pdf](https://www.princegeorge.ca/media/1327) | princegeorge.ca | 2021-04-07 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 22.4 KB | 743 | 4 |
+| [1328.pdf](https://www.princegeorge.ca/media/1328) | princegeorge.ca | 2019-10-22 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 3 | 21.9 KB | 781 | 3 |
+| [1329.pdf](https://www.princegeorge.ca/media/1329) | princegeorge.ca | 2019-10-22 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 3 | 21.9 KB | 789 | 3 |
+| [1330.pdf](https://www.princegeorge.ca/media/1330) | princegeorge.ca | 2019-10-22 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 3 | 21.9 KB | 778 | 3 |
+| [1331.pdf](https://www.princegeorge.ca/media/1331) | princegeorge.ca | 2019-10-22 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 3 | 22.0 KB | 776 | 3 |
+| [1332.pdf](https://www.princegeorge.ca/media/1332) | princegeorge.ca | 2019-10-22 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 3 | 21.9 KB | 780 | 3 |
+| [1333.pdf](https://www.princegeorge.ca/media/1333) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 17.4 KB | 740 | 4 |
+| [1334.pdf](https://www.princegeorge.ca/media/1334) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 17.4 KB | 739 | 4 |
+| [1335.pdf](https://www.princegeorge.ca/media/1335) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 17.5 KB | 756 | 4 |
+| [1336.pdf](https://www.princegeorge.ca/media/1336) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 17.4 KB | 745 | 4 |
+| [1337.pdf](https://www.princegeorge.ca/media/1337) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 17.4 KB | 740 | 4 |
+| [1338.pdf](https://www.princegeorge.ca/media/1338) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 17.4 KB | 744 | 4 |
+| [134.pdf](https://www.princegeorge.ca/media/134) | princegeorge.ca | 2020-05-27 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 58 | 8.9 MB | 15899 | 41 |
+| [1341.pdf](https://www.princegeorge.ca/media/1341) | princegeorge.ca | 2018-11-26 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 20.2 KB | 743 | 4 |
+| [1342.pdf](https://www.princegeorge.ca/media/1342) | princegeorge.ca | 2018-11-26 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 20.3 KB | 744 | 4 |
+| [1343.pdf](https://www.princegeorge.ca/media/1343) | princegeorge.ca | 2018-11-26 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 20.2 KB | 742 | 4 |
+| [1344.pdf](https://www.princegeorge.ca/media/1344) | princegeorge.ca | 2018-11-26 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 20.3 KB | 746 | 4 |
+| [1345.pdf](https://www.princegeorge.ca/media/1345) | princegeorge.ca | 2018-11-26 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 20.3 KB | 736 | 4 |
+| [1346.pdf](https://www.princegeorge.ca/media/1346) | princegeorge.ca | 2018-11-26 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 20.3 KB | 752 | 4 |
+| [1348.pdf](https://www.princegeorge.ca/media/1348) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 17.3 KB | 743 | 4 |
+| [1349.pdf](https://www.princegeorge.ca/media/1349) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 17.4 KB | 741 | 4 |
+| [1350.pdf](https://www.princegeorge.ca/media/1350) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 17.4 KB | 753 | 4 |
+| [1351.pdf](https://www.princegeorge.ca/media/1351) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 17.5 KB | 738 | 4 |
+| [1352.pdf](https://www.princegeorge.ca/media/1352) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 17.4 KB | 746 | 4 |
+| [1353.pdf](https://www.princegeorge.ca/media/1353) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 4 | 17.4 KB | 734 | 4 |
+| [137.pdf](https://www.princegeorge.ca/media/137) | princegeorge.ca | 2020-03-19 | City letterhead | Jenny Lotz | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | 66 | 2.9 MB | 21308 | 105 |
+| [138.pdf](https://www.princegeorge.ca/media/138) | princegeorge.ca | 2009-11-30 | Microsoft Word - PCICreport-31_Aug_2009_toprint.doc | mnotting | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 58 | 6.5 MB | 18911 | 32 |
+| [139.pdf](https://www.princegeorge.ca/media/139) | princegeorge.ca | 2012-07-04 | Climate change in North – Central British Columbia | student | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | 162 | 2.7 MB | 55117 | 68 |
+| [140.pdf](https://www.princegeorge.ca/media/140) | princegeorge.ca | 2012-04-26 | Volume 1: Community Sustainability Planning | picketts | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | 2 | 123.9 KB | 969 | 0 |
+| [1401.pdf](https://www.princegeorge.ca/media/1401) | princegeorge.ca | 2012-06-06 | Report | Dan Bernier | Report | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | 68 | 3.9 MB | 17447 | 86 |
+| [1418.pdf](https://www.princegeorge.ca/media/1418) | princegeorge.ca | 2022-07-26 | PGDOCS-#636772-v1-PGDOCS-#631677-v1-2021_SOFI_(FIA)_Statement_of_Financial_Information_-Final_Excel_Revised.xlsx | hyu | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 38 | 634.3 KB | 9709 | 55 |
+| [142.pdf](https://www.princegeorge.ca/media/142) | princegeorge.ca | 2012-09-04 | Linking Adaptation to Forestry | Fraser Basin Council | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | 46 | 1.5 MB | 14091 | 44 |
+| [1429.pdf](https://www.princegeorge.ca/media/1429) | princegeorge.ca | 2022-05-11 | PGDOCS-#623289-v1-2022_Tax_Rates_.xlsx | ssullivan | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 58.6 KB | 167 | 1 |
+| [143.pdf](https://www.princegeorge.ca/media/143) | princegeorge.ca | 2012-09-04 | Volume 1: Community Sustainability Planning | picketts | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | 41 | 1.5 MB | 10890 | 39 |
+| [1430.pdf](https://www.princegeorge.ca/media/1430) | princegeorge.ca | 2021-06-01 | PGDOCS-#583281-v1-2021_Tax_Rates_.xlsx | rdhillon | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 58.4 KB | 166 | 1 |
+| [1431.pdf](https://www.princegeorge.ca/media/1431) | princegeorge.ca | 2020-05-08 | PGDOCS-#545867-v1-2020_Tax_Rates_.xlsx | jmurfitt | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 59.9 KB | 201 | 1 |
+| [1432.pdf](https://www.princegeorge.ca/media/1432) | princegeorge.ca | 2020-05-08 | PGDOCS-#506963-v1-2019_Tax_Rates_.xlsx | jmurfitt | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 61.1 KB | 201 | 1 |
+| [1433.pdf](https://www.princegeorge.ca/media/1433) | princegeorge.ca | 2018-05-07 | PGDOCS-#465213-v1-2018_tax_rates.XLSX | jmurfitt | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 1 | 57.1 KB | 166 | 1 |
+| [1434.pdf](https://www.princegeorge.ca/media/1434) | princegeorge.ca | 2017-05-11 | PGDOCS-#425130-v1-2017_tax_rates.XLSX | jmurfitt | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 1 | 57.1 KB | 166 | 1 |
+| [1435.pdf](https://www.princegeorge.ca/media/1435) | princegeorge.ca | 2016-05-09 | PGDOCS-#374015-v2-2016_tax_rates.XLSX | jmurfitt | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 1 | 57.1 KB | 166 | 1 |
+| [1436.pdf](https://www.princegeorge.ca/media/1436) | princegeorge.ca | 2022-12-13 | Community Outdoor Ice Rinks | City of Prince George | {'skating', 'Outdoor Ice Rink', 'City of Prince George'} | Outdoor Ice Rink, skating, City of Prince George | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | NotApplicable | NotApplicable | ❌ Fail | 1 | 3.1 MB | 313 | 25 |
+| [144.pdf](https://www.princegeorge.ca/media/144) | princegeorge.ca | 2012-09-04 | Volume 1: Community Sustainability Planning | picketts | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | 24 | 957.0 KB | 7415 | 11 |
+| [145.pdf](https://www.princegeorge.ca/media/145) | princegeorge.ca | 2012-09-04 | Volume 1: Community Sustainability Planning | picketts | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | NotApplicable | ✅ Pass | 13 | 593.2 KB | 3646 | 11 |
+| [1453.pdf](https://www.princegeorge.ca/media/1453) | princegeorge.ca | 2022-11-02 | SKM_C360i22101909420 | kmbstech | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 279.5 KB | 963 | 5 |
+| [147.pdf](https://www.princegeorge.ca/media/147) | princegeorge.ca | 2016-08-23 | — | Byrne, Andrea | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | 41 | 747.1 KB | 15887 | 2 |
+| [149.pdf](https://www.princegeorge.ca/media/149) | princegeorge.ca | 2021-08-26 | Microsoft Word - REP 2021_08_10 ISMP Guiding Document_60628231.docx | HillN1 | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 330 | 6.1 MB | 117483 | 338 |
+| [153.pdf](https://www.princegeorge.ca/media/153) | princegeorge.ca | 2021-06-04 | — | Megan Wanless | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 21 | 1.2 MB | 5676 | 31 |
+| [1534.pdf](https://www.princegeorge.ca/media/1534) | princegeorge.ca | 2023-01-06 | Microsoft Word - PGDOCS-#557046-v2-CPG_HRVA_2009_-_2020_Updates | kmcghee | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 55 | 3.8 MB | 20631 | 29 |
+| [1536.pdf](https://www.princegeorge.ca/media/1536) | princegeorge.ca | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 1.3 MB | 80 | 9 |
+| [154.pdf](https://www.princegeorge.ca/media/154) | princegeorge.ca | 2021-07-22 | — | Fuller Family | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 37 | 1.0 MB | 9826 | 4 |
+| [159.pdf](https://www.princegeorge.ca/media/159) | princegeorge.ca | 2021-06-22 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 55 | 9.5 MB | 13208 | 47 |
+| [160.pdf](https://www.princegeorge.ca/media/160) | princegeorge.ca | 2020-03-13 | — | Larine Sluggett | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | Warn | ❌ Fail | 53 | 1.3 MB | 14012 | 8 |
+| [161.pdf](https://www.princegeorge.ca/media/161) | princegeorge.ca | 2018-08-30 | concept0 | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 54 | 20.7 MB | 7265 | 374 |
+| [162.pdf](https://www.princegeorge.ca/media/162) | princegeorge.ca | 2017-05-24 | Age-Friendly Action Plan | Jennifer Wilson | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | 62 | 3.3 MB | 22409 | 62 |
+| [163.pdf](https://www.princegeorge.ca/media/163) | princegeorge.ca | 2018-03-20 | myPG Social Development Strategy | cbone | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | ✅ Pass | 2 | 321.8 KB | 601 | 8 |
+| [1675.pdf](https://www.princegeorge.ca/media/1675) | princegeorge.ca | 2018-06-15 | Microsoft Word - PGDOCS-#461814-v1-2018_Neighbourhood_Plan_Guide | tdeveau | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 2 | 206.7 KB | 699 | 8 |
+| [1676.pdf](https://www.princegeorge.ca/media/1676) | princegeorge.ca | 2015-09-03 | WaterSewerMultiC-20150903132354 | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 234 | 40.1 MB | 50894 | 234 |
+| [1677.pdf](https://www.princegeorge.ca/media/1677) | princegeorge.ca | 2017-03-27 | City of Prince George | Eric Carter Vance | {None} | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | 36 | 1.2 MB | 9834 | 6 |
+| [1678.pdf](https://www.princegeorge.ca/media/1678) | princegeorge.ca | 2017-03-27 | City of Prince George | Eric Carter Vance | {None} | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | ❌ Fail | ✅ Pass | 19 | 525.6 KB | 5968 | 4 |
+| [1679.pdf](https://www.princegeorge.ca/media/1679) | princegeorge.ca | 2017-03-14 | untitled | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 206 | 54.5 MB | 39565 | 981 |
+| [1680.pdf](https://www.princegeorge.ca/media/1680) | princegeorge.ca | 2009-11-03 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 146 | 5.3 MB | 56046 | 146 |
+| [1681.pdf](https://www.princegeorge.ca/media/1681) | princegeorge.ca | 2007-12-12 | Microsoft Word - PG Downtown Transportation Plan Draft FINAL REPORT_12_07.doc | vaser0 | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 283 | 7.7 MB | 62584 | 890 |
+| [1682.pdf](https://www.princegeorge.ca/media/1682) | princegeorge.ca | 2014-10-17 | CRSP Council Version.pdf | LKosec@city.pg.bc.ca;Laurie | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 136 | 3.3 MB | 44565 | 35 |
+| [1683.pdf](https://www.princegeorge.ca/media/1683) | princegeorge.ca | 2008-07-30 | final.DOC | Triton | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 92 | 13.2 MB | 20963 | 27 |
+| [1684.pdf](https://www.princegeorge.ca/media/1684) | princegeorge.ca | 2008-07-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 26 | 24.1 MB | 4676 | 7281 |
+| [1685.pdf](https://www.princegeorge.ca/media/1685) | princegeorge.ca | 2008-09-24 | Microsoft Word - 080923 W08-1103_Report_AQ_Land_Use_Plan.doc | dyg | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 47 | 5.8 MB | 11059 | 69 |
+| [1686.pdf](https://www.princegeorge.ca/media/1686) | princegeorge.ca | 2008-07-30 | Microsoft Word - Airport_AOA | sbarnable | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 28 | 1.4 MB | 7958 | 31 |
+| [1687.pdf](https://www.princegeorge.ca/media/1687) | princegeorge.ca | 2008-07-30 | Microsoft Word - Appendix Title Pages.doc | KathleenP | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 2 | 8.2 KB | 211 | 0 |
+| [1688.pdf](https://www.princegeorge.ca/media/1688) | princegeorge.ca | 2008-07-30 | Microsoft Word - Appendix Title Pages.doc | KathleenP | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 2 | 23.3 KB | 74 | 1 |
+| [1689.pdf](https://www.princegeorge.ca/media/1689) | princegeorge.ca | 2008-09-25 | G:\Job Files\1200\1282 - Rempel\07 - Ind. Land Use - Airport West\00 - planning\design\1282-07-00SEPT 25 2008.DWG | KimH | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 16 | 48.5 MB | 0 | 3 |
 
 ## Files with Errors or Notes
 
@@ -71223,3 +71318,579 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 - **URL**: https://media-002-us.cdn.govstack.com/torcnm-002-us/media/qjhjddh4/10-22-25-cc-agenda.pdf?t=202510301413160
 - **Status**: analysed
 - title, fonts:/BSWODR+TimesNewRomanPSMT, /VJUEXD+Cambria-Bold, /PASURP+Cambria, /FGSMHJ+TimesNewRomanPS-BoldItalicMT, /YQIWNX+TimesNewRomanPS-BoldMT, /ZXQCBV+TimesNewRomanPS-ItalicMT, /HJRYJF+ArialMT, /USDYJF+SymbolMTfigures-alt, headings-none, 
+
+### 05.08.21_FiresmartBC_TipsToFireSmartYourHome_Poster-compressed.pdf
+
+- **URL**: https://firesmartbc.ca/wp-content/uploads/2020/12/05.08.21_FiresmartBC_TipsToFireSmartYourHome_Poster-compressed.pdf
+- **Status**: analysed
+- title, tagged, lang, annotations-untagged, 
+
+### 1131.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1131
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1132.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1132
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1133.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1133
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1134.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1134
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1295.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1295
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1297.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1297
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1298.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1298
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1299.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1299
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1300.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1300
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1302.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1302
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1304.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1304
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1305.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1305
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1306.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1306
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1307.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1307
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1314.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1314
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1316.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1316
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1317.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1317
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1318.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1318
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1319.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1319
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1320.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1320
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1322.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1322
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1323.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1323
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1324.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1324
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1325.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1325
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1326.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1326
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1327.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1327
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1328.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1328
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1329.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1329
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1330.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1330
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1331.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1331
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1332.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1332
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1333.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1333
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1334.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1334
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1335.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1335
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1336.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1336
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1337.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1337
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1338.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1338
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 134.pdf
+
+- **URL**: https://www.princegeorge.ca/media/134
+- **Status**: analysed
+- title, tagged, no bookmarks and more than 20 pages, annotations-untagged, 
+
+### 1341.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1341
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1342.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1342
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1343.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1343
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1344.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1344
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1345.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1345
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1346.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1346
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1348.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1348
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1349.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1349
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1350.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1350
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1351.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1351
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1352.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1352
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 1353.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1353
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 137.pdf
+
+- **URL**: https://www.princegeorge.ca/media/137
+- **Status**: analysed
+- no bookmarks and more than 20 pages, figures missing alt text (count=53), tables-fail, 
+
+### 138.pdf
+
+- **URL**: https://www.princegeorge.ca/media/138
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### 139.pdf
+
+- **URL**: https://www.princegeorge.ca/media/139
+- **Status**: analysed
+- title, no bookmarks and more than 20 pages, headings-skip, tables-fail, 
+
+### 140.pdf
+
+- **URL**: https://www.princegeorge.ca/media/140
+- **Status**: analysed
+- title, lang, tables-fail, 
+
+### 1401.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1401
+- **Status**: analysed
+- title, no bookmarks and more than 20 pages, tables-fail, 
+
+### 1418.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1418
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### 142.pdf
+
+- **URL**: https://www.princegeorge.ca/media/142
+- **Status**: analysed
+- title, no bookmarks and more than 20 pages, figures missing alt text (count=8), tables-fail, 
+
+### 1429.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1429
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 143.pdf
+
+- **URL**: https://www.princegeorge.ca/media/143
+- **Status**: analysed
+- title, no bookmarks and more than 20 pages, figures missing alt text (count=9), tables-fail, 
+
+### 1430.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1430
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1431.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1431
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1432.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1432
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1433.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1433
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1434.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1434
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1435.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1435
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1436.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1436
+- **Status**: analysed
+- figures missing alt text (count=1), headings-none, 
+
+### 144.pdf
+
+- **URL**: https://www.princegeorge.ca/media/144
+- **Status**: analysed
+- title, no bookmarks and more than 20 pages, figures missing alt text (count=6), headings-skip, tables-fail, 
+
+### 145.pdf
+
+- **URL**: https://www.princegeorge.ca/media/145
+- **Status**: analysed
+- title, figures missing alt text (count=4), headings-skip, 
+
+### 1453.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1453
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 147.pdf
+
+- **URL**: https://www.princegeorge.ca/media/147
+- **Status**: analysed
+- title, no bookmarks and more than 20 pages, figures missing alt text (count=8), tables-fail, 
+
+### 149.pdf
+
+- **URL**: https://www.princegeorge.ca/media/149
+- **Status**: analysed
+- title, tagged, lang, annotations-untagged, 
+
+### 153.pdf
+
+- **URL**: https://www.princegeorge.ca/media/153
+- **Status**: analysed
+- title, tagged, no bookmarks and more than 20 pages, annotations-untagged, 
+
+### 1534.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1534
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### 1536.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1536
+- **Status**: analysed
+- no date found, title, tagged, lang, 
+
+### 154.pdf
+
+- **URL**: https://www.princegeorge.ca/media/154
+- **Status**: analysed
+- title, tagged, no bookmarks and more than 20 pages, 
+
+### 159.pdf
+
+- **URL**: https://www.princegeorge.ca/media/159
+- **Status**: analysed
+- title, tagged, lang, annotations-untagged, 
+
+### 160.pdf
+
+- **URL**: https://www.princegeorge.ca/media/160
+- **Status**: analysed
+- title, figures missing alt text (count=17), tables-warn, 
+
+### 161.pdf
+
+- **URL**: https://www.princegeorge.ca/media/161
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### 162.pdf
+
+- **URL**: https://www.princegeorge.ca/media/162
+- **Status**: analysed
+- title, lang, figures missing alt text (count=81), headings-skip, tables-fail, 
+
+### 163.pdf
+
+- **URL**: https://www.princegeorge.ca/media/163
+- **Status**: analysed
+- title, 
+
+### 1675.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1675
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1676.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1676
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### 1677.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1677
+- **Status**: analysed
+- title, lang, headings-skip, tables-fail, annotations-tagging-fail, 
+
+### 1678.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1678
+- **Status**: analysed
+- title, lang, headings-warn, tables-fail, 
+
+### 1679.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1679
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### 1680.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1680
+- **Status**: analysed
+- title, tagged, lang, annotations-untagged, 
+
+### 1681.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1681
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### 1682.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1682
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### 1683.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1683
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### 1684.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1684
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1685.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1685
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### 1686.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1686
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### 1687.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1687
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1688.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1688
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 1689.pdf
+
+- **URL**: https://www.princegeorge.ca/media/1689
+- **Status**: analysed
+- title, tagged, lang, 

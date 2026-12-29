@@ -33,10 +33,10 @@
     "rules_sha256": "bf1af327c87c6851061191f870649443d6da06b56ebb5da546650c76f5cc11fc",
     "fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563"
   },
-  "status": "queued",
-  "revision": 0,
+  "status": "retry_scheduled",
+  "revision": 5,
   "attempt": 0,
-  "next_retry_at": null,
+  "next_retry_at": "2026-12-29T15:45:26.964439+00:00",
   "lease": null,
   "discovery": {
     "pages_crawled": 755,
@@ -49,9 +49,9 @@
     "total": 343,
     "counts": {
       "total": 343,
-      "pending": 343,
+      "pending": 247,
       "running": 0,
-      "completed": 0,
+      "completed": 96,
       "retryable_errors": 0,
       "terminal_errors": 0,
       "excluded": 0,
@@ -72,7 +72,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-3e9d43f412d78a36b748d3b7": {
@@ -84,11 +84,17 @@
           "sha256": "82fe1baaf4fe52b1a30238a109ebbf10a572f9de18767e2e7aa20742777047e2",
           "md5": "3034dc2c0c2774cbe84c031065a15596"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:19:35.009187+00:00",
+          "cache_key": "sha256:82fe1baaf4fe52b1a30238a109ebbf10a572f9de18767e2e7aa20742777047e2|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-94b0613c367efd39cdd0cba4": {
@@ -104,7 +110,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-76bd68ff2854382e9722fc41": {
@@ -120,7 +126,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-14599c955f27748b912137a4": {
@@ -136,7 +142,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-5cbaa4893ee7e1fbbc8affd1": {
@@ -148,11 +154,17 @@
           "sha256": "c99eb2999103e294369241415e0842d206f9ae9dddff85a764f7e6aaf1492e54",
           "md5": "3a71dd0853333d042476aa578570d589"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:19:57.862184+00:00",
+          "cache_key": "sha256:c99eb2999103e294369241415e0842d206f9ae9dddff85a764f7e6aaf1492e54|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-d17beccae100f7704ee24258": {
@@ -164,11 +176,17 @@
           "sha256": "6077367f30d21d7060219ec896a779827a829221b244cce93f44ea87bfb6cefe",
           "md5": "d2cd0daaa3ae7c4dbac91bad86d9629f"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:20:20.989740+00:00",
+          "cache_key": "sha256:6077367f30d21d7060219ec896a779827a829221b244cce93f44ea87bfb6cefe|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-368d10ffd5786544a35e30e5": {
@@ -180,11 +198,17 @@
           "sha256": "6449018f29d42c70b5b7d14f60a1063ba1da7f684caaa0070e02b9625e1c234a",
           "md5": "60b8b427b8f610fd7fade6ca7cec3e93"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:20:45.000907+00:00",
+          "cache_key": "sha256:6449018f29d42c70b5b7d14f60a1063ba1da7f684caaa0070e02b9625e1c234a|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4044cdea295eb216ae9c0fc1": {
@@ -196,11 +220,17 @@
           "sha256": "39f146109ef4aff82996df35c114a18b5f180314cdc8e6810457edd17a35265f",
           "md5": "58e6aa99623184454492e72b4ee70f53"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:21:08.551152+00:00",
+          "cache_key": "sha256:39f146109ef4aff82996df35c114a18b5f180314cdc8e6810457edd17a35265f|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-d18d33fb39b9621ca5bd79b2": {
@@ -212,11 +242,17 @@
           "sha256": "d72291e944ea74100e1bbab382cb9b9fdd0c3ea86b7f1446d21ed3c523642dba",
           "md5": "79a2447695632ddcae2870c7be83e31d"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:21:31.603592+00:00",
+          "cache_key": "sha256:d72291e944ea74100e1bbab382cb9b9fdd0c3ea86b7f1446d21ed3c523642dba|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-1405f226e215f11538dcefe0": {
@@ -228,11 +264,17 @@
           "sha256": "2d781ef1b1d84240bd1b449f3ac5847bf889b629a5357205b5d4caf71c57173a",
           "md5": "4152de1f6852c3fb4aa3654ad9f121b5"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:21:54.873190+00:00",
+          "cache_key": "sha256:2d781ef1b1d84240bd1b449f3ac5847bf889b629a5357205b5d4caf71c57173a|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-5d1674ed980a12237d6828f6": {
@@ -244,11 +286,17 @@
           "sha256": "8653d0391b432ee787ac53dbe07436bd3de64a18d98d4c85c8156e57315030b0",
           "md5": "5bcb861c52af45b70edc2b5fd1cc1afc"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:22:17.719276+00:00",
+          "cache_key": "sha256:8653d0391b432ee787ac53dbe07436bd3de64a18d98d4c85c8156e57315030b0|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-2473077f358d700f9f093beb": {
@@ -260,11 +308,17 @@
           "sha256": "ff7b95b9a3feb1a7de8a281dda8b5d3d5d6f4cd849db56b5122cd0727efdc039",
           "md5": "bdc2d80942f0f291e76de9a97c4bc9e4"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:22:40.928362+00:00",
+          "cache_key": "sha256:ff7b95b9a3feb1a7de8a281dda8b5d3d5d6f4cd849db56b5122cd0727efdc039|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4367d12fbe5809563ac89cb7": {
@@ -276,11 +330,17 @@
           "sha256": "2e80daa1141b1078eb96305b6818af9c9f41799f0522cc7b997a3a103ac8dd52",
           "md5": "bba670c239768bb436aaa75b5baf3410"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:23:04.256738+00:00",
+          "cache_key": "sha256:2e80daa1141b1078eb96305b6818af9c9f41799f0522cc7b997a3a103ac8dd52|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-d4fbeae4d8fa6e1951446292": {
@@ -292,11 +352,17 @@
           "sha256": "d7f3abf41665b2beea23d0ce1db2f6f11a5c516a24f5258aaee230230b61e91d",
           "md5": "aace5c81ae2dcbed104b6856038501b4"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:23:27.383585+00:00",
+          "cache_key": "sha256:d7f3abf41665b2beea23d0ce1db2f6f11a5c516a24f5258aaee230230b61e91d|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-f0af3933fcc1c9f04dbb4cfd": {
@@ -308,11 +374,17 @@
           "sha256": "16b396cc7c2b9b2ca9cbcc0121d52db028b01e109c4b4cd1ce1431b84efa49b5",
           "md5": "e1d2b94b1db93ca87cf5581aaa7e2266"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:23:50.342580+00:00",
+          "cache_key": "sha256:16b396cc7c2b9b2ca9cbcc0121d52db028b01e109c4b4cd1ce1431b84efa49b5|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-775a378b0d54edcb9c4043f3": {
@@ -324,11 +396,17 @@
           "sha256": "39498cbfc911acb0d986a71edb714866a767dbd296e5a624ea5966535c7edb2b",
           "md5": "ea9dcde28f55ea47bdf48c9e02166576"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:24:13.939499+00:00",
+          "cache_key": "sha256:39498cbfc911acb0d986a71edb714866a767dbd296e5a624ea5966535c7edb2b|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-deb7fd6bd29a885eb0828fa9": {
@@ -340,11 +418,17 @@
           "sha256": "f696ff571a58c3edd6f7a1d84f93eaae4351c92dc8431561245b558e144ae429",
           "md5": "da5e3ee387038094b0f4ac0159dc6f28"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:24:37.468904+00:00",
+          "cache_key": "sha256:f696ff571a58c3edd6f7a1d84f93eaae4351c92dc8431561245b558e144ae429|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-1b28f84ce4fb789c102c0d13": {
@@ -356,11 +440,17 @@
           "sha256": "f0380f9ed7ae1feb98461ce48c11eb0cec79444b35a086f707d07e677ff55419",
           "md5": "000b180e912aa946c944301d3f32cfd5"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:25:00.852633+00:00",
+          "cache_key": "sha256:f0380f9ed7ae1feb98461ce48c11eb0cec79444b35a086f707d07e677ff55419|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-92d7c8b9f9189d872934d77c": {
@@ -372,11 +462,17 @@
           "sha256": "a7272884bfb1f7861a6afbb21ae6af365fa21645c90b168032f692fd367b5cfc",
           "md5": "cde62d5e307afbed88d0b61aab53ff66"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:25:24.041056+00:00",
+          "cache_key": "sha256:a7272884bfb1f7861a6afbb21ae6af365fa21645c90b168032f692fd367b5cfc|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-93b0cff61462f6fa12b74a9d": {
@@ -388,11 +484,17 @@
           "sha256": "4bb91f2743f6d348974fb32912a4db64f32de280c79955728b6a21ae4aadcf82",
           "md5": "13f8733a873e2afd5d8d5ab0282fb69b"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:25:47.818118+00:00",
+          "cache_key": "sha256:4bb91f2743f6d348974fb32912a4db64f32de280c79955728b6a21ae4aadcf82|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-88b5430da8872cfd42de933c": {
@@ -404,11 +506,17 @@
           "sha256": "a193da436ff565014d1f7c221d4dab1c6e595622a62cae5dc48d59f2666c2760",
           "md5": "7f7574b781f458d911cf6c2f4330c896"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:26:11.770992+00:00",
+          "cache_key": "sha256:a193da436ff565014d1f7c221d4dab1c6e595622a62cae5dc48d59f2666c2760|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-143ce4b3c0e87d776dad1e68": {
@@ -420,11 +528,17 @@
           "sha256": "21ff9a483fa54aae6c8151cd72a944d939032bdd58c42c19728bd64658820c66",
           "md5": "918972dd9c66d085502554338daf0301"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:26:35.227636+00:00",
+          "cache_key": "sha256:21ff9a483fa54aae6c8151cd72a944d939032bdd58c42c19728bd64658820c66|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-02f9a40d6e33d8b2488dc1b7": {
@@ -436,11 +550,17 @@
           "sha256": "591ae4422f950d5521f14d59a9b7daa96573e7e43ad10e23ace6e6e4f7cd920a",
           "md5": "b3d3e1b999a2acc4077a533561f4a15e"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:26:58.311718+00:00",
+          "cache_key": "sha256:591ae4422f950d5521f14d59a9b7daa96573e7e43ad10e23ace6e6e4f7cd920a|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4a86e4bd150d7a91cfed13ef": {
@@ -452,11 +572,17 @@
           "sha256": "20926f2654cddb0ca1ea93861fb61ac077885626a2565b857c7ee5402fdd0957",
           "md5": "d2f8ea7196dbf73bbd4126b25093ebe3"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:27:22.164280+00:00",
+          "cache_key": "sha256:20926f2654cddb0ca1ea93861fb61ac077885626a2565b857c7ee5402fdd0957|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-0446fc8a51dad0542f7135f1": {
@@ -468,11 +594,17 @@
           "sha256": "47fbe036859cafb490275390b306bce972e2c0e01669327c2c37f8ddf2b5709a",
           "md5": "ad7dc3067f874309fe255db4ca886194"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:27:45.306679+00:00",
+          "cache_key": "sha256:47fbe036859cafb490275390b306bce972e2c0e01669327c2c37f8ddf2b5709a|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-9bc18b6fc106577333c459e0": {
@@ -484,11 +616,17 @@
           "sha256": "2bd190ab67a0874920c6e51a655c64206d24ef1327c8ce4b41ab8c82b2405d4a",
           "md5": "fd1d6e5f4f3e689da306ef5964e4c1bb"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:28:09.178335+00:00",
+          "cache_key": "sha256:2bd190ab67a0874920c6e51a655c64206d24ef1327c8ce4b41ab8c82b2405d4a|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-ea11dd6716b5c16ebc4b1596": {
@@ -500,11 +638,17 @@
           "sha256": "9ea355f11b1c896952cbc4700cda1697cb4bf7fa644d25da3ce87cc0969562ca",
           "md5": "1a2d1dc41e0705ba84da965a604605d0"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:28:32.446870+00:00",
+          "cache_key": "sha256:9ea355f11b1c896952cbc4700cda1697cb4bf7fa644d25da3ce87cc0969562ca|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-9eaf12c4a573860b12f64f01": {
@@ -516,11 +660,17 @@
           "sha256": "a81ed53d9c246da27ff129c898943e080f162cb17e35162ee5034251778b4881",
           "md5": "9dd76606e75c7bb58ad256dd5c98b9fb"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:28:55.619622+00:00",
+          "cache_key": "sha256:a81ed53d9c246da27ff129c898943e080f162cb17e35162ee5034251778b4881|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-3e2d12e03a563356f6939ecc": {
@@ -532,11 +682,17 @@
           "sha256": "1ce028f93850a8257d144d1632b177026f5fc81db02ab60cbbd4bd15d9985156",
           "md5": "0bcb2911a6a414c74215af855fd91147"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:29:19.046770+00:00",
+          "cache_key": "sha256:1ce028f93850a8257d144d1632b177026f5fc81db02ab60cbbd4bd15d9985156|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-ebe40efc597d72b48e7f0b1a": {
@@ -548,11 +704,17 @@
           "sha256": "2c9ed31054f31a98e39db32241df317014f111bf7ab81e4b1c98522ce2e1d8a0",
           "md5": "2a98ee856b37147dcd2fb063b45212d0"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:29:42.982162+00:00",
+          "cache_key": "sha256:2c9ed31054f31a98e39db32241df317014f111bf7ab81e4b1c98522ce2e1d8a0|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-c870dd1be88f69b4a1426cfb": {
@@ -564,11 +726,17 @@
           "sha256": "c46c4f4eb0dbb790ccbbfb3f403bd83536047bf898eb69bd4e8d52ccc89f5603",
           "md5": "3e611ac637299a43b411c15e4dfbdc49"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:30:06.276751+00:00",
+          "cache_key": "sha256:c46c4f4eb0dbb790ccbbfb3f403bd83536047bf898eb69bd4e8d52ccc89f5603|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-2916d064703a2f776187ab43": {
@@ -580,11 +748,17 @@
           "sha256": "858d8d161df0ac1f1b25f22459d3cf731b3749b0136109802470355e59bf15f8",
           "md5": "70d5da389a622017bf64fbc60dd33aba"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:30:29.626237+00:00",
+          "cache_key": "sha256:858d8d161df0ac1f1b25f22459d3cf731b3749b0136109802470355e59bf15f8|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-930e21e66b611b6207e93f6a": {
@@ -596,11 +770,17 @@
           "sha256": "b83904390410dbaf13be8e008848a6e78211cb663b269dca059a993a9f008651",
           "md5": "94a994b7c54d7e24c0ef98ea8046dc0f"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:30:52.856743+00:00",
+          "cache_key": "sha256:b83904390410dbaf13be8e008848a6e78211cb663b269dca059a993a9f008651|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4227fc25c4e1a384187ded83": {
@@ -612,11 +792,17 @@
           "sha256": "18be38d8b1a3cee3d106887025d584ac92d711da3f86215f92cf5c95575872de",
           "md5": "451aff12d55bb59a525a6e96c0b50334"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:31:16.165338+00:00",
+          "cache_key": "sha256:18be38d8b1a3cee3d106887025d584ac92d711da3f86215f92cf5c95575872de|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-8317bf258950e10d99729065": {
@@ -628,11 +814,17 @@
           "sha256": "5c5ad3d66a7cabc16e8227ebf71200482776320b56d4df988ee15381c9d8e0b2",
           "md5": "7aa2b5c99d7d8a44c45599423adc6fe6"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:31:39.793591+00:00",
+          "cache_key": "sha256:5c5ad3d66a7cabc16e8227ebf71200482776320b56d4df988ee15381c9d8e0b2|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-0177736ad410cf496526d7c1": {
@@ -644,11 +836,17 @@
           "sha256": "6ff0a9f3798388dffcb8590bb877f1b3b7358301126e35548d5b6b09d98f442e",
           "md5": "37df8b128ca6f3a6d3d4272cb81cc79f"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:32:02.869906+00:00",
+          "cache_key": "sha256:6ff0a9f3798388dffcb8590bb877f1b3b7358301126e35548d5b6b09d98f442e|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-f047f7a6e85ab45db7e03a61": {
@@ -660,11 +858,17 @@
           "sha256": "2b74cb4ffe9e350a237efba0c664bf07ceaf26e5b24f2a0708cfdd15b9b2fea0",
           "md5": "dcb99425e31d04dca9f0b38fe41a7c1e"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:32:26.560939+00:00",
+          "cache_key": "sha256:2b74cb4ffe9e350a237efba0c664bf07ceaf26e5b24f2a0708cfdd15b9b2fea0|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-11e63ed4d4e0f2a5108159e0": {
@@ -676,11 +880,17 @@
           "sha256": "00cb937ab356a9b754b5140e904ac4a26602e24469bb7446b5628e05df41b6c7",
           "md5": "a5889f961de1f5a96cf0eb7cd4f3bfa3"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:32:49.924060+00:00",
+          "cache_key": "sha256:00cb937ab356a9b754b5140e904ac4a26602e24469bb7446b5628e05df41b6c7|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-1d590561c9d5eb2fe4f6a7fa": {
@@ -692,11 +902,17 @@
           "sha256": "13d360d66143ea68eaa0c3ba47b7f5101d9499105075ab44b03e055f27688818",
           "md5": "9a99a3375b52c80ac6721ce785b6bb93"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:33:12.862086+00:00",
+          "cache_key": "sha256:13d360d66143ea68eaa0c3ba47b7f5101d9499105075ab44b03e055f27688818|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a55990861e67857c841f3a66": {
@@ -708,11 +924,17 @@
           "sha256": "0f9958a8b948f2834c9d36b60fc2fc40be05855044d9b86d04d579d070c56ace",
           "md5": "fc1ebd010967ccc37e1d6edcad9d2b3d"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:33:36.011693+00:00",
+          "cache_key": "sha256:0f9958a8b948f2834c9d36b60fc2fc40be05855044d9b86d04d579d070c56ace|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-2d2e5e3e921e7d8caa8dbccc": {
@@ -724,11 +946,17 @@
           "sha256": "27d7fd63b6edef858b2852c24e437812eee1b0919c4bbe857a13a7e39ed18701",
           "md5": "e45efb10d1b9cdb6b3fefdd968acef34"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:33:59.180141+00:00",
+          "cache_key": "sha256:27d7fd63b6edef858b2852c24e437812eee1b0919c4bbe857a13a7e39ed18701|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-7f0718fee90d23e868e9dacf": {
@@ -740,11 +968,17 @@
           "sha256": "e7a2d1e9ea96f0987eab6d3ce0d49fc9bcb877a3beccefa7546f31977142dfbb",
           "md5": "ca9613ed5bdd6a362e0de79b859bd59d"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:34:23.737374+00:00",
+          "cache_key": "sha256:e7a2d1e9ea96f0987eab6d3ce0d49fc9bcb877a3beccefa7546f31977142dfbb|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-402514302660207a43468d35": {
@@ -756,11 +990,17 @@
           "sha256": "f8e9c4e273249620fd12aab214bc65ad21fb12d874a3c5c9f4535b0d2037082b",
           "md5": "8c89b428514fd4dec49558857ac62cf0"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:34:46.598485+00:00",
+          "cache_key": "sha256:f8e9c4e273249620fd12aab214bc65ad21fb12d874a3c5c9f4535b0d2037082b|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-e959dca2d94e88564d4d493e": {
@@ -772,11 +1012,17 @@
           "sha256": "f9cf876b39026ed263d2c9fff94039e7b1ffdf76f9c2c97cc51cc64428bc90ab",
           "md5": "1df544c2bdc4de641e11e1a8fb9e800a"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:35:09.642555+00:00",
+          "cache_key": "sha256:f9cf876b39026ed263d2c9fff94039e7b1ffdf76f9c2c97cc51cc64428bc90ab|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-18da3265845b73a2c2c38f8a": {
@@ -788,11 +1034,17 @@
           "sha256": "de092a0f956eae4598d72d0233d35e5a21b9077d39f1c0309b5c87f76d77a1f9",
           "md5": "d8d5e7081d339fb1d601ccc7b1838ee2"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:35:32.826301+00:00",
+          "cache_key": "sha256:de092a0f956eae4598d72d0233d35e5a21b9077d39f1c0309b5c87f76d77a1f9|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-71b6230787c7737f6d7528c3": {
@@ -804,11 +1056,17 @@
           "sha256": "30071cd897bd5d5547710932743c81a9c2e3f9edacad382d79661efd1b413562",
           "md5": "38a2728b8d5a16a45ec86d82e30e32c9"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:35:56.251791+00:00",
+          "cache_key": "sha256:30071cd897bd5d5547710932743c81a9c2e3f9edacad382d79661efd1b413562|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-b5f0539ca0fb70c2a9102b5a": {
@@ -820,11 +1078,17 @@
           "sha256": "e97f85ba3fe2f6df85117e58a2e500f9d9d7efaea008a3b4f2d22131e38f14a1",
           "md5": "e06e5e0b3c1314f76e06aa55e117853d"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:36:19.416897+00:00",
+          "cache_key": "sha256:e97f85ba3fe2f6df85117e58a2e500f9d9d7efaea008a3b4f2d22131e38f14a1|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-6d455663d9cb8ea03ad6ab6a": {
@@ -836,11 +1100,17 @@
           "sha256": "5682694c7e3db9a1e0c03663783d131ec4d53f0797e43c840d87f177201f4b49",
           "md5": "f47243e96be73dfe9294409e7046faa9"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:36:42.357036+00:00",
+          "cache_key": "sha256:5682694c7e3db9a1e0c03663783d131ec4d53f0797e43c840d87f177201f4b49|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-b108a996cf0cd2e12f4c1f6b": {
@@ -852,11 +1122,17 @@
           "sha256": "6dabfac551b71be6ec1754be0e240289a5186f9ca8971cfdfd5516cfcc25d493",
           "md5": "f860fd91a5a003b700ea66ada821595a"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:37:05.478128+00:00",
+          "cache_key": "sha256:6dabfac551b71be6ec1754be0e240289a5186f9ca8971cfdfd5516cfcc25d493|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-deeac0ea8edf8af5858b9886": {
@@ -868,11 +1144,17 @@
           "sha256": "10d35b34d01284aab9cfe64777d5a4fd986a67e8df059645ad0d9b269c968cc0",
           "md5": "4663738a65afc4fa31922f578afa67ad"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:37:28.415228+00:00",
+          "cache_key": "sha256:10d35b34d01284aab9cfe64777d5a4fd986a67e8df059645ad0d9b269c968cc0|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-b857ddeced3af8daf5408826": {
@@ -884,11 +1166,17 @@
           "sha256": "25bfe5aaf8f28300ed8f6e227db9c5be1a49e13054121c3372c8e3995c05940a",
           "md5": "ea4d04ef7a61cdd5e34e088da642a861"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:37:51.705675+00:00",
+          "cache_key": "sha256:25bfe5aaf8f28300ed8f6e227db9c5be1a49e13054121c3372c8e3995c05940a|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-48f32ae26bdff32bf69b09fd": {
@@ -900,11 +1188,17 @@
           "sha256": "92653e316edd23f644728780bfd2b837b8e3299df9070ba96151745b809971c9",
           "md5": "c6112296ce27ed0b0a83ac8a69ea11cf"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:38:15.302478+00:00",
+          "cache_key": "sha256:92653e316edd23f644728780bfd2b837b8e3299df9070ba96151745b809971c9|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-06924e37fca089a0df532abe": {
@@ -916,11 +1210,17 @@
           "sha256": "a6ba2863aa78818fea2855bfe0d1541f957791c04292a4be08ea2eaab6679d92",
           "md5": "39a855f974df3d03cd1fae05bc85533d"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:38:38.931698+00:00",
+          "cache_key": "sha256:a6ba2863aa78818fea2855bfe0d1541f957791c04292a4be08ea2eaab6679d92|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-3832b5e4f64f70f339fea06f": {
@@ -932,11 +1232,17 @@
           "sha256": "f3ae9d23e80ae002cc78595ceec702c7c8bcd8c5aa6d905dc59a061926d5693b",
           "md5": "b6019f1ad0bde244ee76ed63b4193fa6"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:39:02.222856+00:00",
+          "cache_key": "sha256:f3ae9d23e80ae002cc78595ceec702c7c8bcd8c5aa6d905dc59a061926d5693b|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-bcda7458bad1755e167a34f1": {
@@ -948,11 +1254,17 @@
           "sha256": "708f8b437c13ee339673793f2d150d02a35b0a14a6bd9865440ef3bd12079bbe",
           "md5": "56dcbb353265b8f3b44ab5849089f863"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:39:27.862011+00:00",
+          "cache_key": "sha256:708f8b437c13ee339673793f2d150d02a35b0a14a6bd9865440ef3bd12079bbe|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-72c0e65dc876659bccd39f34": {
@@ -964,11 +1276,17 @@
           "sha256": "9a6b3a94ec3daefb5b1d770b75d46cd916521978e03b385ee32003529fb36681",
           "md5": "4896a68a2e50e2c0c51f1e60189be9f7"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:39:52.505191+00:00",
+          "cache_key": "sha256:9a6b3a94ec3daefb5b1d770b75d46cd916521978e03b385ee32003529fb36681|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-66c077e0e0c6b4975c9e74fb": {
@@ -980,11 +1298,17 @@
           "sha256": "9cd2e2d1a047084f88306926b5ba030b7ed5b8d80e2fe67e3752213502c4a722",
           "md5": "eef2633a32566e9ad73b704414d3064f"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:40:19.881461+00:00",
+          "cache_key": "sha256:9cd2e2d1a047084f88306926b5ba030b7ed5b8d80e2fe67e3752213502c4a722|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-5f5c52b1b917d25b6eccbcd8": {
@@ -996,11 +1320,17 @@
           "sha256": "03352e93048413d6a448165f78203790c476648e5c48d2a54e1c2b53d8f132f3",
           "md5": "fb9eddc4def79273b46299be4d949737"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:40:43.912847+00:00",
+          "cache_key": "sha256:03352e93048413d6a448165f78203790c476648e5c48d2a54e1c2b53d8f132f3|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-02d2f2527edf2103e3450f3c": {
@@ -1012,11 +1342,17 @@
           "sha256": "8e9592c5fdda7e879bd490400c0611957376eea8b84397da48b8399ca51563bb",
           "md5": "e92c96c3fd7b0458bfb05c45196516a9"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:41:09.740898+00:00",
+          "cache_key": "sha256:8e9592c5fdda7e879bd490400c0611957376eea8b84397da48b8399ca51563bb|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-218497a4fd35af72f9487388": {
@@ -1028,11 +1364,17 @@
           "sha256": "331f478ea28399ebfeeab63abe06db3eb4148798649b0380fb094c801048ab8c",
           "md5": "c20bfccf7f45dcb0d4abf0e5deb720bb"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:41:34.457773+00:00",
+          "cache_key": "sha256:331f478ea28399ebfeeab63abe06db3eb4148798649b0380fb094c801048ab8c|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-00514f1e5802ed67911c2da5": {
@@ -1044,11 +1386,17 @@
           "sha256": "f52fc7f5bd705a5cab6406acca5aa2705fedba0e94329f9bf5bdc89c1845ccf2",
           "md5": "2afbe23912a3bb234d0109f27e2d1f0c"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:41:58.821394+00:00",
+          "cache_key": "sha256:f52fc7f5bd705a5cab6406acca5aa2705fedba0e94329f9bf5bdc89c1845ccf2|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-697b0e0e6681cf154ceac407": {
@@ -1060,11 +1408,17 @@
           "sha256": "fe3f99e68937a2387b5d1273a1796c8b6fd61caf6625a4ed079811a8767195ad",
           "md5": "ec12a94fdaa4558fa3bfc847016b7364"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:42:22.861749+00:00",
+          "cache_key": "sha256:fe3f99e68937a2387b5d1273a1796c8b6fd61caf6625a4ed079811a8767195ad|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-612182c8f996b7d111ceb89e": {
@@ -1076,11 +1430,17 @@
           "sha256": "926b52c4eacd3841e88e254d8dc0691a04e6e1c67abada6c3d21d507299cd876",
           "md5": "7046401f67e126c359dd1833d7bdcddf"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:42:47.812370+00:00",
+          "cache_key": "sha256:926b52c4eacd3841e88e254d8dc0691a04e6e1c67abada6c3d21d507299cd876|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-583590b7e8838769dfb9837b": {
@@ -1092,11 +1452,17 @@
           "sha256": "0c2975958773c28794ae98d569358f07f9d9d17e5f9cfe67beb8594022902a4f",
           "md5": "f448f446246f2fb2e84ad2d7def93ad0"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:43:11.609890+00:00",
+          "cache_key": "sha256:0c2975958773c28794ae98d569358f07f9d9d17e5f9cfe67beb8594022902a4f|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-cf2e24b9a9ba6ed364b6ff87": {
@@ -1108,11 +1474,17 @@
           "sha256": "81d84bae7417fd3d74d4f169115d9e94f8fb5fa0791f4417753df6ffe7e73873",
           "md5": "96d48aae1935cbeb9d60555083173ff2"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:43:35.179652+00:00",
+          "cache_key": "sha256:81d84bae7417fd3d74d4f169115d9e94f8fb5fa0791f4417753df6ffe7e73873|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-7da3a28545cd301c5b53b2fc": {
@@ -1124,11 +1496,17 @@
           "sha256": "9f77309f1b7aebac409c9d34c7ae236e3a838aa846a2b94c4808a6a72628b65a",
           "md5": "17eeea81c5318d6aeba1cdcbd545a295"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:43:59.340914+00:00",
+          "cache_key": "sha256:9f77309f1b7aebac409c9d34c7ae236e3a838aa846a2b94c4808a6a72628b65a|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-9df34b38a1aa75e107af77c0": {
@@ -1140,11 +1518,17 @@
           "sha256": "a522bb3e100832a1435587824b76245b5852cb6105de8b4aae8829ef12c0a426",
           "md5": "891d9a6881fc6822c05cff673dfee941"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:44:23.397623+00:00",
+          "cache_key": "sha256:a522bb3e100832a1435587824b76245b5852cb6105de8b4aae8829ef12c0a426|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-57448394239c2566f91805b1": {
@@ -1156,11 +1540,17 @@
           "sha256": "99ed8a1ae87026d97a835d1b2b192acbca7d926e6f45b1f0ba0f68cd07e297e0",
           "md5": "f1ba42d94f7725f95a463765fb8749c0"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:44:47.387887+00:00",
+          "cache_key": "sha256:99ed8a1ae87026d97a835d1b2b192acbca7d926e6f45b1f0ba0f68cd07e297e0|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-defaf95744ed779762b15298": {
@@ -1172,11 +1562,17 @@
           "sha256": "53d982175c3d6e6ef6c7b2f02326560a882e1b0cfae1e5ba75c5933b28b300c2",
           "md5": "468cbc7af3e0b2ee7c8c58a27eb505c0"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:45:11.890140+00:00",
+          "cache_key": "sha256:53d982175c3d6e6ef6c7b2f02326560a882e1b0cfae1e5ba75c5933b28b300c2|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-f3b51eba6cfd8f77210963a0": {
@@ -1188,11 +1584,17 @@
           "sha256": "1e5664d486c6353fbc8e1b3a36c56727e651e3f2a43a8a7aeddf6f97176459ce",
           "md5": "4deb17a384cb4844101ffcabea0463b2"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:45:40.403599+00:00",
+          "cache_key": "sha256:1e5664d486c6353fbc8e1b3a36c56727e651e3f2a43a8a7aeddf6f97176459ce|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-c29dd4ceefc7bb4c72ebc04f": {
@@ -1204,11 +1606,17 @@
           "sha256": "78a99600e57d9ca5fc621ef5c4c94d02eb1878878e47f0e35ae4f46eaf615978",
           "md5": "7925f6ebb1a51d385adf5b36a9e6ed44"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:46:05.235780+00:00",
+          "cache_key": "sha256:78a99600e57d9ca5fc621ef5c4c94d02eb1878878e47f0e35ae4f46eaf615978|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-3615a9986e7bb6da60a01e97": {
@@ -1220,11 +1628,17 @@
           "sha256": "b880ee02175b418b512f4fda1d87ece3595da3af555260330bfd61e1592fc5dd",
           "md5": "ce57a4e6373ff2f9dbb289d5d4d47f2d"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:46:29.510320+00:00",
+          "cache_key": "sha256:b880ee02175b418b512f4fda1d87ece3595da3af555260330bfd61e1592fc5dd|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-d99fba8e60f98551657b964f": {
@@ -1236,11 +1650,17 @@
           "sha256": "39563e7b6849cb8f6eb664f2843b668c512c3db2233dc9ba829c9f2197d0affd",
           "md5": "46f6054ddd5dbcc72d8c1b2c477f02b2"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:46:53.706702+00:00",
+          "cache_key": "sha256:39563e7b6849cb8f6eb664f2843b668c512c3db2233dc9ba829c9f2197d0affd|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-218ac08e36602085cb59533e": {
@@ -1252,11 +1672,17 @@
           "sha256": "d6e1fe56d2a1421df032b9dd5ee25e3486e0d897cb24b6fae027888d0187c0af",
           "md5": "503203a3450d060f005fa904d4518598"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:47:19.893274+00:00",
+          "cache_key": "sha256:d6e1fe56d2a1421df032b9dd5ee25e3486e0d897cb24b6fae027888d0187c0af|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-8da187134e3aaf3a26534ebf": {
@@ -1268,11 +1694,17 @@
           "sha256": "be61e4e58e7d41b40b10b6c7987b0ee6286fc60aa0969fb6d39b68ec79b23665",
           "md5": "f6186e92102a47dadbbff01e26cbe08e"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:47:55.457787+00:00",
+          "cache_key": "sha256:be61e4e58e7d41b40b10b6c7987b0ee6286fc60aa0969fb6d39b68ec79b23665|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-ec62ef6a5ce4dc1555dd5934": {
@@ -1284,11 +1716,17 @@
           "sha256": "34924e116ad1a13f65de54d52465690396efb554d1d48da6d624c3979a3d5bc3",
           "md5": "04157a7bae67e980b07322d3d3510106"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:48:20.105567+00:00",
+          "cache_key": "sha256:34924e116ad1a13f65de54d52465690396efb554d1d48da6d624c3979a3d5bc3|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-e97b4dca732b6efc17d05e63": {
@@ -1300,11 +1738,17 @@
           "sha256": "c06d13347614463358215f86cb3efbb9de860bc9bd68b8a594925a453f114f5a",
           "md5": "29845bc697305564378624643e5761b5"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:48:46.302891+00:00",
+          "cache_key": "sha256:c06d13347614463358215f86cb3efbb9de860bc9bd68b8a594925a453f114f5a|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-64b0c3b4f673121e15e3690d": {
@@ -1316,11 +1760,17 @@
           "sha256": "97523c39ea0feb5c8fe6533adc9966481c16293b23af58e6f7f75ea6a999864e",
           "md5": "353587784039e6547382672fd1d05f4a"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:49:11.656588+00:00",
+          "cache_key": "sha256:97523c39ea0feb5c8fe6533adc9966481c16293b23af58e6f7f75ea6a999864e|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-96e4a4577d5200b7323d004b": {
@@ -1332,11 +1782,17 @@
           "sha256": "f3cb7999d7e2fc569dd90f26318c08a54f1f7d9426b0d07f416b719b6b022927",
           "md5": "3d91a8347f1bc0aebf9e35540bb288b6"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:49:36.171882+00:00",
+          "cache_key": "sha256:f3cb7999d7e2fc569dd90f26318c08a54f1f7d9426b0d07f416b719b6b022927|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-043be787dafe2fd3e4876c9a": {
@@ -1348,11 +1804,17 @@
           "sha256": "f7be274e7f9673690b13b6b21586b3295767d4d60b5aedb31b4f532c8fa85dc2",
           "md5": "70f1b14375a0bea6529bc796261ceb49"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:50:16.154644+00:00",
+          "cache_key": "sha256:f7be274e7f9673690b13b6b21586b3295767d4d60b5aedb31b4f532c8fa85dc2|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-ae1c7557f39cf1a7e307fad2": {
@@ -1364,11 +1826,17 @@
           "sha256": "641a2b1a9d51929f8496623d2b7356b65c7bfc72d044ce0efd21c73f9cb8d5e5",
           "md5": "e56a80703c8f849883e657abe1b3859e"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:50:42.216856+00:00",
+          "cache_key": "sha256:641a2b1a9d51929f8496623d2b7356b65c7bfc72d044ce0efd21c73f9cb8d5e5|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-445df1751c0ae6c35853de60": {
@@ -1380,11 +1848,17 @@
           "sha256": "87e63b9bb465396034d08d3851644e3dd5b4dd5b6216dd161f21f49d35237553",
           "md5": "16b843f59261dadc0e61de9b757196b0"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:51:08.326750+00:00",
+          "cache_key": "sha256:87e63b9bb465396034d08d3851644e3dd5b4dd5b6216dd161f21f49d35237553|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-1b2a80a5759a2d55582a6ba7": {
@@ -1396,11 +1870,17 @@
           "sha256": "c71e71a5bcb13f0a053f08560e3f17c7ad61dfcc73801ff8c91b1e7fb710ac0e",
           "md5": "89f1c4dcab8533eaa441f7213903e5c1"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:51:36.014078+00:00",
+          "cache_key": "sha256:c71e71a5bcb13f0a053f08560e3f17c7ad61dfcc73801ff8c91b1e7fb710ac0e|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-ce17a8f19b6f2bf94c415c25": {
@@ -1412,11 +1892,17 @@
           "sha256": "d5ee55dc5f3ad7361a4a05817e1571683c80e8dddeabcb74caaa89ca2a52067c",
           "md5": "0207fb072f5ed33531f7362940c34add"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:52:00.414011+00:00",
+          "cache_key": "sha256:d5ee55dc5f3ad7361a4a05817e1571683c80e8dddeabcb74caaa89ca2a52067c|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-7970b5495e629f75d34d63c7": {
@@ -1428,11 +1914,17 @@
           "sha256": "fb3290617a492f520e954977cd0eca24ff40c54e0427b92fddbb1a2e6b06533b",
           "md5": "e6fca2af24023abc0b0bf6d6f1cab576"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:52:25.481402+00:00",
+          "cache_key": "sha256:fb3290617a492f520e954977cd0eca24ff40c54e0427b92fddbb1a2e6b06533b|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-40b233d4c2f9abf49e57f9cf": {
@@ -1444,11 +1936,17 @@
           "sha256": "c4e76919a176e5ed640bedecf85752b71cbf06013b4ec6c5ab77bc96f630411b",
           "md5": "e8083917e46b230acea848d773284061"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:53:01.872698+00:00",
+          "cache_key": "sha256:c4e76919a176e5ed640bedecf85752b71cbf06013b4ec6c5ab77bc96f630411b|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-c4095339533f65d23677e7f0": {
@@ -1460,11 +1958,17 @@
           "sha256": "7675a7c624d7eb8fc108e127d70386abb633f21742ddebbefa69b838ebb90f43",
           "md5": "4469bf9d4cc828dcf4a25fb5a9af4000"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:53:27.521784+00:00",
+          "cache_key": "sha256:7675a7c624d7eb8fc108e127d70386abb633f21742ddebbefa69b838ebb90f43|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-9258cf5ceedfc1d17e1606fc": {
@@ -1476,11 +1980,17 @@
           "sha256": "e5f4356b6d464020d5ffc7efdeb9c972b3db3512221c78b147942e7189a7d4db",
           "md5": "0c7dca1e3af797309034d3a77d47cefa"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:53:52.469087+00:00",
+          "cache_key": "sha256:e5f4356b6d464020d5ffc7efdeb9c972b3db3512221c78b147942e7189a7d4db|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-de4a27a33c3f46a3e4e8b0ac": {
@@ -1492,11 +2002,17 @@
           "sha256": "bd4d1d4a4eeea73472d881d98cb0fbf3acf583eab5dd6cbc2a6ddd8e173240b6",
           "md5": "01ee866e3e3485543a47dd56ea6537e5"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:54:25.575134+00:00",
+          "cache_key": "sha256:bd4d1d4a4eeea73472d881d98cb0fbf3acf583eab5dd6cbc2a6ddd8e173240b6|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-9aedf3a70ed148480745b925": {
@@ -1508,11 +2024,17 @@
           "sha256": "cc4d30aec733f7394c9530a406d78842265f8f5468221fbdf3d609a64f54fb74",
           "md5": "f1e6328c41ee03de3e541e9fd613fad0"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:55:14.762802+00:00",
+          "cache_key": "sha256:cc4d30aec733f7394c9530a406d78842265f8f5468221fbdf3d609a64f54fb74|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a42e0d0f79aab57540664cf2": {
@@ -1524,11 +2046,17 @@
           "sha256": "120dba476d97a71b31f9887db499893e43338155ad6e037fe286837f45451958",
           "md5": "db1a83d849bf9a0430e3f3e3db1dae0f"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:55:43.216486+00:00",
+          "cache_key": "sha256:120dba476d97a71b31f9887db499893e43338155ad6e037fe286837f45451958|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-31b1d2e4726fdf3f78baa6c5": {
@@ -1540,11 +2068,17 @@
           "sha256": "84a48782a77d4884fa3efbe67e117c2ec3c34cefe7f9b35109d8b8f5c00e2ccf",
           "md5": "99c4c9b9ac9349d15fb187567cb6171c"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:56:08.120033+00:00",
+          "cache_key": "sha256:84a48782a77d4884fa3efbe67e117c2ec3c34cefe7f9b35109d8b8f5c00e2ccf|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-7e4fd92bef34995327be34dd": {
@@ -1556,11 +2090,17 @@
           "sha256": "d2bf0c33550646f9931c448dcc25b3610ec97129731f61ede47176a109e73133",
           "md5": "4c2da47f6261e67ea03699ba5d7436be"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:56:33.787954+00:00",
+          "cache_key": "sha256:d2bf0c33550646f9931c448dcc25b3610ec97129731f61ede47176a109e73133|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-bf4dafc00742682d0292efcf": {
@@ -1572,11 +2112,17 @@
           "sha256": "1042f15bf900979807e42b9b0cab509f309f320e2df2c999c0879baebb8161db",
           "md5": "917796bd18d55d0a0ea4945b6ee94eff"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:57:13.297624+00:00",
+          "cache_key": "sha256:1042f15bf900979807e42b9b0cab509f309f320e2df2c999c0879baebb8161db|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-b1b06d242dcede23b089ed1b": {
@@ -1588,11 +2134,17 @@
           "sha256": "50f47142f16a6117f841d3db227f723c416132169fd0708bb22ddc553f079bc9",
           "md5": "b34505d79fd685c4809627a2563394dd"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:57:39.592107+00:00",
+          "cache_key": "sha256:50f47142f16a6117f841d3db227f723c416132169fd0708bb22ddc553f079bc9|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-c4021f3464f88ab38b0e1822": {
@@ -1604,11 +2156,17 @@
           "sha256": "4f5bc1b2d4f96510274c28e425360e80a435408d56a1d36094c8f24f5fca198a",
           "md5": "5f8dcfe1f83e95ea1182c363c4e03404"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:58:03.053076+00:00",
+          "cache_key": "sha256:4f5bc1b2d4f96510274c28e425360e80a435408d56a1d36094c8f24f5fca198a|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-9ea470626bb2228bbf7c28e6": {
@@ -1620,11 +2178,17 @@
           "sha256": "d3a333b8d1c79cdb249e96a7c27a2306bf8aa6213662d51263a09b2618eef67d",
           "md5": "33085dac0213282302740607838d6192"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:58:26.499461+00:00",
+          "cache_key": "sha256:d3a333b8d1c79cdb249e96a7c27a2306bf8aa6213662d51263a09b2618eef67d|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-bbdc3e964341cbafd689d5ee": {
@@ -1636,11 +2200,17 @@
           "sha256": "303bf4da740c07cbf058accf1d0403d2cbaffa45eb4ca822b2dca6a43ea1b572",
           "md5": "150b4f93db9d9267a18788db2fd8050c"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T19:58:50.608255+00:00",
+          "cache_key": "sha256:303bf4da740c07cbf058accf1d0403d2cbaffa45eb4ca822b2dca6a43ea1b572|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-695c5a30390e12220cafe3c2": {
@@ -1652,11 +2222,17 @@
           "sha256": "03d71601409b214e6c35a9bdda0979f29ee49b8042625223e97c8e7b95d8f189",
           "md5": "efe442a4c5c28c2a3cf32cfe8b43a40d"
         },
-        "state": "pending",
-        "attempts": 0,
+        "state": "completed",
+        "attempts": 1,
         "last_error_kind": null,
-        "result": null,
-        "updated_at": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "analysed_at": "2026-12-25T20:00:16.459527+00:00",
+          "cache_key": "sha256:03d71601409b214e6c35a9bdda0979f29ee49b8042625223e97c8e7b95d8f189|profile:a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-03fcd17467e93001ac833330": {
@@ -1672,7 +2248,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-af1a47ef40216284bfb57260": {
@@ -1688,7 +2264,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-160f435a4c3807331667aab8": {
@@ -1704,7 +2280,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4142f8d360b7e03def9a0f76": {
@@ -1720,7 +2296,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-c279fff2224bab26db62502e": {
@@ -1736,7 +2312,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-324b368d131e31c7aa07ccc2": {
@@ -1752,7 +2328,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-7bee8a9db4309c639a9ad608": {
@@ -1768,7 +2344,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4529cdb48dd2bd587f961caf": {
@@ -1784,7 +2360,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-8bdf176a48229df20f7539bb": {
@@ -1800,7 +2376,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-963e935ab33d4e04eb67fab8": {
@@ -1816,7 +2392,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-f8ea0c208e93b88a4a619014": {
@@ -1832,7 +2408,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-19a38c37817234b2bf1042b5": {
@@ -1848,7 +2424,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-0fc8702eb6dc86d23f2189fe": {
@@ -1864,7 +2440,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-3f19c3d101bfdc41bda12475": {
@@ -1880,7 +2456,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-f43177730437885a5cc35198": {
@@ -1896,7 +2472,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-700a69a97d4f4d2df4f5ccea": {
@@ -1912,7 +2488,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-1f416e4f027dbce6dc8f402f": {
@@ -1928,7 +2504,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-6c9f3a4a84d5f7d41614680c": {
@@ -1944,7 +2520,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-b42fb2601c2bba48dffa9ac7": {
@@ -1960,7 +2536,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-ee85e765e261276c4aafc199": {
@@ -1976,7 +2552,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-1ef5c928d7d57f7080072657": {
@@ -1992,7 +2568,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-6a633c476a560b56797a4f44": {
@@ -2008,7 +2584,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-97724749d126c995827d15e1": {
@@ -2024,7 +2600,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-e3f0b0893f0fde4f26f203a6": {
@@ -2040,7 +2616,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a9df9d8e1aedb2beddba287b": {
@@ -2056,7 +2632,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-09d7b5ce51ebdfb7521475ad": {
@@ -2072,7 +2648,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-b253b258f413a5bc2c4541dd": {
@@ -2088,7 +2664,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-f970b7bab2ccecb3b60958d2": {
@@ -2104,7 +2680,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-578317fa02efe3584aa718fa": {
@@ -2120,7 +2696,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-67728719da9cdcae9817c41b": {
@@ -2136,7 +2712,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-f49932d2328272d7f41440a0": {
@@ -2152,7 +2728,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-ecd69e219d9ceb93690bbf90": {
@@ -2168,7 +2744,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-dd3e0b768078fd50bcb77159": {
@@ -2184,7 +2760,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-b844d83f5b38f96bc2584b39": {
@@ -2200,7 +2776,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-fe63c27521ab42d7bb7c7f5b": {
@@ -2216,7 +2792,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a0913eca9998aa520f1ea377": {
@@ -2232,7 +2808,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-3681f7e5828e03b1f4e92919": {
@@ -2248,7 +2824,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-fc677c7eaffda8c22436b2f4": {
@@ -2264,7 +2840,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-76511f4b63f57ecbdb5a6fee": {
@@ -2280,7 +2856,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-3632ac75e01f692c9ba6af11": {
@@ -2296,7 +2872,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-d5897e4707caa43a452289ec": {
@@ -2312,7 +2888,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-fe26d94b82074af28ad5e207": {
@@ -2328,7 +2904,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4eb6ca64de2eb8e0fbd9ef5a": {
@@ -2344,7 +2920,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-de3f0717d08184812af3e313": {
@@ -2360,7 +2936,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4108b7bf33241c8cade2628d": {
@@ -2376,7 +2952,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-834f463fce5f15795f7e662c": {
@@ -2392,7 +2968,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a3adb6c25afcab0ef36620d6": {
@@ -2408,7 +2984,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-b1f7af3672f0a5a77ca3a9bb": {
@@ -2424,7 +3000,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-e30db504fe6e4e2e7878b1d7": {
@@ -2440,7 +3016,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-acc6e7b295518638b42718ac": {
@@ -2456,7 +3032,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-0b10a2ad53fb0e682fb101ef": {
@@ -2472,7 +3048,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-6bf6f4983a9a1e19adc3ecbc": {
@@ -2488,7 +3064,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a59e08159ed6dce14085b526": {
@@ -2504,7 +3080,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-84dfe2c616d9ad55b3e9f02f": {
@@ -2520,7 +3096,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-26f68c37901d2f516ec7eda3": {
@@ -2536,7 +3112,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-f107b64da18f69a6d1a65f0a": {
@@ -2552,7 +3128,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-8ff8ba4050ff12f6f9a67863": {
@@ -2568,7 +3144,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-939d4b0397f8f8e9baec08d7": {
@@ -2584,7 +3160,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-f90b5517dc63e4e7582acdac": {
@@ -2600,7 +3176,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-e174d85bba2ef91372790e2f": {
@@ -2616,7 +3192,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-dfed479d00d0439d13ac0595": {
@@ -2632,7 +3208,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-9d25878dbfa3d7295ee85e52": {
@@ -2648,7 +3224,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-c6f7b93dc91b25988cd967e2": {
@@ -2664,7 +3240,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-6132f923b3e7b45c41f1f1c1": {
@@ -2680,7 +3256,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4b197d944bbbed36fcdb4882": {
@@ -2696,7 +3272,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-df292e7b54beb5664499eafd": {
@@ -2712,7 +3288,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-03a2582f076816956ff372de": {
@@ -2728,7 +3304,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-e0e78c81bc9ddbbe5cfab16e": {
@@ -2744,7 +3320,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-ff920243e903e0a171d76965": {
@@ -2760,7 +3336,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4e1747fa22f7ef0bc718345c": {
@@ -2776,7 +3352,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-3faa4405025fd8bbef8e193f": {
@@ -2792,7 +3368,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-23652ec37dcea416df4833fe": {
@@ -2808,7 +3384,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-faf468d85437ca48d0e472f7": {
@@ -2824,7 +3400,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-06861889187220dcdeb8376a": {
@@ -2840,7 +3416,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-d9e6a65065f337eeaa5764dd": {
@@ -2856,7 +3432,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-3ab7056743224555bd5fd92c": {
@@ -2872,7 +3448,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-fb9b4620af842d7d5eb31d18": {
@@ -2888,7 +3464,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-816bdda0a2ede37a3f610c0c": {
@@ -2904,7 +3480,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-3330b7f2d1035e090c3ec01b": {
@@ -2920,7 +3496,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-407c4732e5389b0c82229037": {
@@ -2936,7 +3512,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-1c09a2acd73dac20140700f5": {
@@ -2952,7 +3528,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-5cc1bb92561107893bc1e42a": {
@@ -2968,7 +3544,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-1e61f90da005bfd289bedd5e": {
@@ -2984,7 +3560,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-48570f0cb61e47aaf244d524": {
@@ -3000,7 +3576,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-12ba84d618dc530f5364d132": {
@@ -3016,7 +3592,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-8ee223339a2ea6de4dd7f975": {
@@ -3032,7 +3608,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-f202cfb867ffd82f1652da67": {
@@ -3048,7 +3624,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-70d679d6b84ac5c3e212a709": {
@@ -3064,7 +3640,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-5474911aaf4047c3c253750f": {
@@ -3080,7 +3656,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-bbd1e243a2252c3570826c6c": {
@@ -3096,7 +3672,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-f9aca005f4aa0c617966d6b6": {
@@ -3112,7 +3688,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-5a275d5e7e15851695a32d58": {
@@ -3128,7 +3704,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-67062a5468c9da4643d75ccf": {
@@ -3144,7 +3720,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-83c66f308a8ab509096f21f4": {
@@ -3160,7 +3736,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a32d46f21cad064724c9b5a8": {
@@ -3176,7 +3752,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-da476b13b8aad4fc336007fa": {
@@ -3192,7 +3768,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a72d3766ec7bed14b5c30f96": {
@@ -3208,7 +3784,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-ac6e214a8aab607dd36ddb4d": {
@@ -3224,7 +3800,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-5fa55ffe93e573e024ec6433": {
@@ -3240,7 +3816,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-e8471fea7a24a9b6a4785ec2": {
@@ -3256,7 +3832,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4d2b42b4181e74ec17429f78": {
@@ -3272,7 +3848,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-37291067e5ecbf14e24523dd": {
@@ -3288,7 +3864,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-10c4cb2df6ac0c4959006e68": {
@@ -3304,7 +3880,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a77682ea0a022511a16147c0": {
@@ -3320,7 +3896,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-346b1624af4f33aec27eb492": {
@@ -3336,7 +3912,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-dfa5870cf18c058c31e2d1dd": {
@@ -3352,7 +3928,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-25321fde3e2894d1c5e2c751": {
@@ -3368,7 +3944,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-894b3d29472520b6875f4377": {
@@ -3384,7 +3960,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-b5258c549ac1eb51bad1265e": {
@@ -3400,7 +3976,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-bc6d1551ce08189f304a2d88": {
@@ -3416,7 +3992,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-6d2c3b0ca6b549138a0064cc": {
@@ -3432,7 +4008,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-14a57fd877c8004a723933ef": {
@@ -3448,7 +4024,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-9fbba47c9a24d953a550a3b0": {
@@ -3464,7 +4040,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-9121f9b8c81eaa1b775ac511": {
@@ -3480,7 +4056,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-d32dc0df4ca1c08f477f0028": {
@@ -3496,7 +4072,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a034ea422c44a83fd54271e3": {
@@ -3512,7 +4088,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-ef4af65af43e9ec206327cae": {
@@ -3528,7 +4104,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-9f249a158f8474509233f7f5": {
@@ -3544,7 +4120,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-8f5641834714967d64a0dd89": {
@@ -3560,7 +4136,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-b6ad11640415b3e0333b9f1e": {
@@ -3576,7 +4152,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-9165ec447ffa8b3058b979ac": {
@@ -3592,7 +4168,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-cee422ef3f3c85047a6db973": {
@@ -3608,7 +4184,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-2f4e693227c5f132dec01ec2": {
@@ -3624,7 +4200,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-30b024b2a14d9f806d17bc1c": {
@@ -3640,7 +4216,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-3ff82b9b412ae034556ac64d": {
@@ -3656,7 +4232,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-d9d1e1924375417e1889eac1": {
@@ -3672,7 +4248,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-03e1b52911e7abba7c5bd468": {
@@ -3688,7 +4264,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-cc0cd96c4da23f3ab8026c31": {
@@ -3704,7 +4280,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-550b20e767b49a6104f6783e": {
@@ -3720,7 +4296,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-31514de5d094ec8198187110": {
@@ -3736,7 +4312,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a70812d3ba96712826cf45a7": {
@@ -3752,7 +4328,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4dd538fc20880a4ec7c600c3": {
@@ -3768,7 +4344,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-906066c9f4faf9b2a492fafe": {
@@ -3784,7 +4360,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-71dfbf4b0d80edf1d33b357d": {
@@ -3800,7 +4376,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4040ea94696c1be12fb7371b": {
@@ -3816,7 +4392,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-d09dbe37d623fdca683494de": {
@@ -3832,7 +4408,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-efcc4cb62a207345296edfcd": {
@@ -3848,7 +4424,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-0a94e878878131729b64e7aa": {
@@ -3864,7 +4440,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-d7ff946b2ff159aa0d11bfdf": {
@@ -3880,7 +4456,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-044660d207eab7148c8bd9d8": {
@@ -3896,7 +4472,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a321301181259f84b2df96ce": {
@@ -3912,7 +4488,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-d336870b673abc4890fdfaa5": {
@@ -3928,7 +4504,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-b9e2f166ac2d0b032471a333": {
@@ -3944,7 +4520,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-539f62c4aaa526fcbf1ddf0c": {
@@ -3960,7 +4536,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-987fd14edb6fbf76d650d003": {
@@ -3976,7 +4552,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-bf7b5e2f5978736566a4f941": {
@@ -3992,7 +4568,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-05dbc983dd50585045def9d7": {
@@ -4008,7 +4584,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-6e0adadbdb7f080935e0f572": {
@@ -4024,7 +4600,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-74214f4ec50f630b156ed7ee": {
@@ -4040,7 +4616,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-3ceffc955db9f7a1e1fb15dc": {
@@ -4056,7 +4632,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-7bb805296be108cb839cdce6": {
@@ -4072,7 +4648,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-b44db7ba96b44dfce19b9a4c": {
@@ -4088,7 +4664,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-80a9bc97334236e51383601f": {
@@ -4104,7 +4680,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-b3f8f7c0abd6754d45edd6b1": {
@@ -4120,7 +4696,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-36100396f4560fb32a47982f": {
@@ -4136,7 +4712,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-813e2d7ec67f7b5499050639": {
@@ -4152,7 +4728,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-49b48e9fd755c1a3aa2af82b": {
@@ -4168,7 +4744,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-912d08cfed98f47d9eac09f0": {
@@ -4184,7 +4760,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-70a32bdeff1feef3d3c7ad7a": {
@@ -4200,7 +4776,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-744fdb6818b931b082bed8ff": {
@@ -4216,7 +4792,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-3741b89b8dd83da261f0177f": {
@@ -4232,7 +4808,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-d1cd2e0f68b9632f4453d174": {
@@ -4248,7 +4824,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-95f6e29e7f576f2331499772": {
@@ -4264,7 +4840,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-9beef652dc28790c9ad2acdd": {
@@ -4280,7 +4856,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a2186203929abb93523d0613": {
@@ -4296,7 +4872,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-035f0e44a409e6244941b61d": {
@@ -4312,7 +4888,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-f4b3a5f4718468213558a4b4": {
@@ -4328,7 +4904,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-8ce0cdfbea77eb19e4156792": {
@@ -4344,7 +4920,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-aa4ffd6ff064cfc59d5c6fdd": {
@@ -4360,7 +4936,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-39065c89fbc19c21aeabd95d": {
@@ -4376,7 +4952,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-c8e3184ced8d2df584714cf7": {
@@ -4392,7 +4968,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-be4b0d3edb77da8fd24b9c8f": {
@@ -4408,7 +4984,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-6debfaa5183e04d315c24662": {
@@ -4424,7 +5000,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-bbdf85bddd07d6830a9b41ee": {
@@ -4440,7 +5016,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-37c546244e774a4d40aac418": {
@@ -4456,7 +5032,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a291c7a18c0b99d4a6f43966": {
@@ -4472,7 +5048,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a42e1dfc9da9b35f53c8624c": {
@@ -4488,7 +5064,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-1c947c261b3c0c56ababc2f3": {
@@ -4504,7 +5080,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4e6d3d107e7b8b61b2110a39": {
@@ -4520,7 +5096,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-bb72cdc3891b5e78ab4e754b": {
@@ -4536,7 +5112,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-e6e0a623960cca870fc9486a": {
@@ -4552,7 +5128,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-796ec73f8a7cc33432771889": {
@@ -4568,7 +5144,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-1b0d9ef032158a1aa75539b8": {
@@ -4584,7 +5160,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-d55b9f57b2eee2275121d204": {
@@ -4600,7 +5176,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-7ce200bacfe39c6b5228fd98": {
@@ -4616,7 +5192,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-5947b64e7867f0bd1db6a1d3": {
@@ -4632,7 +5208,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-ba02df856b0001e78749c4b9": {
@@ -4648,7 +5224,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-5496a65ccd2ba31f09021fa9": {
@@ -4664,7 +5240,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-1a19bdb272311b32548e9755": {
@@ -4680,7 +5256,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-2d44422e464164ef027b378c": {
@@ -4696,7 +5272,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-61f99bb5b5be18a29245141e": {
@@ -4712,7 +5288,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-f0ecf78a80625133ba9ebb9e": {
@@ -4728,7 +5304,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-5f77aafa63012d6403633dbb": {
@@ -4744,7 +5320,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-ac4ed48646eb329d7ad36031": {
@@ -4760,7 +5336,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-ed2ff4eafb64724db0e4072e": {
@@ -4776,7 +5352,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-e44d5adf6bbbea52e859e90c": {
@@ -4792,7 +5368,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-1648924271a8a4305b41d2e4": {
@@ -4808,7 +5384,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-913bb6d96d7fb244d2473ed3": {
@@ -4824,7 +5400,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-2d5ab23fcc461fa193e46c91": {
@@ -4840,7 +5416,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-5f7da9d8f84bec6c6c246f30": {
@@ -4856,7 +5432,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-26d1973ae9d4e4c5a37976ed": {
@@ -4872,7 +5448,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-060511d17cb8044b6d1033ac": {
@@ -4888,7 +5464,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-ad6af0c93225e3b78a661c0f": {
@@ -4904,7 +5480,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-ded7ee388c54c3d6521edbfe": {
@@ -4920,7 +5496,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4ad6034453c676701da9db2f": {
@@ -4936,7 +5512,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-bcead878bb2517c9118cfadf": {
@@ -4952,7 +5528,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-d1828d5b53447be983082251": {
@@ -4968,7 +5544,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-6c93cb754798512445dfa7ed": {
@@ -4984,7 +5560,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-3315830eff976f2821701ac4": {
@@ -5000,7 +5576,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4ebb6324859935a215494d72": {
@@ -5016,7 +5592,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-705adfe1a155818ccdc59939": {
@@ -5032,7 +5608,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-19bcf4c1220ca06f9b254ef5": {
@@ -5048,7 +5624,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-8a4dd5b5525cc836fdb37558": {
@@ -5064,7 +5640,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-41d6b9678643dbd279627f00": {
@@ -5080,7 +5656,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-6170a8ebe94521739849876e": {
@@ -5096,7 +5672,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-846c1c7498bd8edba640dd1d": {
@@ -5112,7 +5688,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-6bee088fb02ceafb640d08b8": {
@@ -5128,7 +5704,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-b3da664427e0f8a00d81bc2f": {
@@ -5144,7 +5720,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-560f1e858d1df50c3ab162cb": {
@@ -5160,7 +5736,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-96a7524097735387a35af619": {
@@ -5176,7 +5752,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a728dab6bfcbfa595879a74b": {
@@ -5192,7 +5768,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-4487c3974039b33cd692c950": {
@@ -5208,7 +5784,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-28883a18e29f22118cfa4a9c": {
@@ -5224,7 +5800,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-e8b12a44a9ada5702c78ea1e": {
@@ -5240,7 +5816,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-64fa7d566f02aa7183fce9c1": {
@@ -5256,7 +5832,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-0ca7b5b652ea68face3c2707": {
@@ -5272,7 +5848,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-2f25cd15098ed2197c0219a5": {
@@ -5288,7 +5864,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-65980c4db278f2ba9572a20a": {
@@ -5304,7 +5880,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-9a2b73058793843cfc5369a7": {
@@ -5320,7 +5896,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-60c1afaef6de923b83d29805": {
@@ -5336,7 +5912,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-d4bae52213964b4f75a04f18": {
@@ -5352,7 +5928,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-48e9f9291a163d87de99e889": {
@@ -5368,7 +5944,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-8a20b7f85fb892d7c493342d": {
@@ -5384,7 +5960,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-61c65f958d1f1910051af360": {
@@ -5400,7 +5976,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a05553ad8fa1b2ee840a3891": {
@@ -5416,7 +5992,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-9d92ed78312de157e6e2727a": {
@@ -5432,7 +6008,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-867311fc26615aecc816976e": {
@@ -5448,7 +6024,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-e8161259b894a52b6494a96c": {
@@ -5464,7 +6040,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-c3287e96ca5ff1da65f5bb29": {
@@ -5480,7 +6056,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-6e3cafb7fbb40d6039d111d5": {
@@ -5496,7 +6072,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-a13d743dd531cc643f2be707": {
@@ -5512,7 +6088,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-9072c7e5df104adc917d90bc": {
@@ -5528,7 +6104,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       },
       "doc-f75c843aa5602a707a28bbd1": {
@@ -5544,17 +6120,17 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": null,
+        "updated_at": "2026-12-25T20:01:18.037821+00:00",
         "missing_from_manifest": false
       }
     }
   },
   "publication": {
-    "status": "pending",
-    "report_id": null
+    "status": "published",
+    "report_id": "issue-328-crawl-51831128253"
   },
   "terminal_reason": null,
-  "last_reason": null,
+  "last_reason": "work_remaining",
   "created_at": "2026-12-25T19:13:59.632611+00:00",
-  "updated_at": "2026-12-25T19:13:59.632611+00:00"
+  "updated_at": "2026-12-29T15:45:26.964439+00:00"
 }

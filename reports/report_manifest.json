@@ -1,95 +1,95 @@
 {
   "schema_version": 1,
-  "report_id": "issue-278-crawl-52553934792",
-  "generated_at": "2026-12-29T15:40:22.383157+00:00",
+  "report_id": "issue-328-crawl-51831128253",
+  "generated_at": "2026-12-29T15:45:14.575393+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 55300833,
-      "sha256": "d5104e3303d24f4bcadd4e29ed6afd7e22ae9ee5a98f90bd6d5ab0a8b9de3750"
+      "size_bytes": 56442435,
+      "sha256": "a1e00db2ebc88578d1f5ab11fd7cdc5cec306970ffbaa7e22ca118eebba02a8f"
     },
     {
-      "path": "docs/reports/2026-12-29_15-40-22-383_irishimmigration.ie.html",
-      "size_bytes": 1555511,
-      "sha256": "41822e24c7517bef89e6863c04dec23a6d9aba20ba1e45f153a6a6f49bbd5885"
+      "path": "docs/reports/2026-12-29_15-45-14-575_princegeorge.ca.html",
+      "size_bytes": 1367283,
+      "sha256": "f65f74c7e490a1964c912fdd94c8ced1db0c3b440e18c52da030039ead4a8433"
     },
     {
-      "path": "docs/reports/2026-12-29_15-40-22-383_irishimmigration.ie/20261229-154022-irishimmigration.ie_bundle.zip",
-      "size_bytes": 370001,
-      "sha256": "fb0ce86fa4081102218e1e8b4921c0c6695d22235d79c12a5fb8a71583980413"
+      "path": "docs/reports/2026-12-29_15-45-14-575_princegeorge.ca/20261229-154514-princegeorge.ca_bundle.zip",
+      "size_bytes": 278691,
+      "sha256": "45799c3bef559bf9586abe1128cfde5f1e014964c510c4c8a44e599070d60f1b"
     },
     {
-      "path": "docs/reports/2026-12-29_15-40-22-383_irishimmigration.ie/20261229-154022-irishimmigration.ie_crawled_urls.csv",
-      "size_bytes": 18,
-      "sha256": "10e7af138eedbf36017bf03615a27c9fd2cceaff095a0c79629d1780518e66dc"
+      "path": "docs/reports/2026-12-29_15-45-14-575_princegeorge.ca/20261229-154514-princegeorge.ca_crawled_urls.csv",
+      "size_bytes": 120297,
+      "sha256": "82e74e9dc89f0b673ac12487e010dcd2c3dd8dcd0d307934acff299ad4b89fa7"
     },
     {
-      "path": "docs/reports/2026-12-29_15-40-22-383_irishimmigration.ie/20261229-154022-irishimmigration.ie_manifest.yaml",
-      "size_bytes": 1516593,
-      "sha256": "dc822a652369b0cd9d65303b6d4b41e46263a65da4c3ebab2ce1a6899676b09c"
+      "path": "docs/reports/2026-12-29_15-45-14-575_princegeorge.ca/20261229-154514-princegeorge.ca_manifest.yaml",
+      "size_bytes": 1169999,
+      "sha256": "abd1314229b8464fd8298aa870ccaf941069cd305044be689e08e4ecd2340afc"
     },
     {
-      "path": "docs/reports/2026-12-29_15-40-22-383_irishimmigration.ie/20261229-154022-irishimmigration.ie_report.csv",
-      "size_bytes": 36339,
-      "sha256": "36eaeade74ee0ec45de8576ff6ded96831c82b6078a6e8ebb3c25f4faa29fe35"
+      "path": "docs/reports/2026-12-29_15-45-14-575_princegeorge.ca/20261229-154514-princegeorge.ca_report.csv",
+      "size_bytes": 98489,
+      "sha256": "2991ceb17eb156d306251fea3b9e7d5c6fd9844b3183dedcfe0688bc162d4c07"
     },
     {
-      "path": "docs/reports/2026-12-29_15-40-22-383_irishimmigration.ie/20261229-154022-irishimmigration.ie_report.json",
-      "size_bytes": 1510168,
-      "sha256": "9f4361374194d70243438e8f1e259c3b22340c9901ea90a9f236670756e8504c"
+      "path": "docs/reports/2026-12-29_15-45-14-575_princegeorge.ca/20261229-154514-princegeorge.ca_report.json",
+      "size_bytes": 1317338,
+      "sha256": "aaf8a6ca816e82a0f7c0f6c0c3bf0ad1856fe2790dacd78ae6781373a5c16336"
     },
     {
-      "path": "docs/reports/2026-12-29_15-40-22-383_irishimmigration.ie/20261229-154022-irishimmigration.ie_report_structured.json",
-      "size_bytes": 835744,
-      "sha256": "16563f3ca80614aa451ba518c13b1bc1e0785a469181cb8c4d8d9cfa109fa28c"
+      "path": "docs/reports/2026-12-29_15-45-14-575_princegeorge.ca/20261229-154514-princegeorge.ca_report_structured.json",
+      "size_bytes": 1092849,
+      "sha256": "0a0192cd0d959b03df51cd3d1ff10edc518c9f24b1110ede01d6f0c79834467f"
     },
     {
-      "path": "docs/reports/2026-12-29_15-40-22-383_irishimmigration.ie/crawled_urls.csv",
-      "size_bytes": 17,
-      "sha256": "614d1dc87518be68d409df8641462b4c6e9f24296d1bd72dd149b14737f7ae37"
+      "path": "docs/reports/2026-12-29_15-45-14-575_princegeorge.ca/crawled_urls.csv",
+      "size_bytes": 119198,
+      "sha256": "f14fa72bd1db467f4d19feead591e7750438e5f08addc6545829102b773fe2d3"
     },
     {
-      "path": "docs/reports/2026-12-29_15-40-22-383_irishimmigration.ie/manifest.yaml",
-      "size_bytes": 1516593,
-      "sha256": "dc822a652369b0cd9d65303b6d4b41e46263a65da4c3ebab2ce1a6899676b09c"
+      "path": "docs/reports/2026-12-29_15-45-14-575_princegeorge.ca/manifest.yaml",
+      "size_bytes": 1169999,
+      "sha256": "abd1314229b8464fd8298aa870ccaf941069cd305044be689e08e4ecd2340afc"
     },
     {
-      "path": "docs/reports/2026-12-29_15-40-22-383_irishimmigration.ie/report.csv",
-      "size_bytes": 36339,
-      "sha256": "36eaeade74ee0ec45de8576ff6ded96831c82b6078a6e8ebb3c25f4faa29fe35"
+      "path": "docs/reports/2026-12-29_15-45-14-575_princegeorge.ca/report.csv",
+      "size_bytes": 98489,
+      "sha256": "2991ceb17eb156d306251fea3b9e7d5c6fd9844b3183dedcfe0688bc162d4c07"
     },
     {
-      "path": "docs/reports/2026-12-29_15-40-22-383_irishimmigration.ie/report.json",
-      "size_bytes": 1510168,
-      "sha256": "9f4361374194d70243438e8f1e259c3b22340c9901ea90a9f236670756e8504c"
+      "path": "docs/reports/2026-12-29_15-45-14-575_princegeorge.ca/report.json",
+      "size_bytes": 1317338,
+      "sha256": "aaf8a6ca816e82a0f7c0f6c0c3bf0ad1856fe2790dacd78ae6781373a5c16336"
     },
     {
-      "path": "docs/reports/2026-12-29_15-40-22-383_irishimmigration.ie/report_structured.json",
-      "size_bytes": 835744,
-      "sha256": "16563f3ca80614aa451ba518c13b1bc1e0785a469181cb8c4d8d9cfa109fa28c"
+      "path": "docs/reports/2026-12-29_15-45-14-575_princegeorge.ca/report_structured.json",
+      "size_bytes": 1092849,
+      "sha256": "0a0192cd0d959b03df51cd3d1ff10edc518c9f24b1110ede01d6f0c79834467f"
     },
     {
       "path": "reports/report.csv",
-      "size_bytes": 10652486,
-      "sha256": "3fd451d75822296023959ad07ab7f3fbab95f71319f6a7ebf7a52a2102163496"
+      "size_bytes": 10775534,
+      "sha256": "84550992f340aefa969114ec4e43269418528059036dc991572de8bb54a20a29"
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 55184614,
-      "sha256": "b4ec910935083fbf6dc648013761a1b34131d1f6a2d2bd6400ea809a110a8174"
+      "size_bytes": 56319782,
+      "sha256": "df11ef280232972c922a9d963aab7ba2f232fa8e3d4b5c5d500c48d40586acf7"
     },
     {
       "path": "reports/report.md",
-      "size_bytes": 5854139,
-      "sha256": "692b93b0f766b20fbc76afd60f4705b3e90b50c4346c9decabae319e5d48e2a3"
+      "size_bytes": 5901396,
+      "sha256": "11ea7b33655cee398a763210efa8d63410d2482c8c174699dda15a0cd64bea0b"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 81715626,
-      "sha256": "fff2e07981e6f7cfa7cc22ba21c79c2e1f73c34298982ef524cba7a0b86e0f75"
+      "size_bytes": 82795016,
+      "sha256": "ee6fea329b55c6c3a2b49a29e4dd445b013cb1d06f26ffffa729419c6df91ed0"
     }
   ],
   "file_count": 17,
-  "total_bytes": 218430933
+  "total_bytes": 221476982
 }
