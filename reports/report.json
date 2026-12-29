@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-29T17:01:52.123943+00:00",
+    "generated_at": "2026-12-29T17:04:09.675307+00:00",
     "total_files": 33751,
     "analysed": 7509,
     "pending": 20602,
@@ -99,7 +99,7 @@
     "engines": {
       "original": 33751
     },
-    "pages_crawled": 123
+    "pages_crawled": 0
   },
   "comparison": {
     "comparable_files": 354,
@@ -1209424,69 +1209424,69 @@
   "schema_version": 2,
   "coverage": {
     "schema_version": 1,
-    "generated_at": "2026-12-29T17:01:52.149939+00:00",
-    "scan_id": "issue-140-crawl-52564971034",
-    "issue_number": 140,
+    "generated_at": "2026-12-29T17:04:09.704488+00:00",
+    "scan_id": "issue-328-crawl-51831128253",
+    "issue_number": 328,
     "scope": {
-      "crawl_url": "https://www.access-board.gov/",
-      "site": "access-board.gov",
+      "crawl_url": "https://www.princegeorge.ca/",
+      "site": "princegeorge.ca",
       "engine": "original",
       "scan_language": "en",
-      "max_pages": 500,
-      "max_pdfs": 100,
+      "max_pages": 2500,
+      "max_pdfs": 200,
       "run_verapdf": false
     },
     "discovery": {
-      "pages_crawled": 123,
+      "pages_crawled": 755,
       "pages_blocked": null,
       "status": "pages_visited",
-      "started_at": "2026-12-29T16:47:19.642822+00:00"
+      "started_at": "2026-12-25T19:13:59.632611+00:00"
     },
     "profile": {
       "engine": "original",
-      "fingerprint": "be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081",
-      "rules_sha256": "24aadc96fff1e870d7d5d7fb2c65669df23c4e458534bf56b6f66c907b779b9c",
+      "fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+      "rules_sha256": "bf1af327c87c6851061191f870649443d6da06b56ebb5da546650c76f5cc11fc",
       "run_verapdf": false,
       "checker_version": null
     },
     "coverage": {
-      "unique_pdf_urls": 181,
-      "unique_content_identities": 179,
+      "unique_pdf_urls": 343,
+      "unique_content_identities": 320,
       "content_identity_unknown": 0,
-      "planned_evaluations": 181,
-      "completed_evaluations": 98,
+      "planned_evaluations": 343,
+      "completed_evaluations": 334,
       "reused_evaluations": 0,
-      "pending_evaluations": 81,
-      "retryable_errors": 2,
-      "terminal_errors": 0,
+      "pending_evaluations": 2,
+      "retryable_errors": 0,
+      "terminal_errors": 7,
       "excluded_evaluations": 0,
       "missing_from_manifest": 0,
-      "evaluated": 98,
-      "not_evaluated": 83,
-      "coverage_ratio": 0.5414
+      "evaluated": 334,
+      "not_evaluated": 9,
+      "coverage_ratio": 0.9738
     },
     "outcomes": {
-      "no_automated_issues_detected": 19,
-      "automated_issues_detected": 79,
+      "no_automated_issues_detected": 6,
+      "automated_issues_detected": 328,
       "evaluated_without_readable_report": 0
     },
     "errors_by_kind": {
-      "timeout": 2
+      "timeout": 7
     },
     "state": {
-      "status": "retry_scheduled",
-      "revision": 3,
-      "attempt": 0,
-      "updated_at": "2026-12-29T17:00:30.198636+00:00"
+      "status": "in_progress",
+      "revision": 20,
+      "attempt": 4,
+      "updated_at": "2026-12-29T17:03:54.953477+00:00"
     },
     "publication": {
       "status": "published",
-      "report_id": "issue-140-crawl-52564971034"
+      "report_id": "issue-328-crawl-51831128253"
     }
   },
   "scan": {
-    "id": "issue-140-crawl-52564971034",
+    "id": "issue-328-crawl-51831128253",
     "engine": "original",
-    "site": "access-board.gov"
+    "site": "princegeorge.ca"
   }
 }
