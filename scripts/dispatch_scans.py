@@ -29,7 +29,7 @@ try:
         MAX_CONTINUE_ATTEMPTS,
         continuation_inputs,
     )
-    from scan_state import StateError, actionable_states, load_state
+    from scan_state import StateError, _lease_is_active, actionable_states, load_state
 except ImportError:  # pragma: no cover - package imports
     from scripts.scan_lifecycle import (
         GitHubAPIError,
@@ -37,7 +37,7 @@ except ImportError:  # pragma: no cover - package imports
         MAX_CONTINUE_ATTEMPTS,
         continuation_inputs,
     )
-    from scripts.scan_state import StateError, actionable_states, load_state
+    from scripts.scan_state import StateError, _lease_is_active, actionable_states, load_state
 
 
 SCHEMA_VERSION = 1
@@ -118,7 +118,7 @@ def _skip_reason(
         return "issue_has_terminal_or_publication_label"
     if str(state.get("crawl_run_id")) in active_ids:
         return "analysis_already_active"
-    if state.get("lease"):
+    if _lease_is_active(state.get("lease"), now):
         return "state_has_lease"
     next_retry = _parse_timestamp(state.get("next_retry_at"))
     if next_retry is not None and next_retry > now:

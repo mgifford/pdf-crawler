@@ -9,6 +9,8 @@ import sys
 from pathlib import Path
 from typing import Any, Dict, List
 
+import pytest
+
 sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
 
 import dispatch_scans  # noqa: E402
@@ -150,6 +152,78 @@ def test_dispatcher_dispatches_bounded_retry_with_original_crawl_inputs(tmp_path
     assert dispatch[0]["inputs"]["issue_number"] == "42"
     assert dispatch[0]["inputs"]["continue_attempt"] == "1"
     assert dispatch[0]["inputs"]["crawler_version"] == "original"
+
+
+@pytest.mark.parametrize(
+    "expiry",
+    [
+        "2026-12-20T01:10:00+00:00",
+        "2026-12-21T00:00:00+00:00",
+        None,
+        "not-a-timestamp",
+    ],
+    ids=["expired", "expires-now", "missing-expiry", "malformed-expiry"],
+)
+def test_dispatcher_retries_worker_with_inactive_lease(tmp_path, expiry):
+    state = scan_state.acquire_lease(
+        _state(tmp_path), "crashed-worker", 0, now="2026-12-20T00:00:00+00:00"
+    )
+    if expiry is None:
+        state["lease"].pop("expires_at")
+    else:
+        state["lease"]["expires_at"] = expiry
+    client = FakeClient()
+
+    plan = _plan(tmp_path, state, client, dry_run=False)
+
+    dispatches = [request for request in client.requests if request["method"] == "dispatch"]
+    assert plan["dispatched"] == 1
+    assert plan["entries"][0]["action"] == "dispatched"
+    assert len(dispatches) == 1
+    assert dispatches[0]["workflow_id"] == "analyse.yml"
+    assert dispatches[0]["inputs"]["crawl_run_id"] == "1001"
+    assert dispatches[0]["inputs"]["continue_attempt"] == "1"
+
+
+def test_dispatcher_does_not_dispatch_worker_with_active_lease(tmp_path):
+    state = scan_state.acquire_lease(
+        _state(tmp_path), "active-worker", 0, now="2026-12-21T00:00:00+00:00"
+    )
+    client = FakeClient()
+
+    plan = _plan(tmp_path, state, client, dry_run=False)
+
+    assert plan["candidate_count"] == 0
+    assert plan["dispatched"] == 0
+    assert not any(request["method"] == "dispatch" for request in client.requests)
+
+
+def test_dispatcher_rechecks_lease_after_listing_candidates(tmp_path, monkeypatch):
+    state = _state(tmp_path)
+    active = scan_state.acquire_lease(
+        state, "new-worker", 0, now="2026-12-21T00:00:00+00:00"
+    )
+    monkeypatch.setattr(dispatch_scans, "load_state", lambda *_args: active)
+    client = FakeClient()
+
+    plan = _plan(tmp_path, state, client, dry_run=False)
+
+    assert plan["entries"][0]["reason"] == "state_has_lease"
+    assert plan["dispatched"] == 0
+    assert not any(request["method"] == "dispatch" for request in client.requests)
+
+
+def test_dispatcher_does_not_retry_expired_lease_with_active_analysis(tmp_path):
+    state = scan_state.acquire_lease(
+        _state(tmp_path), "crashed-worker", 0, now="2026-12-20T00:00:00+00:00"
+    )
+    client = FakeClient(active_by_status={"in_progress": ["Analyse crawl 1001"]})
+
+    plan = _plan(tmp_path, state, client, dry_run=False)
+
+    assert plan["entries"][0]["reason"] == "analysis_already_active"
+    assert plan["dispatched"] == 0
+    assert not any(request["method"] == "dispatch" for request in client.requests)
 
 
 def test_dispatcher_skips_active_analysis_for_the_same_crawl(tmp_path):
