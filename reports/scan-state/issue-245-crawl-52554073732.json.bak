@@ -33,11 +33,17 @@
     "rules_sha256": "24aadc96fff1e870d7d5d7fb2c65669df23c4e458534bf56b6f66c907b779b9c",
     "fingerprint": "be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081"
   },
-  "status": "publication_pending",
-  "revision": 4,
-  "attempt": 0,
-  "next_retry_at": null,
-  "lease": null,
+  "status": "in_progress",
+  "revision": 7,
+  "attempt": 1,
+  "next_retry_at": "2026-12-29T16:29:11.390321+00:00",
+  "lease": {
+    "worker_run_id": "52564407665",
+    "attempt": 1,
+    "revision": 7,
+    "acquired_at": "2026-12-29T16:32:47.830689+00:00",
+    "expires_at": "2026-12-29T17:42:47.830689+00:00"
+  },
   "discovery": {
     "pages_crawled": 0,
     "status": "no_pages_visited",
@@ -58,8 +64,8 @@
       "pending": 0,
       "running": 0,
       "completed": 0,
-      "retryable_errors": 2,
-      "terminal_errors": 0,
+      "retryable_errors": 0,
+      "terminal_errors": 2,
       "excluded": 0,
       "reused": 0,
       "missing_from_manifest": 0
@@ -74,11 +80,11 @@
           "sha256": null,
           "md5": "ac0d76d0586fe8c6e1a071ae59a4487b"
         },
-        "state": "retryable_error",
-        "attempts": 1,
+        "state": "terminal_error",
+        "attempts": 2,
         "last_error_kind": null,
         "result": null,
-        "updated_at": "2026-12-29T15:41:17.519652+00:00",
+        "updated_at": "2026-12-29T16:33:21.133075+00:00",
         "missing_from_manifest": false
       },
       "doc-230fde79b3e38d16ff2f5e3b": {
@@ -90,22 +96,21 @@
           "sha256": null,
           "md5": "a79419fc4be5163ec85aeea99690e778"
         },
-        "state": "retryable_error",
-        "attempts": 1,
+        "state": "terminal_error",
+        "attempts": 2,
         "last_error_kind": null,
         "result": null,
-        "updated_at": "2026-12-29T15:41:17.519652+00:00",
+        "updated_at": "2026-12-29T16:33:21.133075+00:00",
         "missing_from_manifest": false
       }
     }
   },
   "publication": {
-    "status": "pending_retry",
-    "report_id": "issue-245-crawl-52554073732",
-    "reason": "publication_pending"
+    "status": "published",
+    "report_id": "issue-245-crawl-52554073732"
   },
   "terminal_reason": null,
-  "last_reason": "publication_pending",
+  "last_reason": "analysis_errors_remaining",
   "created_at": "2026-12-29T15:38:31.539195+00:00",
-  "updated_at": "2026-12-29T15:42:41.825257+00:00"
+  "updated_at": "2026-12-29T16:33:21.133075+00:00"
 }

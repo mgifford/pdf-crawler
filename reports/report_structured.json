@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:32:42.705868+00:00",
+  "generated_at": "2026-12-29T16:34:49.262295+00:00",
   "summary": {
     "total_files": 33721,
     "analysed": 7365,
@@ -2607538,19 +2607538,19 @@
     }
   ],
   "scan": {
-    "id": "issue-152-crawl-52554481010",
+    "id": "issue-245-crawl-52554073732",
     "engine": "original",
-    "site": "gci-ga.com"
+    "site": "volstate.edu"
   },
   "schema_version": 2,
   "coverage": {
     "schema_version": 1,
-    "generated_at": "2026-12-29T16:32:42.721150+00:00",
-    "scan_id": "issue-152-crawl-52554481010",
-    "issue_number": 152,
+    "generated_at": "2026-12-29T16:34:49.290357+00:00",
+    "scan_id": "issue-245-crawl-52554073732",
+    "issue_number": 245,
     "scope": {
-      "crawl_url": "https://www.gci-ga.com/",
-      "site": "gci-ga.com",
+      "crawl_url": "https://www.volstate.edu/about-us",
+      "site": "volstate.edu",
       "engine": "original",
       "scan_language": "en",
       "max_pages": 2500,
@@ -2607558,10 +2607558,10 @@
       "run_verapdf": false
     },
     "discovery": {
-      "pages_crawled": 13,
+      "pages_crawled": 0,
       "pages_blocked": null,
-      "status": "pages_visited",
-      "started_at": "2026-12-29T15:43:16.921206+00:00"
+      "status": "no_pages_visited",
+      "started_at": "2026-12-29T15:38:31.539195+00:00"
     },
     "profile": {
       "engine": "original",
@@ -2607571,37 +2607571,38 @@
       "checker_version": null
     },
     "coverage": {
-      "unique_pdf_urls": 1,
-      "unique_content_identities": 1,
+      "unique_pdf_urls": 2,
+      "unique_content_identities": 2,
       "content_identity_unknown": 0,
-      "planned_evaluations": 1,
-      "completed_evaluations": 1,
+      "planned_evaluations": 2,
+      "completed_evaluations": 0,
       "reused_evaluations": 0,
       "pending_evaluations": 0,
       "retryable_errors": 0,
-      "terminal_errors": 0,
+      "terminal_errors": 2,
       "excluded_evaluations": 0,
       "missing_from_manifest": 0,
-      "evaluated": 1,
-      "not_evaluated": 0,
-      "coverage_ratio": 1.0
+      "evaluated": 0,
+      "not_evaluated": 2,
+      "coverage_ratio": 0.0
     },
     "outcomes": {
-      "no_automated_issues_detected": 1,
+      "no_automated_issues_detected": 0,
       "automated_issues_detected": 0,
       "evaluated_without_readable_report": 0
     },
-    "errors_by_kind": {},
+    "errors_by_kind": {
+      "unknown": 2
+    },
     "state": {
-      "status": "publication_pending",
-      "revision": 4,
-      "attempt": 0,
-      "updated_at": "2026-12-29T15:47:20.134785+00:00"
+      "status": "retry_scheduled",
+      "revision": 8,
+      "attempt": 1,
+      "updated_at": "2026-12-29T16:33:48.582718+00:00"
     },
     "publication": {
-      "status": "pending_retry",
-      "report_id": "issue-152-crawl-52554481010",
-      "reason": "publication_pending"
+      "status": "published",
+      "report_id": "issue-245-crawl-52554073732"
     }
   }
 }
