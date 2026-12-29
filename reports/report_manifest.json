@@ -1,95 +1,95 @@
 {
   "schema_version": 1,
-  "report_id": "issue-307-crawl-52554308178",
-  "generated_at": "2026-12-29T17:06:20.494746+00:00",
+  "report_id": "issue-328-crawl-51831128253",
+  "generated_at": "2026-12-29T17:09:33.055142+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 57610315,
-      "sha256": "da232b5cb74ae45f9933be5c5f1f145a96e7a89eeaf5b5ee39ebbffe6b8c6b8e"
+      "size_bytes": 66156295,
+      "sha256": "bf93d129bb922e4b58accfa7d4f7e3310b63eb4e6692df0e728c7960f8ebff42"
     },
     {
-      "path": "docs/reports/2026-12-29_17-06-20-494_torcnm.gov.html",
-      "size_bytes": 18343485,
-      "sha256": "76abfe85df103bdcc77dc827cedbbf3af7b69e98bacce1bf88f7d484c509e47e"
+      "path": "docs/reports/2026-12-29_17-09-33-055_princegeorge.ca.html",
+      "size_bytes": 4788642,
+      "sha256": "ac237f6a2e2ec8a2b009d94212e4b1ced22e6f4495f111d9828d4aafea14a9ff"
     },
     {
-      "path": "docs/reports/2026-12-29_17-06-20-494_torcnm.gov/20261229-170620-torcnm.gov_bundle.zip",
-      "size_bytes": 2908972,
-      "sha256": "6d6b079c71e72784719788cced2666e1c63ed67f3f028c1e0567ce6da3216d5f"
+      "path": "docs/reports/2026-12-29_17-09-33-055_princegeorge.ca/20261229-170933-princegeorge.ca_bundle.zip",
+      "size_bytes": 932889,
+      "sha256": "d6ead9c1bb840895bdfc91328f032226cf1bd8806c15908a99724ec39aa23a25"
     },
     {
-      "path": "docs/reports/2026-12-29_17-06-20-494_torcnm.gov/20261229-170620-torcnm.gov_crawled_urls.csv",
+      "path": "docs/reports/2026-12-29_17-09-33-055_princegeorge.ca/20261229-170933-princegeorge.ca_crawled_urls.csv",
       "size_bytes": 144306,
       "sha256": "a1e9c38b3fb4e908bc2850dc2e2de49dfa1c238d9e0e3b4931b4a8c92bfec876"
     },
     {
-      "path": "docs/reports/2026-12-29_17-06-20-494_torcnm.gov/20261229-170620-torcnm.gov_manifest.yaml",
-      "size_bytes": 12553273,
-      "sha256": "2543caf8ecc01dd88d55a9520e857d34667121c2ca531c38249a0fd9e65ec240"
+      "path": "docs/reports/2026-12-29_17-09-33-055_princegeorge.ca/20261229-170933-princegeorge.ca_manifest.yaml",
+      "size_bytes": 4455829,
+      "sha256": "a5e41d318df3166038ad49cd2bd489868f1a78bc78aa79ebe7e3eb2e193cfa53"
     },
     {
-      "path": "docs/reports/2026-12-29_17-06-20-494_torcnm.gov/20261229-170620-torcnm.gov_report.csv",
-      "size_bytes": 1083973,
-      "sha256": "bebfcb8382fde9e1e2c6d85470ae34da8ecdfc9268ac9323b41f03d0425b917e"
+      "path": "docs/reports/2026-12-29_17-09-33-055_princegeorge.ca/20261229-170933-princegeorge.ca_report.csv",
+      "size_bytes": 155908,
+      "sha256": "c9a3ac9cf7146b4b9b4b3566809259343e56cc7a0913f0c302bc8173797d8007"
     },
     {
-      "path": "docs/reports/2026-12-29_17-06-20-494_torcnm.gov/20261229-170620-torcnm.gov_report.json",
-      "size_bytes": 18267284,
-      "sha256": "8321ea41e5ad63aa0703678dcd58375c3a513a2fd48d9dd573abd02103690d1d"
+      "path": "docs/reports/2026-12-29_17-09-33-055_princegeorge.ca/20261229-170933-princegeorge.ca_report.json",
+      "size_bytes": 4720217,
+      "sha256": "9275d1018db96b61773cbc83239988e8ae3d8fbe4823c4d4ce93e5f977167d59"
     },
     {
-      "path": "docs/reports/2026-12-29_17-06-20-494_torcnm.gov/20261229-170620-torcnm.gov_report_structured.json",
-      "size_bytes": 19195505,
-      "sha256": "f32a5a2c83d1ba7767ac03b4120802dfa2ed12cd1603eba487a0adfd2a8cc593"
+      "path": "docs/reports/2026-12-29_17-09-33-055_princegeorge.ca/20261229-170933-princegeorge.ca_report_structured.json",
+      "size_bytes": 3824895,
+      "sha256": "5524e22c7e6968e4866832b0fa00bab9e660a9505874598cccd7377ae2903f9f"
     },
     {
-      "path": "docs/reports/2026-12-29_17-06-20-494_torcnm.gov/crawled_urls.csv",
+      "path": "docs/reports/2026-12-29_17-09-33-055_princegeorge.ca/crawled_urls.csv",
       "size_bytes": 143210,
       "sha256": "57b5c7e5bf24eb2989320915b086acdd55e19afcf6e36d58a5b7535dbdab000d"
     },
     {
-      "path": "docs/reports/2026-12-29_17-06-20-494_torcnm.gov/manifest.yaml",
-      "size_bytes": 12553273,
-      "sha256": "2543caf8ecc01dd88d55a9520e857d34667121c2ca531c38249a0fd9e65ec240"
+      "path": "docs/reports/2026-12-29_17-09-33-055_princegeorge.ca/manifest.yaml",
+      "size_bytes": 4455829,
+      "sha256": "a5e41d318df3166038ad49cd2bd489868f1a78bc78aa79ebe7e3eb2e193cfa53"
     },
     {
-      "path": "docs/reports/2026-12-29_17-06-20-494_torcnm.gov/report.csv",
-      "size_bytes": 1083973,
-      "sha256": "bebfcb8382fde9e1e2c6d85470ae34da8ecdfc9268ac9323b41f03d0425b917e"
+      "path": "docs/reports/2026-12-29_17-09-33-055_princegeorge.ca/report.csv",
+      "size_bytes": 155908,
+      "sha256": "c9a3ac9cf7146b4b9b4b3566809259343e56cc7a0913f0c302bc8173797d8007"
     },
     {
-      "path": "docs/reports/2026-12-29_17-06-20-494_torcnm.gov/report.json",
-      "size_bytes": 18267284,
-      "sha256": "8321ea41e5ad63aa0703678dcd58375c3a513a2fd48d9dd573abd02103690d1d"
+      "path": "docs/reports/2026-12-29_17-09-33-055_princegeorge.ca/report.json",
+      "size_bytes": 4720217,
+      "sha256": "9275d1018db96b61773cbc83239988e8ae3d8fbe4823c4d4ce93e5f977167d59"
     },
     {
-      "path": "docs/reports/2026-12-29_17-06-20-494_torcnm.gov/report_structured.json",
-      "size_bytes": 19195505,
-      "sha256": "f32a5a2c83d1ba7767ac03b4120802dfa2ed12cd1603eba487a0adfd2a8cc593"
+      "path": "docs/reports/2026-12-29_17-09-33-055_princegeorge.ca/report_structured.json",
+      "size_bytes": 3824895,
+      "sha256": "5524e22c7e6968e4866832b0fa00bab9e660a9505874598cccd7377ae2903f9f"
     },
     {
       "path": "reports/report.csv",
-      "size_bytes": 9721318,
-      "sha256": "44fa6576c7f5700d575d996963d84ee23cf86cef5710164e5e48048eec8b9bfa"
+      "size_bytes": 10898723,
+      "sha256": "bace30cbc53fcd09367c183001c5002d109176d10bb7395903f408eb1808e69c"
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 57483819,
-      "sha256": "70526a472ee82aa0f24060e4d30301e086bec6209f494b7c940639ea0c866456"
+      "size_bytes": 65998387,
+      "sha256": "87255854d7b9206ff68c35fbc75718345a1c960bfb64c2968c81446312f3b6d0"
     },
     {
       "path": "reports/report.md",
-      "size_bytes": 2322926,
-      "sha256": "f161afbdd8428107a93908ff8126df4454bd95f878496f5975b0132e138ea6e6"
+      "size_bytes": 6096003,
+      "sha256": "15a48539639b9630f766ee7d46affd8737061ffd532ff8bb1788065f65c742b5"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 26940448,
-      "sha256": "640338d1d9fe5ce67beedaeaef84d1b609d5e6dc1bd6e412178d72c3e149c40f"
+      "size_bytes": 86662631,
+      "sha256": "1b9af582849b764b530c4980b643494a3b37243ccf2fe426537c99093ac62eaa"
     }
   ],
   "file_count": 17,
-  "total_bytes": 277818869
+  "total_bytes": 268134784
 }
