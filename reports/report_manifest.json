@@ -1,95 +1,95 @@
 {
   "schema_version": 1,
-  "report_id": "issue-328-crawl-51831128253",
-  "generated_at": "2026-12-29T16:50:36.317762+00:00",
+  "report_id": "issue-245-crawl-52554073732",
+  "generated_at": "2026-12-29T16:52:29.214372+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 63099313,
-      "sha256": "f53a7bb77b59527bc9d42dbb4d9c4e9c481ee960f88098abe7a122ca178523d8"
+      "size_bytes": 63099300,
+      "sha256": "b76116474f52d593a0925d7045c6e4876cca3e605afdefee90e8c36ef917dc8b"
     },
     {
-      "path": "docs/reports/2026-12-29_16-50-36-317_princegeorge.ca.html",
-      "size_bytes": 4775577,
-      "sha256": "62361c927dab26e328791102b3be0df1098022c563551ec32308c507a53081ef"
+      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu.html",
+      "size_bytes": 154071,
+      "sha256": "88ae1e709c8966dcee4ba5898a79b0d64dc1345e3739fd2ea4ca767527804043"
     },
     {
-      "path": "docs/reports/2026-12-29_16-50-36-317_princegeorge.ca/20261229-165036-princegeorge.ca_bundle.zip",
-      "size_bytes": 917123,
-      "sha256": "36487b2877a2c5b8745a236cdaf385f5a15feb6a29557a62396d17067dab3fb2"
+      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/20261229-165229-volstate.edu_bundle.zip",
+      "size_bytes": 40257,
+      "sha256": "2497f2a1bb28b3ea297c7c3f957c38ad207ddc6073679d85c95540a20ce363d3"
     },
     {
-      "path": "docs/reports/2026-12-29_16-50-36-317_princegeorge.ca/20261229-165036-princegeorge.ca_crawled_urls.csv",
-      "size_bytes": 31903,
-      "sha256": "9d22688fd457b8a57cc27ea6de767653eb22472fdb4b87b6a00ac102483c3f16"
+      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/20261229-165229-volstate.edu_crawled_urls.csv",
+      "size_bytes": 18,
+      "sha256": "10e7af138eedbf36017bf03615a27c9fd2cceaff095a0c79629d1780518e66dc"
     },
     {
-      "path": "docs/reports/2026-12-29_16-50-36-317_princegeorge.ca/20261229-165036-princegeorge.ca_manifest.yaml",
-      "size_bytes": 4443343,
-      "sha256": "d824b40dcd3971800e841f5b5c4936089b990f0496efe65a961b97712cf261a1"
+      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/20261229-165229-volstate.edu_manifest.yaml",
+      "size_bytes": 108047,
+      "sha256": "946936b824af7a33c3eadcc91c54fdbade4498c2fa690208c142bf53f69c643b"
     },
     {
-      "path": "docs/reports/2026-12-29_16-50-36-317_princegeorge.ca/20261229-165036-princegeorge.ca_report.csv",
-      "size_bytes": 155693,
-      "sha256": "e4cbcc33b0cd3629b5fc98b91c09eabea9898754e900ff4854e830a23883f5a2"
+      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/20261229-165229-volstate.edu_report.csv",
+      "size_bytes": 5084,
+      "sha256": "ca3e34f360ec0d8e5d0b44a14512e6d9cd231a6ed9f42ce49dd0cd073abf1dee"
     },
     {
-      "path": "docs/reports/2026-12-29_16-50-36-317_princegeorge.ca/20261229-165036-princegeorge.ca_report.json",
-      "size_bytes": 4707272,
-      "sha256": "95d199cd6aa75b5b81d86aaef98e2e27e9acf7b7291b7e282d6fab50ce5cd78c"
+      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/20261229-165229-volstate.edu_report.json",
+      "size_bytes": 110097,
+      "sha256": "522cef880e28a78c164e7f54115be49454b5316a11af031c36446e93764a68bf"
     },
     {
-      "path": "docs/reports/2026-12-29_16-50-36-317_princegeorge.ca/20261229-165036-princegeorge.ca_report_structured.json",
-      "size_bytes": 3813076,
-      "sha256": "687392eb26bfe3e3c7ebd0ba0ae26f2603bc1eb3fd9caa4f72c86f96d8e80668"
+      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/20261229-165229-volstate.edu_report_structured.json",
+      "size_bytes": 94023,
+      "sha256": "21aaa0ad389d18c061ba19b8a542d2f926e0c109044f856eeaa43cab11877533"
     },
     {
-      "path": "docs/reports/2026-12-29_16-50-36-317_princegeorge.ca/crawled_urls.csv",
-      "size_bytes": 31598,
-      "sha256": "a693248db2b464c8f6f21345f024a5ee095976fda16a0bbc34603e745386357f"
+      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/crawled_urls.csv",
+      "size_bytes": 17,
+      "sha256": "614d1dc87518be68d409df8641462b4c6e9f24296d1bd72dd149b14737f7ae37"
     },
     {
-      "path": "docs/reports/2026-12-29_16-50-36-317_princegeorge.ca/manifest.yaml",
-      "size_bytes": 4443343,
-      "sha256": "d824b40dcd3971800e841f5b5c4936089b990f0496efe65a961b97712cf261a1"
+      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/manifest.yaml",
+      "size_bytes": 108047,
+      "sha256": "946936b824af7a33c3eadcc91c54fdbade4498c2fa690208c142bf53f69c643b"
     },
     {
-      "path": "docs/reports/2026-12-29_16-50-36-317_princegeorge.ca/report.csv",
-      "size_bytes": 155693,
-      "sha256": "e4cbcc33b0cd3629b5fc98b91c09eabea9898754e900ff4854e830a23883f5a2"
+      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/report.csv",
+      "size_bytes": 5084,
+      "sha256": "ca3e34f360ec0d8e5d0b44a14512e6d9cd231a6ed9f42ce49dd0cd073abf1dee"
     },
     {
-      "path": "docs/reports/2026-12-29_16-50-36-317_princegeorge.ca/report.json",
-      "size_bytes": 4707272,
-      "sha256": "95d199cd6aa75b5b81d86aaef98e2e27e9acf7b7291b7e282d6fab50ce5cd78c"
+      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/report.json",
+      "size_bytes": 110097,
+      "sha256": "522cef880e28a78c164e7f54115be49454b5316a11af031c36446e93764a68bf"
     },
     {
-      "path": "docs/reports/2026-12-29_16-50-36-317_princegeorge.ca/report_structured.json",
-      "size_bytes": 3813076,
-      "sha256": "687392eb26bfe3e3c7ebd0ba0ae26f2603bc1eb3fd9caa4f72c86f96d8e80668"
+      "path": "docs/reports/2026-12-29_16-52-29-214_volstate.edu/report_structured.json",
+      "size_bytes": 94023,
+      "sha256": "21aaa0ad389d18c061ba19b8a542d2f926e0c109044f856eeaa43cab11877533"
     },
     {
       "path": "reports/report.csv",
-      "size_bytes": 10875358,
-      "sha256": "dbf57b32410bef046629d3190d7d05bef1e9142a52710edab24f84b4209b47c0"
+      "size_bytes": 10740354,
+      "sha256": "d6937b42270c25b3da3fbfe52719f3a981b2dab7b761aa9a07e8dc2e711dc0b1"
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 62949790,
-      "sha256": "982a387f0c7f5034c4d6c942d9aa4a43021c0cbb1f125da576f8c56c7fb170e9"
+      "size_bytes": 62949774,
+      "sha256": "f89cbaed257d4a3ead551f53ce9e3d4f856e17313d4f8cac63a73b2c233e4884"
     },
     {
       "path": "reports/report.md",
       "size_bytes": 6039568,
-      "sha256": "ce58a68a435db5a954b50ddf49c05d77961aceac517ed617aa614d9f79209be2"
+      "sha256": "678b1d53a7e82e8ade4cb032d0051503010b37e921d285df403b800f1b05d694"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 85526631,
-      "sha256": "c5a9309dd7c8c9c2ee2a1bf8892daa647809b519feaa5ee3668fc2ee4b63f918"
+      "size_bytes": 85526615,
+      "sha256": "99081a0d8efca064fb62c3cbbfbad6c3cdcad96c8f42838903e35ace9857dc4f"
     }
   ],
   "file_count": 17,
-  "total_bytes": 260485629
+  "total_bytes": 229184476
 }

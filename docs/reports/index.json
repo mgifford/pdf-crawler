@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-29T16:52:29.214372+00:00",
+    "site": "volstate.edu",
+    "crawl_url": "https://www.volstate.edu/about-us",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52567202021",
+    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/245",
+    "archive_file": "2026-12-29_16-52-29-214_volstate.edu.html",
+    "total": 10,
+    "analysed": 8,
+    "accessible": 6,
+    "analysis_engines": [
+      "original"
+    ],
+    "verapdf": false,
+    "vp_checked_files": 0,
+    "vp_pass_files": 0,
+    "vp_fail_files": 0,
+    "vp_error_files": 0,
+    "scan_id": "issue-245-crawl-52554073732",
+    "schema_version": 2,
+    "coverage": {
+      "unique_pdf_urls": 2,
+      "unique_content_identities": 2,
+      "content_identity_unknown": 0,
+      "planned_evaluations": 2,
+      "completed_evaluations": 0,
+      "reused_evaluations": 0,
+      "pending_evaluations": 0,
+      "retryable_errors": 0,
+      "terminal_errors": 2,
+      "excluded_evaluations": 0,
+      "missing_from_manifest": 0,
+      "evaluated": 0,
+      "not_evaluated": 2,
+      "coverage_ratio": 0.0
+    }
+  },
+  {
     "date": "2026-12-29T16:50:36.317762+00:00",
     "site": "princegeorge.ca",
     "crawl_url": "https://www.princegeorge.ca/",
@@ -72,43 +109,6 @@
       "evaluated": 574,
       "not_evaluated": 223,
       "coverage_ratio": 0.7202
-    }
-  },
-  {
-    "date": "2026-12-29T16:45:18.242661+00:00",
-    "site": "volstate.edu",
-    "crawl_url": "https://www.volstate.edu/about-us",
-    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52566108774",
-    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/245",
-    "archive_file": "2026-12-29_16-45-18-242_volstate.edu.html",
-    "total": 10,
-    "analysed": 8,
-    "accessible": 6,
-    "analysis_engines": [
-      "original"
-    ],
-    "verapdf": false,
-    "vp_checked_files": 0,
-    "vp_pass_files": 0,
-    "vp_fail_files": 0,
-    "vp_error_files": 0,
-    "scan_id": "issue-245-crawl-52554073732",
-    "schema_version": 2,
-    "coverage": {
-      "unique_pdf_urls": 2,
-      "unique_content_identities": 2,
-      "content_identity_unknown": 0,
-      "planned_evaluations": 2,
-      "completed_evaluations": 0,
-      "reused_evaluations": 0,
-      "pending_evaluations": 0,
-      "retryable_errors": 0,
-      "terminal_errors": 2,
-      "excluded_evaluations": 0,
-      "missing_from_manifest": 0,
-      "evaluated": 0,
-      "not_evaluated": 2,
-      "coverage_ratio": 0.0
     }
   },
   {
