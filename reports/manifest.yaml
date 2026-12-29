@@ -286614,6 +286614,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 567704
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: 2023-16149.pdf
 - url: https://www.access-board.gov/files/aba/guides/ABA-Standards-Guide_Chapters1-5.pdf
   md5: a903a2a64e2f8840fcfe9605b89bfaa0
   filename: ABA-Standards-Guide_Chapters1-5.pdf
@@ -286622,6 +286630,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 13209490
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ABA-Standards-Guide_Chapters1-5.pdf
 - url: https://www.access-board.gov/files/aba/ABAstandards.pdf
   md5: 867e17f60d0235efd5ee394f454fb89d
   filename: ABAstandards.pdf
@@ -286630,6 +286646,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 3233906
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ABAstandards.pdf
 - url: https://www.access-board.gov/files/ada/guides/ADA-Standards-Guide_Chapters1-5.pdf
   md5: ef87afc93d2f5e62498a9644429402c8
   filename: ADA-Standards-Guide_Chapters1-5.pdf
@@ -286638,6 +286662,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 14311096
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ADA-Standards-Guide_Chapters1-5.pdf
 - url: https://www.access-board.gov/files/ada/ADA-Standards.pdf
   md5: bb662396c1520755d87d77502740cc62
   filename: ADA-Standards.pdf
@@ -286646,6 +286678,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 3953645
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ADA-Standards.pdf
 - url: https://www.access-board.gov/files/ada/ADA-Standards_ES.pdf
   md5: 2004242a987948051e16e2f1f8b020aa
   filename: ADA-Standards_ES.pdf
@@ -286654,6 +286694,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 6139526
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ADA-Standards_ES.pdf
 - url: https://www.access-board.gov/files/ada/ADAdotstandards.pdf
   md5: 2bbf59d29cbb203dc887558c3a904177
   filename: ADAdotstandards.pdf
@@ -286662,6 +286710,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2918852
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ADAdotstandards.pdf
 - url: https://www.access-board.gov/files/research/APS-common-problems.pdf
   md5: f997fe2eadca7f7d8d7e9ebf582e575c
   filename: APS-common-problems.pdf
@@ -286670,6 +286726,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1086286
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: APS-common-problems.pdf
 - url: https://www.access-board.gov/files/mde/Best-Practices-for-the-Design-of-Accessible-COVID-19-Home-Tests-June-2023.pdf
   md5: 4eaf0c4edd7404103307b06b4fdca36f
   filename: Best-Practices-for-the-Design-of-Accessible-COVID-19-Home-Tests-June-2023.pdf
@@ -286678,6 +286742,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 10160037
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: Best-Practices-for-the-Design-of-Accessible-COVID-19-Home-Tests-June-2023.pdf
 - url: https://www.access-board.gov/files/mde/BestPracticesWebinar_2023-02-28_Outline.pdf
   md5: e9903539f4d1e1e66f0f09af0f35f8db
   filename: BestPracticesWebinar_2023-02-28_Outline.pdf
@@ -286686,6 +286758,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1096392
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: BestPracticesWebinar_2023-02-28_Outline.pdf
 - url: https://www.access-board.gov/files/ada/IBCcomparison.pdf
   md5: a08c7cbc53698dcd96e720d91077aebf
   filename: IBCcomparison.pdf
@@ -286694,6 +286774,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2471376
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: IBCcomparison.pdf
 - url: https://www.access-board.gov/files/research/IEQ-Report.pdf
   md5: 57654c2e21f1778ad15955b6160815f1
   filename: IEQ-Report.pdf
@@ -286702,6 +286790,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 898440
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: IEQ-Report.pdf
 - url: https://www.access-board.gov/files/aba/guides/ISA-guidance.pdf
   md5: d031ed3d614f107d4234a09e40f4bb7e
   filename: ISA-guidance-0.pdf
@@ -286710,6 +286806,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 532509
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ISA-guidance.pdf
 - url: https://www.access-board.gov/files/ada/guides/ISA-guidance.pdf
   md5: d031ed3d614f107d4234a09e40f4bb7e
   filename: ISA-guidance.pdf
@@ -286718,6 +286822,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 532509
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ISA-guidance.pdf
 - url: https://www.access-board.gov/files/prowag/PROW-SUP-SNPRM-2013.pdf
   md5: ed2dc89d291086867342679448ed3268
   filename: PROW-SUP-SNPRM-2013.pdf
@@ -286726,6 +286838,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 3465552
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: PROW-SUP-SNPRM-2013.pdf
 - url: https://www.access-board.gov/files/Performance_and_Accountability_Report_FY_2019.pdf
   md5: 74ab4f109bb366df0734226004caf1f0
   filename: Performance_and_Accountability_Report_FY_2019.pdf
@@ -286734,6 +286854,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 799345
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: Performance_and_Accountability_Report_FY_2019.pdf
 - url: https://www.access-board.gov/files/presentations/USAB_2021-01-13_Accessible_Virtual_Meetings.pdf
   md5: bef6cea4cd4285ad8cfcf00065bbbd43
   filename: USAB_2021-01-13_Accessible_Virtual_Meetings.pdf
@@ -286742,6 +286870,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2684755
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: USAB_2021-01-13_Accessible_Virtual_Meetings.pdf
 - url: https://www.access-board.gov/files/aba/guides/aba-guide-about.pdf
   md5: e907e0bae72fad587a32e795cd58a652
   filename: aba-guide-about.pdf
@@ -286750,6 +286886,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 214621
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: aba-guide-about.pdf
 - url: https://www.access-board.gov/files/aba/guides/accessible-routes-ABA.pdf
   md5: 01b85a0cebaaa0bfb477caf8c5102efa
   filename: accessible-routes-ABA.pdf
@@ -286758,6 +286902,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1563228
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: accessible-routes-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/accessible-routes.pdf
   md5: 285f477cd7bc84c29d608d7c18276e53
   filename: accessible-routes.pdf
@@ -286766,6 +286918,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1816537
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: accessible-routes.pdf
 - url: https://www.access-board.gov/files/ada/guides/ada-guide-about.pdf
   md5: e28fb2e92cdaa3f08199c89e547593b5
   filename: ada-guide-about.pdf
@@ -286774,6 +286934,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 149684
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ada-guide-about.pdf
 - url: https://www.access-board.gov/files/ada/adaag-2002.pdf
   md5: 157d69dc4e566bf43ee342b7032b3c40
   filename: adaag-2002.pdf
@@ -286782,6 +286950,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2060471
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: adaag-2002.pdf
 - url: https://www.access-board.gov/files/aba/guides/alterations-ABA.pdf
   md5: 9fdaf65d209797e7ea7fe1abd7f01f8d
   filename: alterations-ABA.pdf
@@ -286790,6 +286966,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1320338
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: alterations-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/alterations.pdf
   md5: 0b9a84810bed980abbc3374215281713
   filename: alterations.pdf
@@ -286798,6 +286982,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 833821
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: alterations.pdf
 - url: https://www.access-board.gov/files/aba/guides/amoe-ABA.pdf
   md5: f1f41a52346a49a2ffeacc5bca29d7cc
   filename: amoe-ABA.pdf
@@ -286806,6 +286998,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1750806
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: amoe-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/amoe.pdf
   md5: 1380c1754b4e39c7680d1107340e0ae5
   filename: amoe.pdf
@@ -286814,6 +287014,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1749892
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: amoe.pdf
 - url: https://www.access-board.gov/files/ada/guides/amusement.pdf
   md5: dba53c8674b197c5a7b9d2af6a6d7e23
   filename: amusement.pdf
@@ -286822,6 +287030,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1558408
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: amusement.pdf
 - url: https://www.access-board.gov/files/research/aps-interface.pdf
   md5: ac07ecf1a3c543b96d85ee86d2a09848
   filename: aps-interface.pdf
@@ -286830,6 +287046,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2359235
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: aps-interface.pdf
 - url: https://www.access-board.gov/files/research/assistive-listening-systems.pdf
   md5: 6c918b0899a3a41b9c0089772f1a72d6
   filename: assistive-listening-systems.pdf
@@ -286838,6 +287062,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1144817
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: assistive-listening-systems.pdf
 - url: https://www.access-board.gov/files/vehicles/guides/b-buses-vans.pdf
   md5: 0978f0f446a28fb397df9ecbed39d038
   filename: b-buses-vans.pdf
@@ -286846,6 +287078,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 274542
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: b-buses-vans.pdf
 - url: https://www.access-board.gov/files/aba/guides/bathrooms-ABA.pdf
   md5: 457cf24891f2153f0db2f141d2e862c6
   filename: bathrooms-ABA.pdf
@@ -286854,6 +287094,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 11017977
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: bathrooms-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/bathrooms.pdf
   md5: 44e8150ff41f838303d9ac41a3b57fcc
   filename: bathrooms.pdf
@@ -286862,6 +287110,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 11043689
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: bathrooms.pdf
 - url: https://www.access-board.gov/files/aba/guides/outdoor/beach_route_exemption_notice.pdf
   md5: 6bb571511bdfb61b9a08ec7cb331aa05
   filename: beach_route_exemption_notice.pdf
@@ -286870,6 +287126,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 54379
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: beach_route_exemption_notice.pdf
 - url: https://www.access-board.gov/files/ada/guides/boating.pdf
   md5: 451dcded54e2ec101306ea3b42eabc10
   filename: boating.pdf
@@ -286878,6 +287142,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2196172
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: boating.pdf
 - url: https://www.access-board.gov/files/vehicles/update-buses-vans/bus_rule_fria.pdf
   md5: 085f6712ba8e9176de1ae7cc9fb4bd2d
   filename: bus_rule_fria.pdf
@@ -286886,6 +287158,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2508063
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: bus_rule_fria.pdf
 - url: https://www.access-board.gov/files/vehicles/guides/c-rapid-rail.pdf
   md5: 3096d82560d7452d92be62c0a40f2693
   filename: c-rapid-rail.pdf
@@ -286894,6 +287174,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1175411
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: c-rapid-rail.pdf
 - url: https://www.access-board.gov/files/advisory-committee-reports/caac-report.pdf
   md5: 1fbc91e6b050b3953f898b652b3ddea3
   filename: caac-report.pdf
@@ -286902,6 +287190,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 3960108
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: caac-report.pdf
 - url: https://www.access-board.gov/files/ada/federal-register/childrens-elements.pdf
   md5: 6897520f8d5a8c63a304a746d28fd402
   filename: childrens-elements.pdf
@@ -286910,6 +287206,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1741839
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: childrens-elements.pdf
 - url: https://www.access-board.gov/files/aba/guides/clear-floor-space-ABA.pdf
   md5: d1d780729972edd47d4fdca8b38b56f5
   filename: clear-floor-space-ABA.pdf
@@ -286918,6 +287222,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1088293
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: clear-floor-space-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/clear-floor-space.pdf
   md5: ef415d4b5b6c86d6d11a86035bdc3580
   filename: clear-floor-space.pdf
@@ -286926,6 +287238,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1089093
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: clear-floor-space.pdf
 - url: https://www.access-board.gov/files/vehicles/guides/d-light-rail.pdf
   md5: 231c39bfba210e86c1a41be6d15841d9
   filename: d-light-rail.pdf
@@ -286934,6 +287254,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1792372
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: d-light-rail.pdf
 - url: https://www.access-board.gov/files/aba/dod_memo_aba.pdf
   md5: 69c5ae4e81a5ebd10991923cca9e4f93
   filename: dod_memo_aba.pdf
@@ -286942,6 +287270,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 318033
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: dod_memo_aba.pdf
 - url: https://www.access-board.gov/files/aba/dod_memo_aba_2008-10-31.pdf
   md5: 2fc8f6ba834dbb5e5ed7f1e776b2088f
   filename: dod_memo_aba_2008-10-31.pdf
@@ -286950,6 +287286,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 65738
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: dod_memo_aba_2008-10-31.pdf
 - url: https://www.access-board.gov/files/aba/guides/drinking-fountains-ABA.pdf
   md5: a523dac7a118fa5b3a884d8734945351
   filename: drinking-fountains-ABA.pdf
@@ -286958,6 +287302,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 6253416
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: drinking-fountains-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/drinking-fountains.pdf
   md5: b4b66cbaea81e5330c0e0e71c44699dd
   filename: drinking-fountains.pdf
@@ -286966,6 +287318,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 6252056
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: drinking-fountains.pdf
 - url: https://www.access-board.gov/files/research/dw-visual-detection.pdf
   md5: 7f65365d73a57f2aff819297cd2e6bbe
   filename: dw-visual-detection.pdf
@@ -286974,6 +287334,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1101921
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: dw-visual-detection.pdf
 - url: https://www.access-board.gov/files/vehicles/guides/e-commuter-rail.pdf
   md5: 4f858981a319c9d1e51a175dccfae0bd
   filename: e-commuter-rail.pdf
@@ -286982,6 +287350,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1977725
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: e-commuter-rail.pdf
 - url: https://www.access-board.gov/files/aba/guides/elevators-ABA.pdf
   md5: a2bf560de1216ca68345a64a25da4349
   filename: elevators-ABA.pdf
@@ -286990,6 +287366,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1635746
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: elevators-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/elevators.pdf
   md5: 0f260995220c9b5c69aa394f706eb4ee
   filename: elevators.pdf
@@ -286998,6 +287382,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1636462
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: elevators.pdf
 - url: https://www.access-board.gov/files/aba/guides/entrances-ABA.pdf
   md5: 97d6a79adf8f00ab28e743b009cf4023
   filename: entrances-ABA.pdf
@@ -287006,6 +287398,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2281307
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: entrances-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/entrances.pdf
   md5: 76002dee8d29852268bbb1a8562216f2
   filename: entrances.pdf
@@ -287014,6 +287414,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2283956
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: entrances.pdf
 - url: https://www.access-board.gov/files/research/ewf-2003.pdf
   md5: b2d77e44cd8d79957f1dc330bcb06d1a
   filename: ewf-2003.pdf
@@ -287022,6 +287430,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 940931
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ewf-2003.pdf
 - url: https://www.access-board.gov/files/research/ewf-2004.pdf
   md5: 5045ea850bc8fc4a9aab73d2316b1f3b
   filename: ewf-2004.pdf
@@ -287030,6 +287446,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1399835
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ewf-2004.pdf
 - url: https://www.access-board.gov/files/research/ewf-trails.pdf
   md5: fddf250b740c00235a596816653a7e63
   filename: ewf-trails.pdf
@@ -287038,6 +287462,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1164321
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ewf-trails.pdf
 - url: https://www.access-board.gov/files/research/exterior-surfaces.pdf
   md5: 1b06a1964fd9a32049deddcecfd94ea1
   filename: exterior-surfaces.pdf
@@ -287046,6 +287478,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 197852
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: exterior-surfaces.pdf
 - url: https://www.access-board.gov/files/vehicles/guides/f-inner-city-rail.pdf
   md5: e2f8358bf0b3cb005196b662df32a199
   filename: f-inner-city-rail.pdf
@@ -287054,6 +287494,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2002067
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: f-inner-city-rail.pdf
 - url: https://www.access-board.gov/files/ada/guides/fishing.pdf
   md5: a8cc89c2fd1faeb54029b70df65c348e
   filename: fishing.pdf
@@ -287062,6 +287510,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 595623
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: fishing.pdf
 - url: https://www.access-board.gov/files/vehicles/guides/g-over-the-road-buses.pdf
   md5: 43d7f35fd8d8b2dfe6740dd261e5a076
   filename: g-over-the-road-buses.pdf
@@ -287070,6 +287526,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1522642
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: g-over-the-road-buses.pdf
 - url: https://www.access-board.gov/files/ada/guides/golf.pdf
   md5: 095b61423be7648efe4cf91aec8e9741
   filename: golf.pdf
@@ -287078,6 +287542,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 857220
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: golf.pdf
 - url: https://www.access-board.gov/files/vehicles/guides/h-automated-guideway-transit-systems.pdf
   md5: 4eedd607617feb716a25ee1ac6096bed
   filename: h-automated-guideway-transit-systems.pdf
@@ -287086,6 +287558,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1003473
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: h-automated-guideway-transit-systems.pdf
 - url: https://www.access-board.gov/files/vehicles/guides/h-high-speed-rail.pdf
   md5: 8162195d4e248564b28871345dfce07a
   filename: h-high-speed-rail.pdf
@@ -287094,6 +287574,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1656756
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: h-high-speed-rail.pdf
 - url: https://www.access-board.gov/files/vehicles/guides/h-trams.pdf
   md5: 1b42c1e93a7d66c48ba386473d79f80e
   filename: h-trams.pdf
@@ -287102,6 +287590,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2048991
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: h-trams.pdf
 - url: https://www.access-board.gov/files/ict/ict-final-rule.pdf
   md5: e0b9b197c52f3649301d8bc7da27ff7f
   filename: ict-final-rule.pdf
@@ -287110,6 +287606,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 382969
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ict-final-rule.pdf
 - url: https://www.access-board.gov/files/aba/guides/lavs-sinks.pdf
   md5: 3dcb79a556b77286e1ff93bd45036efb
   filename: lavs-sinks-0.pdf
@@ -287118,6 +287622,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 17395955
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: lavs-sinks.pdf
 - url: https://www.access-board.gov/files/ada/guides/lavs-sinks.pdf
   md5: b61f11082751dc0bd3d306befaec72b4
   filename: lavs-sinks.pdf
@@ -287126,6 +287638,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 17395229
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: lavs-sinks.pdf
 - url: https://www.access-board.gov/files/mde/mde-assessment.pdf
   md5: 04d1853679b335db1b32cb2a4481923d
   filename: mde-assessment.pdf
@@ -287134,6 +287654,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 955229
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: mde-assessment.pdf
 - url: https://www.access-board.gov/files/mde/mde-rule.pdf
   md5: a4d15083cc914e6ccc9ba5e01533e9f1
   filename: mde-rule.pdf
@@ -287142,6 +287670,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 464236
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: mde-rule.pdf
 - url: https://www.access-board.gov/files/ada/guides/minigolf.pdf
   md5: e186754fae3c6586a6d80cc61b04a4a5
   filename: minigolf.pdf
@@ -287150,6 +287686,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1521447
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: minigolf.pdf
 - url: https://www.access-board.gov/files/aba/guides/new-construction-ABA.pdf
   md5: cafcc505bb1f7bdff9f612c92686177f
   filename: new-construction-ABA.pdf
@@ -287158,6 +287702,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1074280
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: new-construction-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/new-construction.pdf
   md5: 35d310cb31d415d161895a8392828b58
   filename: new-construction.pdf
@@ -287166,6 +287718,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2448937
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: new-construction.pdf
 - url: https://www.access-board.gov/files/aba/guides/operable-parts-ABA.pdf
   md5: dafe766e2986c26f19de7df4925241ff
   filename: operable-parts-ABA.pdf
@@ -287174,6 +287734,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 960620
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: operable-parts-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/operable-parts.pdf
   md5: 5e5b46305bc8a5b9de4c808648da105b
   filename: operable-parts.pdf
@@ -287182,6 +287750,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 961425
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: operable-parts.pdf
 - url: https://www.access-board.gov/files/aba/guides/outdoor-guide.pdf
   md5: f9e4f8e3c302df2318ba8fe68b7616b1
   filename: outdoor-guide-0.pdf
@@ -287190,6 +287766,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 7282662
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: outdoor-guide.pdf
 - url: https://www.access-board.gov/files/aba/guides/outdoor/outdoor-guide.pdf
   md5: f9e4f8e3c302df2318ba8fe68b7616b1
   filename: outdoor-guide.pdf
@@ -287198,6 +287782,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 7282662
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: outdoor-guide.pdf
 - url: https://www.access-board.gov/files/par-fy2020.pdf
   md5: e0088dda01d242b1d190b211f4d030b3
   filename: par-fy2020.pdf
@@ -287206,6 +287798,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1046764
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: par-fy2020.pdf
 - url: https://www.access-board.gov/files/aba/guides/parking-ABA.pdf
   md5: 70d3ef76988c576ff99873822bfaffe4
   filename: parking-ABA.pdf
@@ -287214,6 +287814,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1573725
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: parking-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/parking.pdf
   md5: 066d37e292582d4397cf8cc1d66773bc
   filename: parking.pdf
@@ -287222,6 +287830,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1512705
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: parking.pdf
 - url: https://www.access-board.gov/files/research/passenger-vessels-weathertight-doors.pdf
   md5: 13a0e0da400074feb99c9f119c0be1c9
   filename: passenger-vessels-weathertight-doors.pdf
@@ -287230,6 +287846,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 4851637
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: passenger-vessels-weathertight-doors.pdf
 - url: https://www.access-board.gov/files/prowag/planning-and-design-for-alterations.pdf
   md5: 256b91048a7ef2db6ece9409b58abcae
   filename: planning-and-design-for-alterations.pdf
@@ -287238,6 +287862,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2385379
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: planning-and-design-for-alterations.pdf
 - url: https://www.access-board.gov/files/ada/guides/play-areas.pdf
   md5: 30b1eec4826d3f2fdd8300d83e014b06
   filename: play-areas.pdf
@@ -287246,6 +287878,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 3685417
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: play-areas.pdf
 - url: https://www.access-board.gov/files/ada/guides/play-surfaces.pdf
   md5: e15e0fad75e486015ed0cb2f18a71354
   filename: play-surfaces.pdf
@@ -287254,6 +287894,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1541892
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: play-surfaces.pdf
 - url: https://www.access-board.gov/files/aba/guides/plz-ABA.pdf
   md5: fb4dab8bd90fa3f0996c6dac24687285
   filename: plz-ABA.pdf
@@ -287262,6 +287910,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 527742
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: plz-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/plz.pdf
   md5: be06d47bb31b22cf5e5b191f59594849
   filename: plz.pdf
@@ -287270,6 +287926,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 527558
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: plz.pdf
 - url: https://www.access-board.gov/files/ada/guides/pools.pdf
   md5: 81b29f88faaf6447b4953b8b4c886526
   filename: pools.pdf
@@ -287278,6 +287942,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2150875
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: pools.pdf
 - url: https://www.access-board.gov/files/research/poolsreport.pdf
   md5: 4222b91bc5102b98f682e20a19273906
   filename: poolsreport.pdf
@@ -287286,6 +287958,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 555328
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: poolsreport.pdf
 - url: https://www.access-board.gov/files/aba/guides/protruding-objects-ABA.pdf
   md5: 6873acc801db2e28789764c51f22ba56
   filename: protruding-objects-ABA.pdf
@@ -287294,6 +287974,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 705821
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: protruding-objects-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/protruding-objects.pdf
   md5: 269af59602e4c7f99adbc74a1dd244fd
   filename: protruding-objects.pdf
@@ -287302,6 +287990,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 706635
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: protruding-objects.pdf
 - url: https://www.access-board.gov/files/advisory-committee-reports/prow-report.pdf
   md5: 45451fde1f3291d62f8bece24c9f4d60
   filename: prow-report.pdf
@@ -287310,6 +288006,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2474273
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: prow-report.pdf
 - url: https://www.access-board.gov/files/mde/radx-bp.pdf
   md5: 9e2430850e1b8f480ed68f94d7636740
   filename: radx-bp.pdf
@@ -287318,6 +288022,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 9321970
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: radx-bp.pdf
 - url: https://www.access-board.gov/files/mde/radx-webinar.pdf
   md5: eef5c37de58c00f98f0098b107366806
   filename: radx-webinar.pdf
@@ -287326,6 +288038,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1643275
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: radx-webinar.pdf
 - url: https://www.access-board.gov/files/aba/guides/ramps-ABA.pdf
   md5: fe2f3cd1922fe0320a9e4dfc936659d9
   filename: ramps-ABA.pdf
@@ -287334,6 +288054,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2018287
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ramps-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/ramps.pdf
   md5: 5fc923c2219a2e3a82b563a2aaec31a0
   filename: ramps.pdf
@@ -287342,6 +288070,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2079102
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ramps.pdf
 - url: https://www.access-board.gov/files/advisory-committee-reports/rvaac-report.pdf
   md5: ce0222dd0131d60f41cec6e080197c5f
   filename: rvaac-report.pdf
@@ -287350,6 +288086,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1141412
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: rvaac-report.pdf
 - url: https://www.access-board.gov/files/aba/guides/saunas-ABA.pdf
   md5: 57c0e28103ab0a01e86d09c4e467187f
   filename: saunas-ABA.pdf
@@ -287358,6 +288102,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 10266792
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: saunas-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/saunas-ADA.pdf
   md5: 2aa78e51f4a1b1f263adb3b8d419c462
   filename: saunas-ADA.pdf
@@ -287366,6 +288118,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 10213662
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: saunas-ADA.pdf
 - url: https://www.access-board.gov/files/aba/guides/signs-ABA.pdf
   md5: 96aa21b633f78593a7237d924824447d
   filename: signs-ABA.pdf
@@ -287374,6 +288134,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 8343702
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: signs-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/signs-ADA.pdf
   md5: bb6cbf6d33083dbf62c790fbb613326a
   filename: signs-ADA.pdf
@@ -287382,6 +288150,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 8289343
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: signs-ADA.pdf
 - url: https://www.access-board.gov/files/ada/guides/sports.pdf
   md5: c4c6cfb5a7ef6f52c97d4a6d5783f319
   filename: sports.pdf
@@ -287390,6 +288166,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2113982
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: sports.pdf
 - url: https://www.access-board.gov/files/aba/guides/stairs-ABA.pdf
   md5: 9203d178e6273ab99f115631650cd9c0
   filename: stairs-ABA.pdf
@@ -287398,6 +288182,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 753412
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: stairs-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/stairs.pdf
   md5: b4321159ebb730f8fc7f12343a416eb0
   filename: stairs.pdf
@@ -287406,6 +288198,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 749667
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: stairs.pdf
 - url: https://www.access-board.gov/files/ada/federal-register/state-local-rule.pdf
   md5: b5d24c19508212ce73be9149a996cdb1
   filename: state-local-rule.pdf
@@ -287414,6 +288214,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 4327819
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: state-local-rule.pdf
 - url: https://www.access-board.gov/files/aba/guides/surfaces-ABA.pdf
   md5: b420895767f0eb42eb9ba7a84bc3e24c
   filename: surfaces-ABA.pdf
@@ -287422,6 +288230,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 846168
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: surfaces-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/surfaces.pdf
   md5: ab9674a7e5d6346851b9a75b8bfd3bdc
   filename: surfaces.pdf
@@ -287430,6 +288246,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 846533
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: surfaces.pdf
 - url: https://www.access-board.gov/files/aba/guides/toilet-rooms-ABA.pdf
   md5: 540bf8ff0de95dbf7bc113e929e1d625
   filename: toilet-rooms-ABA.pdf
@@ -287438,6 +288262,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 6660260
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: toilet-rooms-ABA.pdf
 - url: https://www.access-board.gov/files/ada/guides/toilet-rooms.pdf
   md5: c7c6d8a454369f4e3191fe5fd90a9560
   filename: toilet-rooms.pdf
@@ -287446,6 +288278,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 6658807
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: toilet-rooms.pdf
 - url: https://www.access-board.gov/files/aba/guides/outdoor/trail_exemption_notice.pdf
   md5: dbea819193713503ee1e1b36894c9162
   filename: trail_exemption_notice.pdf
@@ -287454,6 +288294,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 119866
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: trail_exemption_notice.pdf
 - url: https://www.access-board.gov/files/research/trb-final-report-sept2021.pdf
   md5: a3ad91cdbf195b1367f47991cef55c32
   filename: trb-final-report-sept2021.pdf
@@ -287462,6 +288310,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 5968040
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: trb-final-report-sept2021.pdf
 - url: https://www.access-board.gov/files/ufas/ufas.pdf
   md5: ca8940ba3093684aed5eb9e1bdc4d05f
   filename: ufas.pdf
@@ -287470,14 +288326,31 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 4555109
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: ufas.pdf
 - url: https://www.access-board.gov/files/usab-anti-harassment-policy.pdf
-  md5: a5a9dad9fdf3d3335e240b3511e25755
+  md5: 9f039c4b3b169436af2874118134a876
   filename: usab-anti-harassment-policy.pdf
   site: access-board.gov
-  crawled_at: '2026-03-20T16:07:26.431229+00:00'
+  crawled_at: '2026-12-29T16:46:50.885057+00:00'
   status: pending
   report: null
   errors: []
+  file_size_bytes: 479491
+  file_hash: 38c9981d3f4db98623df82b5c94620f8a99e57088be556ca0cf8af1860e4ec22
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-anti-harassment-policy.pdf
 - url: https://www.access-board.gov/files/presentations/usab-av-forum-2021-03-10.pdf
   md5: 4d7269480355234757f1d505cfc70f85
   filename: usab-av-forum-2021-03-10.pdf
@@ -287486,6 +288359,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 4455440
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-av-forum-2021-03-10.pdf
 - url: https://www.access-board.gov/files/presentations/usab-av-forum-2021-03-24.pdf
   md5: d4ce1dc61d73d7ce8347d91d7965b344
   filename: usab-av-forum-2021-03-24.pdf
@@ -287494,6 +288375,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 6374384
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-av-forum-2021-03-24.pdf
 - url: https://www.access-board.gov/files/presentations/usab-av-forum-2021-04-07.pdf
   md5: b94ecd10bd219f270371136ade2af065
   filename: usab-av-forum-2021-04-07.pdf
@@ -287502,6 +288391,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 5592568
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-av-forum-2021-04-07.pdf
 - url: https://www.access-board.gov/files/presentations/usab-av-forum-2021-04-21.pdf
   md5: 19ad903c48c3f8dbb41af13a13449bb1
   filename: usab-av-forum-2021-04-21.pdf
@@ -287510,6 +288407,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 2404334
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-av-forum-2021-04-21.pdf
 - url: https://www.access-board.gov/files/usab-av-forum-summary-report.pdf
   md5: e7a4b07af0a1df8651692d5687085365
   filename: usab-av-forum-summary-report.pdf
@@ -287518,6 +288423,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1258464
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-av-forum-summary-report.pdf
 - url: https://www.access-board.gov/files/presentations/usab-designing-for-inclusion-2021-11-10.pdf
   md5: 808c4b62b4f7ca3f0a0a49929800241c
   filename: usab-designing-for-inclusion-2021-11-10.pdf
@@ -287526,6 +288439,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 5924495
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-designing-for-inclusion-2021-11-10.pdf
 - url: https://www.access-board.gov/files/usab-eeo-complaint-procedures.pdf
   md5: 3c80264ff9858f5dee8fb0e538081006
   filename: usab-eeo-complaint-procedures.pdf
@@ -287534,14 +288455,31 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 484937
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-eeo-complaint-procedures.pdf
 - url: https://www.access-board.gov/files/usab-eeo-statement.pdf
-  md5: e8ee87dd40ee1c2b5d67fd7fbd111298
+  md5: 60171b20eb607952ce055f3a6323ed94
   filename: usab-eeo-statement.pdf
   site: access-board.gov
-  crawled_at: '2026-03-20T16:07:26.487845+00:00'
+  crawled_at: '2026-12-29T16:46:50.935494+00:00'
   status: pending
   report: null
   errors: []
+  file_size_bytes: 155116
+  file_hash: edbdbcfa4960c414cd650565e44d5a98a172ebcc7482414a623a236f899efb5d
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-eeo-statement.pdf
 - url: https://www.access-board.gov/files/usab-evse-guide.pdf
   md5: e5ac81df375b36cd1257301f9f498f1d
   filename: usab-evse-guide-0.pdf
@@ -287550,6 +288488,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 3661030
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-evse-guide.pdf
 - url: https://www.access-board.gov/ta/tad/ev/usab-evse-guide.pdf
   md5: 82be73699bcd7451962c1ee519f1c445
   filename: usab-evse-guide.pdf
@@ -287558,6 +288504,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 3653974
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-evse-guide.pdf
 - url: https://www.access-board.gov/foia/usab-foia-fy2017.pdf
   md5: fe69b7ca53b8847291b39523a83beae3
   filename: usab-foia-fy2017.pdf
@@ -287566,6 +288520,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 779658
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-foia-fy2017.pdf
 - url: https://www.access-board.gov/foia/usab-foia-fy2018.pdf
   md5: 3d5667c45cceeab674676a092a002527
   filename: usab-foia-fy2018.pdf
@@ -287574,6 +288536,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 790166
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-foia-fy2018.pdf
 - url: https://www.access-board.gov/foia/usab-foia-fy2019.pdf
   md5: fd52a208473ae38f6dee2a518055a1ff
   filename: usab-foia-fy2019.pdf
@@ -287582,6 +288552,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 441730
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-foia-fy2019.pdf
 - url: https://www.access-board.gov/foia/usab-foia-fy2020.pdf
   md5: 55911ac9a189d55956ddfbcd2d3bda66
   filename: usab-foia-fy2020.pdf
@@ -287590,6 +288568,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 408523
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-foia-fy2020.pdf
 - url: https://www.access-board.gov/foia/usab-foia-fy2021.pdf
   md5: 2fdfaeab9ec4be88cb44f38ea9339d6b
   filename: usab-foia-fy2021.pdf
@@ -287598,6 +288584,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 428925
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-foia-fy2021.pdf
 - url: https://www.access-board.gov/foia/usab-foia-fy2022.pdf
   md5: 1a9e5909fe15624af4f2ba82f87fa7a5
   filename: usab-foia-fy2022.pdf
@@ -287606,6 +288600,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 752911
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-foia-fy2022.pdf
 - url: https://www.access-board.gov/foia/usab-foia-fy2023.pdf
   md5: c06d78f92bdbcbfb6da47cf7e0e4c801
   filename: usab-foia-fy2023.pdf
@@ -287614,6 +288616,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 463349
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-foia-fy2023.pdf
 - url: https://www.access-board.gov/foia/usab-foia-fy2024.pdf
   md5: 806ab512861bbb0a022b31ae6886c02b
   filename: usab-foia-fy2024.pdf
@@ -287622,6 +288632,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 477552
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-foia-fy2024.pdf
 - url: https://www.access-board.gov/foia/usab-foia-fy2025.pdf
   md5: 93169157a933e75d927a1c3092fd74ec
   filename: usab-foia-fy2025.pdf
@@ -287630,6 +288648,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 475657
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-foia-fy2025.pdf
 - url: https://www.access-board.gov/files/usab-fy-2023-cj.pdf
   md5: 46ced362594b0a55a708031c3259aea8
   filename: usab-fy-2023-cj.pdf
@@ -287638,6 +288664,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 494449
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-fy-2023-cj.pdf
 - url: https://www.access-board.gov/files/usab-fy-2024-cj.pdf
   md5: 42d91577c351a40dc80fb1c0c04398f1
   filename: usab-fy-2024-cj.pdf
@@ -287646,6 +288680,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 534246
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-fy-2024-cj.pdf
 - url: https://www.access-board.gov/files/presentations/usab-healthcare-equity-presentation-2022-01-12.pdf
   md5: 85d6f80102458a1ac9a96c58a8477ed4
   filename: usab-healthcare-equity-presentation-2022-01-12.pdf
@@ -287654,6 +288696,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 4794361
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-healthcare-equity-presentation-2022-01-12.pdf
 - url: https://www.access-board.gov/files/presentations/usab-inclusive-fitness-2021-07-14.pdf
   md5: b7b758d435558b68d01b8305999e4669
   filename: usab-inclusive-fitness-2021-07-14.pdf
@@ -287662,6 +288712,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 7188705
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-inclusive-fitness-2021-07-14.pdf
 - url: https://www.access-board.gov/files/presentations/usab-mde-transfer-info-meeting-2022-05-12.pdf
   md5: 49f2cadc23462a4acea976991f21e864
   filename: usab-mde-transfer-info-meeting-2022-05-12.pdf
@@ -287670,6 +288728,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1335893
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-mde-transfer-info-meeting-2022-05-12.pdf
 - url: https://www.access-board.gov/files/nfa/usab-nfa-report-fy2022.pdf
   md5: 3a2e60be7d504590843f032b922f1521
   filename: usab-nfa-report-fy2022.pdf
@@ -287678,6 +288744,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 358994
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-nfa-report-fy2022.pdf
 - url: https://www.access-board.gov/files/nfa/usab-nfa-report-fy2023.pdf
   md5: cf181b8f8bfc75d8599874a9be42ed3d
   filename: usab-nfa-report-fy2023.pdf
@@ -287686,6 +288760,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 412103
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-nfa-report-fy2023.pdf
 - url: https://www.access-board.gov/files/usab-par-fy2021.pdf
   md5: e05d0ef084416f5c2897ea4a59a83260
   filename: usab-par-fy2021.pdf
@@ -287694,6 +288776,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1278702
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-par-fy2021.pdf
 - url: https://www.access-board.gov/files/usab-par-fy2022.pdf
   md5: cf5747874024af07fc2ab9adafb6b988
   filename: usab-par-fy2022.pdf
@@ -287702,6 +288792,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1072775
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-par-fy2022.pdf
 - url: https://www.access-board.gov/files/usab-par-fy2023.pdf
   md5: 692f913061dd0296404f625717dd6fef
   filename: usab-par-fy2023.pdf
@@ -287710,6 +288808,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1091023
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-par-fy2023.pdf
 - url: https://www.access-board.gov/files/usab-par-fy2024.pdf
   md5: 138a8c45d7dfc638af94a4d7638b829d
   filename: usab-par-fy2024.pdf
@@ -287718,6 +288824,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1144887
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-par-fy2024.pdf
 - url: https://www.access-board.gov/files/usab-pas-policy.pdf
   md5: ca29b7669dd78af53c1501077f045c97
   filename: usab-pas-policy.pdf
@@ -287726,6 +288840,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 312411
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-pas-policy.pdf
 - url: https://www.access-board.gov/files/pia/usab-sm-pia-facebook.pdf
   md5: 05a08ff67b611c72a19acd72163b735d
   filename: usab-sm-pia-facebook.pdf
@@ -287734,6 +288856,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 321423
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-sm-pia-facebook.pdf
 - url: https://www.access-board.gov/files/pia/usab-sm-pia-linkedin.pdf
   md5: 20e426a3bee9d2da8fc7163feeb88bdd
   filename: usab-sm-pia-linkedin.pdf
@@ -287742,6 +288872,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 321607
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-sm-pia-linkedin.pdf
 - url: https://www.access-board.gov/files/pia/usab-sm-pia-twitter.pdf
   md5: bd66f664c58eef3839982ece14286173
   filename: usab-sm-pia-twitter.pdf
@@ -287750,6 +288888,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 268935
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-sm-pia-twitter.pdf
 - url: https://www.access-board.gov/files/pia/usab-sm-pia-youtube.pdf
   md5: 1a1ef6f24a20d4430568f82295d2f1b2
   filename: usab-sm-pia-youtube.pdf
@@ -287758,6 +288904,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 262294
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-sm-pia-youtube.pdf
 - url: https://www.access-board.gov/files/presentations/usab-sstm-presentation-2021-05-19.pdf
   md5: f684dd3b9b30fba1ec26909846613700
   filename: usab-sstm-presentation-2021-05-19.pdf
@@ -287766,6 +288920,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 1805874
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-sstm-presentation-2021-05-19.pdf
 - url: https://www.access-board.gov/files/presentations/usab-trb-public-briefing-2021-09-22.pdf
   md5: 62375d9159bb66c5237dcc8f9cc3339c
   filename: usab-trb-public-briefing-2021-09-22.pdf
@@ -287774,6 +288936,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 492676
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-trb-public-briefing-2021-09-22.pdf
 - url: https://www.access-board.gov/files/aba/guides/using-ABA-standards.pdf
   md5: fd2d438cf3a096573d4ae23c0c770d9d
   filename: using-ABA-standards.pdf
@@ -287782,6 +288952,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 371698
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: using-ABA-standards.pdf
 - url: https://www.access-board.gov/files/ada/guides/using-ADAstandards.pdf
   md5: 0d5db37392153bd2d9aec5e59f3531cc
   filename: using-ADAstandards.pdf
@@ -287790,6 +288968,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 828635
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: using-ADAstandards.pdf
 - url: https://www.access-board.gov/files/vehicles/vehicle-guidelines.pdf
   md5: afab7887477d849c90c5a0f73277d765
   filename: vehicle-guidelines.pdf
@@ -287798,6 +288984,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 318040
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: vehicle-guidelines.pdf
 - url: https://www.access-board.gov/files/aba/guides/washers.pdf
   md5: eb5bd9a26e679b31956d414c2c21ac6a
   filename: washers-0.pdf
@@ -287806,6 +289000,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 5053314
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: washers.pdf
 - url: https://www.access-board.gov/files/ada/guides/washers.pdf
   md5: a7e23b38915b75d268d198f0d6a199c9
   filename: washers.pdf
@@ -287814,6 +289016,14 @@
   status: pending
   report: null
   errors: []
+  file_size_bytes: 5047582
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: washers.pdf
 - url: https://www.dnr.state.mn.us/sites/default/files/assets/mcv/pages/march-2023-thank-you.pdf
   md5: ab5c2677998b0152367de386c3ec83f3
   filename: march-2023-thank-you.pdf
@@ -1313467,3 +1314677,517 @@
       profile_fingerprint: d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d
   notes: Libraries Ireland
   link_text: 'An Rí le Dhá Chluais Asail: ardchéim pdf'
+- url: https://www.govinfo.gov/content/pkg/FR-2003-01-22/pdf/03-1101.pdf
+  md5: 8b72d68c6c06df7db75b65c3de3a2cda
+  file_hash: c2d53f55fb14f5dc4cf6dbb54eb1817402ec3fad5da986abc73df0dbbce84cad
+  file_size_bytes: 169571
+  filename: 03-1101.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.162059+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: Original SORN
+- url: https://www.govinfo.gov/content/pkg/FR-2003-05-08/pdf/03-11416.pdf
+  md5: 9710c7dabedae1e5c8051c40d983259d
+  file_hash: d03f7946373920227f362698fa4ff411dfbf36c65654d77b676a8673a9f462f1
+  file_size_bytes: 129561
+  filename: 03-11416.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.168072+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: 'Correction #1'
+- url: https://www.govinfo.gov/content/pkg/FR-2005-03-24/pdf/05-5823.pdf
+  md5: a540b14820d8334ad858db3e19041d8f
+  file_hash: 9d0ad952bd7ab5ff277bf1d1125ac54cf88ca3c5bfec73f7e8a28a464368ef18
+  file_size_bytes: 154095
+  filename: 05-5823.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.173940+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: EPA/GOVT-2 Federal Docket Management System (FDMS)
+- url: https://www.govinfo.gov/content/pkg/FR-2006-06-19/pdf/06-5459.pdf
+  md5: c8186b74be5cda2327f11128b284de08
+  file_hash: 779191bf6bc785c9cb615a6658b80b481dbab72b7d75684b1d597a1ac23638e5
+  file_size_bytes: 221873
+  filename: 06-5459.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.179676+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: OPM/GOVT-2 Employee Performance File System Records
+- url: https://www.govinfo.gov/content/pkg/FR-2010-06-21/pdf/2010-14838.pdf
+  md5: 92d6a72a32d2ed903355d21cb4d89c12
+  file_hash: c96251d02bf65dd50d8f77004edd79ffcdf2b4b93aca83ff3c1249fe7f9115f1
+  file_size_bytes: 157237
+  filename: 2010-14838.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.184917+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: OPM/GOVT-10 Employee Medical File System of Records
+- url: https://www.govinfo.gov/content/pkg/FR-2012-10-25/pdf/2012-26241.pdf
+  md5: d4ca62114ccf8088a62f40b6a967b328
+  file_hash: f39b322fa870ce50d3ce9882b3b9e4d2bcda3d4055410f275ae2e79926d873df
+  file_size_bytes: 202071
+  filename: 2012-26241.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.188849+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: MSPB/GOVT-1 Appeals and Case Records
+- url: https://www.govinfo.gov/content/pkg/FR-2012-12-11/pdf/2012-29777.pdf
+  md5: 27ad3713270319f762b88b049afbbaf1
+  file_hash: 61ed20c72381488e763f2d42181179b1e64955361279237239556a914a65bb4b
+  file_size_bytes: 196548
+  filename: 2012-29777.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.192290+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: OPM/GOVT-1 General Personnel Records
+- url: https://www.govinfo.gov/content/pkg/FR-2013-02-19/pdf/2013-03743.pdf
+  md5: d811a37efcac3ead5cfc58dbe60031b6
+  file_hash: e33785fc8ffe33f61f29f7912caa2416f2a7928bf0fcadb59559416c78d940dd
+  file_size_bytes: 181834
+  filename: 2013-03743.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.195692+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: GSA/GOVT-9 System for Award Management (SAM)
+- url: https://www.govinfo.gov/content/pkg/FR-2013-04-03/pdf/2013-07669.pdf
+  md5: 7f58dc51a8d5d0188f002c46b9afbce6
+  file_hash: 2fd8d6a66c86707b225fe06156cf8ea30a8ad2cf60feb1df5a1db78e0b7bed12
+  file_size_bytes: 177545
+  filename: 2013-07669.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.199242+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: GSA/GOVT-3 Travel Charge Card Program
+- url: https://www.govinfo.gov/content/pkg/FR-2013-10-01/pdf/2013-23839.pdf
+  md5: eb4a0c49b0bad0df01688494cbbc829d
+  file_hash: 8a5aa75022583f0d385c43bf6333049d7a9d27229603e4e88f73919eaa811816
+  file_size_bytes: 188646
+  filename: 2013-23839.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.202743+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: OPM/GOVT-9 File on Position Classification Appeals, Job Grading Appeals,
+    Retained Grade or Pay Appeals, Fair Labor Standard Act (FLSA) Claims and Complaints,
+    and Settlement Accounts for Deceased Civilian Officers and Employees
+- url: https://www.govinfo.gov/content/pkg/FR-2014-03-26/pdf/2014-06593.pdf
+  md5: d8ee5ffa9a5029189cbf1f7e772d04dc
+  file_hash: b78c16f3d4b3ba494fe8017273849c9268e53bc8d34f8d5787b01266267d88e2
+  file_size_bytes: 211794
+  filename: 2014-06593.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.205778+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: OPM/GOVT-5 Recruiting, Examining, and Placement Records
+- url: https://www.govinfo.gov/content/pkg/FR-2015-10-23/pdf/2015-26940.pdf
+  md5: 489a33fc1ea6189d6b7bc0694d95f5e0
+  file_hash: e2a80ec58a1844fcc36e395229ef3c4d420bf7c3c50999f90df93a1e1f19f8ad
+  file_size_bytes: 181745
+  filename: 2015-26940.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.208333+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: GSA/GOVT-7 Federal Personal Identity Verification Identity Management
+    System (HSPD-12 US Access)
+- url: https://www.govinfo.gov/content/pkg/FR-2016-04-29/pdf/2016-09510.pdf
+  md5: b00bc49cd783ad45e22119a308cefa77
+  file_hash: 6dff60cc82f9ce71dba56d23ff57c8842f7521123ddafe16524dfd11ca15e17e
+  file_size_bytes: 753711
+  filename: 2016-09510.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.211943+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: DOL/GOVT-1 Office of Workers’ Compensation Programs, Federal Employees’
+    Compensation Act File
+- url: https://www.govinfo.gov/content/pkg/FR-2016-11-17/pdf/2016-27702.pdf
+  md5: 9d562ff3258e9574e93bb3ea6ec0f380
+  file_hash: fa5484fd62c415cfb60e50f51d9b461e68a205a82d05c24ec0de98912c75da4a
+  file_size_bytes: 291878
+  filename: 2016-27702.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.215633+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: EEOC/GOVT-1 Equal Opportunity in the Federal Government Complaint and
+    Appeal Records
+- url: https://www.govinfo.gov/content/pkg/FR-2017-03-02/pdf/2017-04037.pdf
+  md5: 6c329140fef2afd1f6a446e34c8ac9c9
+  file_hash: a53f7a6b81e133f66a68212c0928ecc284e0171fcd5be43319f50f0de07c975a
+  file_size_bytes: 201644
+  filename: 2017-04037.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.219604+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: GSA/GOVT-10 Federal Acquisition Regulation (FAR) Data Collection System
+- url: https://www.govinfo.gov/content/pkg/FR-2017-09-27/pdf/2017-20596.pdf
+  md5: e7f47cdb865a7e256569c823631d22fd
+  file_hash: 51b58e03000a69c1b7a615668bbc93a573ac168457ea533fa8837ea22018e3bc
+  file_size_bytes: 186090
+  filename: 2017-20596.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.223706+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: OSC/GOVT-1 OSC Complaint Litigation and Political Activity Files
+- url: https://www.govinfo.gov/content/pkg/CFR-2016-title36-vol3/pdf/CFR-2016-title36-vol3-part1121.pdf
+  md5: 873907b05cc6071e0532070969acce74
+  file_hash: b1de52bcff0d1443a8c25a25a89ad80166ff546323dc19ad72338a83e92907bf
+  file_size_bytes: 265121
+  filename: CFR-2016-title36-vol3-part1121.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.329022+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: 36 CFR part 1121
+- url: https://www.govinfo.gov/content/pkg/CFR-2016-title36-vol3/pdf/CFR-2016-title36-vol3-part1193.pdf
+  md5: 542767efe4e4a297752bb9d293323378
+  file_hash: 952f5a4835fb48dd7b82c8f1f9273e46794d350f05a4c08e1407b67db1d6c1a9
+  file_size_bytes: 344233
+  filename: CFR-2016-title36-vol3-part1193.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.333597+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: 36 CFR 1193
+- url: https://www.govinfo.gov/content/pkg/FR-2008-04-25/pdf/E8-8883.pdf
+  md5: 904185bd64becf4e098817e439e63f14
+  file_hash: 579cb0f34203ada87031933eba5825565d1b6d2cfbc132d7983ffaee07232687
+  file_size_bytes: 147671
+  filename: E8-8883.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.336957+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: GSA/GOVT-6 GSA SmartPay Purchase Card
+- url: https://www.govinfo.gov/content/pkg/FR-2009-06-03/pdf/E9-12951.pdf
+  md5: afa5b79bdadface757495dd23e5d4587
+  file_hash: 22e879f093fc574294770d76db7abb988ebffb421638a6711d2c410b5e5872fd
+  file_size_bytes: 149763
+  filename: E9-12951.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.339851+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: GSA/GOVT-4 Contracted Travel Services Program (E-TRAVEL)
+- url: https://www.gsa.gov/system/files/GSA%20Accessibility%20Guide_2026_508.pdf
+  md5: 3122568b87800cfeea18e21fab7454c3
+  file_hash: 7bb4ed431a698cf6904e9594b3d5d81a944ad323283f56e7b94c16a35258d5ae
+  file_size_bytes: 13767417
+  filename: GSA%20Accessibility%20Guide_2026_508.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.369599+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: Accessibility Desk Guide
+- url: https://www.rcocweb.org/DocumentCenter/View/99/HAWK-and-RRFB-study-2011-PDF?bidId=
+  md5: 95d466e14dafd5daf8997544a9a0cf6f
+  file_hash: 6d0e5eda8a3adb5f22f27a8326fcb355b31845a2d2e435f3a3c69ef8466a78f5
+  file_size_bytes: 3643942
+  filename: HAWK-and-RRFB-study-2011-PDF.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.382747+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+- url: https://www.govinfo.gov/content/pkg/PLAW-107publ347/pdf/PLAW-107publ347.pdf
+  md5: 96a45c6b2b2163d9025858d96b0664d9
+  file_hash: 1eec72dc1f004c04be63c78eb850321592881cbf10bca889301f109dc5c9650e
+  file_size_bytes: 311539
+  filename: PLAW-107publ347.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.402278+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: E-Government Act of 2002
+- url: https://www.govinfo.gov/content/pkg/USCODE-2015-title5/pdf/USCODE-2015-title5-partI-chap5-subchapII-sec552a.pdf
+  md5: 672bd6f8a302edaf83ce7f0383d3b47d
+  file_hash: fe7ae5169e692ccedd8d201885939eed88245b738231ecf9d01309ddd63de369
+  file_size_bytes: 207001
+  filename: USCODE-2015-title5-partI-chap5-subchapII-sec552a.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.418614+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: Privacy Act of 1974
+- url: https://www.access-board.gov/files/about-us-fact-sheet-2023.pdf
+  md5: a4dd2795bef55caf298e342dae5b315d
+  file_hash: f0faa95240d403a5eb1a2f7813155f7d5cfca1e7dbd4a91b017740dbbe7f579b
+  file_size_bytes: 323133
+  filename: about-us-fact-sheet-2023.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.423633+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: about-us-fact-sheet-2023.pdf
+- url: https://www.monmouthhumanservices.org/
+  md5: c1a6e09e2bd4bb652bfdb42da0dd4ce6
+  file_hash: 68940ceb3ca57c816d15ad0390d7661ada3193d767c6c16373db3bff1275b7bb
+  file_size_bytes: 78892
+  filename: doc-c1238c92.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.525282+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: http://monmouthhumanservices.org/Acrobat/ADA_GUIDELINES.PDF
+- url: https://www.access-board.gov/files/usab-aap-fy2025.pdf
+  md5: 49625c73e3ec080f39ff7056e525f683
+  file_hash: 888fc17b48dd3fd87a2479ca29fe246b40c2369702debaa664a63c757f1d0613
+  file_size_bytes: 77327
+  filename: usab-aap-fy2025.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.881740+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-aap-fy2025.pdf
+- url: https://www.access-board.gov/files/usab-cbj-fy2027.pdf
+  md5: 72276e6b0dc3fee694f059712379d9fd
+  file_hash: 813df328462dba586c95aa23aea7d1632cf37a3f26f5b88ff4f5533cdb389b97
+  file_size_bytes: 507797
+  filename: usab-cbj-fy2027.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:50.923061+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-cbj-fy2027.pdf
+- url: https://www.access-board.gov/files/usab-par-fy2026.pdf
+  md5: b7e0028e24f39d32856c210701793f35
+  file_hash: 2a6fb69c0dfd6140508fa0db0595210aeb9114eb9d9c6dd8847a5b7ec5315445
+  file_size_bytes: 974901
+  filename: usab-par-fy2026.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:51.002780+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-par-fy2026.pdf
+- url: https://www.access-board.gov/files/usab-pregnancy-childbirth-policy.pdf
+  md5: b12deee5a2670693aee8b52860890f75
+  file_hash: 43efa5b3e5f650b546d6a47f0383201beb6cc4f8101db968744ace67c4b6d0cd
+  file_size_bytes: 357833
+  filename: usab-pregnancy-childbirth-policy.pdf
+  site: access-board.gov
+  crawled_at: '2026-12-29T16:46:51.008505+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: usab-pregnancy-childbirth-policy.pdf
