@@ -1,95 +1,95 @@
 {
   "schema_version": 1,
-  "report_id": "issue-245-crawl-52554073732",
-  "generated_at": "2026-12-29T16:39:09.676124+00:00",
+  "report_id": "issue-262-crawl-52457952971",
+  "generated_at": "2026-12-29T16:43:11.908071+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 60132471,
-      "sha256": "08b9c8c91a99670641a1ac5e0e56f2cba6956c1583cbe08c2968570850650d3e"
+      "size_bytes": 49793474,
+      "sha256": "7accfdc5da4540670fd155e79ffd19d36005fc085d9bb03c9069e09132d4db5d"
     },
     {
-      "path": "docs/reports/2026-12-29_16-39-09-676_volstate.edu.html",
-      "size_bytes": 154067,
-      "sha256": "d470593d22015fc0390d906ee0021305cc7a737e4af30a37a70f56ed349b535a"
+      "path": "docs/reports/2026-12-29_16-43-11-908_usds.gov.html",
+      "size_bytes": 320657,
+      "sha256": "92fb0e821087b03490c918b5dea2b0f20efd2dbf84f0f1db08a5228c9696e38a"
     },
     {
-      "path": "docs/reports/2026-12-29_16-39-09-676_volstate.edu/20261229-163909-volstate.edu_bundle.zip",
-      "size_bytes": 40254,
-      "sha256": "5a4d7fadb04440050d804856202cad08322588322ef52d8ee7e0165dea6efa6e"
+      "path": "docs/reports/2026-12-29_16-43-11-908_usds.gov/20261229-164311-usds.gov_bundle.zip",
+      "size_bytes": 51952,
+      "sha256": "e3e2ec4b907ba7bda8bd6925d1d8f36cb4b57864e66610fabd86606bea3fd016"
     },
     {
-      "path": "docs/reports/2026-12-29_16-39-09-676_volstate.edu/20261229-163909-volstate.edu_crawled_urls.csv",
-      "size_bytes": 18,
-      "sha256": "10e7af138eedbf36017bf03615a27c9fd2cceaff095a0c79629d1780518e66dc"
+      "path": "docs/reports/2026-12-29_16-43-11-908_usds.gov/20261229-164311-usds.gov_crawled_urls.csv",
+      "size_bytes": 1968,
+      "sha256": "aa14025b42b6099b394c78ab17b1644c877cab43333e55b4812fc99db0aa6ec3"
     },
     {
-      "path": "docs/reports/2026-12-29_16-39-09-676_volstate.edu/20261229-163909-volstate.edu_manifest.yaml",
-      "size_bytes": 108047,
-      "sha256": "946936b824af7a33c3eadcc91c54fdbade4498c2fa690208c142bf53f69c643b"
+      "path": "docs/reports/2026-12-29_16-43-11-908_usds.gov/20261229-164311-usds.gov_manifest.yaml",
+      "size_bytes": 227936,
+      "sha256": "312299a7e07453e04d78a970be199ae479991bab337500adf4d11d45f946e3f8"
     },
     {
-      "path": "docs/reports/2026-12-29_16-39-09-676_volstate.edu/20261229-163909-volstate.edu_report.csv",
-      "size_bytes": 5084,
-      "sha256": "ca3e34f360ec0d8e5d0b44a14512e6d9cd231a6ed9f42ce49dd0cd073abf1dee"
+      "path": "docs/reports/2026-12-29_16-43-11-908_usds.gov/20261229-164311-usds.gov_report.csv",
+      "size_bytes": 6754,
+      "sha256": "d1a4b5dd57ea53bb371f74dcf5b7ae5e7d715fb33c5d919b5ca5cae3ef624d7e"
     },
     {
-      "path": "docs/reports/2026-12-29_16-39-09-676_volstate.edu/20261229-163909-volstate.edu_report.json",
-      "size_bytes": 110093,
-      "sha256": "b83e6f1a2909c4b75aa9bd70b81d60fddb61c7c3b21fdec72e3b665e70389134"
+      "path": "docs/reports/2026-12-29_16-43-11-908_usds.gov/20261229-164311-usds.gov_report.json",
+      "size_bytes": 277143,
+      "sha256": "6242559bbc5e9a73be56a78a9b1ca5b87baaa1061ecbf941aea67372fe9acbba"
     },
     {
-      "path": "docs/reports/2026-12-29_16-39-09-676_volstate.edu/20261229-163909-volstate.edu_report_structured.json",
-      "size_bytes": 94019,
-      "sha256": "ce8e1acebdc944029024831c953899a0d34ce8053e6369d3b995e7a93d15931a"
+      "path": "docs/reports/2026-12-29_16-43-11-908_usds.gov/20261229-164311-usds.gov_report_structured.json",
+      "size_bytes": 117197,
+      "sha256": "68f33cba52f7bb72b8da57735ae73c2fbc6e653826f4999b30d64bb82aeb7d42"
     },
     {
-      "path": "docs/reports/2026-12-29_16-39-09-676_volstate.edu/crawled_urls.csv",
-      "size_bytes": 17,
-      "sha256": "614d1dc87518be68d409df8641462b4c6e9f24296d1bd72dd149b14737f7ae37"
+      "path": "docs/reports/2026-12-29_16-43-11-908_usds.gov/crawled_urls.csv",
+      "size_bytes": 1932,
+      "sha256": "70f700fe57018f7e1c975f10b055a77ef938f42fb7013f8a2d49c6ed2c05a10d"
     },
     {
-      "path": "docs/reports/2026-12-29_16-39-09-676_volstate.edu/manifest.yaml",
-      "size_bytes": 108047,
-      "sha256": "946936b824af7a33c3eadcc91c54fdbade4498c2fa690208c142bf53f69c643b"
+      "path": "docs/reports/2026-12-29_16-43-11-908_usds.gov/manifest.yaml",
+      "size_bytes": 227936,
+      "sha256": "312299a7e07453e04d78a970be199ae479991bab337500adf4d11d45f946e3f8"
     },
     {
-      "path": "docs/reports/2026-12-29_16-39-09-676_volstate.edu/report.csv",
-      "size_bytes": 5084,
-      "sha256": "ca3e34f360ec0d8e5d0b44a14512e6d9cd231a6ed9f42ce49dd0cd073abf1dee"
+      "path": "docs/reports/2026-12-29_16-43-11-908_usds.gov/report.csv",
+      "size_bytes": 6754,
+      "sha256": "d1a4b5dd57ea53bb371f74dcf5b7ae5e7d715fb33c5d919b5ca5cae3ef624d7e"
     },
     {
-      "path": "docs/reports/2026-12-29_16-39-09-676_volstate.edu/report.json",
-      "size_bytes": 110093,
-      "sha256": "b83e6f1a2909c4b75aa9bd70b81d60fddb61c7c3b21fdec72e3b665e70389134"
+      "path": "docs/reports/2026-12-29_16-43-11-908_usds.gov/report.json",
+      "size_bytes": 277143,
+      "sha256": "6242559bbc5e9a73be56a78a9b1ca5b87baaa1061ecbf941aea67372fe9acbba"
     },
     {
-      "path": "docs/reports/2026-12-29_16-39-09-676_volstate.edu/report_structured.json",
-      "size_bytes": 94019,
-      "sha256": "ce8e1acebdc944029024831c953899a0d34ce8053e6369d3b995e7a93d15931a"
+      "path": "docs/reports/2026-12-29_16-43-11-908_usds.gov/report_structured.json",
+      "size_bytes": 117197,
+      "sha256": "68f33cba52f7bb72b8da57735ae73c2fbc6e653826f4999b30d64bb82aeb7d42"
     },
     {
       "path": "reports/report.csv",
-      "size_bytes": 10720706,
-      "sha256": "2be93723fd81bd67a579c45c622cc4b28dbbf32fa68a43bb3a9529619bdd137d"
+      "size_bytes": 9416044,
+      "sha256": "37d119aa391293ac3dc6aab2f2976f2e1deb06861b498e5109c36fab322e8af2"
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 59993035,
-      "sha256": "217f0e5d0c6f1ec0aa2fdff2ca219b56745f433c318e7d25c8deae4ca7d82f4f"
+      "size_bytes": 49694341,
+      "sha256": "e6235de90d29014786d15d720cd342afc8996be825c3cf1d095ab7704c785fb5"
     },
     {
       "path": "reports/report.md",
-      "size_bytes": 6005716,
-      "sha256": "3f2029fcad5afa3e2d57d0b45d9d1324eedbce3618deba80295645115342e41e"
+      "size_bytes": 1855295,
+      "sha256": "aeeb68de9aa2c8b2156f74014b2715a8760730571474aafbc7ea6f54a08b6663"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 85002785,
-      "sha256": "4caf045ee9b224802a294bbeb737c7b91f809258858d2c88ae7c4e2d04af3ad5"
+      "size_bytes": 20133352,
+      "sha256": "084756f8177556303aac393d400f577a9b10f0fe758792fe392011daea36f2f0"
     }
   ],
   "file_count": 17,
-  "total_bytes": 222683555
+  "total_bytes": 132527075
 }
