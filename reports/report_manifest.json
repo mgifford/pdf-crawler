@@ -1,73 +1,73 @@
 {
   "schema_version": 1,
   "report_id": "issue-140-crawl-52564971034",
-  "generated_at": "2026-12-29T17:42:38.386980+00:00",
+  "generated_at": "2026-12-29T17:52:30.484750+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
       "size_bytes": 67145842,
-      "sha256": "397cdb224c642ce55be956602682e0e83179a225324c140515072467917554b5"
+      "sha256": "f4395c72a49a20bfe6a0621a6a18864490e7f78053dd974b17c10d28e135d434"
     },
     {
-      "path": "docs/reports/2026-12-29_17-42-38-386_access-board.gov.html",
+      "path": "docs/reports/2026-12-29_17-52-30-484_access-board.gov.html",
       "size_bytes": 2955010,
-      "sha256": "5a2e5e1f38d64068296a23cd5cfadbaa32af0155fc24cd0ed3c6ae4fe9c6d35e"
+      "sha256": "72630cc728fe38b3ae58b81d3a238f7344e024031c4998bf4731ee0a0eec05c3"
     },
     {
-      "path": "docs/reports/2026-12-29_17-42-38-386_access-board.gov/20261229-174238-access-board.gov_bundle.zip",
-      "size_bytes": 626930,
-      "sha256": "f98278f5563da22f7227f6495052d853cb7e9e61149b0c52010d80ac4854cfa5"
+      "path": "docs/reports/2026-12-29_17-52-30-484_access-board.gov/20261229-175230-access-board.gov_bundle.zip",
+      "size_bytes": 626937,
+      "sha256": "30de9a2ee0f2489e1fdd2455af67d8231ff4d17e6e570db1265bdea39651150d"
     },
     {
-      "path": "docs/reports/2026-12-29_17-42-38-386_access-board.gov/20261229-174238-access-board.gov_crawled_urls.csv",
+      "path": "docs/reports/2026-12-29_17-52-30-484_access-board.gov/20261229-175230-access-board.gov_crawled_urls.csv",
       "size_bytes": 31903,
       "sha256": "9d22688fd457b8a57cc27ea6de767653eb22472fdb4b87b6a00ac102483c3f16"
     },
     {
-      "path": "docs/reports/2026-12-29_17-42-38-386_access-board.gov/20261229-174238-access-board.gov_manifest.yaml",
+      "path": "docs/reports/2026-12-29_17-52-30-484_access-board.gov/20261229-175230-access-board.gov_manifest.yaml",
       "size_bytes": 2816176,
-      "sha256": "7d250991530f59aa73098b80842b2985eea778c4ea044a052610c0afcfa8bd10"
+      "sha256": "fba703197cb70161012de3a999dac74127a6d6d9f704660cb42a9e3d961da3d7"
     },
     {
-      "path": "docs/reports/2026-12-29_17-42-38-386_access-board.gov/20261229-174238-access-board.gov_report.csv",
+      "path": "docs/reports/2026-12-29_17-52-30-484_access-board.gov/20261229-175230-access-board.gov_report.csv",
       "size_bytes": 83995,
       "sha256": "a2bba1bd0f4e95f2ff517e8d5aab1e269ae44d1ccfcad7d824b3b09392f3d2ce"
     },
     {
-      "path": "docs/reports/2026-12-29_17-42-38-386_access-board.gov/20261229-174238-access-board.gov_report.json",
+      "path": "docs/reports/2026-12-29_17-52-30-484_access-board.gov/20261229-175230-access-board.gov_report.json",
       "size_bytes": 2906203,
-      "sha256": "9dbf9623ac6298d66a314561ca07ae5d73747b3f275c2a403fdbe32be1e45d2a"
+      "sha256": "e92b58ab31509bed1ffc70d152e353c7b646e7f07e1a1a3c4c609801c68a39cd"
     },
     {
-      "path": "docs/reports/2026-12-29_17-42-38-386_access-board.gov/20261229-174238-access-board.gov_report_structured.json",
+      "path": "docs/reports/2026-12-29_17-52-30-484_access-board.gov/20261229-175230-access-board.gov_report_structured.json",
       "size_bytes": 2038227,
-      "sha256": "18418a72c83a859c845d75df35b3c2e4c0726f9cbe8f9d5cbc4c82173b1c9726"
+      "sha256": "c87e4b0903808c41218bfc5ebfd3f3593aca4521b0deea1ce445fd63c756a148"
     },
     {
-      "path": "docs/reports/2026-12-29_17-42-38-386_access-board.gov/crawled_urls.csv",
+      "path": "docs/reports/2026-12-29_17-52-30-484_access-board.gov/crawled_urls.csv",
       "size_bytes": 31598,
       "sha256": "a693248db2b464c8f6f21345f024a5ee095976fda16a0bbc34603e745386357f"
     },
     {
-      "path": "docs/reports/2026-12-29_17-42-38-386_access-board.gov/manifest.yaml",
+      "path": "docs/reports/2026-12-29_17-52-30-484_access-board.gov/manifest.yaml",
       "size_bytes": 2816176,
-      "sha256": "7d250991530f59aa73098b80842b2985eea778c4ea044a052610c0afcfa8bd10"
+      "sha256": "fba703197cb70161012de3a999dac74127a6d6d9f704660cb42a9e3d961da3d7"
     },
     {
-      "path": "docs/reports/2026-12-29_17-42-38-386_access-board.gov/report.csv",
+      "path": "docs/reports/2026-12-29_17-52-30-484_access-board.gov/report.csv",
       "size_bytes": 83995,
       "sha256": "a2bba1bd0f4e95f2ff517e8d5aab1e269ae44d1ccfcad7d824b3b09392f3d2ce"
     },
     {
-      "path": "docs/reports/2026-12-29_17-42-38-386_access-board.gov/report.json",
+      "path": "docs/reports/2026-12-29_17-52-30-484_access-board.gov/report.json",
       "size_bytes": 2906203,
-      "sha256": "9dbf9623ac6298d66a314561ca07ae5d73747b3f275c2a403fdbe32be1e45d2a"
+      "sha256": "e92b58ab31509bed1ffc70d152e353c7b646e7f07e1a1a3c4c609801c68a39cd"
     },
     {
-      "path": "docs/reports/2026-12-29_17-42-38-386_access-board.gov/report_structured.json",
+      "path": "docs/reports/2026-12-29_17-52-30-484_access-board.gov/report_structured.json",
       "size_bytes": 2038227,
-      "sha256": "18418a72c83a859c845d75df35b3c2e4c0726f9cbe8f9d5cbc4c82173b1c9726"
+      "sha256": "c87e4b0903808c41218bfc5ebfd3f3593aca4521b0deea1ce445fd63c756a148"
     },
     {
       "path": "reports/report.csv",
@@ -77,19 +77,19 @@
     {
       "path": "reports/report.json",
       "size_bytes": 66986035,
-      "sha256": "bc47b6c91d5b49a946c9c880d77cc2576239ad7566f08dc07751b9e439beb8d4"
+      "sha256": "e74e0449da690b70ecd8249598ea4cb32e702fab717a2476634a2162dc14e749"
     },
     {
       "path": "reports/report.md",
       "size_bytes": 6140982,
-      "sha256": "8e53cbf0c8803ef99c85550298d481cf507bcd6b2f58371d4b88f687856d12c4"
+      "sha256": "9dd6afa0b889f31a4ab8e75cb4da03c0cfc9d411a4e4efce55dc406df2854355"
     },
     {
       "path": "reports/report_structured.json",
       "size_bytes": 87574565,
-      "sha256": "c17cc3276daa0e7fdd933264a99aea6034acf5b56fb4eb56f265be623b1fe77e"
+      "sha256": "6c57b35b6ab542be944030bf7544d7425eebd2725c01018ea6c7826c199b9b69"
     }
   ],
   "file_count": 17,
-  "total_bytes": 258097875
+  "total_bytes": 258097882
 }

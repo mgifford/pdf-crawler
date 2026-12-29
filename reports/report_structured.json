@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:42:38.386980+00:00",
+  "generated_at": "2026-12-29T17:52:30.484750+00:00",
   "summary": {
     "total_files": 33751,
     "analysed": 7588,
@@ -2686497,7 +2686497,7 @@
   "schema_version": 2,
   "coverage": {
     "schema_version": 1,
-    "generated_at": "2026-12-29T17:42:38.408177+00:00",
+    "generated_at": "2026-12-29T17:52:30.511265+00:00",
     "scan_id": "issue-140-crawl-52564971034",
     "issue_number": 140,
     "scope": {
@@ -2686549,9 +2686549,9 @@
     },
     "state": {
       "status": "in_progress",
-      "revision": 14,
-      "attempt": 4,
-      "updated_at": "2026-12-29T17:42:26.652873+00:00"
+      "revision": 17,
+      "attempt": 5,
+      "updated_at": "2026-12-29T17:52:15.892099+00:00"
     },
     "publication": {
       "status": "published",
