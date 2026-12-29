@@ -1,20 +1,21 @@
 # PDF Accessibility Scan Report
 
-Generated: 2026-12-29T16:59:07.396692+00:00
+Generated: 2026-12-29T17:01:52.123943+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
+| URLs crawled | 123 |
 | Total files tracked | 33751 |
-| Analysed | 7411 |
-| Pending analysis | 20702 |
-| Errors during analysis | 5638 |
-| Accessible | 2173 |
-| Issues found | 5238 |
+| Analysed | 7509 |
+| Pending analysis | 20602 |
+| Errors during analysis | 5640 |
+| Accessible | 2192 |
+| Issues found | 5317 |
 | Totally inaccessible subset | 328 |
 | Broken / unreadable | 32 |
-| Exempt (pre-2018) | 1646 |
+| Exempt (pre-2018) | 1717 |
 
 ## Files per Site
 
@@ -4338,6 +4339,104 @@ Generated: 2026-12-29T16:59:07.396692+00:00
 | [guide-financial-assistance-october-2024pdf.pdf](https://www.energy.gov/documents/guide-financial-assistance-october-2024pdf) | energy.gov | 2025-01-17 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | — | — | — | — | — | — | — | — | ❌ Fail | 116 | — | 46444 | 1 |
 | [next-generation-nuclear-plant-report-congress.pdf](https://www.energy.gov/ne/articles/next-generation-nuclear-plant-report-congress) | energy.gov | 2010-04-06 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | — | — | — | — | — | — | — | — | ✅ Pass | 36 | — | 11886 | 498 |
 | [ord4446-B.pdf](https://www.energy.gov/sites/default/files/2026-03/ord4446-B.pdf) | energy.gov | 2026-03-13 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 68 | — | 22266 | 0 |
+| [2023-16149.pdf](https://www.access-board.gov/files/prowag/2023-16149.pdf) | access-board.gov | 2023-08-08 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 59 | 554.4 KB | 71657 | 1 |
+| [ABA-Standards-Guide_Chapters1-5.pdf](https://www.access-board.gov/files/aba/guides/ABA-Standards-Guide_Chapters1-5.pdf) | access-board.gov | 2018-03-08 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ✅ Pass | 195 | 12.6 MB | 42091 | 486 |
+| [ABAstandards.pdf](https://www.access-board.gov/files/aba/ABAstandards.pdf) | access-board.gov | 2015-07-02 | ABA Standards 2015.book | windley | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ✅ Pass | 253 | 3.1 MB | 80543 | 162 |
+| [ADA-Standards-Guide_Chapters1-5.pdf](https://www.access-board.gov/files/ada/guides/ADA-Standards-Guide_Chapters1-5.pdf) | access-board.gov | 2017-02-06 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ✅ Pass | 205 | 13.6 MB | 45885 | 519 |
+| [ADA-Standards_ES.pdf](https://www.access-board.gov/files/ada/ADA-Standards_ES.pdf) | access-board.gov | 2023-07-14 | Combined ADA Standards.book | windley | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | 343 | 5.9 MB | 96685 | 194 |
+| [ADAdotstandards.pdf](https://www.access-board.gov/files/ada/ADAdotstandards.pdf) | access-board.gov | 2015-07-02 | DOT ADA Standards 2006.book | windley | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ✅ Pass | 227 | 2.8 MB | 68745 | 160 |
+| [APS-common-problems.pdf](https://www.access-board.gov/files/research/APS-common-problems.pdf) | access-board.gov | 2009-08-24 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | ❌ Fail | ✅ Pass | 29 | 1.0 MB | 9237 | 40 |
+| [Best-Practices-for-the-Design-of-Accessible-COVID-19-Home-Tests-June-2023.pdf](https://www.access-board.gov/files/mde/Best-Practices-for-the-Design-of-Accessible-COVID-19-Home-Tests-June-2023.pdf) | access-board.gov | 2023-07-21 | Best Practices for the Design of Accessible COVID-19 Home Tests | {'Rapid Acceleration of Diagnostics Tech (RADx)'} | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | Warn | NotApplicable | ❌ Fail | 131 | 9.7 MB | 14565 | 0 |
+| [BestPracticesWebinar_2023-02-28_Outline.pdf](https://www.access-board.gov/files/mde/BestPracticesWebinar_2023-02-28_Outline.pdf) | access-board.gov | 2023-06-14 | COVID-19 Accessible Testing - Best Practices | {'Rapid Acceleration of Diagnostics Tech (RADx)'} | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 32 | 1.0 MB | 2261 | 17 |
+| [IBCcomparison.pdf](https://www.access-board.gov/files/ada/IBCcomparison.pdf) | access-board.gov | 2006-02-28 | Xxxxxxxxxxxx | BBlack | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | Warn | ❌ Fail | ✅ Pass | 506 | 2.4 MB | 154870 | 0 |
+| [IEQ-Report.pdf](https://www.access-board.gov/files/research/IEQ-Report.pdf) | access-board.gov | 2021-09-14 | — | Dave Yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | Warn | ❌ Fail | 68 | 877.4 KB | 30231 | 58 |
+| [ISA-guidance-0.pdf](https://www.access-board.gov/files/aba/guides/ISA-guidance.pdf) | access-board.gov | 2017-03-23 | Guidance on Use of the International Symbol of Accessibility Under the ADA and ABA | U.S. Access Board | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 2 | 520.0 KB | 875 | 3 |
+| [ISA-guidance.pdf](https://www.access-board.gov/files/ada/guides/ISA-guidance.pdf) | access-board.gov | 2017-03-23 | Guidance on Use of the International Symbol of Accessibility Under the ADA and ABA | U.S. Access Board | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 2 | 520.0 KB | 875 | 3 |
+| [PROW-SUP-SNPRM-2013.pdf](https://www.access-board.gov/files/prowag/PROW-SUP-SNPRM-2013.pdf) | access-board.gov | 2020-05-01 | PROW-SUP SNPRM 2013.book | windley | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | NotApplicable | ❌ Fail | ❌ Fail | 58 | 3.3 MB | 14355 | 42 |
+| [Performance_and_Accountability_Report_FY_2019.pdf](https://www.access-board.gov/files/Performance_and_Accountability_Report_FY_2019.pdf) | access-board.gov | 2020-10-05 | — | bunales | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 39 | 780.6 KB | 11817 | 15 |
+| [USAB_2021-01-13_Accessible_Virtual_Meetings.pdf](https://www.access-board.gov/files/presentations/USAB_2021-01-13_Accessible_Virtual_Meetings.pdf) | access-board.gov | 2021-01-15 | Accessible Virtual Meetings | Dave Yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | ✅ Pass | ❌ Fail | ❌ Fail | 40 | 2.6 MB | 1750 | 274 |
+| [aba-guide-about.pdf](https://www.access-board.gov/files/aba/guides/aba-guide-about.pdf) | access-board.gov | 2014-03-06 | — | Yanchulis, Dave | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | ✅ Pass | NotApplicable | ✅ Pass | 1 | 209.6 KB | 222 | 3 |
+| [accessible-routes-ABA.pdf](https://www.access-board.gov/files/aba/guides/accessible-routes-ABA.pdf) | access-board.gov | 2015-07-22 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 14 | 1.5 MB | 2942 | 41 |
+| [accessible-routes.pdf](https://www.access-board.gov/files/ada/guides/accessible-routes.pdf) | access-board.gov | 2015-07-22 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 17 | 1.7 MB | 3977 | 50 |
+| [ada-guide-about.pdf](https://www.access-board.gov/files/ada/guides/ada-guide-about.pdf) | access-board.gov | 2014-01-30 | — | Yanchulis, Dave | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 1 | 146.2 KB | 371 | 0 |
+| [adaag-2002.pdf](https://www.access-board.gov/files/ada/adaag-2002.pdf) | access-board.gov | 2003-02-05 | ADAAG2003.book | windley | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 142 | 2.0 MB | 62759 | 91 |
+| [alterations-ABA.pdf](https://www.access-board.gov/files/aba/guides/alterations-ABA.pdf) | access-board.gov | 2014-10-01 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 12 | 1.3 MB | 3163 | 36 |
+| [alterations.pdf](https://www.access-board.gov/files/ada/guides/alterations.pdf) | access-board.gov | 2014-02-19 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 9 | 814.3 KB | 2734 | 23 |
+| [amoe-ABA.pdf](https://www.access-board.gov/files/aba/guides/amoe-ABA.pdf) | access-board.gov | 2015-07-22 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 18 | 1.7 MB | 4300 | 54 |
+| [amoe.pdf](https://www.access-board.gov/files/ada/guides/amoe.pdf) | access-board.gov | 2015-07-22 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 18 | 1.7 MB | 4410 | 54 |
+| [amusement.pdf](https://www.access-board.gov/files/ada/guides/amusement.pdf) | access-board.gov | 2012-02-08 | •ADA_amuseREV.qxd | edc | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 18 | 1.5 MB | 4959 | 19 |
+| [aps-interface.pdf](https://www.access-board.gov/files/research/aps-interface.pdf) | access-board.gov | 2003-04-24 | A PROPOSAL TO | David A. Noyce | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | 79 | 2.2 MB | 15555 | 310 |
+| [assistive-listening-systems.pdf](https://www.access-board.gov/files/research/assistive-listening-systems.pdf) | access-board.gov | 2001-05-18 | alsreport&figs.pdf | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 54 | 1.1 MB | 15230 | 30 |
+| [b-buses-vans.pdf](https://www.access-board.gov/files/vehicles/guides/b-buses-vans.pdf) | access-board.gov | 2013-07-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 57 | 268.1 KB | 40946 | 3 |
+| [bathrooms-ABA.pdf](https://www.access-board.gov/files/aba/guides/bathrooms-ABA.pdf) | access-board.gov | 2020-05-05 | Chapter 6 - Bathing Rooms -ABA | U.S. Access-Board | Guide to ADA Standards for Bathing Rooms | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ❌ Fail | 42 | 10.5 MB | 7725 | 76 |
+| [bathrooms.pdf](https://www.access-board.gov/files/ada/guides/bathrooms.pdf) | access-board.gov | 2020-05-05 | Chapter 6 - Bathing Rooms - ADA | U.S. Access-Board | Guide to ADA Standards for Bathing Rooms | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ❌ Fail | 42 | 10.5 MB | 7647 | 76 |
+| [beach_route_exemption_notice.pdf](https://www.access-board.gov/files/aba/guides/outdoor/beach_route_exemption_notice.pdf) | access-board.gov | 2013-09-20 | Beach Access Route Exemption Notice Form (1018.2 Exception 2) | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 2 | 53.1 KB | 145 | 1 |
+| [boating.pdf](https://www.access-board.gov/files/ada/guides/boating.pdf) | access-board.gov | 2012-02-08 | •ADA_boating_v2REV.qxd | edc | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 19 | 2.1 MB | 4962 | 22 |
+| [bus_rule_fria.pdf](https://www.access-board.gov/files/vehicles/update-buses-vans/bus_rule_fria.pdf) | access-board.gov | 2016-12-22 | Microsoft Word - Final Bus Rule FRIA.docx | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 125 | 2.4 MB | 46344 | 2 |
+| [c-rapid-rail.pdf](https://www.access-board.gov/files/vehicles/guides/c-rapid-rail.pdf) | access-board.gov | 2000-05-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 29 | 1.1 MB | 18419 | 1 |
+| [caac-report.pdf](https://www.access-board.gov/files/advisory-committee-reports/caac-report.pdf) | access-board.gov | 2017-06-13 | List of items for Education Subcommittee for inclusion in report | Stephanie Vierra | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | Warn | ✅ Pass | 196 | 3.8 MB | 39096 | 88 |
+| [childrens-elements.pdf](https://www.access-board.gov/files/ada/federal-register/childrens-elements.pdf) | access-board.gov | 1998-01-12 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 33 | 1.7 MB | 11963 | 21 |
+| [clear-floor-space-ABA.pdf](https://www.access-board.gov/files/aba/guides/clear-floor-space-ABA.pdf) | access-board.gov | 2014-02-11 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 11 | 1.0 MB | 1759 | 35 |
+| [clear-floor-space.pdf](https://www.access-board.gov/files/ada/guides/clear-floor-space.pdf) | access-board.gov | 2014-02-11 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 11 | 1.0 MB | 1759 | 35 |
+| [d-light-rail.pdf](https://www.access-board.gov/files/vehicles/guides/d-light-rail.pdf) | access-board.gov | 2000-05-31 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 47 | 1.7 MB | 33402 | 3 |
+| [dod_memo_aba.pdf](https://www.access-board.gov/files/aba/dod_memo_aba.pdf) | access-board.gov | 2023-06-20 | Department of Defense ABA Memorandum 10-31-2008 | Mario Damiani | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | Warn | NotApplicable | ❌ Fail | 7 | 310.6 KB | 2342 | 3 |
+| [dod_memo_aba_2008-10-31.pdf](https://www.access-board.gov/files/aba/dod_memo_aba_2008-10-31.pdf) | access-board.gov | 2022-08-30 | DOD Policy Memorandum: Access for People with Disabilities | {'Clarence A. Johnson, Deputy Secretary of Defense, October 31, 2008'} | {'DOD', 'ABA'} | ABA, DOD | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | ✅ Pass | Warn | Warn | NotApplicable | ❌ Fail | 4 | 64.2 KB | 2304 | 1 |
+| [drinking-fountains-ABA.pdf](https://www.access-board.gov/files/aba/guides/drinking-fountains-ABA.pdf) | access-board.gov | 2020-05-05 | Chapter 6 - Drinking Fountains - ABA | U.S. Access-Board | Guide to ADA Standards for Bathing Rooms | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ✅ Pass | ❌ Fail | 7 | 6.0 MB | 1851 | 15 |
+| [drinking-fountains.pdf](https://www.access-board.gov/files/ada/guides/drinking-fountains.pdf) | access-board.gov | 2020-05-05 | Chapter 6 - Drinking Fountain - ADA | U.S. Access-Board | Guide to ADA Standards for Bathing Rooms | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ✅ Pass | ❌ Fail | 8 | 6.0 MB | 1817 | 15 |
+| [e-commuter-rail.pdf](https://www.access-board.gov/files/vehicles/guides/e-commuter-rail.pdf) | access-board.gov | 2000-06-01 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 54 | 1.9 MB | 35140 | 6 |
+| [elevators-ABA.pdf](https://www.access-board.gov/files/aba/guides/elevators-ABA.pdf) | access-board.gov | 2016-05-20 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ✅ Pass | 19 | 1.6 MB | 4870 | 40 |
+| [elevators.pdf](https://www.access-board.gov/files/ada/guides/elevators.pdf) | access-board.gov | 2016-05-20 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ✅ Pass | 19 | 1.6 MB | 4932 | 40 |
+| [entrances-ABA.pdf](https://www.access-board.gov/files/aba/guides/entrances-ABA.pdf) | access-board.gov | 2017-02-06 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 21 | 2.2 MB | 4675 | 55 |
+| [entrances.pdf](https://www.access-board.gov/files/ada/guides/entrances.pdf) | access-board.gov | 2017-02-06 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 21 | 2.2 MB | 4638 | 55 |
+| [ewf-2003.pdf](https://www.access-board.gov/files/research/ewf-2003.pdf) | access-board.gov | 2007-03-23 | Field Performance Testing of Improved Engineered Wood Fiber Surfaces For Accessible Playground Areas | Laufenberg, Winandy | FPL-GTR-138. August 2003 | engineered wood fiber (EWF), accessibility, playground surface, field performance testing | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 12 | 918.9 KB | 5297 | 11 |
+| [ewf-2004.pdf](https://www.access-board.gov/files/research/ewf-2004.pdf) | access-board.gov | 2007-03-22 | Stabilized engineered wood fiber for accessible playground surfaces. Installation and serviceability results: Governor Nelson State Park, Wisconsin | Laufenberg, Winandy | FPL-GTR-154, December 2004 | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 13 | 1.3 MB | 5343 | 18 |
+| [ewf-trails.pdf](https://www.access-board.gov/files/research/ewf-trails.pdf) | access-board.gov | 2007-03-22 | Stabilized engineered wood fiber for accessible trails. Installation and serviceability results: Governor Dodge State Park, Wisconsin | Laufenberg | FPL-GTR-155, November 2004 | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 13 | 1.1 MB | 5572 | 19 |
+| [exterior-surfaces.pdf](https://www.access-board.gov/files/research/exterior-surfaces.pdf) | access-board.gov | 2001-05-18 | exteriorsarticle.pdf | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 18 | 193.2 KB | 6317 | 10 |
+| [f-inner-city-rail.pdf](https://www.access-board.gov/files/vehicles/guides/f-inner-city-rail.pdf) | access-board.gov | 2000-06-01 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 59 | 1.9 MB | 35826 | 7 |
+| [fishing.pdf](https://www.access-board.gov/files/ada/guides/fishing.pdf) | access-board.gov | 2012-02-08 | •ADA_fish6.qxd | edc | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 15 | 581.7 KB | 3676 | 15 |
+| [g-over-the-road-buses.pdf](https://www.access-board.gov/files/vehicles/guides/g-over-the-road-buses.pdf) | access-board.gov | 2000-06-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 59 | 1.5 MB | 22536 | 3 |
+| [golf.pdf](https://www.access-board.gov/files/ada/guides/golf.pdf) | access-board.gov | 2012-02-08 | •ADA_golf_FINALREV.qxd | edc | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 14 | 837.1 KB | 3566 | 21 |
+| [h-automated-guideway-transit-systems.pdf](https://www.access-board.gov/files/vehicles/guides/h-automated-guideway-transit-systems.pdf) | access-board.gov | 2000-06-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 28 | 980.0 KB | 17554 | 1 |
+| [h-high-speed-rail.pdf](https://www.access-board.gov/files/vehicles/guides/h-high-speed-rail.pdf) | access-board.gov | 2000-06-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 38 | 1.6 MB | 22347 | 5 |
+| [h-trams.pdf](https://www.access-board.gov/files/vehicles/guides/h-trams.pdf) | access-board.gov | 2000-06-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 47 | 2.0 MB | 32765 | 2 |
+| [ict-final-rule.pdf](https://www.access-board.gov/files/ict/ict-final-rule.pdf) | access-board.gov | 2018-03-23 | — | Dave Yanchulis | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 57 | 374.0 KB | 63512 | 0 |
+| [lavs-sinks-0.pdf](https://www.access-board.gov/files/aba/guides/lavs-sinks.pdf) | access-board.gov | 2021-10-05 | Chapter 6 - Lavatories and Sinks | US Access Board | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 14 | 16.6 MB | 2401 | 24 |
+| [lavs-sinks.pdf](https://www.access-board.gov/files/ada/guides/lavs-sinks.pdf) | access-board.gov | 2021-10-12 | Chapter 6 - Lavatories and Sinks | US Access Board | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 14 | 16.6 MB | 2567 | 24 |
+| [mde-assessment.pdf](https://www.access-board.gov/files/mde/mde-assessment.pdf) | access-board.gov | 2016-12-22 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | 48 | 932.8 KB | 21167 | 1 |
+| [mde-rule.pdf](https://www.access-board.gov/files/mde/mde-rule.pdf) | access-board.gov | 2017-01-07 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 39 | 453.4 KB | 45928 | 0 |
+| [minigolf.pdf](https://www.access-board.gov/files/ada/guides/minigolf.pdf) | access-board.gov | 2012-02-08 | •ADA_minigolf3REV.qxd | edc | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 12 | 1.5 MB | 2912 | 16 |
+| [new-construction-ABA.pdf](https://www.access-board.gov/files/aba/guides/new-construction-ABA.pdf) | access-board.gov | 2014-04-16 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 9 | 1.0 MB | 2280 | 45 |
+| [new-construction.pdf](https://www.access-board.gov/files/ada/guides/new-construction.pdf) | access-board.gov | 2016-02-05 | — | yanchulis | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 17 | 2.3 MB | 3975 | 65 |
+| [operable-parts-ABA.pdf](https://www.access-board.gov/files/aba/guides/operable-parts-ABA.pdf) | access-board.gov | 2014-02-11 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 10 | 938.1 KB | 1600 | 27 |
+| [operable-parts.pdf](https://www.access-board.gov/files/ada/guides/operable-parts.pdf) | access-board.gov | 2014-02-11 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 10 | 938.9 KB | 1600 | 27 |
+| [outdoor-guide-0.pdf](https://www.access-board.gov/files/aba/guides/outdoor-guide.pdf) | access-board.gov | 2020-04-15 | Outdoor Developed Areas: A Summary of Accessibility Standards for Federal Outdoor Developed Areas | U.S. Access Board | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | 112 | 6.9 MB | 29454 | 5 |
+| [outdoor-guide.pdf](https://www.access-board.gov/files/aba/guides/outdoor/outdoor-guide.pdf) | access-board.gov | 2020-04-15 | Outdoor Developed Areas: A Summary of Accessibility Standards for Federal Outdoor Developed Areas | U.S. Access Board | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | 112 | 6.9 MB | 29454 | 5 |
+| [par-fy2020.pdf](https://www.access-board.gov/files/par-fy2020.pdf) | access-board.gov | 2020-11-23 | USAB FY20 PAR | USAB | {'financial', 'accountability', 'performance'} | performance, accountability, financial | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | Warn | ❌ Fail | 47 | 1022.2 KB | 17343 | 22 |
+| [parking-ABA.pdf](https://www.access-board.gov/files/aba/guides/parking-ABA.pdf) | access-board.gov | 2016-06-01 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ✅ Pass | 19 | 1.5 MB | 5361 | 42 |
+| [parking.pdf](https://www.access-board.gov/files/ada/guides/parking.pdf) | access-board.gov | 2016-06-02 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ✅ Pass | 19 | 1.4 MB | 5467 | 42 |
+| [passenger-vessels-weathertight-doors.pdf](https://www.access-board.gov/files/research/passenger-vessels-weathertight-doors.pdf) | access-board.gov | 2013-05-21 | ACADIA NATIONAL PARK ALTERNATE TRANSPORTATION PROGRAM | Michael Dyer | {None} | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | ✅ Pass | ❌ Fail | Warn | ❌ Fail | ✅ Pass | 114 | 4.6 MB | 28877 | 2932 |
+| [planning-and-design-for-alterations.pdf](https://www.access-board.gov/files/prowag/planning-and-design-for-alterations.pdf) | access-board.gov | 2007-10-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 116 | 2.3 MB | 50026 | 483 |
+| [play-areas.pdf](https://www.access-board.gov/files/ada/guides/play-areas.pdf) | access-board.gov | 2017-05-18 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 40 | 3.5 MB | 8533 | 95 |
+| [play-surfaces.pdf](https://www.access-board.gov/files/ada/guides/play-surfaces.pdf) | access-board.gov | 2014-10-16 | PlaySurfaceTechGuide.indd | jskulski | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 19 | 1.5 MB | 9955 | 28 |
+| [plz-ABA.pdf](https://www.access-board.gov/files/aba/guides/plz-ABA.pdf) | access-board.gov | 2016-06-01 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 5 | 515.4 KB | 1399 | 10 |
+| [plz.pdf](https://www.access-board.gov/files/ada/guides/plz.pdf) | access-board.gov | 2016-06-01 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 5 | 515.2 KB | 1405 | 10 |
+| [pools.pdf](https://www.access-board.gov/files/ada/guides/pools.pdf) | access-board.gov | 2012-02-08 | •ADA_swim3REValt.qxd | edc | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 23 | 2.1 MB | 6300 | 31 |
+| [poolsreport.pdf](https://www.access-board.gov/files/research/poolsreport.pdf) | access-board.gov | 2000-05-19 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 36 | 542.3 KB | 8523 | 2 |
+| [protruding-objects-ABA.pdf](https://www.access-board.gov/files/aba/guides/protruding-objects-ABA.pdf) | access-board.gov | 2014-02-11 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | NotApplicable | NotApplicable | ✅ Pass | 7 | 689.3 KB | 1107 | 18 |
+| [protruding-objects.pdf](https://www.access-board.gov/files/ada/guides/protruding-objects.pdf) | access-board.gov | 2014-02-11 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | NotApplicable | NotApplicable | ✅ Pass | 7 | 690.1 KB | 1107 | 18 |
+| [prow-report.pdf](https://www.access-board.gov/files/advisory-committee-reports/prow-report.pdf) | access-board.gov | 2001-05-16 | PROWreport.pdf | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 171 | 2.4 MB | 58880 | 48 |
+| [radx-bp.pdf](https://www.access-board.gov/files/mde/radx-bp.pdf) | access-board.gov | 2023-06-30 | RADx Mini Best Practices | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | Warn | NotApplicable | ❌ Fail | 130 | 8.9 MB | 14578 | 0 |
+| [radx-webinar.pdf](https://www.access-board.gov/files/mde/radx-webinar.pdf) | access-board.gov | 2023-06-14 | COVID-19 Accessible Testing - Best Practices | {'Rapid Acceleration of Diagnostics Tech (RADx)'} | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 32 | 1.6 MB | 2261 | 17 |
+| [ramps-ABA.pdf](https://www.access-board.gov/files/aba/guides/ramps-ABA.pdf) | access-board.gov | 2016-12-14 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 19 | 1.9 MB | 3410 | 49 |
+| [ramps.pdf](https://www.access-board.gov/files/ada/guides/ramps.pdf) | access-board.gov | 2016-12-14 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ✅ Pass | 19 | 2.0 MB | 3553 | 49 |
+| [rvaac-report.pdf](https://www.access-board.gov/files/advisory-committee-reports/rvaac-report.pdf) | access-board.gov | 2015-07-30 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | ✅ Pass | NotApplicable | ✅ Pass | 71 | 1.1 MB | 24884 | 9 |
+| [saunas-ABA.pdf](https://www.access-board.gov/files/aba/guides/saunas-ABA.pdf) | access-board.gov | 2022-05-17 | Chapter 6 - Saunas and Steam Rooms | US Access Board | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 6 | 9.8 MB | 1330 | 7 |
+| [saunas-ADA.pdf](https://www.access-board.gov/files/ada/guides/saunas-ADA.pdf) | access-board.gov | 2022-05-17 | Chapter 6 - Saunas and Steam Rooms | US Access Board | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 6 | 9.7 MB | 1330 | 7 |
+| [signs-ABA.pdf](https://www.access-board.gov/files/aba/guides/signs-ABA.pdf) | access-board.gov | 2022-08-11 | ABA Guides Chapter 7 - Signs | U.S. Access Board | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 31 | 8.0 MB | 8087 | 172 |
+| [signs-ADA.pdf](https://www.access-board.gov/files/ada/guides/signs-ADA.pdf) | access-board.gov | 2022-08-11 | ADA Guides Chapter 7 - Signs | U.S. Access Board | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 32 | 7.9 MB | 8003 | 172 |
+| [sports.pdf](https://www.access-board.gov/files/ada/guides/sports.pdf) | access-board.gov | 2012-02-08 | •ADA_sportsREV.qxd | edc | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 17 | 2.0 MB | 4436 | 20 |
+| [stairs-ABA.pdf](https://www.access-board.gov/files/aba/guides/stairs-ABA.pdf) | access-board.gov | 2016-06-17 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | NotApplicable | NotApplicable | ✅ Pass | 8 | 735.8 KB | 1762 | 23 |
+| [stairs.pdf](https://www.access-board.gov/files/ada/guides/stairs.pdf) | access-board.gov | 2016-06-17 | — | yanchulis | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | NotApplicable | NotApplicable | ✅ Pass | 8 | 732.1 KB | 1765 | 23 |
 | [march-2023-thank-you.pdf](https://www.dnr.state.mn.us/sites/default/files/assets/mcv/pages/march-2023-thank-you.pdf) | dnr.state.mn.us | 2023-03-13 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 27 | — | 25097 | 26 |
 | [march_2024_thank_you.pdf](https://www.dnr.state.mn.us/sites/default/files/assets/mcv/pages/march_2024_thank_you.pdf) | dnr.state.mn.us | 2024-02-28 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 24 | — | 23147 | 23 |
 | [sep-oct-2022-thank-you.pdf](https://www.dnr.state.mn.us/sites/default/files/assets/mcv/pages/sep-oct-2022-thank-you.pdf) | dnr.state.mn.us | 2022-08-18 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 32 | — | 31103 | 32 |
@@ -52903,6 +53002,552 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 - **URL**: https://www.energy.gov/congressional/articles/us-department-energy-american-indian-policy
 - **Status**: error
 - File not found: crawled_files/energy.gov/us-department-energy-american-indian-policy.pdf (crawled 0.2 day(s) ago at 2026-03-20T16:06:15.811361+00:00). Possible causes: failed download, incomplete artifact transfer, or stale manifest entry from a previous run.
+
+### 2023-16149.pdf
+
+- **URL**: https://www.access-board.gov/files/prowag/2023-16149.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, no bookmarks and more than 20 pages, annotations-untagged, 
+
+### ABA-Standards-Guide_Chapters1-5.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/ABA-Standards-Guide_Chapters1-5.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=603), headings-none, tables-fail, 
+
+### ABAstandards.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/ABAstandards.pdf
+- **Status**: analysed
+- title, tagged-content-fail, lang, figures missing alt text (count=152), headings-none, tables-fail, annotations-tagging-fail, 
+
+### ADA-Standards-Guide_Chapters1-5.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/ADA-Standards-Guide_Chapters1-5.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=393), headings-none, tables-fail, annotations-tagging-fail, 
+
+### ADA-Standards.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/ADA-Standards.pdf
+- **Status**: error
+- Analysis exceeded 120s per-file limit
+
+### ADA-Standards_ES.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/ADA-Standards_ES.pdf
+- **Status**: analysed
+- lang, figures missing alt text (count=256), headings-skip, lists-fail, tables-fail, 
+
+### ADAdotstandards.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/ADAdotstandards.pdf
+- **Status**: analysed
+- title, tagged-content-fail, lang, figures missing alt text (count=153), headings-none, tables-fail, annotations-tagging-fail, 
+
+### APS-common-problems.pdf
+
+- **URL**: https://www.access-board.gov/files/research/APS-common-problems.pdf
+- **Status**: analysed
+- title, lang, no bookmarks and more than 20 pages, headings-none, tables-fail, 
+
+### Best-Practices-for-the-Design-of-Accessible-COVID-19-Home-Tests-June-2023.pdf
+
+- **URL**: https://www.access-board.gov/files/mde/Best-Practices-for-the-Design-of-Accessible-COVID-19-Home-Tests-June-2023.pdf
+- **Status**: analysed
+- lists-warn, 
+
+### IBCcomparison.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/IBCcomparison.pdf
+- **Status**: analysed
+- title, lang, headings-none, lists-warn, tables-fail, 
+
+### IEQ-Report.pdf
+
+- **URL**: https://www.access-board.gov/files/research/IEQ-Report.pdf
+- **Status**: analysed
+- title, no bookmarks and more than 20 pages, headings-skip, tables-warn, 
+
+### ISA-guidance-0.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/ISA-guidance.pdf
+- **Status**: analysed
+- headings-none, 
+
+### ISA-guidance.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/ISA-guidance.pdf
+- **Status**: analysed
+- headings-none, 
+
+### PROW-SUP-SNPRM-2013.pdf
+
+- **URL**: https://www.access-board.gov/files/prowag/PROW-SUP-SNPRM-2013.pdf
+- **Status**: analysed
+- title, lang, figures missing alt text (count=42), headings-none, tables-fail, 
+
+### Performance_and_Accountability_Report_FY_2019.pdf
+
+- **URL**: https://www.access-board.gov/files/Performance_and_Accountability_Report_FY_2019.pdf
+- **Status**: analysed
+- title, tagged, no bookmarks and more than 20 pages, annotations-untagged, 
+
+### USAB_2021-01-13_Accessible_Virtual_Meetings.pdf
+
+- **URL**: https://www.access-board.gov/files/presentations/USAB_2021-01-13_Accessible_Virtual_Meetings.pdf
+- **Status**: analysed
+- headings-none, tables-fail, 
+
+### aba-guide-about.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/aba-guide-about.pdf
+- **Status**: analysed
+- title, headings-none, 
+
+### accessible-routes-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/accessible-routes-ABA.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=57), headings-none, 
+
+### accessible-routes.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/accessible-routes.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=58), headings-none, 
+
+### ada-guide-about.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/ada-guide-about.pdf
+- **Status**: analysed
+- title, headings-none, 
+
+### adaag-2002.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/adaag-2002.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### alterations-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/alterations-ABA.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=31), headings-none, 
+
+### alterations.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/alterations.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=21), headings-none, 
+
+### amoe-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/amoe-ABA.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=59), headings-none, 
+
+### amoe.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/amoe.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=58), headings-none, 
+
+### amusement.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/amusement.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### aps-interface.pdf
+
+- **URL**: https://www.access-board.gov/files/research/aps-interface.pdf
+- **Status**: analysed
+- title, tagged-content-fail, lang, headings-skip, tables-fail, annotations-tagging-fail, 
+
+### assistive-listening-systems.pdf
+
+- **URL**: https://www.access-board.gov/files/research/assistive-listening-systems.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### b-buses-vans.pdf
+
+- **URL**: https://www.access-board.gov/files/vehicles/guides/b-buses-vans.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### bathrooms-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/bathrooms-ABA.pdf
+- **Status**: analysed
+- headings-none, 
+
+### bathrooms.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/bathrooms.pdf
+- **Status**: analysed
+- headings-none, 
+
+### boating.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/boating.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### bus_rule_fria.pdf
+
+- **URL**: https://www.access-board.gov/files/vehicles/update-buses-vans/bus_rule_fria.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### c-rapid-rail.pdf
+
+- **URL**: https://www.access-board.gov/files/vehicles/guides/c-rapid-rail.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### caac-report.pdf
+
+- **URL**: https://www.access-board.gov/files/advisory-committee-reports/caac-report.pdf
+- **Status**: analysed
+- figures missing alt text (count=77), headings-skip, tables-warn, 
+
+### childrens-elements.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/federal-register/childrens-elements.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### clear-floor-space-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/clear-floor-space-ABA.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=38), headings-none, 
+
+### clear-floor-space.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/clear-floor-space.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=32), headings-none, 
+
+### d-light-rail.pdf
+
+- **URL**: https://www.access-board.gov/files/vehicles/guides/d-light-rail.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### dod_memo_aba.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/dod_memo_aba.pdf
+- **Status**: analysed
+- lists-warn, 
+
+### dod_memo_aba_2008-10-31.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/dod_memo_aba_2008-10-31.pdf
+- **Status**: analysed
+- headings-warn, lists-warn, annotations-tagging-fail, 
+
+### drinking-fountains-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/drinking-fountains-ABA.pdf
+- **Status**: analysed
+- headings-none, 
+
+### drinking-fountains.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/drinking-fountains.pdf
+- **Status**: analysed
+- headings-none, 
+
+### dw-visual-detection.pdf
+
+- **URL**: https://www.access-board.gov/files/research/dw-visual-detection.pdf
+- **Status**: error
+- Analysis exceeded 120s per-file limit
+
+### e-commuter-rail.pdf
+
+- **URL**: https://www.access-board.gov/files/vehicles/guides/e-commuter-rail.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### elevators-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/elevators-ABA.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=64), headings-none, tables-fail, 
+
+### elevators.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/elevators.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=62), headings-none, tables-fail, 
+
+### entrances-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/entrances-ABA.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=68), headings-none, 
+
+### entrances.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/entrances.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=68), headings-none, 
+
+### ewf-2003.pdf
+
+- **URL**: https://www.access-board.gov/files/research/ewf-2003.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### ewf-2004.pdf
+
+- **URL**: https://www.access-board.gov/files/research/ewf-2004.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### ewf-trails.pdf
+
+- **URL**: https://www.access-board.gov/files/research/ewf-trails.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### exterior-surfaces.pdf
+
+- **URL**: https://www.access-board.gov/files/research/exterior-surfaces.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### f-inner-city-rail.pdf
+
+- **URL**: https://www.access-board.gov/files/vehicles/guides/f-inner-city-rail.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### fishing.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/fishing.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### g-over-the-road-buses.pdf
+
+- **URL**: https://www.access-board.gov/files/vehicles/guides/g-over-the-road-buses.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### golf.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/golf.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### h-automated-guideway-transit-systems.pdf
+
+- **URL**: https://www.access-board.gov/files/vehicles/guides/h-automated-guideway-transit-systems.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### h-high-speed-rail.pdf
+
+- **URL**: https://www.access-board.gov/files/vehicles/guides/h-high-speed-rail.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### h-trams.pdf
+
+- **URL**: https://www.access-board.gov/files/vehicles/guides/h-trams.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### ict-final-rule.pdf
+
+- **URL**: https://www.access-board.gov/files/ict/ict-final-rule.pdf
+- **Status**: analysed
+- title, tagged, no bookmarks and more than 20 pages, annotations-untagged, 
+
+### mde-assessment.pdf
+
+- **URL**: https://www.access-board.gov/files/mde/mde-assessment.pdf
+- **Status**: analysed
+- title, tables-fail, 
+
+### mde-rule.pdf
+
+- **URL**: https://www.access-board.gov/files/mde/mde-rule.pdf
+- **Status**: analysed
+- title, tagged, lang, forms-fail, forms-untagged, no bookmarks and more than 20 pages, annotations-untagged, 
+
+### minigolf.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/minigolf.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### new-construction-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/new-construction-ABA.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=63), headings-none, 
+
+### new-construction.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/new-construction.pdf
+- **Status**: analysed
+- title, tagged, annotations-untagged, 
+
+### operable-parts-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/operable-parts-ABA.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=46), headings-none, 
+
+### operable-parts.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/operable-parts.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=35), headings-none, 
+
+### outdoor-guide-0.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/outdoor-guide.pdf
+- **Status**: analysed
+- headings-skip, tables-fail, 
+
+### outdoor-guide.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/outdoor/outdoor-guide.pdf
+- **Status**: analysed
+- headings-skip, tables-fail, 
+
+### par-fy2020.pdf
+
+- **URL**: https://www.access-board.gov/files/par-fy2020.pdf
+- **Status**: analysed
+- tables-warn, 
+
+### parking-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/parking-ABA.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=47), headings-none, tables-fail, 
+
+### parking.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/parking.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=52), headings-none, tables-fail, 
+
+### passenger-vessels-weathertight-doors.pdf
+
+- **URL**: https://www.access-board.gov/files/research/passenger-vessels-weathertight-doors.pdf
+- **Status**: analysed
+- title, tagged-content-fail, lang, headings-skip, lists-warn, tables-fail, annotations-tagging-fail, 
+
+### planning-and-design-for-alterations.pdf
+
+- **URL**: https://www.access-board.gov/files/prowag/planning-and-design-for-alterations.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### play-areas.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/play-areas.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### play-surfaces.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/play-surfaces.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### plz-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/plz-ABA.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=9), headings-none, 
+
+### plz.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/plz.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=9), headings-none, 
+
+### pools.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/pools.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### poolsreport.pdf
+
+- **URL**: https://www.access-board.gov/files/research/poolsreport.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### protruding-objects-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/protruding-objects-ABA.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=32), headings-none, 
+
+### protruding-objects.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/protruding-objects.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=24), headings-none, 
+
+### prow-report.pdf
+
+- **URL**: https://www.access-board.gov/files/advisory-committee-reports/prow-report.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### radx-bp.pdf
+
+- **URL**: https://www.access-board.gov/files/mde/radx-bp.pdf
+- **Status**: analysed
+- lists-warn, 
+
+### ramps-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/ramps-ABA.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=52), headings-none, 
+
+### ramps.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/ramps.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=48), headings-none, 
+
+### rvaac-report.pdf
+
+- **URL**: https://www.access-board.gov/files/advisory-committee-reports/rvaac-report.pdf
+- **Status**: analysed
+- title, no bookmarks and more than 20 pages, headings-none, 
+
+### sports.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/sports.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### stairs-ABA.pdf
+
+- **URL**: https://www.access-board.gov/files/aba/guides/stairs-ABA.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=28), headings-none, 
+
+### stairs.pdf
+
+- **URL**: https://www.access-board.gov/files/ada/guides/stairs.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=28), headings-none, 
 
 ### september-2024-thank-you.pdf
 

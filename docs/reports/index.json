@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-29T17:01:52.123943+00:00",
+    "site": "access-board.gov",
+    "crawl_url": "https://www.access-board.gov/",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52567478964",
+    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/140",
+    "archive_file": "2026-12-29_17-01-52-123_access-board.gov.html",
+    "total": 181,
+    "analysed": 98,
+    "accessible": 19,
+    "analysis_engines": [
+      "original"
+    ],
+    "verapdf": false,
+    "vp_checked_files": 0,
+    "vp_pass_files": 0,
+    "vp_fail_files": 0,
+    "vp_error_files": 0,
+    "scan_id": "issue-140-crawl-52564971034",
+    "schema_version": 2,
+    "coverage": {
+      "unique_pdf_urls": 181,
+      "unique_content_identities": 179,
+      "content_identity_unknown": 0,
+      "planned_evaluations": 181,
+      "completed_evaluations": 98,
+      "reused_evaluations": 0,
+      "pending_evaluations": 81,
+      "retryable_errors": 2,
+      "terminal_errors": 0,
+      "excluded_evaluations": 0,
+      "missing_from_manifest": 0,
+      "evaluated": 98,
+      "not_evaluated": 83,
+      "coverage_ratio": 0.5414
+    }
+  },
+  {
     "date": "2026-12-29T16:59:07.396692+00:00",
     "site": "princegeorge.ca",
     "crawl_url": "https://www.princegeorge.ca/",

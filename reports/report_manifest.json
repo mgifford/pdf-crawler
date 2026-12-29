@@ -1,95 +1,95 @@
 {
   "schema_version": 1,
-  "report_id": "issue-328-crawl-51831128253",
-  "generated_at": "2026-12-29T16:59:07.396692+00:00",
+  "report_id": "issue-140-crawl-52564971034",
+  "generated_at": "2026-12-29T17:01:52.123943+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 63112378,
-      "sha256": "9e886fa87882a63d67f317c1451841656077421cfd4a6d418004e49771ce0e31"
+      "size_bytes": 64909398,
+      "sha256": "43324044a8447780774d3b2dab02144423d962f67ac5cce47f713e82322621da"
     },
     {
-      "path": "docs/reports/2026-12-29_16-59-07-396_princegeorge.ca.html",
-      "size_bytes": 4788642,
-      "sha256": "6a4fd73c84196de98689c49f2fc23e5dc9e7d6887c554ef5ab8bdd511d898e37"
+      "path": "docs/reports/2026-12-29_17-01-52-123_access-board.gov.html",
+      "size_bytes": 1965468,
+      "sha256": "55e5a20bd66057e9390f919969b0bb5f23eba1713ea0393686902c3d532d4c4f"
     },
     {
-      "path": "docs/reports/2026-12-29_16-59-07-396_princegeorge.ca/20261229-165907-princegeorge.ca_bundle.zip",
-      "size_bytes": 915256,
-      "sha256": "0f00eba26289ddf1c8b9c216fd5d1cdbb9c8c0fe8a438a89f9deb345752b1dc8"
+      "path": "docs/reports/2026-12-29_17-01-52-123_access-board.gov/20261229-170152-access-board.gov_bundle.zip",
+      "size_bytes": 446510,
+      "sha256": "56d189bf8de4d0fab639f70677e5751fb0280d1330fa25418e84d8ff978f4a65"
     },
     {
-      "path": "docs/reports/2026-12-29_16-59-07-396_princegeorge.ca/20261229-165907-princegeorge.ca_crawled_urls.csv",
-      "size_bytes": 18,
-      "sha256": "10e7af138eedbf36017bf03615a27c9fd2cceaff095a0c79629d1780518e66dc"
+      "path": "docs/reports/2026-12-29_17-01-52-123_access-board.gov/20261229-170152-access-board.gov_crawled_urls.csv",
+      "size_bytes": 31903,
+      "sha256": "9d22688fd457b8a57cc27ea6de767653eb22472fdb4b87b6a00ac102483c3f16"
     },
     {
-      "path": "docs/reports/2026-12-29_16-59-07-396_princegeorge.ca/20261229-165907-princegeorge.ca_manifest.yaml",
-      "size_bytes": 4455829,
-      "sha256": "a5e41d318df3166038ad49cd2bd489868f1a78bc78aa79ebe7e3eb2e193cfa53"
+      "path": "docs/reports/2026-12-29_17-01-52-123_access-board.gov/20261229-170152-access-board.gov_manifest.yaml",
+      "size_bytes": 1875176,
+      "sha256": "2a887d9e118be7f06fcf6685980e9cd29aecde48b024512d25db4b4ba9a7d9bb"
     },
     {
-      "path": "docs/reports/2026-12-29_16-59-07-396_princegeorge.ca/20261229-165907-princegeorge.ca_report.csv",
-      "size_bytes": 155908,
-      "sha256": "c9a3ac9cf7146b4b9b4b3566809259343e56cc7a0913f0c302bc8173797d8007"
+      "path": "docs/reports/2026-12-29_17-01-52-123_access-board.gov/20261229-170152-access-board.gov_report.csv",
+      "size_bytes": 66729,
+      "sha256": "324ea2ead80e6c9f24a9a44e05b790e0d5a9cf0fb7797b8ed810e2bf6224bc10"
     },
     {
-      "path": "docs/reports/2026-12-29_16-59-07-396_princegeorge.ca/20261229-165907-princegeorge.ca_report.json",
-      "size_bytes": 4720217,
-      "sha256": "77212e79debd297fe88b87ae8e61709b96d9c9774e92135306063298317d98b8"
+      "path": "docs/reports/2026-12-29_17-01-52-123_access-board.gov/20261229-170152-access-board.gov_report.json",
+      "size_bytes": 1918561,
+      "sha256": "1c6d97d801448c2223519131a91a624d1f97532b47d1f0c791bf6f013b4a57d0"
     },
     {
-      "path": "docs/reports/2026-12-29_16-59-07-396_princegeorge.ca/20261229-165907-princegeorge.ca_report_structured.json",
-      "size_bytes": 3824895,
-      "sha256": "9be99ed5468fb6bced7da14fbb507b86497c2fa4df448497fee31b8516a29254"
+      "path": "docs/reports/2026-12-29_17-01-52-123_access-board.gov/20261229-170152-access-board.gov_report_structured.json",
+      "size_bytes": 1126296,
+      "sha256": "19e7d74d31bedbc9ee88a61ff2d5f75ddf4ca4159dd863d581350cc6b4169613"
     },
     {
-      "path": "docs/reports/2026-12-29_16-59-07-396_princegeorge.ca/crawled_urls.csv",
-      "size_bytes": 17,
-      "sha256": "614d1dc87518be68d409df8641462b4c6e9f24296d1bd72dd149b14737f7ae37"
+      "path": "docs/reports/2026-12-29_17-01-52-123_access-board.gov/crawled_urls.csv",
+      "size_bytes": 31598,
+      "sha256": "a693248db2b464c8f6f21345f024a5ee095976fda16a0bbc34603e745386357f"
     },
     {
-      "path": "docs/reports/2026-12-29_16-59-07-396_princegeorge.ca/manifest.yaml",
-      "size_bytes": 4455829,
-      "sha256": "a5e41d318df3166038ad49cd2bd489868f1a78bc78aa79ebe7e3eb2e193cfa53"
+      "path": "docs/reports/2026-12-29_17-01-52-123_access-board.gov/manifest.yaml",
+      "size_bytes": 1875176,
+      "sha256": "2a887d9e118be7f06fcf6685980e9cd29aecde48b024512d25db4b4ba9a7d9bb"
     },
     {
-      "path": "docs/reports/2026-12-29_16-59-07-396_princegeorge.ca/report.csv",
-      "size_bytes": 155908,
-      "sha256": "c9a3ac9cf7146b4b9b4b3566809259343e56cc7a0913f0c302bc8173797d8007"
+      "path": "docs/reports/2026-12-29_17-01-52-123_access-board.gov/report.csv",
+      "size_bytes": 66729,
+      "sha256": "324ea2ead80e6c9f24a9a44e05b790e0d5a9cf0fb7797b8ed810e2bf6224bc10"
     },
     {
-      "path": "docs/reports/2026-12-29_16-59-07-396_princegeorge.ca/report.json",
-      "size_bytes": 4720217,
-      "sha256": "77212e79debd297fe88b87ae8e61709b96d9c9774e92135306063298317d98b8"
+      "path": "docs/reports/2026-12-29_17-01-52-123_access-board.gov/report.json",
+      "size_bytes": 1918561,
+      "sha256": "1c6d97d801448c2223519131a91a624d1f97532b47d1f0c791bf6f013b4a57d0"
     },
     {
-      "path": "docs/reports/2026-12-29_16-59-07-396_princegeorge.ca/report_structured.json",
-      "size_bytes": 3824895,
-      "sha256": "9be99ed5468fb6bced7da14fbb507b86497c2fa4df448497fee31b8516a29254"
+      "path": "docs/reports/2026-12-29_17-01-52-123_access-board.gov/report_structured.json",
+      "size_bytes": 1126296,
+      "sha256": "19e7d74d31bedbc9ee88a61ff2d5f75ddf4ca4159dd863d581350cc6b4169613"
     },
     {
       "path": "reports/report.csv",
-      "size_bytes": 10875573,
-      "sha256": "c40d1ebdf700eb69126dafbe9ed56c514ced023a9a4c72535230108ad2ffcca5"
+      "size_bytes": 10864972,
+      "sha256": "03ab0c0420ffcf93db41a437f899b2a906143c371c7207b3a553d7fe66f4f2c6"
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 62962735,
-      "sha256": "47afa0291dbd03fbbda4f553c3a81ec7f9b05ea635768217eb0cf5f5dbbad630"
+      "size_bytes": 64756376,
+      "sha256": "a7e95e6dd84f2869c76cc251858b3a1fd029751bcc2f3019421f8392f21dcac9"
     },
     {
       "path": "reports/report.md",
-      "size_bytes": 6040160,
-      "sha256": "04e7943c3461905b56b4cc5853e90179a73f6d5783e68eec0c26cb146295ef4b"
+      "size_bytes": 6096026,
+      "sha256": "48f20ad8e28e1a7b615d1b11655c4342a281bf8cc3a47dca98af9c788ea1848f"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 85538450,
-      "sha256": "677f5d974e1c2b527a74ec5e85fd4ce148cda0200d022129649671c19285e235"
+      "size_bytes": 86662636,
+      "sha256": "fa6599b7b55ca533df4219f1038843121b36ca425515e602eeea508e80a66ace"
     }
   ],
   "file_count": 17,
-  "total_bytes": 260546927
+  "total_bytes": 245738411
 }
