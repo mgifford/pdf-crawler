@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T16:56:45.564212+00:00",
+  "generated_at": "2026-12-29T16:59:07.396692+00:00",
   "summary": {
     "total_files": 33751,
-    "analysed": 7410,
-    "files_with_structured_report": 7410
+    "analysed": 7411,
+    "files_with_structured_report": 7411
   },
   "files": [
     {
@@ -2622051,6 +2622051,360 @@
       }
     },
     {
+      "url": "https://www.princegeorge.ca/sites/default/files/2023-06/Water%20Master%20Plan%202014%20-%20Water%20Service%20Network%20Plan%202014%20Full%20Document.pdf",
+      "filename": "Water%20Master%20Plan%202014%20-%20Water%20Service%20Network%20Plan%202014%20Full%20Document.pdf",
+      "site": "princegeorge.ca",
+      "status": "analysed",
+      "structured_report": {
+        "Summary": {
+          "Description": "The checker found problems which may prevent the document from being fully accessible.",
+          "Needs manual check": 0,
+          "Passed manually": 0,
+          "Failed manually": 0,
+          "Skipped": 0,
+          "Passed": 5,
+          "Warning": 0,
+          "Failed": 15
+        },
+        "Detailed Report": {
+          "Document": [
+            {
+              "Rule": "Accessibility permission flag",
+              "Status": "Passed",
+              "Description": "Accessibility permission flag must be set"
+            },
+            {
+              "Rule": "Image-only PDF",
+              "Status": "Passed",
+              "Description": "Document is not image-only PDF"
+            },
+            {
+              "Rule": "Tagged PDF",
+              "Status": "Failed",
+              "Description": "Document is tagged PDF"
+            },
+            {
+              "Rule": "Primary language",
+              "Status": "Failed",
+              "Description": "Text language is specified"
+            },
+            {
+              "Rule": "Title",
+              "Status": "Failed",
+              "Description": "Document title is showing in title bar"
+            },
+            {
+              "Rule": "Bookmarks",
+              "Status": "Passed",
+              "Description": "Bookmarks are present in large documents"
+            }
+          ],
+          "Page Content": [
+            {
+              "Rule": "Tagged content",
+              "Status": "Failed",
+              "Description": "All page content is tagged"
+            },
+            {
+              "Rule": "Tagged annotations",
+              "Status": "Failed",
+              "Description": "All annotations are tagged"
+            }
+          ],
+          "Forms": [
+            {
+              "Rule": "Tagged form fields",
+              "Status": "Passed",
+              "Description": "All form fields are tagged"
+            },
+            {
+              "Rule": "Field descriptions",
+              "Status": "Passed",
+              "Description": "All form fields have description"
+            }
+          ],
+          "Alternate Text": [
+            {
+              "Rule": "Figures alternate text",
+              "Status": "Failed",
+              "Description": "Figures require alternate text"
+            },
+            {
+              "Rule": "Nested alternate text",
+              "Status": "Failed",
+              "Description": "Alternate text that will never be read"
+            },
+            {
+              "Rule": "Hides annotation",
+              "Status": "Failed",
+              "Description": "Alternate text should not hide annotation"
+            }
+          ],
+          "Tables": [
+            {
+              "Rule": "Rows",
+              "Status": "Failed",
+              "Description": "TR must be a child of Table, THead, TBody, or TFoot"
+            },
+            {
+              "Rule": "TH and TD",
+              "Status": "Failed",
+              "Description": "TH and TD must be children of TR"
+            },
+            {
+              "Rule": "Headers",
+              "Status": "Failed",
+              "Description": "Tables should have headers"
+            },
+            {
+              "Rule": "Regularity",
+              "Status": "Failed",
+              "Description": "Tables must contain the same number of columns in each row and rows in each column"
+            }
+          ],
+          "Lists": [
+            {
+              "Rule": "List items",
+              "Status": "Failed",
+              "Description": "LI must be a child of L"
+            },
+            {
+              "Rule": "Lbl and LBody",
+              "Status": "Failed",
+              "Description": "Lbl and LBody must be children of LI"
+            }
+          ],
+          "Headings": [
+            {
+              "Rule": "Appropriate nesting",
+              "Status": "Failed",
+              "Description": "Appropriate nesting"
+            }
+          ]
+        },
+        "PDF Metadata": {
+          "File": "Water%20Master%20Plan%202014%20-%20Water%20Service%20Network%20Plan%202014%20Full%20Document.pdf",
+          "Site": "princegeorge.ca",
+          "Accessible": false,
+          "TotallyInaccessible": false,
+          "BrokenFile": false,
+          "Exempt": false,
+          "Date": "2023-06-26 21:07:11+00:00",
+          "Pages": 219,
+          "PDFVersion": "1.6",
+          "Creator": "PScript5.dll Version 5.2.2",
+          "Producer": "Acrobat Distiller 10.0.0 (Windows)",
+          "hasXmp": true,
+          "Form": null,
+          "xfa": null
+        }
+      },
+      "structured_report_compatible": {
+        "Summary": {
+          "Description": "The checker found problems which may prevent the document from being fully accessible.",
+          "Needs manual check": 2,
+          "Passed manually": 0,
+          "Failed manually": 0,
+          "Skipped": 7,
+          "Passed": 5,
+          "Warning": 0,
+          "Failed": 18
+        },
+        "Detailed Report": {
+          "Document": [
+            {
+              "Rule": "Accessibility permission flag",
+              "Status": "Passed",
+              "Description": "Accessibility permission flag must be set"
+            },
+            {
+              "Rule": "Image-only PDF",
+              "Status": "Passed",
+              "Description": "Document is not image-only PDF"
+            },
+            {
+              "Rule": "Tagged PDF",
+              "Status": "Failed",
+              "Description": "Document is tagged PDF"
+            },
+            {
+              "Rule": "Logical Reading Order",
+              "Status": "Needs manual check",
+              "Description": "Document structure provides a logical reading order"
+            },
+            {
+              "Rule": "Primary language",
+              "Status": "Failed",
+              "Description": "Text language is specified"
+            },
+            {
+              "Rule": "Title",
+              "Status": "Failed",
+              "Description": "Document title is showing in title bar"
+            },
+            {
+              "Rule": "Bookmarks",
+              "Status": "Passed",
+              "Description": "Bookmarks are present in large documents"
+            },
+            {
+              "Rule": "Color contrast",
+              "Status": "Needs manual check",
+              "Description": "Document has appropriate color contrast"
+            }
+          ],
+          "Page Content": [
+            {
+              "Rule": "Tagged content",
+              "Status": "Failed",
+              "Description": "All page content is tagged"
+            },
+            {
+              "Rule": "Tagged annotations",
+              "Status": "Failed",
+              "Description": "All annotations are tagged"
+            },
+            {
+              "Rule": "Tab order",
+              "Status": "Failed",
+              "Description": "Tab order is consistent with structure order"
+            },
+            {
+              "Rule": "Character encoding",
+              "Status": "Skipped",
+              "Description": "Reliable character encoding is provided"
+            },
+            {
+              "Rule": "Tagged multimedia",
+              "Status": "Skipped",
+              "Description": "All multimedia objects are tagged"
+            },
+            {
+              "Rule": "Screen flicker",
+              "Status": "Skipped",
+              "Description": "Page will not cause screen flicker"
+            },
+            {
+              "Rule": "Scripts",
+              "Status": "Skipped",
+              "Description": "No inaccessible scripts"
+            },
+            {
+              "Rule": "Timed responses",
+              "Status": "Skipped",
+              "Description": "Page does not require timed responses"
+            },
+            {
+              "Rule": "Navigation links",
+              "Status": "Skipped",
+              "Description": "Navigation links are not repetitive"
+            }
+          ],
+          "Forms": [
+            {
+              "Rule": "Tagged form fields",
+              "Status": "Passed",
+              "Description": "All form fields are tagged"
+            },
+            {
+              "Rule": "Field descriptions",
+              "Status": "Passed",
+              "Description": "All form fields have description"
+            }
+          ],
+          "Alternate Text": [
+            {
+              "Rule": "Figures alternate text",
+              "Status": "Failed",
+              "Description": "Figures require alternate text"
+            },
+            {
+              "Rule": "Nested alternate text",
+              "Status": "Failed",
+              "Description": "Alternate text that will never be read"
+            },
+            {
+              "Rule": "Associated with content",
+              "Status": "Failed",
+              "Description": "Alternate text must be associated with some content"
+            },
+            {
+              "Rule": "Hides annotation",
+              "Status": "Failed",
+              "Description": "Alternate text should not hide annotation"
+            },
+            {
+              "Rule": "Other elements alternate text",
+              "Status": "Failed",
+              "Description": "Other elements that require alternate text"
+            }
+          ],
+          "Tables": [
+            {
+              "Rule": "Rows",
+              "Status": "Failed",
+              "Description": "TR must be a child of Table, THead, TBody, or TFoot"
+            },
+            {
+              "Rule": "TH and TD",
+              "Status": "Failed",
+              "Description": "TH and TD must be children of TR"
+            },
+            {
+              "Rule": "Headers",
+              "Status": "Failed",
+              "Description": "Tables should have headers"
+            },
+            {
+              "Rule": "Regularity",
+              "Status": "Failed",
+              "Description": "Tables must contain the same number of columns in each row and rows in each column"
+            },
+            {
+              "Rule": "Summary",
+              "Status": "Skipped",
+              "Description": "Tables must have a summary"
+            }
+          ],
+          "Lists": [
+            {
+              "Rule": "List items",
+              "Status": "Failed",
+              "Description": "LI must be a child of L"
+            },
+            {
+              "Rule": "Lbl and LBody",
+              "Status": "Failed",
+              "Description": "Lbl and LBody must be children of LI"
+            }
+          ],
+          "Headings": [
+            {
+              "Rule": "Appropriate nesting",
+              "Status": "Failed",
+              "Description": "Appropriate nesting"
+            }
+          ]
+        },
+        "PDF Metadata": {
+          "File": "Water%20Master%20Plan%202014%20-%20Water%20Service%20Network%20Plan%202014%20Full%20Document.pdf",
+          "Site": "princegeorge.ca",
+          "Accessible": false,
+          "TotallyInaccessible": false,
+          "BrokenFile": false,
+          "Exempt": false,
+          "Date": "2023-06-26 21:07:11+00:00",
+          "Pages": 219,
+          "PDFVersion": "1.6",
+          "Creator": "PScript5.dll Version 5.2.2",
+          "Producer": "Acrobat Distiller 10.0.0 (Windows)",
+          "hasXmp": true,
+          "Form": null,
+          "xfa": null
+        }
+      }
+    },
+    {
       "url": "https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/indigenous-people/aboriginal-peoples-documents/calls_to_action_english2.pdf",
       "filename": "calls_to_action_english2.pdf",
       "site": "princegeorge.ca",
@@ -2623468,19 +2623822,19 @@
     }
   ],
   "scan": {
-    "id": "issue-245-crawl-52554073732",
+    "id": "issue-328-crawl-51831128253",
     "engine": "original",
-    "site": "volstate.edu"
+    "site": "princegeorge.ca"
   },
   "schema_version": 2,
   "coverage": {
     "schema_version": 1,
-    "generated_at": "2026-12-29T16:56:45.582330+00:00",
-    "scan_id": "issue-245-crawl-52554073732",
-    "issue_number": 245,
+    "generated_at": "2026-12-29T16:59:07.423555+00:00",
+    "scan_id": "issue-328-crawl-51831128253",
+    "issue_number": 328,
     "scope": {
-      "crawl_url": "https://www.volstate.edu/about-us",
-      "site": "volstate.edu",
+      "crawl_url": "https://www.princegeorge.ca/",
+      "site": "princegeorge.ca",
       "engine": "original",
       "scan_language": "en",
       "max_pages": 2500,
@@ -2623488,51 +2623842,51 @@
       "run_verapdf": false
     },
     "discovery": {
-      "pages_crawled": 0,
+      "pages_crawled": 755,
       "pages_blocked": null,
-      "status": "no_pages_visited",
-      "started_at": "2026-12-29T15:38:31.539195+00:00"
+      "status": "pages_visited",
+      "started_at": "2026-12-25T19:13:59.632611+00:00"
     },
     "profile": {
       "engine": "original",
-      "fingerprint": "be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081",
-      "rules_sha256": "24aadc96fff1e870d7d5d7fb2c65669df23c4e458534bf56b6f66c907b779b9c",
+      "fingerprint": "a4e02631acb41fd346b9d320796f35d61975a3252ee4e3a126bf773e01f5e563",
+      "rules_sha256": "bf1af327c87c6851061191f870649443d6da06b56ebb5da546650c76f5cc11fc",
       "run_verapdf": false,
       "checker_version": null
     },
     "coverage": {
-      "unique_pdf_urls": 2,
-      "unique_content_identities": 2,
+      "unique_pdf_urls": 343,
+      "unique_content_identities": 320,
       "content_identity_unknown": 0,
-      "planned_evaluations": 2,
-      "completed_evaluations": 0,
+      "planned_evaluations": 343,
+      "completed_evaluations": 334,
       "reused_evaluations": 0,
-      "pending_evaluations": 0,
+      "pending_evaluations": 2,
       "retryable_errors": 0,
-      "terminal_errors": 2,
+      "terminal_errors": 7,
       "excluded_evaluations": 0,
       "missing_from_manifest": 0,
-      "evaluated": 0,
-      "not_evaluated": 2,
-      "coverage_ratio": 0.0
+      "evaluated": 334,
+      "not_evaluated": 9,
+      "coverage_ratio": 0.9738
     },
     "outcomes": {
-      "no_automated_issues_detected": 0,
-      "automated_issues_detected": 0,
+      "no_automated_issues_detected": 6,
+      "automated_issues_detected": 328,
       "evaluated_without_readable_report": 0
     },
     "errors_by_kind": {
-      "unknown": 2
+      "timeout": 7
     },
     "state": {
       "status": "in_progress",
-      "revision": 19,
-      "attempt": 5,
-      "updated_at": "2026-12-29T16:56:34.930030+00:00"
+      "revision": 16,
+      "attempt": 3,
+      "updated_at": "2026-12-29T16:58:56.367811+00:00"
     },
     "publication": {
       "status": "published",
-      "report_id": "issue-245-crawl-52554073732"
+      "report_id": "issue-328-crawl-51831128253"
     }
   }
 }

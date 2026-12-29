@@ -1,17 +1,17 @@
 # PDF Accessibility Scan Report
 
-Generated: 2026-12-29T16:56:45.564212+00:00
+Generated: 2026-12-29T16:59:07.396692+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
 | Total files tracked | 33751 |
-| Analysed | 7410 |
+| Analysed | 7411 |
 | Pending analysis | 20702 |
-| Errors during analysis | 5639 |
+| Errors during analysis | 5638 |
 | Accessible | 2173 |
-| Issues found | 5237 |
+| Issues found | 5238 |
 | Totally inaccessible subset | 328 |
 | Broken / unreadable | 32 |
 | Exempt (pre-2018) | 1646 |
@@ -7524,6 +7524,7 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 | [TOR%20-%20OFFICIAL%20-%20Advisory%20Committee%20on%20Accessibility%20and%20Inclusion_2023-12-04.pdf](https://www.princegeorge.ca/sites/default/files/2023-12/TOR%20-%20OFFICIAL%20-%20Advisory%20Committee%20on%20Accessibility%20and%20Inclusion_2023-12-04.pdf) | princegeorge.ca | 2023-12-07 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | Warn | ❌ Fail | 4 | 351.8 KB | 990 | 3 |
 | [Voting_Summary_-_Regular_Council_Meeting_2025-03-10.pdf](https://www.princegeorge.ca/sites/default/files/2025-03/Voting_Summary_-_Regular_Council_Meeting_2025-03-10.pdf) | princegeorge.ca | 2025-03-17 | — | Woods, Rob | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ❌ Fail | 7 | 115.2 KB | 3025 | 0 |
 | [Water%20Conservation%20Plan%202016.pdf](https://www.princegeorge.ca/sites/default/files/2022-06/Water%20Conservation%20Plan%202016.pdf) | princegeorge.ca | 2016-08-23 | — | Byrne, Andrea | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | 41 | 747.1 KB | 15887 | 2 |
+| [Water%20Master%20Plan%202014%20-%20Water%20Service%20Network%20Plan%202014%20Full%20Document.pdf](https://www.princegeorge.ca/sites/default/files/2023-06/Water%20Master%20Plan%202014%20-%20Water%20Service%20Network%20Plan%202014%20Full%20Document.pdf) | princegeorge.ca | 2023-06-26 | Microsoft Word - D-17460.00 Final CL | vcamb0 | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 219 | 36.1 MB | — | 3713 |
 | [calls_to_action_english2.pdf](https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/indigenous-people/aboriginal-peoples-documents/calls_to_action_english2.pdf) | princegeorge.ca *(ext: www2.gov.bc.ca)* | 2015-05-29 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 20 | 298.6 KB | 6148 | 2 |
 | [dtn_trans_report.pdf](https://www.princegeorge.ca/sites/default/files/2023-01/dtn_trans_report.pdf) | princegeorge.ca | 2007-12-12 | Microsoft Word - PG Downtown Transportation Plan Draft FINAL REPORT_12_07.doc | vaser0 | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 283 | 7.7 MB | 62584 | 890 |
 | [posmp_fulldocument.pdf](https://www.princegeorge.ca/sites/default/files/2023-06/posmp_fulldocument.pdf) | princegeorge.ca | 2008-09-12 | untitled | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 114 | 12.6 MB | 38939 | 291 |
@@ -73564,8 +73565,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### Water%20Master%20Plan%202014%20-%20Water%20Service%20Network%20Plan%202014%20Full%20Document.pdf
 
 - **URL**: https://www.princegeorge.ca/sites/default/files/2023-06/Water%20Master%20Plan%202014%20-%20Water%20Service%20Network%20Plan%202014%20Full%20Document.pdf
-- **Status**: error
-- Analysis exceeded 120s per-file limit
+- **Status**: analysed
+- title, tagged, lang, annotations-untagged, 
 
 ### calls_to_action_english2.pdf
 

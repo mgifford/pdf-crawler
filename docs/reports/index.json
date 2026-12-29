@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-29T16:59:07.396692+00:00",
+    "site": "princegeorge.ca",
+    "crawl_url": "https://www.princegeorge.ca/",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52568194352",
+    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/328",
+    "archive_file": "2026-12-29_16-59-07-396_princegeorge.ca.html",
+    "total": 343,
+    "analysed": 334,
+    "accessible": 6,
+    "analysis_engines": [
+      "original"
+    ],
+    "verapdf": false,
+    "vp_checked_files": 0,
+    "vp_pass_files": 0,
+    "vp_fail_files": 0,
+    "vp_error_files": 0,
+    "scan_id": "issue-328-crawl-51831128253",
+    "schema_version": 2,
+    "coverage": {
+      "unique_pdf_urls": 343,
+      "unique_content_identities": 320,
+      "content_identity_unknown": 0,
+      "planned_evaluations": 343,
+      "completed_evaluations": 334,
+      "reused_evaluations": 0,
+      "pending_evaluations": 2,
+      "retryable_errors": 0,
+      "terminal_errors": 7,
+      "excluded_evaluations": 0,
+      "missing_from_manifest": 0,
+      "evaluated": 334,
+      "not_evaluated": 9,
+      "coverage_ratio": 0.9738
+    }
+  },
+  {
     "date": "2026-12-29T16:56:45.564212+00:00",
     "site": "volstate.edu",
     "crawl_url": "https://www.volstate.edu/about-us",
@@ -34,43 +71,6 @@
       "evaluated": 0,
       "not_evaluated": 2,
       "coverage_ratio": 0.0
-    }
-  },
-  {
-    "date": "2026-12-29T16:50:36.317762+00:00",
-    "site": "princegeorge.ca",
-    "crawl_url": "https://www.princegeorge.ca/",
-    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52563202349",
-    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/328",
-    "archive_file": "2026-12-29_16-50-36-317_princegeorge.ca.html",
-    "total": 343,
-    "analysed": 333,
-    "accessible": 6,
-    "analysis_engines": [
-      "original"
-    ],
-    "verapdf": false,
-    "vp_checked_files": 0,
-    "vp_pass_files": 0,
-    "vp_fail_files": 0,
-    "vp_error_files": 0,
-    "scan_id": "issue-328-crawl-51831128253",
-    "schema_version": 2,
-    "coverage": {
-      "unique_pdf_urls": 343,
-      "unique_content_identities": 320,
-      "content_identity_unknown": 0,
-      "planned_evaluations": 343,
-      "completed_evaluations": 333,
-      "reused_evaluations": 0,
-      "pending_evaluations": 2,
-      "retryable_errors": 2,
-      "terminal_errors": 6,
-      "excluded_evaluations": 0,
-      "missing_from_manifest": 0,
-      "evaluated": 333,
-      "not_evaluated": 10,
-      "coverage_ratio": 0.9708
     }
   },
   {

@@ -1350932,7 +1350932,7 @@
       report: null
       errors:
       - Analysis exceeded 120s per-file limit
-      analysed_at: '2026-12-29T16:43:03.704412+00:00'
+      analysed_at: '2026-12-29T16:54:59.539265+00:00'
       error_kind: timeout
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
   link_text: Individual Park Scorecards
@@ -1360414,18 +1360414,262 @@
   filename: Water%20Master%20Plan%202014%20-%20Water%20Service%20Network%20Plan%202014%20Full%20Document.pdf
   site: princegeorge.ca
   crawled_at: '2026-12-25T19:11:53.909941+00:00'
-  status: error
-  report: null
+  status: analysed
+  report:
+    Site: princegeorge.ca
+    File: Water%20Master%20Plan%202014%20-%20Water%20Service%20Network%20Plan%202014%20Full%20Document.pdf
+    Accessible: false
+    TotallyInaccessible: false
+    BrokenFile: false
+    TaggedTest: Fail
+    EmptyTextTest: Pass
+    ProtectedTest: Pass
+    TitleTest: Fail
+    LanguageTest: Fail
+    BookmarksTest: Pass
+    ImageAltTextTest: null
+    TaggedContentTest: Fail
+    UntaggedContentCount: 0
+    UntaggedContentSummary: ''
+    UntaggedWhitespaceContentCount: 0
+    UntaggedWhitespaceContentSummary: ''
+    FormsTest: NotApplicable
+    FormFieldCount: 0
+    FormFieldSummary: null
+    FieldsWithoutDescription: ''
+    TaggedFormFieldsTest: NotApplicable
+    TaggedFormFieldIssues: ''
+    AnnotationsFound: true
+    AnnotationCount: 18
+    AnnotationSubtypeCounts: FreeText=6 | Link=12
+    LinkAnnotationCount: 12
+    WidgetAnnotationCount: 0
+    TaggedAnnotationsTest: Fail
+    TaggedAnnotationIssues: ''
+    AnnotationSummary: '(11615, 0): page=1 subtype=FreeText flags=4 rect=[463.638,
+      756.609, 542.077, 770.619] action=None dest=None widget=False field=None struct_parent=None
+      | (3751, 0): page=12 subtype=FreeText flags=4 rect=[254.365, 147.289, 355.664,
+      161.299] action=None dest=None widget=False field=None struct_parent=None |
+      (3847, 0): page=120 subtype=FreeText flags=4 rect=[491.387, 757.71, 569.826,
+      771.72] action=None dest=None widget=False field=None struct_parent=None | (10677,
+      0): page=137 subtype=Link flags=4 rect=[54.45, 645.2, 104.48, 669.95] action=''Dest''
+      dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2604,0)>, "/XYZ", 54, 645, 0 ])''
+      widget=False field=None struct_parent=30 | (10679, 0): page=137 subtype=Link
+      flags=4 rect=[54.45, 344.14, 105.9, 368.89] action=''Dest'' dest=''pikepdf.Array([
+      <Pdf.pages.from_objgen(2604,0)>, "/XYZ", 54, 344, 0 ])'' widget=False field=None
+      struct_parent=29 | (10681, 0): page=137 subtype=Link flags=4 rect=[54.45, 151.61,
+      105.82, 176.36] action=''Dest'' dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2606,0)>,
+      "/XYZ", 54, 698, 0 ])'' widget=False field=None struct_parent=28 | (10673, 0):
+      page=138 subtype=Link flags=4 rect=[54.45, 421.09, 105.97, 445.84] action=''Dest''
+      dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2606,0)>, "/XYZ", 54, 421, 0 ])''
+      widget=False field=None struct_parent=32 | (10675, 0): page=138 subtype=Link
+      flags=4 rect=[54.45, 222.42, 105.57, 247.17] action=''Dest'' dest=''pikepdf.Array([
+      <Pdf.pages.from_objgen(2606,0)>, "/XYZ", 54, 222, 0 ])'' widget=False field=None
+      struct_parent=31 | (10667, 0): page=139 subtype=Link flags=4 rect=[54.45, 673.7,
+      105.98, 698.45] action=''Dest'' dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2608,0)>,
+      "/XYZ", 54, 673, 0 ])'' widget=False field=None struct_parent=35 | (10669, 0):
+      page=139 subtype=Link flags=4 rect=[54.45, 446.54, 105.28, 471.29] action=''Dest''
+      dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2608,0)>, "/XYZ", 54, 446, 0 ])''
+      widget=False field=None struct_parent=34 | (10671, 0): page=139 subtype=Link
+      flags=4 rect=[54.45, 247.87, 106.31, 272.62] action=''Dest'' dest=''pikepdf.Array([
+      <Pdf.pages.from_objgen(2608,0)>, "/XYZ", 54, 247, 0 ])'' widget=False field=None
+      struct_parent=33 | (10661, 0): page=140 subtype=Link flags=4 rect=[54.45, 673.7,
+      105.98, 698.45] action=''Dest'' dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2610,0)>,
+      "/XYZ", 54, 673, 0 ])'' widget=False field=None struct_parent=38 | (10663, 0):
+      page=140 subtype=Link flags=4 rect=[54.45, 446.54, 111.23, 471.29] action=''Dest''
+      dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2610,0)>, "/XYZ", 54, 446, 0 ])''
+      widget=False field=None struct_parent=37 | (10665, 0): page=140 subtype=Link
+      flags=4 rect=[54.45, 247.87, 109.21, 272.62] action=''Dest'' dest=''pikepdf.Array([
+      <Pdf.pages.from_objgen(2610,0)>, "/XYZ", 54, 247, 0 ])'' widget=False field=None
+      struct_parent=36 | (10659, 0): page=141 subtype=Link flags=4 rect=[54.45, 673.7,
+      110.63, 698.45] action=''Dest'' dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2612,0)>,
+      "/XYZ", 54, 673, 0 ])'' widget=False field=None struct_parent=39 | (3879, 0):
+      page=153 subtype=FreeText flags=4 rect=[727.401, 101.588, 739.401, 115.988]
+      action=None dest=None widget=False field=None struct_parent=None | (3880, 0):
+      page=153 subtype=FreeText flags=4 rect=[727.401, 137.431, 739.401, 151.83] action=None
+      dest=None widget=False field=None struct_parent=None | (3881, 0): page=153 subtype=FreeText
+      flags=4 rect=[727.401, 137.431, 739.401, 151.83] action=None dest=None widget=False
+      field=None struct_parent=None'
+    LinkStructureCount: 0
+    ExternalLinkAnnotationCount: 0
+    InternalLinkAnnotationCount: 12
+    AnnotationPagesWithLinks: 5
+    HidesAnnotationTest: NotApplicable
+    HidesAnnotationIssues: ''
+    NestedAltTextTest: NotApplicable
+    NestedAltTextIssues: ''
+    HeadingsTest: NotApplicable
+    HeadingCount: 0
+    HeadingSequence: ''
+    HeadingIssues: ''
+    ListsTest: NotApplicable
+    ListCount: 0
+    InvalidListItemParents: ''
+    InvalidListChildren: ''
+    MalformedListNodes: ''
+    TablesTest: NotApplicable
+    TableCount: 0
+    InvalidTRParents: ''
+    InvalidCellParents: ''
+    TablesWithoutHeaders: ''
+    IrregularTables: ''
+    FiguresAltTextTest: NotApplicable
+    FiguresAltTextIssues: ''
+    Exempt: false
+    Date: '2023-06-26 21:07:11+00:00'
+    hasTitle: true
+    hasDisplayDocTitle: false
+    hasLang: false
+    InvalidLang: null
+    Form: null
+    xfa: null
+    hasBookmarks: true
+    hasXmp: true
+    PDFVersion: '1.6'
+    Creator: PScript5.dll Version 5.2.2
+    Producer: Acrobat Distiller 10.0.0 (Windows)
+    Title: Microsoft Word - D-17460.00 Final CL
+    Author: vcamb0
+    Subject: null
+    Keywords: null
+    Description: null
+    Pages: 219
+    Words: null
+    Images: 3713
+    fonts: 56
+    numTxtObjects: 43267
   errors:
-  - Analysis exceeded 120s per-file limit
+  - 'title, tagged, lang, annotations-untagged, '
   analyses:
     original:
-      status: error
-      report: null
+      status: analysed
+      report:
+        Site: princegeorge.ca
+        File: Water%20Master%20Plan%202014%20-%20Water%20Service%20Network%20Plan%202014%20Full%20Document.pdf
+        Accessible: false
+        TotallyInaccessible: false
+        BrokenFile: false
+        TaggedTest: Fail
+        EmptyTextTest: Pass
+        ProtectedTest: Pass
+        TitleTest: Fail
+        LanguageTest: Fail
+        BookmarksTest: Pass
+        ImageAltTextTest: null
+        TaggedContentTest: Fail
+        UntaggedContentCount: 0
+        UntaggedContentSummary: ''
+        UntaggedWhitespaceContentCount: 0
+        UntaggedWhitespaceContentSummary: ''
+        FormsTest: NotApplicable
+        FormFieldCount: 0
+        FormFieldSummary: null
+        FieldsWithoutDescription: ''
+        TaggedFormFieldsTest: NotApplicable
+        TaggedFormFieldIssues: ''
+        AnnotationsFound: true
+        AnnotationCount: 18
+        AnnotationSubtypeCounts: FreeText=6 | Link=12
+        LinkAnnotationCount: 12
+        WidgetAnnotationCount: 0
+        TaggedAnnotationsTest: Fail
+        TaggedAnnotationIssues: ''
+        AnnotationSummary: '(11615, 0): page=1 subtype=FreeText flags=4 rect=[463.638,
+          756.609, 542.077, 770.619] action=None dest=None widget=False field=None
+          struct_parent=None | (3751, 0): page=12 subtype=FreeText flags=4 rect=[254.365,
+          147.289, 355.664, 161.299] action=None dest=None widget=False field=None
+          struct_parent=None | (3847, 0): page=120 subtype=FreeText flags=4 rect=[491.387,
+          757.71, 569.826, 771.72] action=None dest=None widget=False field=None struct_parent=None
+          | (10677, 0): page=137 subtype=Link flags=4 rect=[54.45, 645.2, 104.48,
+          669.95] action=''Dest'' dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2604,0)>,
+          "/XYZ", 54, 645, 0 ])'' widget=False field=None struct_parent=30 | (10679,
+          0): page=137 subtype=Link flags=4 rect=[54.45, 344.14, 105.9, 368.89] action=''Dest''
+          dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2604,0)>, "/XYZ", 54, 344,
+          0 ])'' widget=False field=None struct_parent=29 | (10681, 0): page=137 subtype=Link
+          flags=4 rect=[54.45, 151.61, 105.82, 176.36] action=''Dest'' dest=''pikepdf.Array([
+          <Pdf.pages.from_objgen(2606,0)>, "/XYZ", 54, 698, 0 ])'' widget=False field=None
+          struct_parent=28 | (10673, 0): page=138 subtype=Link flags=4 rect=[54.45,
+          421.09, 105.97, 445.84] action=''Dest'' dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2606,0)>,
+          "/XYZ", 54, 421, 0 ])'' widget=False field=None struct_parent=32 | (10675,
+          0): page=138 subtype=Link flags=4 rect=[54.45, 222.42, 105.57, 247.17] action=''Dest''
+          dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2606,0)>, "/XYZ", 54, 222,
+          0 ])'' widget=False field=None struct_parent=31 | (10667, 0): page=139 subtype=Link
+          flags=4 rect=[54.45, 673.7, 105.98, 698.45] action=''Dest'' dest=''pikepdf.Array([
+          <Pdf.pages.from_objgen(2608,0)>, "/XYZ", 54, 673, 0 ])'' widget=False field=None
+          struct_parent=35 | (10669, 0): page=139 subtype=Link flags=4 rect=[54.45,
+          446.54, 105.28, 471.29] action=''Dest'' dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2608,0)>,
+          "/XYZ", 54, 446, 0 ])'' widget=False field=None struct_parent=34 | (10671,
+          0): page=139 subtype=Link flags=4 rect=[54.45, 247.87, 106.31, 272.62] action=''Dest''
+          dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2608,0)>, "/XYZ", 54, 247,
+          0 ])'' widget=False field=None struct_parent=33 | (10661, 0): page=140 subtype=Link
+          flags=4 rect=[54.45, 673.7, 105.98, 698.45] action=''Dest'' dest=''pikepdf.Array([
+          <Pdf.pages.from_objgen(2610,0)>, "/XYZ", 54, 673, 0 ])'' widget=False field=None
+          struct_parent=38 | (10663, 0): page=140 subtype=Link flags=4 rect=[54.45,
+          446.54, 111.23, 471.29] action=''Dest'' dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2610,0)>,
+          "/XYZ", 54, 446, 0 ])'' widget=False field=None struct_parent=37 | (10665,
+          0): page=140 subtype=Link flags=4 rect=[54.45, 247.87, 109.21, 272.62] action=''Dest''
+          dest=''pikepdf.Array([ <Pdf.pages.from_objgen(2610,0)>, "/XYZ", 54, 247,
+          0 ])'' widget=False field=None struct_parent=36 | (10659, 0): page=141 subtype=Link
+          flags=4 rect=[54.45, 673.7, 110.63, 698.45] action=''Dest'' dest=''pikepdf.Array([
+          <Pdf.pages.from_objgen(2612,0)>, "/XYZ", 54, 673, 0 ])'' widget=False field=None
+          struct_parent=39 | (3879, 0): page=153 subtype=FreeText flags=4 rect=[727.401,
+          101.588, 739.401, 115.988] action=None dest=None widget=False field=None
+          struct_parent=None | (3880, 0): page=153 subtype=FreeText flags=4 rect=[727.401,
+          137.431, 739.401, 151.83] action=None dest=None widget=False field=None
+          struct_parent=None | (3881, 0): page=153 subtype=FreeText flags=4 rect=[727.401,
+          137.431, 739.401, 151.83] action=None dest=None widget=False field=None
+          struct_parent=None'
+        LinkStructureCount: 0
+        ExternalLinkAnnotationCount: 0
+        InternalLinkAnnotationCount: 12
+        AnnotationPagesWithLinks: 5
+        HidesAnnotationTest: NotApplicable
+        HidesAnnotationIssues: ''
+        NestedAltTextTest: NotApplicable
+        NestedAltTextIssues: ''
+        HeadingsTest: NotApplicable
+        HeadingCount: 0
+        HeadingSequence: ''
+        HeadingIssues: ''
+        ListsTest: NotApplicable
+        ListCount: 0
+        InvalidListItemParents: ''
+        InvalidListChildren: ''
+        MalformedListNodes: ''
+        TablesTest: NotApplicable
+        TableCount: 0
+        InvalidTRParents: ''
+        InvalidCellParents: ''
+        TablesWithoutHeaders: ''
+        IrregularTables: ''
+        FiguresAltTextTest: NotApplicable
+        FiguresAltTextIssues: ''
+        Exempt: false
+        Date: '2023-06-26 21:07:11+00:00'
+        hasTitle: true
+        hasDisplayDocTitle: false
+        hasLang: false
+        InvalidLang: null
+        Form: null
+        xfa: null
+        hasBookmarks: true
+        hasXmp: true
+        PDFVersion: '1.6'
+        Creator: PScript5.dll Version 5.2.2
+        Producer: Acrobat Distiller 10.0.0 (Windows)
+        Title: Microsoft Word - D-17460.00 Final CL
+        Author: vcamb0
+        Subject: null
+        Keywords: null
+        Description: null
+        Pages: 219
+        Words: null
+        Images: 3713
+        fonts: 56
+        numTxtObjects: 43267
       errors:
-      - Analysis exceeded 120s per-file limit
-      analysed_at: '2026-12-29T16:45:24.273962+00:00'
-      error_kind: timeout
+      - 'title, tagged, lang, annotations-untagged, '
+      analysed_at: '2026-12-29T16:57:06.245593+00:00'
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
   link_text: Water Service Network Plan (2014)
 - url: https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/indigenous-people/aboriginal-peoples-documents/calls_to_action_english2.pdf
