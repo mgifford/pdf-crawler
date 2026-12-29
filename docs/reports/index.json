@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-29T15:40:22.383157+00:00",
+    "site": "irishimmigration.ie",
+    "crawl_url": "https://www.irishimmigration.ie/",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52554417111",
+    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/278",
+    "archive_file": "2026-12-29_15-40-22-383_irishimmigration.ie.html",
+    "total": 72,
+    "analysed": 72,
+    "accessible": 0,
+    "analysis_engines": [
+      "original"
+    ],
+    "verapdf": false,
+    "vp_checked_files": 0,
+    "vp_pass_files": 0,
+    "vp_fail_files": 0,
+    "vp_error_files": 0,
+    "scan_id": "issue-278-crawl-52553934792",
+    "schema_version": 2,
+    "coverage": {
+      "unique_pdf_urls": 0,
+      "unique_content_identities": 0,
+      "content_identity_unknown": 0,
+      "planned_evaluations": 0,
+      "completed_evaluations": 0,
+      "reused_evaluations": 0,
+      "pending_evaluations": 0,
+      "retryable_errors": 0,
+      "terminal_errors": 0,
+      "excluded_evaluations": 0,
+      "missing_from_manifest": 0,
+      "evaluated": 0,
+      "not_evaluated": 0,
+      "coverage_ratio": null
+    }
+  },
+  {
     "date": "2026-12-29T15:34:57.906915+00:00",
     "site": "usds.gov",
     "crawl_url": "https://www.usds.gov/",
