@@ -6,6 +6,7 @@ import json
 import sys
 from pathlib import Path
 from unittest.mock import MagicMock, patch
+from urllib.error import URLError
 
 import pytest
 
@@ -31,6 +32,13 @@ from crawl import (
     _extract_pdf_urls_from_google,
     fetch_google_pdfs,
 )
+
+
+@pytest.fixture(autouse=True)
+def _no_robots_requests():
+    """Keep the shared robots.txt lookup off the network."""
+    with patch("robots.urlopen", side_effect=URLError("offline")):
+        yield
 
 
 # ---------------------------------------------------------------------------
@@ -2050,3 +2058,36 @@ def test_fetch_google_pdfs_discovered_urls_out_populated(tmp_path):
 
     assert count == 0
     assert "https://example.com/docs/c.pdf" in discovered
+
+
+# ---------------------------------------------------------------------------
+# robots.txt applies to PDFs found through a sitemap or a search engine
+# ---------------------------------------------------------------------------
+
+
+@pytest.mark.parametrize(
+    ("fetch", "collector"),
+    [
+        (fetch_sitemap_pdfs, "crawl._collect_sitemap_pdf_urls"),
+        (fetch_duckduckgo_pdfs, "crawl._collect_duckduckgo_pdf_urls"),
+        (fetch_google_pdfs, "crawl._collect_google_pdf_urls"),
+    ],
+)
+def test_fallback_downloads_follow_robots_txt(tmp_path, fetch, collector):
+    """A PDF that robots.txt does not allow is recorded, never requested."""
+    found = ["https://example.com/private/a.pdf", "https://example.com/b.pdf"]
+    requested = []
+
+    def download(req, timeout=60):  # pylint: disable=unused-argument
+        requested.append(req.full_url)
+        return _make_http_response_plain(200, b"%PDF-1.4 fake")
+
+    rules = _make_http_response_plain(200, b"User-agent: *\nDisallow: /private/\n")
+    with patch(collector, return_value=found), patch(
+        "robots.urlopen", return_value=rules
+    ), patch("crawl.urlopen", side_effect=download):
+        assert fetch("https://example.com", str(tmp_path), max_pdfs=10) == 1
+
+    assert requested == ["https://example.com/b.pdf"]
+    listed = json.loads((tmp_path / "example.com" / "_robots_blocked.json").read_text())
+    assert listed == ["https://example.com/private/a.pdf"]

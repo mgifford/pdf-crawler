@@ -127,7 +127,30 @@ by conformance level.  The tool exposes what the underlying open-source
 checkers provide; targeted conformance-level filtering is a potential future
 enhancement.
 
+**Does the crawler follow robots.txt?**
+
+Yes.  Pages and PDFs that a site's `robots.txt` does not allow are not opened,
+and the scan's comment says how many links were left out.  This applies to every
+host the PDFs are on, and to PDFs found through a sitemap or a search engine.
+If a `robots.txt` file cannot be read during the crawl, the site is crawled as
+usual.  `Crawl-delay` is not read; the crawler waits about one second between
+requests.
+
+If you run a site, you can address the crawler by name.  For example, to let it
+check files that other crawlers may not open:
+
+```
+User-agent: pdf-crawler
+Allow: /
+```
+
+Early versions of the crawler did not check `robots.txt`, so a new scan may find
+fewer PDFs than an older scan of the same site.  Results from older scans stay
+in the reports.
+
 **Why are some PDFs on a site not found?**
+
+The site's `robots.txt` may not allow the crawler to open them (see above).
 
 PDFs hosted on a different domain from the one being crawled may not be
 discovered.  The spider follows links within the target domain; PDF links that
@@ -330,7 +353,7 @@ remains in the downloadable report instead of being appended to every batch.
 | retry scheduled | `scan-partial` | open | automatic continuation with the original crawl inputs |
 | incomplete | `scan-partial` | open | review the remaining counts; check PDFs that failed twice manually, or submit a fresh request |
 | publication pending | `scan-publication-pending` | open | retry publication from the saved report artifact |
-| failed | `scan-failed` | open | follow the cause in the status comment (blocked, not found, temporary error or no connection); failed scans are not retried automatically |
+| failed | `scan-failed` | open | follow the cause in the status comment (blocked, not allowed by robots.txt, not found, temporary error or no connection); failed scans are not retried automatically |
 | cancelled | `scan-cancelled` | open | start a fresh scan when ready |
 | complete | `scan-complete` | closed (`state_reason: completed`) | none |
 
@@ -603,7 +626,7 @@ to have been applied to this repository:
 | GitHub Copilot (GPT-4-class) | GitHub / OpenAI | Code suggestions, CI workflow improvements, PR support |
 | GPT-4-class models via Copilot Chat | GitHub / OpenAI | Content drafting, structural editing, documentation |
 | Claude (Anthropic) | Anthropic via GitHub Copilot Coding Agent | Automated issue resolution and code changes via the GitHub Copilot coding agent |
-| Claude Code | Anthropic | Diagnosing and fixing report bugs, and separating crawling and PDF analysis from publishing in the workflows, keeping publication retries from undoing other scans, reducing the time each scan needs, removing the unused scan queue workflow, letting scans that finish together all publish, adding home page metadata and icons, fixing false timeouts and repeated retries, replacing the monthly accessibility scan with a pull request check, reporting unreadable files as not checked, and not retrying files blocked by robots.txt, with tests, reviewed in pull requests |
+| Claude Code | Anthropic | Diagnosing and fixing report bugs, and separating crawling and PDF analysis from publishing in the workflows, keeping publication retries from undoing other scans, reducing the time each scan needs, removing the unused scan queue workflow, letting scans that finish together all publish, adding home page metadata and icons, fixing false timeouts and repeated retries, replacing the monthly accessibility scan with a pull request check, reporting unreadable files as not checked, not retrying files blocked by robots.txt, and making the crawler follow robots.txt, with tests, reviewed in pull requests |
 | DeepSeek Harness (deepseek-flash) | DeepSeek | Phase 0–3 lifecycle, recovery, reporting, tests and documentation |
 | OpenAI Codex (GPT-6 and GPT-6.1 Sol) | OpenAI | Investigating, fixing and testing dispatch after a worker lease expires |
 

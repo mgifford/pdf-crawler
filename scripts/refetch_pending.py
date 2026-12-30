@@ -28,10 +28,12 @@ from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
 from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
-from urllib.robotparser import RobotFileParser
+
+from protego import Protego
 
 try:
     from manifest import ROBOTS_DISALLOWED, load_manifest, mark_error, save_manifest
+    from robots import is_allowed
     from scan_lifecycle import LifecycleError, site_for_url
     from scan_state import (
         LeaseConflict,
@@ -48,6 +50,7 @@ except ImportError:  # pragma: no cover - package imports
         mark_error,
         save_manifest,
     )
+    from scripts.robots import is_allowed
     from scripts.scan_lifecycle import LifecycleError, site_for_url
     from scripts.scan_state import (
         LeaseConflict,
@@ -137,8 +140,8 @@ def _robots_for_origin(
     *,
     timeout: int,
     opener: Callable[..., Any],
-    cache: Dict[str, Optional[RobotFileParser]],
-) -> Optional[RobotFileParser]:
+    cache: Dict[str, Optional[Protego]],
+) -> Optional[Protego]:
     parsed = urlsplit(url)
     origin = f"{parsed.scheme}://{parsed.netloc}"
     if origin in cache:
@@ -148,16 +151,10 @@ def _robots_for_origin(
         request = Request(robots_url, headers=FETCH_HEADERS)
         with opener(request, timeout=timeout) as response:
             raw = _read_limited(response, MAX_ROBOTS_BYTES)
-        parser = RobotFileParser()
-        parser.set_url(robots_url)
-        parser.parse(raw.decode("utf-8", errors="replace").splitlines())
-        cache[origin] = parser
+        cache[origin] = Protego.parse(raw.decode("utf-8", errors="replace"))
     except HTTPError as exc:
         if exc.code in (404, 410):
-            parser = RobotFileParser()
-            parser.set_url(robots_url)
-            parser.parse([])
-            cache[origin] = parser
+            cache[origin] = Protego.parse("")
         else:
             cache[origin] = None
     except (URLError, TimeoutError, OSError, RefetchError):
@@ -170,13 +167,13 @@ def _robots_allowed(
     *,
     timeout: int,
     opener: Callable[..., Any],
-    cache: Dict[str, Optional[RobotFileParser]],
+    cache: Dict[str, Optional[Protego]],
 ) -> Tuple[bool, str]:
     parser = _robots_for_origin(url, timeout=timeout, opener=opener, cache=cache)
     if parser is None:
         return False, "robots_unavailable"
     try:
-        return bool(parser.can_fetch(USER_AGENT, url)), ROBOTS_DISALLOWED
+        return is_allowed(parser, url), ROBOTS_DISALLOWED
     except Exception:  # noqa: BLE001
         return False, "robots_unavailable"
 
@@ -256,7 +253,7 @@ def refetch_missing_inputs(
     timestamp = _now_iso(now)
     results: List[Dict[str, Any]] = []
     observations: List[Dict[str, Any]] = []
-    robots_cache: Dict[str, Optional[RobotFileParser]] = {}
+    robots_cache: Dict[str, Optional[Protego]] = {}
     downloaded = 0
     failed = 0
 

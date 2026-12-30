@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "scrapy>=2.20.0",
+    "protego",
     "pikepdf~=10.5",
     "langcodes",
     "pdfminer.six",

@@ -355,6 +355,23 @@ def test_handle_error_logs_url(capsys):
     assert "https://example.com/blocked.pdf" in captured.out
 
 
+def test_guessed_off_site_links_are_not_reported_as_robots_blocks():
+    """An off-site link is only a guess at a PDF, so it is not listed as missing."""
+    from scrapy.exceptions import IgnoreRequest
+
+    spider = _make_spider("/tmp")
+    for url, meta in (
+        ("https://social.test/share", {"no_follow": True}),
+        ("https://cdn.test/a.pdf", {}),
+    ):
+        failure = MagicMock()
+        failure.request.url = url
+        failure.request.meta = meta
+        failure.value = IgnoreRequest("Forbidden by robots.txt")
+        spider.handle_error(failure)
+    assert spider._robots_blocked == ["https://cdn.test/a.pdf"]
+
+
 # ---------------------------------------------------------------------------
 # _is_allowed_domain – same-domain page crawling enforcement
 # ---------------------------------------------------------------------------

@@ -25,7 +25,7 @@ from scan_lifecycle import LifecycleError  # noqa: E402
 SCHEMA_VERSION = 1
 SUMMARY_NAME = "summary.json"
 SPOT_CHECK_NAME = "spot_check.json"
-PAGE_LISTS = ("_crawled_pages.json", "_blocked_pages.json")
+PAGE_LISTS = ("_crawled_pages.json", "_blocked_pages.json", "_robots_blocked.json")
 URL_MAPS = ("_url_map.json",)
 TEXT_MAPS = ("_referer_map.json", "_anchor_map.json")
 

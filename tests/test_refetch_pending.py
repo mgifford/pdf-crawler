@@ -146,6 +146,22 @@ def test_targeted_refetch_restores_missing_verified_file(tmp_path):
     assert web.requested.count("https://example.test/a.pdf") == 1
 
 
+def test_refetch_uses_the_same_robots_name_as_the_crawl(tmp_path):
+    """A rule for pdf-crawler applies here too, so the two never disagree."""
+    state = _state(tmp_path, {"https://example.test/a.pdf": b"%PDF-1.4 first fixture"})
+    web = FakeWeb(
+        {
+            "https://example.test/robots.txt": ROBOTS_DENY
+            + b"\nUser-agent: pdf-crawler\nAllow: /\n",
+            "https://example.test/a.pdf": b"%PDF-1.4 first fixture",
+        }
+    )
+    summary = refetch_pending.refetch_missing_inputs(
+        state, tmp_path / "crawled", timeout=5, delay_seconds=0, opener=web
+    )
+    assert summary["downloaded"] == 1
+
+
 def test_refetch_skips_files_that_are_already_present(tmp_path):
     state = _state(tmp_path, {"https://example.test/a.pdf": b"%PDF-1.4 first fixture"})
     crawled = tmp_path / "crawled"

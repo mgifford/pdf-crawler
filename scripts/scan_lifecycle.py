@@ -408,6 +408,20 @@ def _page_count_from_dir(
     return None
 
 
+def _robots_skipped(crawled_dir: str | Path | None, site: str) -> Tuple[int, int]:
+    """Count links that robots.txt does not allow, and how many are PDFs."""
+    if not crawled_dir:
+        return 0, 0
+    try:
+        links = _read_json(Path(crawled_dir) / site / "_robots_blocked.json")
+    except (OSError, ValueError):
+        return 0, 0
+    if not isinstance(links, list):
+        return 0, 0
+    pdfs = sum(urllib.parse.urlsplit(str(link)).path.lower().endswith(".pdf") for link in links)
+    return len(links), pdfs
+
+
 def _has_downloaded_pdfs(crawled_dir: str | Path | None, site: str) -> bool:
     if not crawled_dir:
         return False
@@ -482,6 +496,10 @@ def build_work_snapshot(
     }
     if pages_blocked:
         snapshot["discovery"]["pages_blocked"] = pages_blocked
+    robots_skipped, robots_skipped_pdfs = _robots_skipped(crawled_dir, site)
+    if robots_skipped:
+        snapshot["discovery"]["robots_skipped"] = robots_skipped
+        snapshot["discovery"]["robots_skipped_pdfs"] = robots_skipped_pdfs
     if pages_crawled == 0 and _has_downloaded_pdfs(crawled_dir, site):
         # The sitemap or a search led to PDFs although no page could be read.
         snapshot["discovery"]["pdfs_without_pages"] = True
@@ -783,9 +801,18 @@ def _discovery_is_unreachable(snapshot: Dict[str, Any]) -> bool:
 
 def _discovery_failure_message(snapshot: Dict[str, Any]) -> str:
     """Say why no page could be visited, and what the requester can do next."""
-    spot_check = (snapshot.get("discovery") or {}).get("spot_check") or {}
+    discovery = snapshot.get("discovery") or {}
+    spot_check = discovery.get("spot_check") or {}
     status = spot_check.get("seed_status")
-    if not isinstance(status, int):
+    if spot_check.get("robots_blocked") or (
+        discovery.get("robots_skipped") and isinstance(status, int) and status < 400
+    ):
+        cause = "The site's robots.txt does not allow the crawler to open the starting page."
+        action = (
+            "Trying again is unlikely to help. Ask the site owner to allow "
+            "`pdf-crawler` in robots.txt, or close this issue."
+        )
+    elif not isinstance(status, int):
         cause = "The crawler could not connect to the site."
         action = (
             "Check the spelling of the address and whether the site is online. "
@@ -816,6 +843,17 @@ def _discovery_failure_message(snapshot: Dict[str, Any]) -> str:
         cause = f"The site did not return the starting page (HTTP {status})."
         action = "Check that the address opens in a browser before trying again."
     return f"{cause} No pages were checked, so this is not a zero-PDF result. {action}"
+
+
+def _robots_note(snapshot: Dict[str, Any]) -> str:
+    """Say what robots.txt kept out of a finished scan, if anything."""
+    skipped = (snapshot.get("discovery") or {}).get("robots_skipped") or 0
+    if not skipped:
+        return ""
+    return (
+        f" The site's robots.txt does not allow {skipped} link(s) that were found, "
+        "so some PDFs may be missing."
+    )
 
 
 def _decision(
@@ -923,6 +961,21 @@ def classify_scan(
                 message=_discovery_failure_message(snapshot),
                 **common,
             )
+        robots_pdfs = discovery.get("robots_skipped_pdfs") or 0
+        if robots_pdfs:
+            return _decision(
+                request,
+                outcome="failed",
+                reason="discovery_robots_disallowed",
+                message=(
+                    f"The crawler found {robots_pdfs} PDF(s), but robots.txt does "
+                    "not allow it to download them. No PDFs were checked, so this "
+                    "is not a zero-PDF result. Trying again is unlikely to help. "
+                    "Ask the site owner to allow `pdf-crawler` in robots.txt, or "
+                    "close this issue."
+                ),
+                **common,
+            )
         if not report_valid:
             return _decision(
                 request,
@@ -953,7 +1006,7 @@ def classify_scan(
             reason="verified_zero_discovery",
             message=(
                 f"Discovery visited {pages} page(s) and found no PDFs. The verified "
-                "report has been published."
+                "report has been published." + _robots_note(snapshot)
             ),
             **common,
         )
@@ -1040,6 +1093,7 @@ def classify_scan(
                     if blocked
                     else ""
                 )
+                + _robots_note(snapshot)
             ),
             **common,
         )

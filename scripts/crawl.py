@@ -21,7 +21,6 @@ import os
 import re
 import subprocess
 import sys
-import urllib.robotparser
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlencode, urlparse, urlunparse, urljoin
@@ -31,7 +30,10 @@ from urllib.error import HTTPError, URLError
 # Ensure sibling scripts are importable
 sys.path.insert(0, str(Path(__file__).parent))
 
+from protego import Protego
+
 from manifest import load_manifest, save_manifest, upsert_entry
+from robots import ROBOTS_USER_AGENT, is_allowed, record_blocked, split_by_robots
 
 # Ordered list of protocol prefixes to probe when a bare domain is supplied.
 _URL_PREFIXES = [
@@ -252,8 +254,8 @@ def spot_check_zero_results(url: str, timeout: int = 15) -> dict:
     1. **Seed URL** – reports the HTTP status code so callers can tell whether
        the site is outright unreachable (connection error), blocking automated
        requests (HTTP 4xx), or responding normally (2xx/3xx).
-    2. **robots.txt** – parses the file and reports whether common crawler
-       user-agents are disallowed from accessing the root path.
+    2. **robots.txt** – parses the file and reports whether this crawler
+       is disallowed from opening the seed URL.
     3. **sitemap.xml** – fetches and parses the XML to count and sample any
        PDF URLs listed there; a non-empty sitemap confirms PDFs exist even
        though the link-following crawl could not reach them.
@@ -271,9 +273,9 @@ def spot_check_zero_results(url: str, timeout: int = 15) -> dict:
         * ``seed_status`` (int | None) – HTTP status of the seed URL, or
           ``None`` if the request failed entirely.
         * ``robots_blocked`` (bool) – ``True`` when the site's ``robots.txt``
-          disallows the root path for any of the common crawler agents checked.
-        * ``robots_disallows`` (list[str]) – Disallow rules found in robots.txt
-          that apply to the root path; empty when not blocked.
+          does not allow this crawler to open the seed URL.
+        * ``robots_disallows`` (list[str]) – The crawler name that robots.txt
+          does not allow; empty when not blocked.
         * ``sitemap_pdf_count`` (int) – Number of PDF URLs found in sitemap.xml.
         * ``sitemap_pdf_samples`` (list[str]) – Up to five example PDF URLs from
           the sitemap.
@@ -314,24 +316,13 @@ def spot_check_zero_results(url: str, timeout: int = 15) -> dict:
     # 2. Check robots.txt.
     robots_url = urljoin(base, "/robots.txt")
     try:
-        rp = urllib.robotparser.RobotFileParser()
-        rp.set_url(robots_url)
         # Fetch robots.txt manually so we can apply the browser UA and timeout.
         req = Request(robots_url, headers=_SPOT_CHECK_HEADERS)
         with urlopen(req, timeout=timeout) as resp:  # noqa: S310
             robots_content = resp.read().decode("utf-8", errors="replace")
-        rp.parse(robots_content.splitlines())
-        # Check whether any of the common crawler user-agent strings are
-        # blocked from accessing the root path.  We check both the wildcard
-        # agent (*) and the Scrapy default agent name.
-        agents_to_check = ["*", "Scrapy", "python-urllib"]
-        blocked_by = []
-        for agent in agents_to_check:
-            if not rp.can_fetch(agent, url):
-                blocked_by.append(agent)
-        if blocked_by:
+        if not is_allowed(Protego.parse(robots_content), url):
             result["robots_blocked"] = True
-            result["robots_disallows"] = blocked_by
+            result["robots_disallows"] = [ROBOTS_USER_AGENT]
     except HTTPError as exc:
         errors.append(f"robots.txt probe failed: HTTP {exc.code} {exc.reason}")
     except URLError as exc:
@@ -490,6 +481,19 @@ def _collect_sitemap_pdf_urls(
     return pdf_urls
 
 
+def _skip_robots_blocked(
+    pdf_urls: list[str], url: str, output_dir: str, timeout: int
+) -> list[str]:
+    """Leave out PDFs that robots.txt does not allow, and record them."""
+    allowed, blocked = split_by_robots(
+        pdf_urls, headers=_SPOT_CHECK_HEADERS, timeout=timeout
+    )
+    for pdf_url in blocked:
+        print(f"  Not allowed by robots.txt: {pdf_url}")
+    record_blocked(Path(output_dir) / _site_folder(urlparse(url).netloc), blocked)
+    return allowed
+
+
 def fetch_sitemap_pdfs(
     url: str,
     output_dir: str,
@@ -543,6 +547,11 @@ def fetch_sitemap_pdfs(
             for error in sitemap_errors:
                 print(f"    - {error}")
         print("  No PDFs found in sitemap.")
+        return 0
+
+    pdf_urls = _skip_robots_blocked(pdf_urls, url, output_dir, per_request_timeout)
+    if not pdf_urls:
+        print("  robots.txt does not allow any of the PDFs that were found.")
         return 0
 
     total = len(pdf_urls)
@@ -801,6 +810,11 @@ def fetch_duckduckgo_pdfs(
         print("  No PDFs found in DuckDuckGo search results.")
         return 0
 
+    pdf_urls = _skip_robots_blocked(pdf_urls, url, output_dir, per_request_timeout)
+    if not pdf_urls:
+        print("  robots.txt does not allow any of the PDFs that were found.")
+        return 0
+
     if discovered_urls_out is not None:
         discovered_urls_out.extend(pdf_urls)
 
@@ -913,6 +927,11 @@ def fetch_google_pdfs(
 
     if not pdf_urls:
         print("  No PDFs found in Google search results.")
+        return 0
+
+    pdf_urls = _skip_robots_blocked(pdf_urls, url, output_dir, per_request_timeout)
+    if not pdf_urls:
+        print("  robots.txt does not allow any of the PDFs that were found.")
         return 0
 
     if discovered_urls_out is not None:

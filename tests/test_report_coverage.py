@@ -203,3 +203,12 @@ def test_comment_shows_blocked_pages_only_when_there_are_some():
     coverage["discovery"]["pages_blocked"] = 40
     body = report_coverage.render_coverage_comment(decision, coverage)
     assert "10 pages visited · 40 blocked by the site · started" in body
+
+
+def test_comment_shows_links_left_out_because_of_robots_txt():
+    decision = {"outcome": "complete", "message": "Done."}
+    coverage = _coverage()
+    assert "robots.txt" not in report_coverage.render_coverage_comment(decision, coverage)
+    coverage["discovery"]["robots_skipped"] = 7
+    body = report_coverage.render_coverage_comment(decision, coverage)
+    assert "10 pages visited · 7 links not opened because of robots.txt · started" in body
