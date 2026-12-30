@@ -468120,11 +468120,1353 @@
       errors: []
       analysed_at: null
     bloom:
-      status: pending
-      report: null
-      errors: []
-      analysed_at: null
-      profile_fingerprint: ce2f28239b99f94057310286b4a7062d3887b4b2d8da12414c5eff137fff7b33
+      status: analysed
+      report:
+        Site: usds.gov
+        File: i1040gi.pdf
+        Accessible: false
+        TotallyInaccessible: false
+        BrokenFile: null
+        TaggedTest: Pass
+        StructTreeRootPresent: true
+        MarkedAsTagged: true
+        TaggedContentTest: Pass
+        UntaggedContentCount: 0
+        UntaggedContentSummary: ''
+        UntaggedWhitespaceContentCount: 0
+        UntaggedWhitespaceContentSummary: ''
+        EmptyTextTest: Pass
+        ProtectedTest: Pass
+        TitleTest: Pass
+        LanguageTest: Pass
+        BookmarksTest: Pass
+        Exempt: false
+        Date: '2026-02-26 18:58:54+00:00'
+        hasTitle: true
+        hasDisplayDocTitle: true
+        hasLang: true
+        InvalidLang: null
+        hasBookmarks: true
+        hasXmp: true
+        PDFVersion: '1.7'
+        Creator: 'AH XSL Formatter V6.6 MR4 for Linux64 : 6.6.6.37929 (2019/03/11
+          12:35JST)'
+        Producer: Antenna House PDF Output Library 6.6.1437 (Linux64); modified using
+          iText 2.1.7 by 1T3XT
+        Pages: 126
+        Form: null
+        xfa: null
+        FormFieldCount: 0
+        FormFieldSummary: null
+        FormsTest: NotApplicable
+        FieldsWithoutDescription: ''
+        TaggedFormFieldsTest: NotApplicable
+        TaggedFormFieldIssues: ''
+        AnnotationsFound: true
+        AnnotationCount: 498
+        AnnotationSubtypeCounts: Link=498
+        LinkAnnotationCount: 498
+        WidgetAnnotationCount: 0
+        TaggedAnnotationsTest: Pass
+        TaggedAnnotationIssues: ''
+        AnnotationSummary: '(1318, 0): page=2 subtype=Link flags=None rect=[321.00003,
+          682.0, 326.00003, 692.0] action=''/GoTo'' dest=''en_US_2025_publink1000158206''
+          widget=False field=None struct_parent=325 | (1317, 0): page=2 subtype=Link
+          flags=None rect=[321.00003, 663.0, 326.00003, 673.0] action=''/GoTo'' dest=''en_US_2025_publink1000158227''
+          widget=False field=None struct_parent=326 | (1316, 0): page=2 subtype=Link
+          flags=None rect=[321.00003, 650.0, 326.00003, 660.0] action=''/GoTo'' dest=''en_US_2025_publink1000158228''
+          widget=False field=None struct_parent=327 | (1315, 0): page=2 subtype=Link
+          flags=None rect=[321.00003, 637.0, 326.00003, 647.0] action=''/GoTo'' dest=''en_US_2025_publink1000158235''
+          widget=False field=None struct_parent=328 | (1314, 0): page=2 subtype=Link
+          flags=None rect=[316.00003, 607.0, 326.00003, 617.0] action=''/GoTo'' dest=''en_US_2025_publink24811vd0e2742''
+          widget=False field=None struct_parent=329 | (1313, 0): page=2 subtype=Link
+          flags=None rect=[316.00003, 594.0, 326.00003, 604.0] action=''/GoTo'' dest=''en_US_2025_publink1000158244''
+          widget=False field=None struct_parent=330 | (1312, 0): page=2 subtype=Link
+          flags=None rect=[316.00003, 581.0, 326.00003, 591.0] action=''/GoTo'' dest=''en_US_2025_publink1000158251''
+          widget=False field=None struct_parent=331 | (1311, 0): page=2 subtype=Link
+          flags=None rect=[316.00003, 568.0, 326.00003, 578.0] action=''/GoTo'' dest=''en_US_2025_publink1000158256''
+          widget=False field=None struct_parent=332 | (1310, 0): page=2 subtype=Link
+          flags=None rect=[316.00003, 533.0, 326.00003, 543.0] action=''/GoTo'' dest=''en_US_2025_publink1000158285''
+          widget=False field=None struct_parent=333 | (1309, 0): page=2 subtype=Link
+          flags=None rect=[316.00003, 520.0, 326.00003, 530.0] action=''/GoTo'' dest=''en_US_2025_publink24811vd0e4428''
+          widget=False field=None struct_parent=334 | (1308, 0): page=2 subtype=Link
+          flags=None rect=[316.00003, 496.0, 326.00003, 506.0] action=''/GoTo'' dest=''en_US_2025_publink24811vd0e7579''
+          widget=False field=None struct_parent=335 | (1307, 0): page=2 subtype=Link
+          flags=None rect=[316.00003, 483.0, 326.00003, 493.0] action=''/GoTo'' dest=''en_US_2025_publink1000158381''
+          widget=False field=None struct_parent=336 | (1306, 0): page=2 subtype=Link
+          flags=None rect=[316.00003, 470.0, 326.00003, 480.0] action=''/GoTo'' dest=''en_US_2025_publink24811vd0e13013''
+          widget=False field=None struct_parent=337 | (1305, 0): page=2 subtype=Link
+          flags=None rect=[316.00003, 457.0, 326.00003, 467.0] action=''/GoTo'' dest=''en_US_2025_publink24811vd0e49282''
+          widget=False field=None struct_parent=338 | (1304, 0): page=2 subtype=Link
+          flags=None rect=[316.00003, 444.0, 326.00003, 454.0] action=''/GoTo'' dest=''en_US_2025_publink24811vd0e49663''
+          widget=False field=None struct_parent=339 | (1303, 0): page=2 subtype=Link
+          flags=None rect=[316.00003, 431.0, 326.00003, 441.0] action=''/GoTo'' dest=''en_US_2025_publink100020214''
+          widget=False field=None struct_parent=340 | (1302, 0): page=2 subtype=Link
+          flags=None rect=[560.0, 682.0, 570.0, 692.0] action=''/GoTo'' dest=''en_US_2025_publink24811vd0e50166''
+          widget=False field=None struct_parent=341 | (1301, 0): page=2 subtype=Link
+          flags=None rect=[560.0, 663.0, 570.0, 673.0] action=''/GoTo'' dest=''tax_table_id''
+          widget=False field=None struct_parent=342 | (1300, 0): page=2 subtype=Link
+          flags=None rect=[560.0, 644.0, 570.0, 654.0] action=''/GoTo'' dest=''en_US_2025_publink10002462''
+          widget=False field=None struct_parent=343 | (1299, 0): page=2 subtype=Link
+          flags=None rect=[560.0, 625.0, 570.0, 635.0] action=''/GoTo'' dest=''en_US_2025_publink1000166421''
+          widget=False field=None struct_parent=344 | (1298, 0): page=2 subtype=Link
+          flags=None rect=[560.0, 606.0, 570.0, 616.0] action=''/GoTo'' dest=''en_US_2025_publink10002503''
+          widget=False field=None struct_parent=345 | (1297, 0): page=2 subtype=Link
+          flags=None rect=[560.0, 587.0, 570.0, 597.0] action=''/GoTo'' dest=''en_US_2025_publink10002563''
+          widget=False field=None struct_parent=346 | (1296, 0): page=2 subtype=Link
+          flags=None rect=[555.0, 568.0, 570.0, 578.0] action=''/GoTo'' dest=''en_US_2025_publink1000167480''
+          widget=False field=None struct_parent=347 | (1295, 0): page=2 subtype=Link
+          flags=None rect=[556.10352, 549.0, 570.0, 559.0] action=''/GoTo'' dest=''en_US_2025_publink10002575''
+          widget=False field=None struct_parent=348 | (1294, 0): page=2 subtype=Link
+          flags=None rect=[555.55176, 530.0, 570.0, 540.0] action=''/GoTo'' dest=''en_US_2025_publink10002578''
+          widget=False field=None struct_parent=349 | (1293, 0): page=2 subtype=Link
+          flags=None rect=[555.55176, 511.0, 570.0, 521.0] action=''/GoTo'' dest=''en_US_2025_publink100058940''
+          widget=False field=None struct_parent=350 | (1292, 0): page=2 subtype=Link
+          flags=None rect=[555.0, 481.0, 570.0, 491.0] action=''/GoTo'' dest=''d0e117043''
+          widget=False field=None struct_parent=351 | (1291, 0): page=2 subtype=Link
+          flags=None rect=[555.0, 451.0, 570.0, 461.0] action=''/GoTo'' dest=''d0e117331''
+          widget=False field=None struct_parent=352 | (1290, 0): page=2 subtype=Link
+          flags=None rect=[555.0, 432.0, 570.0, 442.0] action=''/GoTo'' dest=''d0e117453''
+          widget=False field=None struct_parent=353 | (1327, 0): page=4 subtype=Link
+          flags=None rect=[178.7207, 673.75, 270.84961, 683.75] action=''/URI'' dest=''https://www.taxpayeradvocate.irs.gov/get-help/taxpayer-rights/''
+          widget=False field=None struct_parent=4 | (1326, 0): page=4 subtype=Link
+          flags=None rect=[122.47559, 529.75, 338.5498, 539.75] action=''/URI'' dest=''https://www.taxpayeradvocate.irs.gov/contact-us/#findlocaltas''
+          widget=False field=None struct_parent=5 | (1325, 0): page=4 subtype=Link
+          flags=None rect=[93.6437, 517.75, 250.46011, 527.75] action=''/URI'' dest=''https://www.taxpayeradvocate.irs.gov/contact-us''
+          widget=False field=None struct_parent=6 | (1324, 0): page=4 subtype=Link
+          flags=None rect=[46.25, 421.75, 154.17969, 431.75] action=''/URI'' dest=''https://www.taxpayeradvocate.irs.gov/''
+          widget=False field=None struct_parent=7 | (1323, 0): page=4 subtype=Link
+          flags=None rect=[86.83594, 361.75, 145.42969, 371.75] action=''/URI'' dest=''https://www.irs.gov/advocate/systemic-advocacy-management-system-sams''
+          widget=False field=None struct_parent=8 | (1322, 0): page=4 subtype=Link
+          flags=None rect=[116.77734, 249.25, 265.83008, 259.25] action=''/URI'' dest=''https://www.taxpayeradvocate.irs.gov/litcmap''
+          widget=False field=None struct_parent=9 | (1321, 0): page=4 subtype=Link
+          flags=None rect=[297.22168, 249.25, 504.3457, 259.25] action=''/URI'' dest=''https://www.irs.gov/pub/irs-pdf/p4134.pdf''
+          widget=False field=None struct_parent=10 | (1320, 0): page=4 subtype=Link
+          flags=None rect=[178.71094, 237.25, 262.30957, 247.25] action=''/URI'' dest=''https://www.irs.gov/forms-pubs''
+          widget=False field=None struct_parent=11 | (1319, 0): page=4 subtype=Link
+          flags=None rect=[459.81445, 124.75, 523.22266, 134.75] action=''/URI'' dest=''https://www.improveirs.org''
+          widget=False field=None struct_parent=12 | (1333, 0): page=6 subtype=Link
+          flags=None rect=[535.84473, 709.25, 570.0, 719.25] action=''/URI'' dest=''https://www.irs.gov/form1040''
+          widget=False field=None struct_parent=15 | (1332, 0): page=6 subtype=Link
+          flags=None rect=[221.52, 697.75, 263.7417, 707.75] action=''/URI'' dest=''https://www.irs.gov/form1040''
+          widget=False field=None struct_parent=16 | (1331, 0): page=6 subtype=Link
+          flags=None rect=[503.17838, 625.75, 546.53546, 635.75] action=''/URI'' dest=''https://www.irs.gov/directpay''
+          widget=False field=None struct_parent=17 | (1330, 0): page=6 subtype=Link
+          flags=None rect=[535.84473, 602.75, 570.0, 612.75] action=''/URI'' dest=''https://www.irs.gov/payments''
+          widget=False field=None struct_parent=18 | (1329, 0): page=6 subtype=Link
+          flags=None rect=[406.0, 591.25, 444.87695, 601.25] action=''/URI'' dest=''https://www.irs.gov/payments''
+          widget=False field=None struct_parent=19 | (1328, 0): page=6 subtype=Link
+          flags=None rect=[469.6084, 579.75, 540.14551, 589.75] action=''/URI'' dest=''https://www.irs.gov/modernpayments''
+          widget=False field=None struct_parent=20 | (1344, 0): page=8 subtype=Link
+          flags=None rect=[95.79102, 569.75, 151.86491, 579.75] action=''/URI'' dest=''https://www.irs.gov/taxtopics/tc901.html''
+          widget=False field=None struct_parent=23 | (1343, 0): page=8 subtype=Link
+          flags=None rect=[295.3111, 621.75, 356.57742, 631.75] action=''/URI'' dest=''https://www.irs.gov/taxtopics/tc553.html''
+          widget=False field=None struct_parent=24 | (1342, 0): page=8 subtype=Link
+          flags=None rect=[456.42285, 497.08331, 532.7998, 507.08331] action=''/URI''
+          dest=''https://www.irs.gov/form1040'' widget=False field=None struct_parent=25
+          | (1347, 0): page=9 subtype=Link flags=None rect=[416.48599, 740.25, 468.97134,
+          750.25] action=''/URI'' dest=''https://www.irs.gov/privatedeliveryservices''
+          widget=False field=None struct_parent=27 | (1346, 0): page=9 subtype=Link
+          flags=None rect=[535.84473, 717.25, 570.0, 727.25] action=''/URI'' dest=''https://www.irs.gov/uac/submission-processing-center-street-addresses-for-private-delivery-service-pds''
+          widget=False field=None struct_parent=28 | (1345, 0): page=9 subtype=Link
+          flags=None rect=[406.0, 705.75, 487.46484, 715.75] action=''/URI'' dest=''https://www.irs.gov/uac/submission-processing-center-street-addresses-for-private-delivery-service-pds''
+          widget=False field=None struct_parent=29 | (1355, 0): page=12 subtype=Link
+          flags=None rect=[449.59277, 377.75, 542.37109, 387.75] action=''/URI'' dest=''https://www.ssa.gov/forms/ss-5.pdf''
+          widget=False field=None struct_parent=33 | (1357, 0): page=13 subtype=Link
+          flags=None rect=[69.77344, 448.45001, 122.82031, 458.45001] action=''/URI''
+          dest=''https://www.irs.gov/itin'' widget=False field=None struct_parent=35
+          | (1356, 0): page=13 subtype=Link flags=None rect=[66.42383, 238.25, 119.4707,
+          248.25] action=''/URI'' dest=''https://www.irs.gov/itin'' widget=False field=None
+          struct_parent=36 | (1358, 0): page=16 subtype=Link flags=None rect=[246.77832,
+          588.25, 367.96484, 598.25] action=''/URI'' dest=''https://www.irs.gov/virtualcurrencyfaq''
+          widget=False field=None struct_parent=40 | (1374, 0): page=23 subtype=Link
+          flags=None rect=[157.39648, 228.25, 206.0, 238.25] action=''/URI'' dest=''https://www.irs.gov/irb/2014-44_IRB#RP-2014-55''
+          widget=False field=None struct_parent=48 | (1373, 0): page=23 subtype=Link
+          flags=None rect=[42.0, 216.75, 149.75391, 226.75] action=''/URI'' dest=''https://www.irs.gov/irb/2014-44_IRB#RP-2014-55''
+          widget=False field=None struct_parent=49 | (1372, 0): page=23 subtype=Link
+          flags=None rect=[224.0, 188.25, 272.60352, 198.25] action=''/URI'' dest=''https://www.irs.gov/irb/2006-40_IRB#NOT-2006-83''
+          widget=False field=None struct_parent=50 | (1371, 0): page=23 subtype=Link
+          flags=None rect=[224.0, 176.75, 338.24805, 186.75] action=''/URI'' dest=''https://www.irs.gov/irb/2006-40_IRB#NOT-2006-83''
+          widget=False field=None struct_parent=51 | (1375, 0): page=24 subtype=Link
+          flags=None rect=[75.03711, 482.25, 130.97949, 492.25] action=''/URI'' dest=''https://www.irs.gov/taxtopics/tc756.html''
+          widget=False field=None struct_parent=53 | (1376, 0): page=25 subtype=Link
+          flags=None rect=[318.9873, 492.25, 376.79102, 502.25] action=''/URI'' dest=''https://www.irs.gov/taxtopics/tc154.html''
+          widget=False field=None struct_parent=55 | (1379, 0): page=31 subtype=Link
+          flags=None rect=[352.1748, 597.25, 388.0, 607.25] action=''/URI'' dest=''https://www.ssa.gov/myaccount/''
+          widget=False field=None struct_parent=62 | (1378, 0): page=31 subtype=Link
+          flags=None rect=[224.0, 585.75, 267.31543, 595.75] action=''/URI'' dest=''https://www.ssa.gov/myaccount/''
+          widget=False field=None struct_parent=63 | (1377, 0): page=31 subtype=Link
+          flags=None rect=[406.0, 694.25, 457.48926, 704.25] action=''/URI'' dest=''https://rrb.gov/''
+          widget=False field=None struct_parent=64 | (1383, 0): page=40 subtype=Link
+          flags=None rect=[42.0, 463.5531, 97.8252, 473.5531] action=''/URI'' dest=''https://www.irs.gov/eitc''
+          widget=False field=None struct_parent=74 | (1388, 0): page=62 subtype=Link
+          flags=None rect=[42.0, 508.5, 108.37207, 518.5] action=''/URI'' dest=''https://www.irs.gov/refunds''
+          widget=False field=None struct_parent=97 | (1387, 0): page=62 subtype=Link
+          flags=None rect=[353.84473, 507.21954, 388.0, 517.21954] action=''/URI''
+          dest=''https://www.irs.gov/modernpayments'' widget=False field=None struct_parent=98
+          | (1386, 0): page=62 subtype=Link flags=None rect=[224.0, 495.71954, 294.53711,
+          505.71954] action=''/URI'' dest=''https://www.irs.gov/modernpayments'' widget=False
+          field=None struct_parent=99 | (1385, 0): page=62 subtype=Link flags=None
+          rect=[353.84473, 173.21954, 388.0, 183.21954] action=''/URI'' dest=''https://www.irs.gov/depositlimit''
+          widget=False field=None struct_parent=100 | (1384, 0): page=62 subtype=Link
+          flags=None rect=[224.0, 161.71954, 276.22656, 171.71954] action=''/URI''
+          dest=''https://www.irs.gov/depositlimit'' widget=False field=None struct_parent=101
+          | (1407, 0): page=64 subtype=Link flags=None rect=[191.91797, 645.25, 206.0,
+          655.25] action=''/URI'' dest=''https://www.irs.gov/taxtopics/tc206.html''
+          widget=False field=None struct_parent=104 | (1406, 0): page=64 subtype=Link
+          flags=None rect=[42.0, 633.75, 81.36035, 643.75] action=''/URI'' dest=''https://www.irs.gov/taxtopics/tc206.html''
+          widget=False field=None struct_parent=105 | (1405, 0): page=64 subtype=Link
+          flags=None rect=[71.38037, 560.25, 176.07275, 570.25] action=''/URI'' dest=''https://www.irs.gov/modernpayments''
+          widget=False field=None struct_parent=106 | (1404, 0): page=64 subtype=Link
+          flags=None rect=[171.84473, 474.5, 206.0, 484.5] action=''/URI'' dest=''https://www.irs.gov/modernpayments''
+          widget=False field=None struct_parent=107 | (1403, 0): page=64 subtype=Link
+          flags=None rect=[42.0, 463.0, 112.53711, 473.0] action=''/URI'' dest=''https://www.irs.gov/modernpayments''
+          widget=False field=None struct_parent=108 | (1402, 0): page=64 subtype=Link
+          flags=None rect=[42.0, 371.0, 108.91895, 381.0] action=''/URI'' dest=''https://www.irs.gov/your-account''
+          widget=False field=None struct_parent=109 | (1401, 0): page=64 subtype=Link
+          flags=None rect=[42.0, 325.0, 115.03223, 335.0] action=''/URI'' dest=''https://www.irs.gov/payments''
+          widget=False field=None struct_parent=110 | (1400, 0): page=64 subtype=Link
+          flags=None rect=[95.54053, 290.5, 168.57275, 300.5] action=''/URI'' dest=''https://www.irs.gov/payments''
+          widget=False field=None struct_parent=111 | (1399, 0): page=64 subtype=Link
+          flags=None rect=[171.84473, 175.5, 206.0, 185.5] action=''/URI'' dest=''https://www.irs.gov/payments''
+          widget=False field=None struct_parent=112 | (1398, 0): page=64 subtype=Link
+          flags=None rect=[42.0, 164.0, 80.87695, 174.0] action=''/URI'' dest=''https://www.irs.gov/payments''
+          widget=False field=None struct_parent=113 | (1397, 0): page=64 subtype=Link
+          flags=None rect=[42.0, 106.5, 94.30469, 116.5] action=''/URI'' dest=''https://www.irs.gov/paymentplans''
+          widget=False field=None struct_parent=114 | (1396, 0): page=64 subtype=Link
+          flags=None rect=[242.0, 411.98795, 297.09766, 421.98795] action=''/URI''
+          dest=''https://www.pay1040.com/'' widget=False field=None struct_parent=115
+          | (1395, 0): page=64 subtype=Link flags=None rect=[242.0, 353.47589, 327.52734,
+          363.47589] action=''/URI'' dest=''https://fed.acipayonline.com'' widget=False
+          field=None struct_parent=116 | (1394, 0): page=64 subtype=Link flags=None
+          rect=[224.0, 303.97589, 269.8252, 313.97589] action=''/URI'' dest=''https://www.eftps.gov''
+          widget=False field=None struct_parent=117 | (1393, 0): page=64 subtype=Link
+          flags=None rect=[288.60645, 97.97589, 358.87012, 107.97589] action=''/URI''
+          dest=''https://www.irs.gov/paycash'' widget=False field=None struct_parent=118
+          | (1392, 0): page=64 subtype=Link flags=None rect=[535.84473, 639.5, 570.0,
+          649.5] action=''/URI'' dest=''https://www.irs.gov/forms-pubs/about-form-1040-v''
+          widget=False field=None struct_parent=119 | (1391, 0): page=64 subtype=Link
+          flags=None rect=[406.0, 628.0, 454.33008, 638.0] action=''/URI'' dest=''https://www.irs.gov/forms-pubs/about-form-1040-v''
+          widget=False field=None struct_parent=120 | (1390, 0): page=64 subtype=Link
+          flags=None rect=[496.40039, 306.25, 548.70508, 316.25] action=''/URI'' dest=''https://www.irs.gov/paymentplans''
+          widget=False field=None struct_parent=121 | (1389, 0): page=64 subtype=Link
+          flags=None rect=[490.07715, 119.25, 565.71191, 129.25] action=''/URI'' dest=''https://www.irs.gov/F1127''
+          widget=False field=None struct_parent=122 | (1413, 0): page=66 subtype=Link
+          flags=None rect=[224.0, 302.75, 290.91895, 312.75] action=''/URI'' dest=''https://www.irs.gov/account''
+          widget=False field=None struct_parent=125 | (1412, 0): page=66 subtype=Link
+          flags=None rect=[224.0, 291.25, 299.83496, 301.25] action=''/URI'' dest=''https://www.irs.gov/transcript''
+          widget=False field=None struct_parent=126 | (1411, 0): page=66 subtype=Link
+          flags=None rect=[353.84473, 207.75, 388.0, 217.75] action=''/URI'' dest=''https://www.irs.gov/efile''
+          widget=False field=None struct_parent=127 | (1410, 0): page=66 subtype=Link
+          flags=None rect=[224.0, 196.25, 242.88184, 206.25] action=''/URI'' dest=''https://www.irs.gov/efile''
+          widget=False field=None struct_parent=128 | (1409, 0): page=66 subtype=Link
+          flags=None rect=[406.0, 488.25, 465.70215, 498.25] action=''/URI'' dest=''https://www.irs.gov/ippin''
+          widget=False field=None struct_parent=129 | (1408, 0): page=66 subtype=Link
+          flags=None rect=[429.38736, 245.75, 489.08951, 255.75] action=''/URI'' dest=''https://www.irs.gov/ippin''
+          widget=False field=None struct_parent=130 | (1414, 0): page=81 subtype=Link
+          flags=None rect=[137.23535, 535.25, 206.0, 545.25] action=''/URI'' dest=''https://www.irs.gov/Freefile''
+          widget=False field=None struct_parent=146 | (1434, 0): page=82 subtype=Link
+          flags=None rect=[191.91797, 678.75, 206.0, 688.75] action=''/URI'' dest=''https://www.irs.gov/w4app''
+          widget=False field=None struct_parent=148 | (1433, 0): page=82 subtype=Link
+          flags=None rect=[78.0, 667.25, 171.72656, 677.25] action=''/URI'' dest=''https://www.irs.gov/w4app''
+          widget=False field=None struct_parent=149 | (1432, 0): page=82 subtype=Link
+          flags=None rect=[171.84473, 398.25, 206.0, 408.25] action=''/URI'' dest=''https://www.irs.gov/ippin''
+          widget=False field=None struct_parent=150 | (1431, 0): page=82 subtype=Link
+          flags=None rect=[42.0, 386.75, 93.09375, 396.75] action=''/URI'' dest=''https://www.irs.gov/ippin''
+          widget=False field=None struct_parent=151 | (1430, 0): page=82 subtype=Link
+          flags=None rect=[353.84473, 687.875, 388.0, 697.875] action=''/URI'' dest=''https://www.irs.gov/idtheft''
+          widget=False field=None struct_parent=152 | (1429, 0): page=82 subtype=Link
+          flags=None rect=[224.0, 676.375, 275.09863, 686.375] action=''/URI'' dest=''https://www.irs.gov/idtheft''
+          widget=False field=None struct_parent=153 | (1428, 0): page=82 subtype=Link
+          flags=None rect=[270.09375, 474.5, 325.92871, 484.5] action=''/URI'' dest=''https://www.fcc.gov/trs''
+          widget=False field=None struct_parent=154 | (1427, 0): page=82 subtype=Link
+          flags=None rect=[272.78467, 182.75, 343.93213, 192.75] action=''/URI'' dest=''mailto:phishing@irs.gov''
+          widget=False field=None struct_parent=155 | (1426, 0): page=82 subtype=Link
+          flags=None rect=[315.78809, 171.25, 385.5, 181.25] action=''/URI'' dest=''https://www.irs.gov/phishing''
+          widget=False field=None struct_parent=156 | (1425, 0): page=82 subtype=Link
+          flags=None rect=[540.28809, 728.75, 570.0, 738.75] action=''/URI'' dest=''https://reportfraud.ftc.gov/''
+          widget=False field=None struct_parent=157 | (1424, 0): page=82 subtype=Link
+          flags=None rect=[406.0, 717.25, 445.99512, 727.25] action=''/URI'' dest=''https://reportfraud.ftc.gov/''
+          widget=False field=None struct_parent=158 | (1423, 0): page=82 subtype=Link
+          flags=None rect=[406.0, 705.75, 483.03125, 715.75] action=''/URI'' dest=''https://www.consumer.ftc.gov/features/feature-0014-identity-theft''
+          widget=False field=None struct_parent=159 | (1422, 0): page=82 subtype=Link
+          flags=None rect=[406.0, 671.25, 495.80469, 681.25] action=''/URI'' dest=''https://www.identitytheft.gov/''
+          widget=False field=None struct_parent=160 | (1421, 0): page=82 subtype=Link
+          flags=None rect=[468.55908, 532.75, 570.0, 542.75] action=''/URI'' dest=''https://www.tigta.gov''
+          widget=False field=None struct_parent=161 | (1420, 0): page=82 subtype=Link
+          flags=None rect=[406.0, 521.25, 445.99512, 531.25] action=''/URI'' dest=''https://www.tigta.gov''
+          widget=False field=None struct_parent=162 | (1419, 0): page=82 subtype=Link
+          flags=None rect=[551.66016, 521.25, 570.0, 531.25] action=''/URI'' dest=''https://reportfraud.ftc.gov/#/''
+          widget=False field=None struct_parent=163 | (1418, 0): page=82 subtype=Link
+          flags=None rect=[406.0, 509.75, 490.22632, 519.75] action=''/URI'' dest=''https://reportfraud.ftc.gov/#/''
+          widget=False field=None struct_parent=164 | (1417, 0): page=82 subtype=Link
+          flags=None rect=[520.2804, 423.25, 552.21399, 433.25] action=''/URI'' dest=''https://www.pay.gov/''
+          widget=False field=None struct_parent=165 | (1416, 0): page=82 subtype=Link
+          flags=None rect=[437.15332, 342.75, 570.0, 352.75] action=''/URI'' dest=''https://www.treasurydirect.gov/help-center/public-debt-faqs/#DebtFinance''
+          widget=False field=None struct_parent=166 | (1415, 0): page=82 subtype=Link
+          flags=None rect=[406.0, 331.25, 540.22363, 341.25] action=''/URI'' dest=''https://www.treasurydirect.gov/help-center/public-debt-faqs/#DebtFinance''
+          widget=False field=None struct_parent=167 | (1466, 0): page=83 subtype=Link
+          flags=None rect=[171.84473, 521.75, 206.0, 531.75] action=''/URI'' dest=''https://www.irs.gov/filing/amended-return-frequently-asked-questions''
+          widget=False field=None struct_parent=169 | (1465, 0): page=83 subtype=Link
+          flags=None rect=[42.0, 510.25, 187.13672, 520.25] action=''/URI'' dest=''https://www.irs.gov/filing/amended-return-frequently-asked-questions''
+          widget=False field=None struct_parent=170 | (1464, 0): page=83 subtype=Link
+          flags=None rect=[42.0, 498.75, 109.20703, 508.75] action=''/URI'' dest=''https://www.irs.gov/filing/amended-return-frequently-asked-questions''
+          widget=False field=None struct_parent=171 | (1463, 0): page=83 subtype=Link
+          flags=None rect=[87.92012, 482.25, 206.0, 492.25] action=''/URI'' dest=''https://www.irs.gov/1040xstatus''
+          widget=False field=None struct_parent=172 | (1462, 0): page=83 subtype=Link
+          flags=None rect=[42.0, 297.75, 108.91895, 307.75] action=''/URI'' dest=''https://www.irs.gov/account''
+          widget=False field=None struct_parent=173 | (1461, 0): page=83 subtype=Link
+          flags=None rect=[85.74136, 286.25, 161.57632, 296.25] action=''/URI'' dest=''https://www.irs.gov/transcript''
+          widget=False field=None struct_parent=174 | (1460, 0): page=83 subtype=Link
+          flags=None rect=[181.55664, 125.25, 206.0, 135.25] action=''/URI'' dest=''https://www.irs.gov/Filingpastdue''
+          widget=False field=None struct_parent=175 | (1459, 0): page=83 subtype=Link
+          flags=None rect=[42.0, 113.75, 110.07422, 123.75] action=''/URI'' dest=''https://www.irs.gov/Filingpastdue''
+          widget=False field=None struct_parent=176 | (1458, 0): page=83 subtype=Link
+          flags=None rect=[126.84961, 113.75, 206.0, 123.75] action=''/URI'' dest=''https://www.irs.gov/individual-tax-filing''
+          widget=False field=None struct_parent=177 | (1457, 0): page=83 subtype=Link
+          flags=None rect=[344.88785, 630.25, 376.2648, 640.25] action=''/URI'' dest=''https://www.irs.gov''
+          widget=False field=None struct_parent=178 | (1456, 0): page=83 subtype=Link
+          flags=None rect=[353.84473, 546.75, 388.0, 556.75] action=''/URI'' dest=''https://www.irs.gov/obbb''
+          widget=False field=None struct_parent=179 | (1455, 0): page=83 subtype=Link
+          flags=None rect=[224.0, 535.25, 249.54688, 545.25] action=''/URI'' dest=''https://www.irs.gov/obbb''
+          widget=False field=None struct_parent=180 | (1454, 0): page=83 subtype=Link
+          flags=None rect=[353.84473, 192.75, 388.0, 202.75] action=''/URI'' dest=''https://www.irs.gov/freefile''
+          widget=False field=None struct_parent=181 | (1453, 0): page=83 subtype=Link
+          flags=None rect=[224.0, 181.25, 258.60938, 191.25] action=''/URI'' dest=''https://www.irs.gov/freefile''
+          widget=False field=None struct_parent=182 | (1452, 0): page=83 subtype=Link
+          flags=None rect=[274.19394, 77.75, 328.71542, 87.75] action=''/URI'' dest=''https://www.irs.gov/vita''
+          widget=False field=None struct_parent=183 | (1451, 0): page=83 subtype=Link
+          flags=None rect=[406.0, 625.25, 458.49512, 635.25] action=''/URI'' dest=''https://www.irs.gov/tce''
+          widget=False field=None struct_parent=184 | (1450, 0): page=83 subtype=Link
+          flags=None rect=[493.16895, 533.25, 570.0, 543.25] action=''/URI'' dest=''https://www.militaryonesource.mil/miltax''
+          widget=False field=None struct_parent=185 | (1449, 0): page=83 subtype=Link
+          flags=None rect=[409.33008, 521.75, 532.18652, 531.75] action=''/URI'' dest=''https://www.militaryonesource.mil/miltax''
+          widget=False field=None struct_parent=186 | (1448, 0): page=83 subtype=Link
+          flags=None rect=[497.42529, 458.25, 552.89404, 468.25] action=''/URI'' dest=''https://www.irs.gov/tools''
+          widget=False field=None struct_parent=187 | (1447, 0): page=83 subtype=Link
+          flags=None rect=[450.92175, 435.25, 570.0, 445.25] action=''/URI'' dest=''https://www.irs.gov/eitcassistant''
+          widget=False field=None struct_parent=188 | (1446, 0): page=83 subtype=Link
+          flags=None rect=[406.0, 423.75, 442.11816, 433.75] action=''/URI'' dest=''https://www.irs.gov/eitcassistant''
+          widget=False field=None struct_parent=189 | (1445, 0): page=83 subtype=Link
+          flags=None rect=[448.52979, 423.75, 540.47314, 433.75] action=''/URI'' dest=''https://www.irs.gov/eitcassistant''
+          widget=False field=None struct_parent=190 | (1444, 0): page=83 subtype=Link
+          flags=None rect=[455.96527, 389.25, 570.0, 399.25] action=''/URI'' dest=''https://www.irs.gov/ein''
+          widget=False field=None struct_parent=191 | (1443, 0): page=83 subtype=Link
+          flags=None rect=[409.33008, 377.75, 459.59375, 387.75] action=''/URI'' dest=''https://www.irs.gov/ein''
+          widget=False field=None struct_parent=192 | (1442, 0): page=83 subtype=Link
+          flags=None rect=[451.81976, 343.25, 570.0, 353.25] action=''/URI'' dest=''https://www.irs.gov/W4app''
+          widget=False field=None struct_parent=193 | (1441, 0): page=83 subtype=Link
+          flags=None rect=[409.33008, 331.75, 472.92383, 341.75] action=''/URI'' dest=''https://www.irs.gov/w4app''
+          widget=False field=None struct_parent=194 | (1440, 0): page=83 subtype=Link
+          flags=None rect=[460.34515, 262.75, 570.0, 272.75] action=''/URI'' dest=''https://www.irs.gov/salestax''
+          widget=False field=None struct_parent=195 | (1439, 0): page=83 subtype=Link
+          flags=None rect=[406.0, 251.25, 449.33496, 261.25] action=''/URI'' dest=''https://www.irs.gov/salestax''
+          widget=False field=None struct_parent=196 | (1438, 0): page=83 subtype=Link
+          flags=None rect=[461.11035, 251.25, 530.45605, 261.25] action=''/URI'' dest=''https://www.irs.gov/salestax''
+          widget=False field=None struct_parent=197 | (1437, 0): page=83 subtype=Link
+          flags=None rect=[428.39371, 149.25, 481.98746, 159.25] action=''/URI'' dest=''https://www.irs.gov/help''
+          widget=False field=None struct_parent=198 | (1436, 0): page=83 subtype=Link
+          flags=None rect=[428.39371, 114.75, 476.80679, 124.75] action=''/URI'' dest=''https://www.irs.gov/ita''
+          widget=False field=None struct_parent=199 | (1487, 0): page=84 subtype=Link
+          flags=None rect=[64.3937, 740.25, 124.66225, 750.25] action=''/URI'' dest=''https://www.irs.gov/forms''
+          widget=False field=None struct_parent=201 | (1486, 0): page=84 subtype=Link
+          flags=None rect=[174.03699, 370.75, 206.0, 380.75] action=''/URI'' dest=''https://www.irs.gov/chooseataxpro''
+          widget=False field=None struct_parent=202 | (1485, 0): page=84 subtype=Link
+          flags=None rect=[42.0, 359.25, 142.83984, 369.25] action=''/URI'' dest=''https://www.irs.gov/chooseataxpro''
+          widget=False field=None struct_parent=203 | (1484, 0): page=84 subtype=Link
+          flags=None rect=[114.11255, 299.25, 187.14478, 309.25] action=''/URI'' dest=''https://www.ssa.gov/employer/''
+          widget=False field=None struct_parent=204 | (1483, 0): page=84 subtype=Link
+          flags=None rect=[171.84473, 146.75, 206.0, 156.75] action=''/URI'' dest=''https://www.irs.gov/businessaccount''
+          widget=False field=None struct_parent=205 | (1482, 0): page=84 subtype=Link
+          flags=None rect=[42.0, 135.25, 109.76367, 145.25] action=''/URI'' dest=''https://www.irs.gov/businessaccount''
+          widget=False field=None struct_parent=206 | (1481, 0): page=84 subtype=Link
+          flags=None rect=[171.84473, 120.75, 206.0, 130.75] action=''/URI'' dest=''https://www.irs.gov/socialmedia''
+          widget=False field=None struct_parent=207 | (1480, 0): page=84 subtype=Link
+          flags=None rect=[42.0, 109.25, 92.54199, 119.25] action=''/URI'' dest=''https://www.irs.gov/socialmedia''
+          widget=False field=None struct_parent=208 | (1479, 0): page=84 subtype=Link
+          flags=None rect=[246.39371, 599.25, 336.30093, 609.25] action=''/URI'' dest=''https://www.youtube.com/irsvideos''
+          widget=False field=None struct_parent=209 | (1478, 0): page=84 subtype=Link
+          flags=None rect=[246.39371, 587.75, 352.97086, 597.75] action=''/URI'' dest=''https://www.youtube.com/IRSvideosASL''
+          widget=False field=None struct_parent=210 | (1477, 0): page=84 subtype=Link
+          flags=None rect=[353.84473, 317.25, 388.0, 327.25] action=''/URI'' dest=''https://www.irs.gov/letushelp''
+          widget=False field=None struct_parent=211 | (1476, 0): page=84 subtype=Link
+          flags=None rect=[224.0, 305.75, 267.33008, 315.75] action=''/URI'' dest=''https://www.irs.gov/letushelp''
+          widget=False field=None struct_parent=212 | (1475, 0): page=84 subtype=Link
+          flags=None rect=[296.63281, 161.75, 388.0, 171.75] action=''/URI'' dest=''https://www.irs.gov/disasterrelief''
+          widget=False field=None struct_parent=213 | (1474, 0): page=84 subtype=Link
+          flags=None rect=[249.09024, 112.75, 309.3588, 122.75] action=''/URI'' dest=''https://www.irs.gov/forms''
+          widget=False field=None struct_parent=214 | (1473, 0): page=84 subtype=Link
+          flags=None rect=[433.20645, 740.25, 517.54724, 750.25] action=''/URI'' dest=''https://www.irs.gov/orderforms''
+          widget=False field=None struct_parent=215 | (1472, 0): page=84 subtype=Link
+          flags=None rect=[432.20834, 633.75, 555.23566, 643.75] action=''/URI'' dest=''https://www.irs.gov/mobilefriendlyforms''
+          widget=False field=None struct_parent=216 | (1471, 0): page=84 subtype=Link
+          flags=None rect=[448.2168, 550.25, 511.24902, 560.25] action=''/URI'' dest=''https://www.irs.gov/ebooks''
+          widget=False field=None struct_parent=217 | (1470, 0): page=84 subtype=Link
+          flags=None rect=[535.84473, 463.75, 570.0, 473.75] action=''/URI'' dest=''https://www.irs.gov/account''
+          widget=False field=None struct_parent=218 | (1469, 0): page=84 subtype=Link
+          flags=None rect=[406.0, 452.25, 438.76367, 462.25] action=''/URI'' dest=''https://www.irs.gov/account''
+          widget=False field=None struct_parent=219 | (1468, 0): page=84 subtype=Link
+          flags=None rect=[440.43359, 184.75, 507.35254, 194.75] action=''/URI'' dest=''https://www.irs.gov/account''
+          widget=False field=None struct_parent=220 | (1467, 0): page=84 subtype=Link
+          flags=None rect=[416.27832, 124.25, 511.9082, 134.25] action=''/URI'' dest=''https://www.irs.gov/taxproaccount''
+          widget=False field=None struct_parent=221 | (1515, 0): page=85 subtype=Link
+          flags=None rect=[71.56592, 659.75, 162.00537, 669.75] action=''/URI'' dest=''https://www.irs.gov/directdeposit''
+          widget=False field=None struct_parent=223 | (1514, 0): page=85 subtype=Link
+          flags=None rect=[98.81743, 415.25, 184.07133, 425.25] action=''/URI'' dest=''https://www.irs.gov/identitytheft''
+          widget=False field=None struct_parent=224 | (1513, 0): page=85 subtype=Link
+          flags=None rect=[125.7207, 231.25, 185.42285, 241.25] action=''/URI'' dest=''https://www.irs.gov/ippin''
+          widget=False field=None struct_parent=225 | (1512, 0): page=85 subtype=Link
+          flags=None rect=[89.3937, 193.75, 155.76578, 203.75] action=''/URI'' dest=''https://www.irs.gov/refunds''
+          widget=False field=None struct_parent=226 | (1511, 0): page=85 subtype=Link
+          flags=None rect=[287.07379, 605.75, 341.89886, 615.75] action=''/URI'' dest=''https://www.irs.gov/digitalassets''
+          widget=False field=None struct_parent=227 | (1510, 0): page=85 subtype=Link
+          flags=None rect=[284.35703, 594.25, 357.38925, 604.25] action=''/URI'' dest=''https://www.irs.gov/payments''
+          widget=False field=None struct_parent=228 | (1509, 0): page=85 subtype=Link
+          flags=None rect=[246.39371, 559.75, 313.02744, 569.75] action=''/URI'' dest=''https://www.irs.gov/directpay''
+          widget=False field=None struct_parent=229 | (1508, 0): page=85 subtype=Link
+          flags=None rect=[246.39371, 502.25, 388.0, 512.25] action=''/URI'' dest=''https://www.irs.gov/paybycard''
+          widget=False field=None struct_parent=230 | (1507, 0): page=85 subtype=Link
+          flags=None rect=[224.0, 490.75, 280.17792, 500.75] action=''/URI'' dest=''https://www.irs.gov/paybycard''
+          widget=False field=None struct_parent=231 | (1506, 0): page=85 subtype=Link
+          flags=None rect=[246.39371, 456.25, 385.22168, 466.25] action=''/URI'' dest=''https://www.irs.gov/efw''
+          widget=False field=None struct_parent=232 | (1505, 0): page=85 subtype=Link
+          flags=None rect=[246.39371, 398.75, 388.0, 408.75] action=''/URI'' dest=''https://www.irs.gov/eftps''
+          widget=False field=None struct_parent=233 | (1504, 0): page=85 subtype=Link
+          flags=None rect=[224.0, 387.25, 251.76855, 397.25] action=''/URI'' dest=''https://www.irs.gov/eftps''
+          widget=False field=None struct_parent=234 | (1503, 0): page=85 subtype=Link
+          flags=None rect=[246.39371, 364.25, 341.42291, 374.25] action=''/URI'' dest=''https://www.irs.gov/paybymail''
+          widget=False field=None struct_parent=235 | (1502, 0): page=85 subtype=Link
+          flags=None rect=[246.39371, 329.75, 266.95523, 339.75] action=''/URI'' dest=''https://www.irs.gov/paywithcash''
+          widget=False field=None struct_parent=236 | (1501, 0): page=85 subtype=Link
+          flags=None rect=[246.39371, 295.25, 310.38586, 305.25] action=''/URI'' dest=''https://www.irs.gov/samedaywire''
+          widget=False field=None struct_parent=237 | (1500, 0): page=85 subtype=Link
+          flags=None rect=[224.0, 144.8252, 297.03223, 154.8252] action=''/URI'' dest=''https://www.irs.gov/payments''
+          widget=False field=None struct_parent=238 | (1499, 0): page=85 subtype=Link
+          flags=None rect=[319.96902, 121.8252, 388.0, 131.8252] action=''/URI'' dest=''https://www.irs.gov/paymentplans''
+          widget=False field=None struct_parent=239 | (1498, 0): page=85 subtype=Link
+          flags=None rect=[224.0, 110.3252, 265.83594, 120.3252] action=''/URI'' dest=''https://www.irs.gov/paymentplans''
+          widget=False field=None struct_parent=240 | (1497, 0): page=85 subtype=Link
+          flags=None rect=[273.58032, 110.3252, 325.88501, 120.3252] action=''/URI''
+          dest=''https://www.irs.gov/opa'' widget=False field=None struct_parent=241
+          | (1496, 0): page=85 subtype=Link flags=None rect=[462.88681, 705.75, 570.0,
+          715.75] action=''/URI'' dest=''https://irs.gov/oictool'' widget=False field=None
+          struct_parent=242 | (1495, 0): page=85 subtype=Link flags=None rect=[406.0,
+          694.25, 442.66504, 704.25] action=''/URI'' dest=''https://irs.gov/oictool''
+          widget=False field=None struct_parent=243 | (1494, 0): page=85 subtype=Link
+          flags=None rect=[535.84473, 659.75, 570.0, 669.75] action=''/URI'' dest=''https://www.irs.gov/oic''
+          widget=False field=None struct_parent=244 | (1493, 0): page=85 subtype=Link
+          flags=None rect=[406.0, 648.25, 423.22168, 658.25] action=''/URI'' dest=''https://www.irs.gov/oic''
+          widget=False field=None struct_parent=245 | (1492, 0): page=85 subtype=Link
+          flags=None rect=[406.0, 622.25, 466.26367, 632.25] action=''/URI'' dest=''https://www.irs.gov/1040x''
+          widget=False field=None struct_parent=246 | (1491, 0): page=85 subtype=Link
+          flags=None rect=[470.146, 584.75, 533.17822, 594.75] action=''/URI'' dest=''https://www.irs.gov/wmar''
+          widget=False field=None struct_parent=247 | (1490, 0): page=85 subtype=Link
+          flags=None rect=[505.84961, 468.25, 570.0, 478.25] action=''/URI'' dest=''https://www.irs.gov/notices''
+          widget=False field=None struct_parent=248 | (1489, 0): page=85 subtype=Link
+          flags=None rect=[406.0, 361.75, 460.16016, 371.75] action=''/URI'' dest=''https://www.irs.gov/dut''
+          widget=False field=None struct_parent=249 | (1488, 0): page=85 subtype=Link
+          flags=None rect=[416.41913, 137.25, 493.90448, 147.25] action=''/URI'' dest=''https://www.irs.gov/letushelp''
+          widget=False field=None struct_parent=250 | (1518, 0): page=86 subtype=Link
+          flags=None rect=[77.2606, 728.75, 129.01353, 738.75] action=''/URI'' dest=''https://www.irs.gov/tac''
+          widget=False field=None struct_parent=252 | (1517, 0): page=86 subtype=Link
+          flags=None rect=[521.39648, 541.75, 570.0, 551.75] action=''/URI'' dest=''https://www.irs.gov/irb/2010-17_IRB#NOT-2010-33''
+          widget=False field=None struct_parent=253 | (1516, 0): page=86 subtype=Link
+          flags=None rect=[406.0, 530.25, 520.24805, 540.25] action=''/URI'' dest=''https://www.irs.gov/irb/2010-17_IRB#NOT-2010-33''
+          widget=False field=None struct_parent=254 | (1520, 0): page=87 subtype=Link
+          flags=None rect=[139.62793, 664.25, 206.0, 674.25] action=''/URI'' dest=''https://www.irs.gov/refunds''
+          widget=False field=None struct_parent=256 | (1519, 0): page=87 subtype=Link
+          flags=None rect=[468.90781, 675.75, 534.73303, 685.75] action=''/URI'' dest=''https://www.irs.gov/es''
+          widget=False field=None struct_parent=257 | (1521, 0): page=91 subtype=Link
+          flags=None rect=[100.05664, 659.75, 160.88184, 669.75] action=''/URI'' dest=''https://www.irs.gov/businesses/understanding-your-form-1099-k''
+          widget=False field=None struct_parent=262 | (1523, 0): page=92 subtype=Link
+          flags=None rect=[353.84473, 206.5, 388.0, 216.5] action=''/URI'' dest=''https://www.irs.gov/digitalassets''
+          widget=False field=None struct_parent=264 | (1522, 0): page=92 subtype=Link
+          flags=None rect=[224.0, 195.0, 280.66504, 205.0] action=''/URI'' dest=''https://www.irs.gov/digitalassets''
+          widget=False field=None struct_parent=265 | (1525, 0): page=93 subtype=Link
+          flags=None rect=[328.8291, 191.5, 388.0, 201.5] action=''/URI'' dest=''https://www.irs.gov/taxtopics/tc458.html''
+          widget=False field=None struct_parent=267 | (1524, 0): page=93 subtype=Link
+          flags=None rect=[500.71387, 374.41669, 558.33203, 384.41669] action=''/URI''
+          dest=''https://www.irs.gov/taxtopics/tc455.html'' widget=False field=None
+          struct_parent=268 | (1527, 0): page=95 subtype=Link flags=None rect=[348.1629,
+          659.75, 388.0, 669.75] action=''/URI'' dest=''https://www.irs.gov/taxtopics/tc452.html''
+          widget=False field=None struct_parent=271 | (1526, 0): page=95 subtype=Link
+          flags=None rect=[224.0, 648.25, 239.0, 658.25] action=''/URI'' dest=''https://www.irs.gov/taxtopics/tc452.html''
+          widget=False field=None struct_parent=272 | (1529, 0): page=101 subtype=Link
+          flags=None rect=[495.42935, 441.75, 570.0, 451.75] action=''/GoTo'' dest=''en_US_2025_publink1000168847''
+          widget=False field=None struct_parent=354 | (1528, 0): page=101 subtype=Link
+          flags=None rect=[406.0, 430.25, 421.55664, 440.25] action=''/GoTo'' dest=''en_US_2025_publink1000168847''
+          widget=False field=None struct_parent=355 | (1530, 0): page=102 subtype=Link
+          flags=None rect=[503.11426, 728.75, 565.04785, 738.75] action=''/URI'' dest=''https://www.irs.gov/pub/irs-drop/n-25-69.pdf''
+          widget=False field=None struct_parent=280 | (1532, 0): page=103 subtype=Link
+          flags=None rect=[171.84473, 645.25, 206.0, 655.25] action=''/URI'' dest=''https://www.irs.gov/forms-pubs/occupations-that-customarily-and-regularly-received-tips-on-or-before-december-31-2024''
+          widget=False field=None struct_parent=282 | (1531, 0): page=103 subtype=Link
+          flags=None rect=[42.0, 633.75, 119.77344, 643.75] action=''/URI'' dest=''https://www.irs.gov/forms-pubs/occupations-that-customarily-and-regularly-received-tips-on-or-before-december-31-2024''
+          widget=False field=None struct_parent=283 | (1533, 0): page=104 subtype=Link
+          flags=None rect=[457.87637, 474.56, 545.03595, 484.56] action=''/GoTo''
+          dest=''en_US_2025_publink1000168847'' widget=False field=None struct_parent=356
+          | (1534, 0): page=105 subtype=Link flags=None rect=[442.0, 91.06006, 503.93359,
+          101.06006] action=''/URI'' dest=''https://www.irs.gov/pub/irs-drop/n-25-69.pdf''
+          widget=False field=None struct_parent=286 | (1539, 0): page=106 subtype=Link
+          flags=None rect=[547.22656, 447.75, 570.0, 457.75] action=''/URI'' dest=''https://www.dol.gov/agencies/whd/fact-sheets''
+          widget=False field=None struct_parent=288 | (1538, 0): page=106 subtype=Link
+          flags=None rect=[406.0, 436.25, 454.7912, 446.25] action=''/URI'' dest=''https://www.dol.gov/agencies/whd/fact-sheets''
+          widget=False field=None struct_parent=289 | (1537, 0): page=106 subtype=Link
+          flags=None rect=[462.21036, 436.25, 519.88342, 446.25] action=''/URI'' dest=''https://www.dol.gov/agencies/whd/overtime
+          '' widget=False field=None struct_parent=290 | (1536, 0): page=106 subtype=Link
+          flags=None rect=[547.22168, 436.25, 570.0, 446.25] action=''/URI'' dest=''https://www.dol.gov/agencies/whd/compliance-assistance/handy-reference-guide-flsa''
+          widget=False field=None struct_parent=291 | (1535, 0): page=106 subtype=Link
+          flags=None rect=[406.0, 424.75, 430.43848, 434.75] action=''/URI'' dest=''https://www.dol.gov/agencies/whd/compliance-assistance/handy-reference-guide-flsa''
+          widget=False field=None struct_parent=292 | (1540, 0): page=108 subtype=Link
+          flags=None rect=[457.26855, 116.37, 519.20215, 126.37] action=''/URI'' dest=''https://www.irs.gov/pub/irs-drop/n-25-69.pdf''
+          widget=False field=None struct_parent=295 | (1541, 0): page=109 subtype=Link
+          flags=None rect=[483.40976, 456.25, 536.70001, 466.25] action=''/URI'' dest=''https://vpic.nhtsa.dot.gov/decoder/''
+          widget=False field=None struct_parent=297 | (1546, 0): page=112 subtype=Link
+          flags=None rect=[139.4375, 717.25, 206.0, 727.25] action=''/URI'' dest=''https://www.irs.gov/credits-deductions/elective-pay-and-transferability-frequently-asked-questions-transferability''
+          widget=False field=None struct_parent=301 | (1545, 0): page=112 subtype=Link
+          flags=None rect=[42.0, 705.75, 163.05957, 715.75] action=''/URI'' dest=''https://www.irs.gov/credits-deductions/elective-pay-and-transferability-frequently-asked-questions-transferability''
+          widget=False field=None struct_parent=302 | (1544, 0): page=112 subtype=Link
+          flags=None rect=[42.0, 694.25, 178.82129, 704.25] action=''/URI'' dest=''https://www.irs.gov/credits-deductions/elective-pay-and-transferability-frequently-asked-questions-transferability''
+          widget=False field=None struct_parent=303 | (1543, 0): page=112 subtype=Link
+          flags=None rect=[42.0, 682.75, 144.7832, 692.75] action=''/URI'' dest=''https://www.irs.gov/credits-deductions/elective-pay-and-transferability-frequently-asked-questions-transferability''
+          widget=False field=None struct_parent=304 | (1542, 0): page=112 subtype=Link
+          flags=None rect=[105.05176, 443.0, 159.20703, 453.0] action=''/URI'' dest=''https://www.irs.gov/taxtopics/tc556.html''
+          widget=False field=None struct_parent=305 | (1548, 0): page=115 subtype=Link
+          flags=None rect=[302.16824, 164.5, 360.00598, 174.5] action=''/URI'' dest=''https://www.irs.gov/taxtopics/tc602.html''
+          widget=False field=None struct_parent=309 | (1547, 0): page=115 subtype=Link
+          flags=None rect=[496.27344, 346.75, 566.72266, 356.75] action=''/URI'' dest=''https://www.irs.gov/help/ita/am-i-eligible-to-claim-an-education-credit''
+          widget=False field=None struct_parent=310 | (1549, 0): page=116 subtype=Link
+          flags=None rect=[146.8291, 472.25, 206.0, 482.25] action=''/URI'' dest=''https://www.irs.gov/taxtopics/tc610.html''
+          widget=False field=None struct_parent=312 | (1550, 0): page=118 subtype=Link
+          flags=None rect=[42.0, 675.75, 115.98926, 685.75] action=''/URI'' dest=''https://www.irs.gov/taxtopics/''
+          widget=False field=None struct_parent=315 | (1551, 0): page=120 subtype=Link
+          flags=None rect=[465.00977, 702.75, 567.5, 712.75] action=''/URI'' dest=''https://www.irs.gov/formscomments''
+          widget=False field=None struct_parent=318 | (1732, 0): page=123 subtype=Link
+          flags=None rect=[97.44922, 689.0, 105.44922, 697.0] action=''/GoTo'' dest=''-FOInline27749''
+          widget=False field=None struct_parent=357 | (1731, 0): page=123 subtype=Link
+          flags=None rect=[109.44922, 689.0, 121.15234, 697.0] action=''/GoTo'' dest=''-FOInline27817''
+          widget=False field=None struct_parent=358 | (1730, 0): page=123 subtype=Link
+          flags=None rect=[122.35547, 679.5, 130.35547, 687.5] action=''/GoTo'' dest=''-FOWrapper27602''
+          widget=False field=None struct_parent=359 | (1729, 0): page=123 subtype=Link
+          flags=None rect=[132.33984, 670.0, 144.04297, 678.0] action=''/GoTo'' dest=''-FOWrapper27819''
+          widget=False field=None struct_parent=360 | (1728, 0): page=123 subtype=Link
+          flags=None rect=[101.67578, 660.5, 113.08203, 668.5] action=''/GoTo'' dest=''-FOWrapper27807''
+          widget=False field=None struct_parent=361 | (1727, 0): page=123 subtype=Link
+          flags=None rect=[100.85938, 651.0, 108.85938, 659.0] action=''/GoTo'' dest=''-FOWrapper27515''
+          widget=False field=None struct_parent=362 | (1726, 0): page=123 subtype=Link
+          flags=None rect=[124.1875, 641.5, 132.1875, 649.5] action=''/GoTo'' dest=''-FOWrapper27588''
+          widget=False field=None struct_parent=363 | (1725, 0): page=123 subtype=Link
+          flags=None rect=[79.01172, 632.0, 87.01172, 640.0] action=''/GoTo'' dest=''-FOWrapper27657''
+          widget=False field=None struct_parent=364 | (1724, 0): page=123 subtype=Link
+          flags=None rect=[100.85547, 622.5, 112.55859, 630.5] action=''/GoTo'' dest=''-FOWrapper27840''
+          widget=False field=None struct_parent=365 | (1723, 0): page=123 subtype=Link
+          flags=None rect=[187.67188, 613.0, 195.67188, 621.0] action=''/GoTo'' dest=''-FOWrapper27539''
+          widget=False field=None struct_parent=366 | (1722, 0): page=123 subtype=Link
+          flags=None rect=[68.33594, 603.5, 72.33594, 611.5] action=''/GoTo'' dest=''-FOWrapper27503''
+          widget=False field=None struct_parent=367 | (1721, 0): page=123 subtype=Link
+          flags=None rect=[93.45703, 594.0, 101.45703, 602.0] action=''/GoTo'' dest=''-FOWrapper27770''
+          widget=False field=None struct_parent=368 | (1720, 0): page=123 subtype=Link
+          flags=None rect=[106.61719, 584.5, 114.61719, 592.5] action=''/GoTo'' dest=''-FOWrapper27730''
+          widget=False field=None struct_parent=369 | (1719, 0): page=123 subtype=Link
+          flags=None rect=[133.65234, 575.0, 145.35547, 583.0] action=''/GoTo'' dest=''-FOWrapper27808''
+          widget=False field=None struct_parent=370 | (1718, 0): page=123 subtype=Link
+          flags=None rect=[103.96094, 565.5, 111.96094, 573.5] action=''/GoTo'' dest=''-FOWrapper27723''
+          widget=False field=None struct_parent=371 | (1717, 0): page=123 subtype=Link
+          flags=None rect=[104.78125, 556.0, 112.78125, 564.0] action=''/GoTo'' dest=''-FOWrapper27667''
+          widget=False field=None struct_parent=372 | (1716, 0): page=123 subtype=Link
+          flags=None rect=[115.44531, 556.0, 123.44531, 564.0] action=''/GoTo'' dest=''-FOFloat27675''
+          widget=False field=None struct_parent=373 | (1715, 0): page=123 subtype=Link
+          flags=None rect=[79.89844, 546.5, 87.89844, 554.5] action=''/GoTo'' dest=''-FOWrapper27572''
+          widget=False field=None struct_parent=374 | (1714, 0): page=123 subtype=Link
+          flags=None rect=[90.5625, 546.5, 98.5625, 554.5] action=''/GoTo'' dest=''-FOWrapper27576''
+          widget=False field=None struct_parent=375 | (1713, 0): page=123 subtype=Link
+          flags=None rect=[145.21875, 537.0, 157.21875, 545.0] action=''/GoTo'' dest=''-FOWrapper27803''
+          widget=False field=None struct_parent=376 | (1712, 0): page=123 subtype=Link
+          flags=None rect=[94.17578, 527.5, 102.17578, 535.5] action=''/GoTo'' dest=''-FOWrapper27745''
+          widget=False field=None struct_parent=377 | (1711, 0): page=123 subtype=Link
+          flags=None rect=[106.17578, 527.5, 117.87891, 535.5] action=''/GoTo'' dest=''-FOWrapper27811''
+          widget=False field=None struct_parent=378 | (1710, 0): page=123 subtype=Link
+          flags=None rect=[121.87891, 527.5, 133.58203, 535.5] action=''/GoTo'' dest=''-FOWrapper27827''
+          widget=False field=None struct_parent=379 | (1709, 0): page=123 subtype=Link
+          flags=None rect=[70.10547, 518.0, 78.10547, 526.0] action=''/GoTo'' dest=''-FOWrapper27760''
+          widget=False field=None struct_parent=380 | (1708, 0): page=123 subtype=Link
+          flags=None rect=[135.94531, 499.0, 143.94531, 507.0] action=''/GoTo'' dest=''-FOWrapper27686''
+          widget=False field=None struct_parent=381 | (1707, 0): page=123 subtype=Link
+          flags=None rect=[73.07422, 489.5, 81.07422, 497.5] action=''/GoTo'' dest=''-FOWrapper27748''
+          widget=False field=None struct_parent=382 | (1706, 0): page=123 subtype=Link
+          flags=None rect=[147.0, 456.5, 155.0, 464.5] action=''/GoTo'' dest=''-FOWrapper27550''
+          widget=False field=None struct_parent=383 | (1705, 0): page=123 subtype=Link
+          flags=None rect=[77.22656, 447.0, 85.22656, 455.0] action=''/GoTo'' dest=''-FOInline27757''
+          widget=False field=None struct_parent=384 | (1704, 0): page=123 subtype=Link
+          flags=None rect=[79.90625, 437.5, 87.90625, 445.5] action=''/GoTo'' dest=''-FOWrapper27590''
+          widget=False field=None struct_parent=385 | (1703, 0): page=123 subtype=Link
+          flags=None rect=[91.90625, 437.5, 99.90625, 445.5] action=''/GoTo'' dest=''-FOWrapper27595''
+          widget=False field=None struct_parent=386 | (1702, 0): page=123 subtype=Link
+          flags=None rect=[126.78516, 428.0, 134.78516, 436.0] action=''/GoTo'' dest=''-FOWrapper27731''
+          widget=False field=None struct_parent=387 | (1701, 0): page=123 subtype=Link
+          flags=None rect=[95.66406, 394.99997, 103.66406, 402.99997] action=''/GoTo''
+          dest=''-FOWrapper27743'' widget=False field=None struct_parent=388 | (1700,
+          0): page=123 subtype=Link flags=None rect=[134.57812, 385.49997, 142.57812,
+          393.49997] action=''/GoTo'' dest=''-FOWrapper27586'' widget=False field=None
+          struct_parent=389 | (1699, 0): page=123 subtype=Link flags=None rect=[113.00781,
+          375.99997, 121.00781, 383.99997] action=''/GoTo'' dest=''-FOWrapper27587''
+          widget=False field=None struct_parent=390 | (1698, 0): page=123 subtype=Link
+          flags=None rect=[68.55343, 358.49997, 80.25655, 366.49997] action=''/GoTo''
+          dest=''-FOWrapper27830'' widget=False field=None struct_parent=391 | (1697,
+          0): page=123 subtype=Link flags=None rect=[94.34766, 348.99997, 102.34766,
+          356.99997] action=''/GoTo'' dest=''-FOWrapper27543'' widget=False field=None
+          struct_parent=392 | (1696, 0): page=123 subtype=Link flags=None rect=[94.79688,
+          339.49997, 102.79688, 347.49997] action=''/GoTo'' dest=''-FOInline27754''
+          widget=False field=None struct_parent=393 | (1695, 0): page=123 subtype=Link
+          flags=None rect=[103.74219, 329.99997, 111.74219, 337.99997] action=''/GoTo''
+          dest=''-FOWrapper27538'' widget=False field=None struct_parent=394 | (1694,
+          0): page=123 subtype=Link flags=None rect=[115.74219, 329.99997, 123.74219,
+          337.99997] action=''/GoTo'' dest=''-FOWrapper27653'' widget=False field=None
+          struct_parent=395 | (1693, 0): page=123 subtype=Link flags=None rect=[137.28906,
+          320.49997, 141.28906, 328.49997] action=''/GoTo'' dest=''-FOWrapper27509''
+          widget=False field=None struct_parent=396 | (1692, 0): page=123 subtype=Link
+          flags=None rect=[145.28906, 320.49997, 153.28906, 328.49997] action=''/GoTo''
+          dest=''-FOWrapper27512'' widget=False field=None struct_parent=397 | (1691,
+          0): page=123 subtype=Link flags=None rect=[141.06641, 310.99997, 149.06641,
+          318.99997] action=''/GoTo'' dest=''-FOWrapper27551'' widget=False field=None
+          struct_parent=398 | (1690, 0): page=123 subtype=Link flags=None rect=[79.68233,
+          293.49997, 87.68233, 301.49997] action=''/GoTo'' dest=''-FOWrapper27720''
+          widget=False field=None struct_parent=399 | (1689, 0): page=123 subtype=Link
+          flags=None rect=[128.84375, 283.99997, 136.84375, 291.99997] action=''/GoTo''
+          dest=''-FOInline27557'' widget=False field=None struct_parent=400 | (1688,
+          0): page=123 subtype=Link flags=None rect=[72.18359, 274.49997, 80.18359,
+          282.49997] action=''/GoTo'' dest=''-FOWrapper27658'' widget=False field=None
+          struct_parent=401 | (1687, 0): page=123 subtype=Link flags=None rect=[130.37891,
+          241.49994, 142.08203, 249.49994] action=''/GoTo'' dest=''-FOWrapper27831''
+          widget=False field=None struct_parent=402 | (1686, 0): page=123 subtype=Link
+          flags=None rect=[114.32031, 231.99994, 122.32031, 239.99994] action=''/GoTo''
+          dest=''-FOWrapper27516'' widget=False field=None struct_parent=403 | (1685,
+          0): page=123 subtype=Link flags=None rect=[100.78125, 222.49994, 108.78125,
+          230.49994] action=''/GoTo'' dest=''-FOWrapper27517'' widget=False field=None
+          struct_parent=404 | (1684, 0): page=123 subtype=Link flags=None rect=[129.0625,
+          212.99994, 137.0625, 220.99994] action=''/GoTo'' dest=''-FOWrapper27555''
+          widget=False field=None struct_parent=405 | (1683, 0): page=123 subtype=Link
+          flags=None rect=[87.00391, 203.49994, 95.00391, 211.49994] action=''/GoTo''
+          dest=''-FOWrapper27536'' widget=False field=None struct_parent=406 | (1682,
+          0): page=123 subtype=Link flags=None rect=[99.00391, 203.49994, 107.00391,
+          211.49994] action=''/GoTo'' dest=''-FOWrapper27537'' widget=False field=None
+          struct_parent=407 | (1681, 0): page=123 subtype=Link flags=None rect=[120.32296,
+          193.99994, 128.32297, 201.99994] action=''/GoTo'' dest=''-FOInline27591''
+          widget=False field=None struct_parent=408 | (1680, 0): page=123 subtype=Link
+          flags=None rect=[128.25391, 184.49994, 136.25391, 192.49994] action=''/GoTo''
+          dest=''-FOWrapper27663'' widget=False field=None struct_parent=409 | (1679,
+          0): page=123 subtype=Link flags=None rect=[140.25391, 184.49994, 148.25391,
+          192.49994] action=''/GoTo'' dest=''en_US_2025_publink24811vd0e49631'' widget=False
+          field=None struct_parent=410 | (1678, 0): page=123 subtype=Link flags=None
+          rect=[111.67188, 174.99994, 119.67188, 182.99994] action=''/GoTo'' dest=''-FOInline27750''
+          widget=False field=None struct_parent=411 | (1677, 0): page=123 subtype=Link
+          flags=None rect=[131.20969, 157.49994, 143.20969, 165.49994] action=''/GoTo''
+          dest=''-FOWrapper27852'' widget=False field=None struct_parent=412 | (1676,
+          0): page=123 subtype=Link flags=None rect=[142.11594, 138.49994, 150.11594,
+          146.49994] action=''/GoTo'' dest=''-FOInline27567'' widget=False field=None
+          struct_parent=413 | (1675, 0): page=123 subtype=Link flags=None rect=[120.32687,
+          128.99994, 128.32687, 136.99994] action=''/GoTo'' dest=''-FOInline27566''
+          widget=False field=None struct_parent=414 | (1674, 0): page=123 subtype=Link
+          flags=None rect=[121.6589, 119.49994, 129.65891, 127.49994] action=''/GoTo''
+          dest=''-FOInline27564'' widget=False field=None struct_parent=415 | (1673,
+          0): page=123 subtype=Link flags=None rect=[133.65891, 119.49994, 141.65891,
+          127.49994] action=''/GoTo'' dest=''-FOInline27606'' widget=False field=None
+          struct_parent=416 | (1672, 0): page=123 subtype=Link flags=None rect=[105.58984,
+          109.99994, 113.58984, 117.99994] action=''/GoTo'' dest=''-FOWrapper27540''
+          widget=False field=None struct_parent=417 | (1671, 0): page=123 subtype=Link
+          flags=None rect=[107.67578, 100.49994, 111.67578, 108.49994] action=''/GoTo''
+          dest=''-FOWrapper27504'' widget=False field=None struct_parent=418 | (1670,
+          0): page=123 subtype=Link flags=None rect=[115.67578, 100.49994, 123.67578,
+          108.49994] action=''/GoTo'' dest=''-FOWrapper27529'' widget=False field=None
+          struct_parent=419 | (1669, 0): page=123 subtype=Link flags=None rect=[142.17188,
+          67.49994, 150.17188, 75.49994] action=''/GoTo'' dest=''-FOWrapper27615''
+          widget=False field=None struct_parent=420 | (1668, 0): page=123 subtype=Link
+          flags=None rect=[317.79953, 712.5, 325.79953, 720.5] action=''/GoTo'' dest=''-FOInline27616''
+          widget=False field=None struct_parent=421 | (1667, 0): page=123 subtype=Link
+          flags=None rect=[263.44797, 693.5, 271.44797, 701.5] action=''/GoTo'' dest=''-FOInline27654''
+          widget=False field=None struct_parent=422 | (1666, 0): page=123 subtype=Link
+          flags=None rect=[275.44797, 693.5, 287.15109, 701.5] action=''/GoTo'' dest=''-FOInline27832''
+          widget=False field=None struct_parent=423 | (1665, 0): page=123 subtype=Link
+          flags=None rect=[270.55344, 684.0, 278.55344, 692.0] action=''/GoTo'' dest=''-FOInline27655''
+          widget=False field=None struct_parent=424 | (1664, 0): page=123 subtype=Link
+          flags=None rect=[282.55344, 684.0, 294.25656, 692.0] action=''/GoTo'' dest=''-FOInline27833''
+          widget=False field=None struct_parent=425 | (1663, 0): page=123 subtype=Link
+          flags=None rect=[337.85031, 674.5, 345.85031, 682.5] action=''/GoTo'' dest=''-FOInline27603''
+          widget=False field=None struct_parent=426 | (1662, 0): page=123 subtype=Link
+          flags=None rect=[295.66281, 665.0, 303.66281, 673.0] action=''/GoTo'' dest=''-FOInline27753''
+          widget=False field=None struct_parent=427 | (1661, 0): page=123 subtype=Link
+          flags=None rect=[307.66281, 665.0, 319.36594, 673.0] action=''/GoTo'' dest=''-FOInline27815''
+          widget=False field=None struct_parent=428 | (1660, 0): page=123 subtype=Link
+          flags=None rect=[292.77734, 655.5, 300.77734, 663.5] action=''/GoTo'' dest=''-FOWrapper27758''
+          widget=False field=None struct_parent=429 | (1659, 0): page=123 subtype=Link
+          flags=None rect=[271.66281, 636.5, 283.36594, 644.5] action=''/GoTo'' dest=''-FOInline27841''
+          widget=False field=None struct_parent=430 | (1658, 0): page=123 subtype=Link
+          flags=None rect=[302.32297, 627.0, 310.32297, 635.0] action=''/GoTo'' dest=''-FOInline27594''
+          widget=False field=None struct_parent=431 | (1657, 0): page=123 subtype=Link
+          flags=None rect=[284.30859, 617.5, 296.01172, 625.5] action=''/GoTo'' dest=''-FOWrapper27842''
+          widget=False field=None struct_parent=432 | (1656, 0): page=123 subtype=Link
+          flags=None rect=[307.9375, 608.0, 315.9375, 616.0] action=''/GoTo'' dest=''-FOWrapper27664''
+          widget=False field=None struct_parent=433 | (1655, 0): page=123 subtype=Link
+          flags=None rect=[319.9375, 608.0, 327.9375, 616.0] action=''/GoTo'' dest=''-FOWrapper27668''
+          widget=False field=None struct_parent=434 | (1654, 0): page=123 subtype=Link
+          flags=None rect=[331.9375, 608.0, 339.9375, 616.0] action=''/GoTo'' dest=''-FOWrapper27682''
+          widget=False field=None struct_parent=435 | (1653, 0): page=123 subtype=Link
+          flags=None rect=[343.9375, 608.0, 351.9375, 616.0] action=''/GoTo'' dest=''-TextFO27684''
+          widget=False field=None struct_parent=436 | (1652, 0): page=123 subtype=Link
+          flags=None rect=[337.23438, 598.5, 348.9375, 606.5] action=''/GoTo'' dest=''-FOWrapper27805''
+          widget=False field=None struct_parent=437 | (1651, 0): page=123 subtype=Link
+          flags=None rect=[276.32812, 589.0, 284.32812, 597.0] action=''/GoTo'' dest=''-FOWrapper27614''
+          widget=False field=None struct_parent=438 | (1650, 0): page=123 subtype=Link
+          flags=None rect=[288.32812, 589.0, 296.32812, 597.0] action=''/GoTo'' dest=''-FOWrapper27673''
+          widget=False field=None struct_parent=439 | (1649, 0): page=123 subtype=Link
+          flags=None rect=[300.32812, 589.0, 308.32812, 597.0] action=''/GoTo'' dest=''-FOWrapper27716''
+          widget=False field=None struct_parent=440 | (1648, 0): page=123 subtype=Link
+          flags=None rect=[284.31641, 579.5, 292.31641, 587.5] action=''/GoTo'' dest=''-FOInline27556''
+          widget=False field=None struct_parent=441 | (1647, 0): page=123 subtype=Link
+          flags=None rect=[270.12375, 562.0, 281.82687, 570.0] action=''/GoTo'' dest=''-FOWrapper27848''
+          widget=False field=None struct_parent=442 | (1646, 0): page=123 subtype=Link
+          flags=None rect=[309.875, 552.5, 313.875, 560.5] action=''/GoTo'' dest=''-FOWrapper27507''
+          widget=False field=None struct_parent=443 | (1645, 0): page=123 subtype=Link
+          flags=None rect=[317.875, 552.5, 329.57812, 560.5] action=''/GoTo'' dest=''-FOWrapper27847''
+          widget=False field=None struct_parent=444 | (1644, 0): page=123 subtype=Link
+          flags=None rect=[296.48047, 519.5, 304.18359, 527.5] action=''/GoTo'' dest=''en_US_2025_publink1000158235''
+          widget=False field=None struct_parent=445 | (1643, 0): page=123 subtype=Link
+          flags=None rect=[340.12109, 510.0, 348.12109, 518.0] action=''/GoTo'' dest=''-FOWrapper27525''
+          widget=False field=None struct_parent=446 | (1642, 0): page=123 subtype=Link
+          flags=None rect=[350.78516, 510.0, 358.78516, 518.0] action=''/GoTo'' dest=''-FOBlock27534''
+          widget=False field=None struct_parent=447 | (1641, 0): page=123 subtype=Link
+          flags=None rect=[323.74609, 500.5, 331.74609, 508.5] action=''/GoTo'' dest=''-FOWrapper27549''
+          widget=False field=None struct_parent=448 | (1640, 0): page=123 subtype=Link
+          flags=None rect=[290.02344, 491.0, 301.72656, 499.0] action=''/GoTo'' dest=''-FOWrapper27829''
+          widget=False field=None struct_parent=449 | (1639, 0): page=123 subtype=Link
+          flags=None rect=[306.6875, 481.5, 314.6875, 489.5] action=''/GoTo'' dest=''-FOWrapper27546''
+          widget=False field=None struct_parent=450 | (1638, 0): page=123 subtype=Link
+          flags=None rect=[264.76562, 472.0, 272.76562, 480.0] action=''/GoTo'' dest=''-FOWrapper27559''
+          widget=False field=None struct_parent=451 | (1637, 0): page=123 subtype=Link
+          flags=None rect=[263.23047, 438.99997, 271.23047, 446.99997] action=''/GoTo''
+          dest=''-FOWrapper27739'' widget=False field=None struct_parent=452 | (1636,
+          0): page=123 subtype=Link flags=None rect=[308.85156, 429.49997, 320.55469,
+          437.49997] action=''/GoTo'' dest=''-FOWrapper27839'' widget=False field=None
+          struct_parent=453 | (1635, 0): page=123 subtype=Link flags=None rect=[245.88672,
+          419.99997, 253.88672, 427.99997] action=''/GoTo'' dest=''-FOInline27756''
+          widget=False field=None struct_parent=454 | (1634, 0): page=123 subtype=Link
+          flags=None rect=[325.44922, 410.49997, 337.15234, 418.49997] action=''/GoTo''
+          dest=''-FOWrapper27828'' widget=False field=None struct_parent=455 | (1633,
+          0): page=123 subtype=Link flags=None rect=[292.57031, 377.49994, 300.57031,
+          385.49994] action=''/GoTo'' dest=''-FOWrapper27531'' widget=False field=None
+          struct_parent=456 | (1632, 0): page=123 subtype=Link flags=None rect=[374.33203,
+          367.99994, 382.33203, 375.99994] action=''/GoTo'' dest=''-FOWrapper27766''
+          widget=False field=None struct_parent=457 | (1631, 0): page=123 subtype=Link
+          flags=None rect=[360.02344, 358.49994, 371.72656, 366.49994] action=''/GoTo''
+          dest=''-FOWrapper27846'' widget=False field=None struct_parent=458 | (1630,
+          0): page=123 subtype=Link flags=None rect=[310.78516, 348.99994, 318.78516,
+          356.99994] action=''/GoTo'' dest=''-FOWrapper27744'' widget=False field=None
+          struct_parent=459 | (1629, 0): page=123 subtype=Link flags=None rect=[322.78516,
+          348.99994, 330.78516, 356.99994] action=''/GoTo'' dest=''-FOWrapper27761''
+          widget=False field=None struct_parent=460 | (1628, 0): page=123 subtype=Link
+          flags=None rect=[334.78516, 348.99994, 346.48828, 356.99994] action=''/GoTo''
+          dest=''-FOWrapper27812'' widget=False field=None struct_parent=461 | (1627,
+          0): page=123 subtype=Link flags=None rect=[350.48828, 348.99994, 362.19141,
+          356.99994] action=''/GoTo'' dest=''-FOWrapper27826'' widget=False field=None
+          struct_parent=462 | (1626, 0): page=123 subtype=Link flags=None rect=[329.0,
+          339.49994, 340.70312, 347.49994] action=''/GoTo'' dest=''-FOWrapper27818''
+          widget=False field=None struct_parent=463 | (1625, 0): page=123 subtype=Link
+          flags=None rect=[319.64844, 329.99994, 331.64844, 337.99994] action=''/GoTo''
+          dest=''-FOWrapper27853'' widget=False field=None struct_parent=464 | (1624,
+          0): page=123 subtype=Link flags=None rect=[309.28516, 296.99991, 317.28516,
+          304.99991] action=''/GoTo'' dest=''-FOWrapper27683'' widget=False field=None
+          struct_parent=465 | (1623, 0): page=123 subtype=Link flags=None rect=[274.10547,
+          287.49991, 282.10547, 295.49991] action=''/GoTo'' dest=''-FOWrapper27719''
+          widget=False field=None struct_parent=466 | (1622, 0): page=123 subtype=Link
+          flags=None rect=[254.32812, 277.99991, 262.32812, 285.99991] action=''/GoTo''
+          dest=''-FOWrapper27547'' widget=False field=None struct_parent=467 | (1621,
+          0): page=123 subtype=Link flags=None rect=[264.99219, 277.99991, 272.99219,
+          285.99991] action=''/GoTo'' dest=''-FOBlock27736'' widget=False field=None
+          struct_parent=468 | (1620, 0): page=123 subtype=Link flags=None rect=[341.21484,
+          268.49991, 349.21484, 276.49991] action=''/GoTo'' dest=''-FOWrapper27613''
+          widget=False field=None struct_parent=469 | (1619, 0): page=123 subtype=Link
+          flags=None rect=[353.21484, 268.49991, 361.21484, 276.49991] action=''/GoTo''
+          dest=''-FOWrapper27718'' widget=False field=None struct_parent=470 | (1618,
+          0): page=123 subtype=Link flags=None rect=[292.56516, 249.49991, 300.56516,
+          257.49991] action=''/GoTo'' dest=''-FOInline27771'' widget=False field=None
+          struct_parent=471 | (1617, 0): page=123 subtype=Link flags=None rect=[304.56516,
+          249.49991, 312.56516, 257.49991] action=''/GoTo'' dest=''-FOInline27776''
+          widget=False field=None struct_parent=472 | (1616, 0): page=123 subtype=Link
+          flags=None rect=[324.10422, 239.99991, 335.80734, 247.99991] action=''/GoTo''
+          dest=''-FOInline27834'' widget=False field=None struct_parent=473 | (1615,
+          0): page=123 subtype=Link flags=None rect=[299.67062, 230.49991, 307.67062,
+          238.49991] action=''/GoTo'' dest=''-FOInline27568'' widget=False field=None
+          struct_parent=474 | (1614, 0): page=123 subtype=Link flags=None rect=[339.87766,
+          220.99991, 347.87766, 228.99991] action=''/GoTo'' dest=''-FOInline27569''
+          widget=False field=None struct_parent=475 | (1613, 0): page=123 subtype=Link
+          flags=None rect=[351.87766, 220.99991, 359.87766, 228.99991] action=''/GoTo''
+          dest=''-FOInline27772'' widget=False field=None struct_parent=476 | (1612,
+          0): page=123 subtype=Link flags=None rect=[362.54169, 220.99991, 370.54169,
+          228.99991] action=''/GoTo'' dest=''-TextFO27774'' widget=False field=None
+          struct_parent=477 | (1611, 0): page=123 subtype=Link flags=None rect=[376.35156,
+          211.49991, 384.35156, 219.49991] action=''/GoTo'' dest=''-FOWrapper27521''
+          widget=False field=None struct_parent=478 | (1610, 0): page=123 subtype=Link
+          flags=None rect=[279.75781, 201.99988, 287.75781, 209.99988] action=''/GoTo''
+          dest=''-FOWrapper27662'' widget=False field=None struct_parent=479 | (1609,
+          0): page=123 subtype=Link flags=None rect=[303.51953, 192.49988, 311.51953,
+          200.49988] action=''/GoTo'' dest=''-FOWrapper27715'' widget=False field=None
+          struct_parent=480 | (1608, 0): page=123 subtype=Link flags=None rect=[303.00391,
+          182.99988, 311.00391, 190.99988] action=''/GoTo'' dest=''-FOWrapper27670''
+          widget=False field=None struct_parent=481 | (1607, 0): page=123 subtype=Link
+          flags=None rect=[278.42844, 163.99988, 286.42844, 171.99988] action=''/GoTo''
+          dest=''-FOInline27560'' widget=False field=None struct_parent=482 | (1606,
+          0): page=123 subtype=Link flags=None rect=[265.54172, 154.49988, 273.54172,
+          162.49988] action=''/GoTo'' dest=''-FOInline27561'' widget=False field=None
+          struct_parent=483 | (1605, 0): page=123 subtype=Link flags=None rect=[285.28906,
+          144.99988, 293.28906, 152.99988] action=''/GoTo'' dest=''-FOWrapper27726''
+          widget=False field=None struct_parent=484 | (1604, 0): page=123 subtype=Link
+          flags=None rect=[318.76953, 135.49988, 330.47266, 143.49988] action=''/GoTo''
+          dest=''-FOWrapper27822'' widget=False field=None struct_parent=485 | (1603,
+          0): page=123 subtype=Link flags=None rect=[375.67578, 125.99988, 383.67578,
+          133.99988] action=''/GoTo'' dest=''-FOWrapper27592'' widget=False field=None
+          struct_parent=486 | (1602, 0): page=123 subtype=Link flags=None rect=[283.22656,
+          116.49988, 291.22656, 124.49988] action=''/GoTo'' dest=''-FOWrapper27519''
+          widget=False field=None struct_parent=487 | (1601, 0): page=123 subtype=Link
+          flags=None rect=[277.01172, 83.49988, 285.01172, 91.49988] action=''/GoTo''
+          dest=''-FOWrapper27746'' widget=False field=None struct_parent=488 | (1600,
+          0): page=123 subtype=Link flags=None rect=[460.10938, 689.0, 468.10938,
+          697.0] action=''/GoTo'' dest=''-FOInline27755'' widget=False field=None
+          struct_parent=489 | (1599, 0): page=123 subtype=Link flags=None rect=[451.22922,
+          671.5, 459.22922, 679.5] action=''/GoTo'' dest=''-FOWrapper27687'' widget=False
+          field=None struct_parent=490 | (1598, 0): page=123 subtype=Link flags=None
+          rect=[441.89719, 654.0, 445.89719, 662.0] action=''/GoTo'' dest=''-FOWrapper27501''
+          widget=False field=None struct_parent=491 | (1597, 0): page=123 subtype=Link
+          flags=None rect=[449.89719, 654.0, 457.89719, 662.0] action=''/GoTo'' dest=''-FOWrapper27548''
+          widget=False field=None struct_parent=492 | (1596, 0): page=123 subtype=Link
+          flags=None rect=[499.72266, 644.5, 507.72266, 652.5] action=''/GoTo'' dest=''-FOWrapper27767''
+          widget=False field=None struct_parent=493 | (1595, 0): page=123 subtype=Link
+          flags=None rect=[494.35938, 635.0, 502.35938, 643.0] action=''/GoTo'' dest=''-FOWrapper27579''
+          widget=False field=None struct_parent=494 | (1594, 0): page=123 subtype=Link
+          flags=None rect=[500.57422, 602.0, 508.57422, 610.0] action=''/GoTo'' dest=''-FOInline27563''
+          widget=False field=None struct_parent=495 | (1593, 0): page=123 subtype=Link
+          flags=None rect=[482.33859, 583.0, 490.33859, 591.0] action=''/GoTo'' dest=''-FOInline27527''
+          widget=False field=None struct_parent=496 | (1592, 0): page=123 subtype=Link
+          flags=None rect=[493.87375, 573.5, 501.87375, 581.5] action=''/GoTo'' dest=''-FOInline27530''
+          widget=False field=None struct_parent=497 | (1591, 0): page=123 subtype=Link
+          flags=None rect=[461.65891, 564.0, 469.65891, 572.0] action=''/GoTo'' dest=''-FOInline27532''
+          widget=False field=None struct_parent=498 | (1590, 0): page=123 subtype=Link
+          flags=None rect=[546.46094, 554.5, 558.16406, 562.5] action=''/GoTo'' dest=''-FOWrapper27845''
+          widget=False field=None struct_parent=499 | (1589, 0): page=123 subtype=Link
+          flags=None rect=[494.625, 545.0, 506.32812, 553.0] action=''/GoTo'' dest=''-FOWrapper27820''
+          widget=False field=None struct_parent=500 | (1588, 0): page=123 subtype=Link
+          flags=None rect=[493.78125, 535.5, 505.48438, 543.5] action=''/GoTo'' dest=''-FOWrapper27843''
+          widget=False field=None struct_parent=501 | (1587, 0): page=123 subtype=Link
+          flags=None rect=[469.0, 526.0, 477.0, 534.0] action=''/GoTo'' dest=''-FOWrapper27762''
+          widget=False field=None struct_parent=502 | (1586, 0): page=123 subtype=Link
+          flags=None rect=[506.84375, 516.5, 514.84375, 524.5] action=''/GoTo'' dest=''-FOWrapper27544''
+          widget=False field=None struct_parent=503 | (1585, 0): page=123 subtype=Link
+          flags=None rect=[456.99219, 483.5, 464.99219, 491.5] action=''/GoTo'' dest=''-FOWrapper27514''
+          widget=False field=None struct_parent=504 | (1584, 0): page=123 subtype=Link
+          flags=None rect=[505.14062, 474.0, 516.84375, 482.0] action=''/GoTo'' dest=''-FOWrapper27821''
+          widget=False field=None struct_parent=505 | (1583, 0): page=123 subtype=Link
+          flags=None rect=[472.32812, 464.5, 480.32812, 472.5] action=''/GoTo'' dest=''-FOWrapper27738''
+          widget=False field=None struct_parent=506 | (1582, 0): page=123 subtype=Link
+          flags=None rect=[475.20969, 445.5, 487.20969, 453.5] action=''/GoTo'' dest=''-FOInline27798''
+          widget=False field=None struct_parent=507 | (1581, 0): page=123 subtype=Link
+          flags=None rect=[452.54953, 436.0, 464.54953, 444.0] action=''/GoTo'' dest=''-FOInline27791''
+          widget=False field=None struct_parent=508 | (1580, 0): page=123 subtype=Link
+          flags=None rect=[436.28, 426.5, 448.28, 434.5] action=''/GoTo'' dest=''-FOInline27779''
+          widget=False field=None struct_parent=509 | (1579, 0): page=123 subtype=Link
+          flags=None rect=[501.28516, 417.0, 513.28516, 425.0] action=''/GoTo'' dest=''-FOWrapper27799''
+          widget=False field=None struct_parent=510 | (1578, 0): page=123 subtype=Link
+          flags=None rect=[458.33984, 398.0, 470.33984, 406.0] action=''/GoTo'' dest=''-FOWrapper27780''
+          widget=False field=None struct_parent=511 | (1577, 0): page=123 subtype=Link
+          flags=None rect=[474.19141, 380.5, 478.19141, 388.5] action=''/GoTo'' dest=''-FOWrapper27505''
+          widget=False field=None struct_parent=512 | (1576, 0): page=123 subtype=Link
+          flags=None rect=[482.19141, 380.5, 490.19141, 388.5] action=''/GoTo'' dest=''-FOWrapper27520''
+          widget=False field=None struct_parent=513 | (1575, 0): page=123 subtype=Link
+          flags=None rect=[470.12109, 371.0, 482.12109, 379.0] action=''/GoTo'' dest=''-FOWrapper27787''
+          widget=False field=None struct_parent=514 | (1574, 0): page=123 subtype=Link
+          flags=None rect=[434.99219, 337.99997, 442.99219, 345.99997] action=''/GoTo''
+          dest=''-FOWrapper27661'' widget=False field=None struct_parent=515 | (1573,
+          0): page=123 subtype=Link flags=None rect=[481.88672, 328.49997, 489.88672,
+          336.49997] action=''/GoTo'' dest=''-FOWrapper27732'' widget=False field=None
+          struct_parent=516 | (1572, 0): page=123 subtype=Link flags=None rect=[457.875,
+          318.99997, 465.875, 326.99997] action=''/GoTo'' dest=''-FOWrapper27735''
+          widget=False field=None struct_parent=517 | (1571, 0): page=123 subtype=Link
+          flags=None rect=[469.875, 318.99997, 477.875, 326.99997] action=''/GoTo''
+          dest=''-FOInline27741'' widget=False field=None struct_parent=518 | (1570,
+          0): page=123 subtype=Link flags=None rect=[450.76562, 309.49997, 462.46875,
+          317.49997] action=''/GoTo'' dest=''-FOWrapper27824'' widget=False field=None
+          struct_parent=519 | (1569, 0): page=123 subtype=Link flags=None rect=[464.77219,
+          290.49997, 476.77219, 298.49997] action=''/GoTo'' dest=''-FOInline27796''
+          widget=False field=None struct_parent=520 | (1568, 0): page=123 subtype=Link
+          flags=None rect=[452.54953, 280.99997, 464.54953, 288.99997] action=''/GoTo''
+          dest=''-FOInline27794'' widget=False field=None struct_parent=521 | (1567,
+          0): page=123 subtype=Link flags=None rect=[515.57812, 247.99994, 523.57812,
+          255.99994] action=''/GoTo'' dest=''-FOWrapper27542'' widget=False field=None
+          struct_parent=522 | (1566, 0): page=123 subtype=Link flags=None rect=[490.82812,
+          238.49994, 498.82812, 246.49994] action=''/GoTo'' dest=''-FOWrapper27669''
+          widget=False field=None struct_parent=523 | (1565, 0): page=123 subtype=Link
+          flags=None rect=[444.32812, 228.99994, 452.32812, 236.99994] action=''/GoTo''
+          dest=''-FOWrapper27611'' widget=False field=None struct_parent=524 | (1564,
+          0): page=123 subtype=Link flags=None rect=[454.99219, 228.99994, 466.69531,
+          236.99994] action=''/GoTo'' dest=''en_US_2025_publink100020430'' widget=False
+          field=None struct_parent=525 | (1563, 0): page=123 subtype=Link flags=None
+          rect=[512.31512, 209.99994, 520.31512, 217.99994] action=''/GoTo'' dest=''-FOInline27769''
+          widget=False field=None struct_parent=526 | (1562, 0): page=123 subtype=Link
+          flags=None rect=[466.10422, 200.49994, 474.10422, 208.49994] action=''/GoTo''
+          dest=''-FOInline27674'' widget=False field=None struct_parent=527 | (1561,
+          0): page=123 subtype=Link flags=None rect=[463.88809, 182.99994, 471.88812,
+          190.99994] action=''/GoTo'' dest=''-FOInline27725'' widget=False field=None
+          struct_parent=528 | (1560, 0): page=123 subtype=Link flags=None rect=[543.22266,
+          173.49994, 551.22266, 181.49994] action=''/GoTo'' dest=''-FOWrapper27768''
+          widget=False field=None struct_parent=529 | (1559, 0): page=123 subtype=Link
+          flags=None rect=[488.80469, 163.99994, 496.80469, 171.99994] action=''/GoTo''
+          dest=''-FOWrapper27573'' widget=False field=None struct_parent=530 | (1558,
+          0): page=123 subtype=Link flags=None rect=[499.46875, 163.99994, 507.46875,
+          171.99994] action=''/GoTo'' dest=''-FOWrapper27577'' widget=False field=None
+          struct_parent=531 | (1557, 0): page=123 subtype=Link flags=None rect=[477.35156,
+          154.49994, 489.05469, 162.49994] action=''/GoTo'' dest=''-FOWrapper27844''
+          widget=False field=None struct_parent=532 | (1556, 0): page=123 subtype=Link
+          flags=None rect=[523.49219, 144.99994, 531.49219, 152.99994] action=''/GoTo''
+          dest=''-FOWrapper27524'' widget=False field=None struct_parent=533 | (1555,
+          0): page=123 subtype=Link flags=None rect=[494.07422, 135.49994, 498.07422,
+          143.49994] action=''/GoTo'' dest=''-FOWrapper27508'' widget=False field=None
+          struct_parent=534 | (1554, 0): page=123 subtype=Link flags=None rect=[431.875,
+          125.99994, 439.875, 133.99994] action=''/GoTo'' dest=''-FOWrapper27747''
+          widget=False field=None struct_parent=535 | (1553, 0): page=123 subtype=Link
+          flags=None rect=[511.73047, 116.49994, 519.73047, 124.49994] action=''/GoTo''
+          dest=''-FOWrapper27721'' widget=False field=None struct_parent=536 | (1552,
+          0): page=123 subtype=Link flags=None rect=[535.6875, 73.99994, 543.6875,
+          81.99994] action=''/GoTo'' dest=''-FOWrapper27601'' widget=False field=None
+          struct_parent=537 | (1802, 0): page=124 subtype=Link flags=None rect=[113.91016,
+          749.5, 121.91016, 757.5] action=''/GoTo'' dest=''-FOWrapper27565'' widget=False
+          field=None struct_parent=538 | (1801, 0): page=124 subtype=Link flags=None
+          rect=[125.91016, 749.5, 133.91016, 757.5] action=''/GoTo'' dest=''-FOWrapper27605''
+          widget=False field=None struct_parent=539 | (1800, 0): page=124 subtype=Link
+          flags=None rect=[93.44405, 732.0, 101.44405, 740.0] action=''/GoTo'' dest=''-FOWrapper27607''
+          widget=False field=None struct_parent=540 | (1799, 0): page=124 subtype=Link
+          flags=None rect=[111.20703, 722.5, 123.20703, 730.5] action=''/GoTo'' dest=''-FOWrapper27795''
+          widget=False field=None struct_parent=541 | (1798, 0): page=124 subtype=Link
+          flags=None rect=[118.0964, 713.0, 130.09641, 721.0] action=''/GoTo'' dest=''-FOInline27797''
+          widget=False field=None struct_parent=542 | (1797, 0): page=124 subtype=Link
+          flags=None rect=[92.12374, 695.5, 104.12374, 703.5] action=''/GoTo'' dest=''-FOWrapper27800''
+          widget=False field=None struct_parent=543 | (1796, 0): page=124 subtype=Link
+          flags=None rect=[152.07687, 686.0, 164.07687, 694.0] action=''/GoTo'' dest=''-FOInline27802''
+          widget=False field=None struct_parent=544 | (1795, 0): page=124 subtype=Link
+          flags=None rect=[106.55733, 676.5, 118.55733, 684.5] action=''/GoTo'' dest=''-FOInline27804''
+          widget=False field=None struct_parent=545 | (1794, 0): page=124 subtype=Link
+          flags=None rect=[188.51045, 667.0, 200.51045, 675.0] action=''/GoTo'' dest=''-FOInline27801''
+          widget=False field=None struct_parent=546 | (1793, 0): page=124 subtype=Link
+          flags=None rect=[187.36719, 657.5, 195.36719, 665.5] action=''/GoTo'' dest=''-FOWrapper27764''
+          widget=False field=None struct_parent=547 | (1792, 0): page=124 subtype=Link
+          flags=None rect=[93.45312, 648.0, 105.45312, 656.0] action=''/GoTo'' dest=''-FOWrapper27781''
+          widget=False field=None struct_parent=548 | (1791, 0): page=124 subtype=Link
+          flags=None rect=[109.45312, 648.0, 121.45312, 656.0] action=''/GoTo'' dest=''-FOWrapper27786''
+          widget=False field=None struct_parent=549 | (1790, 0): page=124 subtype=Link
+          flags=None rect=[87.89718, 630.5, 99.89718, 638.5] action=''/GoTo'' dest=''-FOInline27782''
+          widget=False field=None struct_parent=550 | (1789, 0): page=124 subtype=Link
+          flags=None rect=[102.11076, 611.5, 114.11076, 619.5] action=''/GoTo'' dest=''-FOInline27789''
+          widget=False field=None struct_parent=551 | (1788, 0): page=124 subtype=Link
+          flags=None rect=[117.21622, 602.0, 129.21622, 610.0] action=''/GoTo'' dest=''-FOInline27790''
+          widget=False field=None struct_parent=552 | (1787, 0): page=124 subtype=Link
+          flags=None rect=[82.77999, 592.5, 94.77999, 600.5] action=''/GoTo'' dest=''-FOInline27783''
+          widget=False field=None struct_parent=553 | (1786, 0): page=124 subtype=Link
+          flags=None rect=[125.1589, 583.0, 137.15891, 591.0] action=''/GoTo'' dest=''-FOInline27785''
+          widget=False field=None struct_parent=554 | (1785, 0): page=124 subtype=Link
+          flags=None rect=[80.11593, 573.5, 92.11593, 581.5] action=''/GoTo'' dest=''-FOInline27784''
+          widget=False field=None struct_parent=555 | (1784, 0): page=124 subtype=Link
+          flags=None rect=[95.74748, 556.0, 107.74748, 564.0] action=''/GoTo'' dest=''-FOInline27788''
+          widget=False field=None struct_parent=556 | (1783, 0): page=124 subtype=Link
+          flags=None rect=[167.08203, 546.5, 175.08203, 554.5] action=''/GoTo'' dest=''-FOInline27751''
+          widget=False field=None struct_parent=557 | (1782, 0): page=124 subtype=Link
+          flags=None rect=[179.08203, 546.5, 190.78516, 554.5] action=''/GoTo'' dest=''-FOWrapper27814''
+          widget=False field=None struct_parent=558 | (1781, 0): page=124 subtype=Link
+          flags=None rect=[123.58468, 504.0, 131.58469, 512.0] action=''/GoTo'' dest=''-FOInline27574''
+          widget=False field=None struct_parent=559 | (1780, 0): page=124 subtype=Link
+          flags=None rect=[139.13156, 494.5, 147.13156, 502.5] action=''/GoTo'' dest=''-FOInline27581''
+          widget=False field=None struct_parent=560 | (1779, 0): page=124 subtype=Link
+          flags=None rect=[136.55469, 485.0, 144.55469, 493.0] action=''/GoTo'' dest=''-FOWrapper27722''
+          widget=False field=None struct_parent=561 | (1778, 0): page=124 subtype=Link
+          flags=None rect=[72.33984, 475.5, 80.33984, 483.5] action=''/GoTo'' dest=''-FOWrapper27659''
+          widget=False field=None struct_parent=562 | (1777, 0): page=124 subtype=Link
+          flags=None rect=[83.00391, 475.5, 91.00391, 483.5] action=''/GoTo'' dest=''en_US_2025_publink24811vd0e49641''
+          widget=False field=None struct_parent=563 | (1776, 0): page=124 subtype=Link
+          flags=None rect=[115.22656, 466.0, 123.22656, 474.0] action=''/GoTo'' dest=''-FOWrapper27727''
+          widget=False field=None struct_parent=564 | (1775, 0): page=124 subtype=Link
+          flags=None rect=[92.99609, 456.5, 100.99609, 464.5] action=''/GoTo'' dest=''-FOWrapper27660''
+          widget=False field=None struct_parent=565 | (1774, 0): page=124 subtype=Link
+          flags=None rect=[86.5625, 447.0, 94.5625, 455.0] action=''/GoTo'' dest=''-FOWrapper27656''
+          widget=False field=None struct_parent=566 | (1773, 0): page=124 subtype=Link
+          flags=None rect=[257.66672, 741.5, 265.66672, 749.5] action=''/GoTo'' dest=''-FOWrapper27729''
+          widget=False field=None struct_parent=567 | (1772, 0): page=124 subtype=Link
+          flags=None rect=[306.09766, 732.0, 314.09766, 740.0] action=''/GoTo'' dest=''-FOWrapper27759''
+          widget=False field=None struct_parent=568 | (1771, 0): page=124 subtype=Link
+          flags=None rect=[263.66406, 722.5, 271.66406, 730.5] action=''/GoTo'' dest=''-FOWrapper27523''
+          widget=False field=None struct_parent=569 | (1770, 0): page=124 subtype=Link
+          flags=None rect=[280.33594, 713.0, 284.33594, 721.0] action=''/GoTo'' dest=''-FOWrapper27502''
+          widget=False field=None struct_parent=570 | (1769, 0): page=124 subtype=Link
+          flags=None rect=[375.77734, 703.5, 387.48047, 711.5] action=''/GoTo'' dest=''-FOWrapper27838''
+          widget=False field=None struct_parent=571 | (1768, 0): page=124 subtype=Link
+          flags=None rect=[371.50781, 694.0, 379.50781, 702.0] action=''/GoTo'' dest=''-FOWrapper27765''
+          widget=False field=None struct_parent=572 | (1767, 0): page=124 subtype=Link
+          flags=None rect=[364.02734, 684.5, 375.73047, 692.5] action=''/GoTo'' dest=''-FOWrapper27835''
+          widget=False field=None struct_parent=573 | (1766, 0): page=124 subtype=Link
+          flags=None rect=[261.4375, 675.0, 269.4375, 683.0] action=''/GoTo'' dest=''-FOWrapper27570''
+          widget=False field=None struct_parent=574 | (1765, 0): page=124 subtype=Link
+          flags=None rect=[273.4375, 675.0, 281.4375, 683.0] action=''/GoTo'' dest=''-FOWrapper27575''
+          widget=False field=None struct_parent=575 | (1764, 0): page=124 subtype=Link
+          flags=None rect=[265.67188, 665.5, 273.67188, 673.5] action=''/GoTo'' dest=''-FOWrapper27571''
+          widget=False field=None struct_parent=576 | (1763, 0): page=124 subtype=Link
+          flags=None rect=[277.67188, 665.5, 285.67188, 673.5] action=''/GoTo'' dest=''-FOWrapper27773''
+          widget=False field=None struct_parent=577 | (1762, 0): page=124 subtype=Link
+          flags=None rect=[330.34766, 656.0, 338.34766, 664.0] action=''/GoTo'' dest=''-FOWrapper27552''
+          widget=False field=None struct_parent=578 | (1761, 0): page=124 subtype=Link
+          flags=None rect=[276.01953, 623.0, 287.72266, 631.0] action=''/GoTo'' dest=''-FOWrapper27836''
+          widget=False field=None struct_parent=579 | (1760, 0): page=124 subtype=Link
+          flags=None rect=[308.0925, 604.0, 316.0925, 612.0] action=''/GoTo'' dest=''-FOInline27763''
+          widget=False field=None struct_parent=580 | (1759, 0): page=124 subtype=Link
+          flags=None rect=[316.75266, 585.0, 328.45578, 593.0] action=''/GoTo'' dest=''-FOInline27806''
+          widget=False field=None struct_parent=581 | (1758, 0): page=124 subtype=Link
+          flags=None rect=[291.29688, 575.5, 299.29688, 583.5] action=''/GoTo'' dest=''-FOWrapper27541''
+          widget=False field=None struct_parent=582 | (1757, 0): page=124 subtype=Link
+          flags=None rect=[296.86328, 566.0, 304.86328, 574.0] action=''/GoTo'' dest=''-FOWrapper27681''
+          widget=False field=None struct_parent=583 | (1756, 0): page=124 subtype=Link
+          flags=None rect=[275.00781, 556.5, 283.00781, 564.5] action=''/GoTo'' dest=''-FOWrapper27526''
+          widget=False field=None struct_parent=584 | (1755, 0): page=124 subtype=Link
+          flags=None rect=[305.13156, 539.0, 313.13156, 547.0] action=''/GoTo'' dest=''-FOWrapper27582''
+          widget=False field=None struct_parent=585 | (1754, 0): page=124 subtype=Link
+          flags=None rect=[317.13156, 539.0, 325.13156, 547.0] action=''/GoTo'' dest=''-FOWrapper27584''
+          widget=False field=None struct_parent=586 | (1753, 0): page=124 subtype=Link
+          flags=None rect=[307.66016, 529.5, 315.66016, 537.5] action=''/GoTo'' dest=''-FOWrapper27518''
+          widget=False field=None struct_parent=587 | (1752, 0): page=124 subtype=Link
+          flags=None rect=[319.66016, 529.5, 327.66016, 537.5] action=''/GoTo'' dest=''-FOWrapper27545''
+          widget=False field=None struct_parent=588 | (1751, 0): page=124 subtype=Link
+          flags=None rect=[376.12109, 520.0, 384.12109, 528.0] action=''/GoTo'' dest=''-FOWrapper27593''
+          widget=False field=None struct_parent=589 | (1750, 0): page=124 subtype=Link
+          flags=None rect=[280.32297, 502.5, 288.32297, 510.5] action=''/GoTo'' dest=''-FOWrapper27728''
+          widget=False field=None struct_parent=590 | (1749, 0): page=124 subtype=Link
+          flags=None rect=[298.54297, 493.0, 306.54297, 501.0] action=''/GoTo'' dest=''-FOWrapper27558''
+          widget=False field=None struct_parent=591 | (1748, 0): page=124 subtype=Link
+          flags=None rect=[335.75391, 483.5, 343.75391, 491.5] action=''/GoTo'' dest=''-FOWrapper27778''
+          widget=False field=None struct_parent=592 | (1747, 0): page=124 subtype=Link
+          flags=None rect=[270.55344, 474.0, 278.55344, 482.0] action=''/GoTo'' dest=''-FOInline27777''
+          widget=False field=None struct_parent=593 | (1746, 0): page=124 subtype=Link
+          flags=None rect=[325.69922, 464.5, 333.69922, 472.5] action=''/GoTo'' dest=''-FOWrapper27533''
+          widget=False field=None struct_parent=594 | (1745, 0): page=124 subtype=Link
+          flags=None rect=[463.45703, 726.0, 471.45703, 734.0] action=''/GoTo'' dest=''-FOWrapper27589''
+          widget=False field=None struct_parent=595 | (1744, 0): page=124 subtype=Link
+          flags=None rect=[474.12109, 726.0, 485.82422, 734.0] action=''/GoTo'' dest=''en_US_2025_publink100079594''
+          widget=False field=None struct_parent=596 | (1743, 0): page=124 subtype=Link
+          flags=None rect=[483.44797, 716.5, 491.44797, 724.5] action=''/GoTo'' dest=''-FOInline27604''
+          widget=False field=None struct_parent=597 | (1742, 0): page=124 subtype=Link
+          flags=None rect=[495.44797, 716.5, 503.44797, 724.5] action=''/GoTo'' dest=''-FOInline27617''
+          widget=False field=None struct_parent=598 | (1741, 0): page=124 subtype=Link
+          flags=None rect=[514.54828, 697.5, 526.2514, 705.5] action=''/GoTo'' dest=''-FOInline27809''
+          widget=False field=None struct_parent=599 | (1740, 0): page=124 subtype=Link
+          flags=None rect=[551.41156, 688.0, 563.11469, 696.0] action=''/GoTo'' dest=''-FOInline27816''
+          widget=False field=None struct_parent=600 | (1739, 0): page=124 subtype=Link
+          flags=None rect=[510.79044, 678.5, 518.79047, 686.5] action=''/GoTo'' dest=''-FOInline27580''
+          widget=False field=None struct_parent=601 | (1738, 0): page=124 subtype=Link
+          flags=None rect=[466.10294, 669.0, 477.80606, 677.0] action=''/GoTo'' dest=''-FOInline27825''
+          widget=False field=None struct_parent=602 | (1737, 0): page=124 subtype=Link
+          flags=None rect=[505.82031, 659.5, 513.82031, 667.5] action=''/GoTo'' dest=''-FOWrapper27713''
+          widget=False field=None struct_parent=603 | (1736, 0): page=124 subtype=Link
+          flags=None rect=[440.27344, 650.0, 448.27344, 658.0] action=''/GoTo'' dest=''-FOWrapper27724''
+          widget=False field=None struct_parent=604 | (1735, 0): page=124 subtype=Link
+          flags=None rect=[442.48828, 640.5, 450.48828, 648.5] action=''/GoTo'' dest=''-FOWrapper27689''
+          widget=False field=None struct_parent=605 | (1734, 0): page=124 subtype=Link
+          flags=None rect=[453.15234, 640.5, 461.15234, 648.5] action=''/GoTo'' dest=''-FOTable27690''
+          widget=False field=None struct_parent=606 | (1733, 0): page=124 subtype=Link
+          flags=None rect=[447.53906, 631.0, 459.24219, 639.0] action=''/GoTo'' dest=''-FOWrapper27850''
+          widget=False field=None struct_parent=607 | (1818, 0): page=124 subtype=Link
+          flags=None rect=[526.31641, 621.5, 530.31641, 629.5] action=''/GoTo'' dest=''-FOWrapper27497''
+          widget=False field=None struct_parent=608 | (1817, 0): page=124 subtype=Link
+          flags=None rect=[482.55859, 612.0, 490.55859, 620.0] action=''/GoTo'' dest=''-FOWrapper27680''
+          widget=False field=None struct_parent=609 | (1816, 0): page=124 subtype=Link
+          flags=None rect=[449.30078, 602.5, 461.00391, 610.5] action=''/GoTo'' dest=''-FOWrapper27810''
+          widget=False field=None struct_parent=610 | (1815, 0): page=124 subtype=Link
+          flags=None rect=[499.01562, 593.0, 507.01562, 601.0] action=''/GoTo'' dest=''-FOInline27752''
+          widget=False field=None struct_parent=611 | (1814, 0): page=124 subtype=Link
+          flags=None rect=[511.01562, 593.0, 522.71875, 601.0] action=''/GoTo'' dest=''-FOWrapper27813''
+          widget=False field=None struct_parent=612 | (1813, 0): page=124 subtype=Link
+          flags=None rect=[512.55469, 560.0, 520.55469, 568.0] action=''/GoTo'' dest=''-FOWrapper27734''
+          widget=False field=None struct_parent=613 | (1812, 0): page=124 subtype=Link
+          flags=None rect=[433.22266, 527.0, 441.22266, 535.0] action=''/GoTo'' dest=''-FOWrapper27553''
+          widget=False field=None struct_parent=614 | (1811, 0): page=124 subtype=Link
+          flags=None rect=[489.22656, 517.5, 497.22656, 525.5] action=''/GoTo'' dest=''-FOWrapper27671''
+          widget=False field=None struct_parent=615 | (1810, 0): page=124 subtype=Link
+          flags=None rect=[451.37109, 508.0, 455.37109, 516.0] action=''/GoTo'' dest=''-FOWrapper27498''
+          widget=False field=None struct_parent=616 | (1809, 0): page=124 subtype=Link
+          flags=None rect=[524.875, 498.5, 528.875, 506.5] action=''/GoTo'' dest=''-FOWrapper27506''
+          widget=False field=None struct_parent=617 | (1808, 0): page=124 subtype=Link
+          flags=None rect=[459.0, 489.0, 463.0, 497.0] action=''/GoTo'' dest=''-FOWrapper27511''
+          widget=False field=None struct_parent=618 | (1807, 0): page=124 subtype=Link
+          flags=None rect=[467.0, 489.0, 475.0, 497.0] action=''/GoTo'' dest=''-FOWrapper27513''
+          widget=False field=None struct_parent=619 | (1806, 0): page=124 subtype=Link
+          flags=None rect=[464.79297, 479.5, 468.79297, 487.5] action=''/GoTo'' dest=''-FOWrapper27500''
+          widget=False field=None struct_parent=620 | (1805, 0): page=124 subtype=Link
+          flags=None rect=[449.44016, 462.0, 457.44016, 470.0] action=''/GoTo'' dest=''-FOWrapper27740''
+          widget=False field=None struct_parent=621 | (1804, 0): page=124 subtype=Link
+          flags=None rect=[521.07422, 452.5, 529.07422, 460.5] action=''/GoTo'' dest=''-FOWrapper27612''
+          widget=False field=None struct_parent=622 | (1803, 0): page=124 subtype=Link
+          flags=None rect=[533.07422, 452.5, 541.07422, 460.5] action=''/GoTo'' dest=''-FOWrapper27717''
+          widget=False field=None struct_parent=623'
+        LinkStructureCount: 451
+        ExternalLinkAnnotationCount: 199
+        InternalLinkAnnotationCount: 299
+        AnnotationPagesWithLinks: 42
+        HidesAnnotationTest: Pass
+        HidesAnnotationIssues: ''
+        ImageObjectsFound: 0
+        PagesWithImages: 0
+        FiguresFound: 368
+        FiguresWithAlt: 163
+        FiguresWithEmptyAlt: 205
+        FiguresWithActualTextOnly: 0
+        FiguresWithoutAlt: 0
+        FiguresAltTextTest: Fail
+        FiguresAltTextIssues: '(17082, 0): Figure has empty /Alt | (17030, 0): Figure
+          has empty /Alt | (16969, 0): Figure has empty /Alt | (16912, 0): Figure
+          has empty /Alt | (16104, 0): Figure has empty /Alt | (16066, 0): Figure
+          has empty /Alt | (16059, 0): Figure has empty /Alt | (16032, 0): Figure
+          has empty /Alt | (16029, 0): Figure has empty /Alt | (16021, 0): Figure
+          has empty /Alt | (16018, 0): Figure has empty /Alt | (15998, 0): Figure
+          has empty /Alt | (15990, 0): Figure has empty /Alt | (15987, 0): Figure
+          has empty /Alt | (15965, 0): Figure has empty /Alt | (15958, 0): Figure
+          has empty /Alt | (15955, 0): Figure has empty /Alt | (15933, 0): Figure
+          has empty /Alt | (15930, 0): Figure has empty /Alt | (15923, 0): Figure
+          has empty /Alt | (15898, 0): Figure has empty /Alt | (15895, 0): Figure
+          has empty /Alt | (15887, 0): Figure has empty /Alt | (15884, 0): Figure
+          has empty /Alt | (15857, 0): Figure has empty /Alt | (15854, 0): Figure
+          has empty /Alt | (15846, 0): Figure has empty /Alt | (15843, 0): Figure
+          has empty /Alt | (15823, 0): Figure has empty /Alt | (15820, 0): Figure
+          has empty /Alt | (15812, 0): Figure has empty /Alt | (15789, 0): Figure
+          has empty /Alt | (15781, 0): Figure has empty /Alt | (15692, 0): Figure
+          has empty /Alt | (15689, 0): Figure has empty /Alt | (15681, 0): Figure
+          has empty /Alt | (15678, 0): Figure has empty /Alt | (15657, 0): Figure
+          has empty /Alt | (15654, 0): Figure has empty /Alt | (15646, 0): Figure
+          has empty /Alt | (15643, 0): Figure has empty /Alt | (15620, 0): Figure
+          has empty /Alt | (15612, 0): Figure has empty /Alt | (15609, 0): Figure
+          has empty /Alt | (15587, 0): Figure has empty /Alt | (15580, 0): Figure
+          has empty /Alt | (15577, 0): Figure has empty /Alt | (15555, 0): Figure
+          has empty /Alt | (15552, 0): Figure has empty /Alt | (15546, 0): Figure
+          has empty /Alt | (15522, 0): Figure has empty /Alt | (15519, 0): Figure
+          has empty /Alt | (15511, 0): Figure has empty /Alt | (15508, 0): Figure
+          has empty /Alt | (15488, 0): Figure has empty /Alt | (15485, 0): Figure
+          has empty /Alt | (15477, 0): Figure has empty /Alt | (15474, 0): Figure
+          has empty /Alt | (15454, 0): Figure has empty /Alt | (15446, 0): Figure
+          has empty /Alt | (15443, 0): Figure has empty /Alt | (14646, 0): Figure
+          has empty /Alt | (14640, 0): Figure has empty /Alt | (14634, 0): Figure
+          has empty /Alt | (14480, 0): Figure has empty /Alt | (14454, 0): Figure
+          has empty /Alt | (14411, 0): Figure has empty /Alt | (14355, 0): Figure
+          has empty /Alt | (14331, 0): Figure has empty /Alt | (13703, 0): Figure
+          has empty /Alt | (13706, 0): Figure has empty /Alt | (13709, 0): Figure
+          has empty /Alt | (13712, 0): Figure has empty /Alt | (13699, 0): Figure
+          has empty /Alt | (13655, 0): Figure has empty /Alt | (13650, 0): Figure
+          has empty /Alt | (13623, 0): Figure has empty /Alt | (13580, 0): Figure
+          has empty /Alt | (13465, 0): Figure has empty /Alt | (13468, 0): Figure
+          has empty /Alt | (13457, 0): Figure has empty /Alt | (13460, 0): Figure
+          has empty /Alt | (13295, 0): Figure has empty /Alt | (13288, 0): Figure
+          has empty /Alt | (12953, 0): Figure has empty /Alt | (12947, 0): Figure
+          has empty /Alt | (12941, 0): Figure has empty /Alt | (12864, 0): Figure
+          has empty /Alt | (12858, 0): Figure has empty /Alt | (12832, 0): Figure
+          has empty /Alt | (12743, 0): Figure has empty /Alt | (12583, 0): Figure
+          has empty /Alt | (12113, 0): Figure has empty /Alt | (12110, 0): Figure
+          has empty /Alt | (12102, 0): Figure has empty /Alt | (12099, 0): Figure
+          has empty /Alt | (12078, 0): Figure has empty /Alt | (12075, 0): Figure
+          has empty /Alt | (12067, 0): Figure has empty /Alt | (12064, 0): Figure
+          has empty /Alt | (12030, 0): Figure has empty /Alt | (12027, 0): Figure
+          has empty /Alt | (12021, 0): Figure has empty /Alt | (12018, 0): Figure
+          has empty /Alt | (11996, 0): Figure has empty /Alt | (11987, 0): Figure
+          has empty /Alt | (11873, 0): Figure has empty /Alt | (11870, 0): Figure
+          has empty /Alt | (11862, 0): Figure has empty /Alt | (11841, 0): Figure
+          has empty /Alt | (11832, 0): Figure has empty /Alt | (11829, 0): Figure
+          has empty /Alt | (11787, 0): Figure has empty /Alt | (11780, 0): Figure
+          has empty /Alt | (11668, 0): Figure has empty /Alt | (11665, 0): Figure
+          has empty /Alt | (11657, 0): Figure has empty /Alt | (11636, 0): Figure
+          has empty /Alt | (11630, 0): Figure has empty /Alt | (11627, 0): Figure
+          has empty /Alt | (11605, 0): Figure has empty /Alt | (11602, 0): Figure
+          has empty /Alt | (11594, 0): Figure has empty /Alt | (11574, 0): Figure
+          has empty /Alt | (11571, 0): Figure has empty /Alt | (11563, 0): Figure
+          has empty /Alt | (11543, 0): Figure has empty /Alt | (11540, 0): Figure
+          has empty /Alt | (11532, 0): Figure has empty /Alt | (11529, 0): Figure
+          has empty /Alt | (11509, 0): Figure has empty /Alt | (11506, 0): Figure
+          has empty /Alt | (11499, 0): Figure has empty /Alt | (11473, 0): Figure
+          has empty /Alt | (11470, 0): Figure has empty /Alt | (11464, 0): Figure
+          has empty /Alt | (11461, 0): Figure has empty /Alt | (11439, 0): Figure
+          has empty /Alt | (11436, 0): Figure has empty /Alt | (11428, 0): Figure
+          has empty /Alt | (11425, 0): Figure has empty /Alt | (11398, 0): Figure
+          has empty /Alt | (11395, 0): Figure has empty /Alt | (11387, 0): Figure
+          has empty /Alt | (11384, 0): Figure has empty /Alt | (11363, 0): Figure
+          has empty /Alt | (11356, 0): Figure has empty /Alt | (11353, 0): Figure
+          has empty /Alt | (11331, 0): Figure has empty /Alt | (11328, 0): Figure
+          has empty /Alt | (11321, 0): Figure has empty /Alt | (11318, 0): Figure
+          has empty /Alt | (11296, 0): Figure has empty /Alt | (11293, 0): Figure
+          has empty /Alt | (11287, 0): Figure has empty /Alt | (11264, 0): Figure
+          has empty /Alt | (11255, 0): Figure has empty /Alt | (11111, 0): Figure
+          has empty /Alt | (11104, 0): Figure has empty /Alt | (11101, 0): Figure
+          has empty /Alt | (11057, 0): Figure has empty /Alt | (11050, 0): Figure
+          has empty /Alt | (11047, 0): Figure has empty /Alt | (11025, 0): Figure
+          has empty /Alt | (11017, 0): Figure has empty /Alt | (18921, 0): Figure
+          has empty /Alt | (8086, 0): Figure has empty /Alt | (8029, 0): Figure has
+          empty /Alt | (8025, 0): Figure has empty /Alt | (8000, 0): Figure has empty
+          /Alt | (7968, 0): Figure has empty /Alt | (7961, 0): Figure has empty /Alt
+          | (7929, 0): Figure has empty /Alt | (7841, 0): Figure has empty /Alt |
+          (7776, 0): Figure has empty /Alt | (7771, 0): Figure has empty /Alt | (7756,
+          0): Figure has empty /Alt | (7751, 0): Figure has empty /Alt | (7622, 0):
+          Figure has empty /Alt | (7599, 0): Figure has empty /Alt | (7128, 0): Figure
+          has empty /Alt | (6827, 0): Figure has empty /Alt | (6821, 0): Figure has
+          empty /Alt | (6815, 0): Figure has empty /Alt | (6772, 0): Figure has empty
+          /Alt | (6776, 0): Figure has empty /Alt | (6744, 0): Figure has empty /Alt
+          | (6748, 0): Figure has empty /Alt | (6675, 0): Figure has empty /Alt |
+          (6545, 0): Figure has empty /Alt | (6524, 0): Figure has empty /Alt | (6483,
+          0): Figure has empty /Alt | (6272, 0): Figure has empty /Alt | (6212, 0):
+          Figure has empty /Alt | (5929, 0): Figure has empty /Alt | (5921, 0): Figure
+          has empty /Alt | (5809, 0): Figure has empty /Alt | (5770, 0): Figure has
+          empty /Alt | (5750, 0): Figure has empty /Alt | (3968, 0): Figure has empty
+          /Alt | (3958, 0): Figure has empty /Alt | (3850, 0): Figure has empty /Alt
+          | (3843, 0): Figure has empty /Alt | (3640, 0): Figure has empty /Alt |
+          (3626, 0): Figure has empty /Alt'
+        NestedAltTextTest: Pass
+        NestedAltTextIssues: ''
+        HeadingsTest: Warn
+        HeadingCount: 301
+        HeadingSequence: H2 > H2 > H2 > H2 > H2 > H2 > H2 > H2 > H2 > H2 > H2 > H2
+          > H2 > H2 > H2 > H2 > H2 > H2 > H2 > H2 > H3 > H2 > H1 > H2 > H2 > H2 >
+          H2 > H2 > H1 > H2 > H1 > H2 > H1 > H2 > H1 > H2 > H1 > H2 > H1 > H2 > H1
+          > H2 > H1 > H2 > H1 > H2 > H1 > H1 > H1 > H2 > H1 > H2 > H1 > H2 > H1 >
+          H2 > H3 > H1 > H2 > H1 > H1 > H2 > H3 > H3 > H3 > H3 > H3 > H3 > H3 > H3
+          > H3 > H1 > H1 > H2 > H2 > H2 > H1 > H2 > H2 > H2 > H1 > H1 > H1 > H1 >
+          H1 > H2 > H1 > H2 > H2 > H1 > H2 > H1 > H2 > H1 > H2 > H2 > H2 > H2 > H1
+          > H2 > H1 > H2 > H2 > H2 > H1 > H2 > H2 > H2 > H1 > H1 > H1 > H1 > H2 >
+          H1 > H2 > H1 > H2 > H1 > H2 > H3 > H3 > H3 > H1 > H2 > H3 > H3 > H3 > H3
+          > H3 > H1 > H2 > H1 > H2 > H3 > H3 > H3 > H3 > H3 > H3 > H1 > H2 > H3 >
+          H1 > H2 > H2 > H2 > H2 > H2 > H1 > H1 > H1 > H1 > H1 > H1 > H1 > H1 > H1
+          > H1 > H1 > H1 > H2 > H2 > H1 > H1 > H2 > H1 > H2 > H3 > H3 > H1 > H2 >
+          H1 > H2 > H1 > H2 > H1 > H2 > H3 > H3 > H3 > H3 > H3 > H3 > H3 > H3 > H3
+          > H3 > H3 > H3 > H3 > H3 > H3 > H3 > H3 > H3 > H3 > H3 > H3 > H3 > H1 >
+          H2 > H1 > H2 > H1 > H2 > H1 > H2 > H1 > H2 > H1 > H2 > H1 > H2 > H1 > H2
+          > H1 > H2 > H3 > H3 > H1 > H2 > H1 > H2 > H1 > H1 > H2 > H2 > H3 > H3 >
+          H3 > H3 > H3 > H3 > H3 > H3 > H3 > H3 > H3 > H3 > H2 > H2 > H3 > H2 > H3
+          > H2 > H3 > H2 > H3 > H2 > H3 > H2 > H3 > H2 > H3 > H2 > H3 > H2 > H3 >
+          H2 > H3 > H2 > H2 > H3 > H2 > H3 > H2 > H3 > H2 > H3 > H2 > H3 > H2 > H3
+          > H2 > H3 > H2 > H3 > H2 > H3 > H2 > H3 > H2 > H3 > H2 > H3 > H2 > H3 >
+          H2 > H3 > H2 > H3 > H2 > H3 > H3 > H3 > H3 > H2 > H2 > H2 > H3 > H1
+        HeadingIssues: First known heading is H2, not H1
+        ListsTest: Pass
+        ListCount: 206
+        InvalidListItemParents: ''
+        InvalidListChildren: ''
+        MalformedListNodes: ''
+        TablesTest: Fail
+        TableCount: 95
+        InvalidTRParents: ''
+        InvalidCellParents: ''
+        TablesWithoutHeaders: '(17851, 0): Table has no TH cells | (17851, 0): Table
+          cells are all TD | (17669, 0): Table has no TH cells | (17669, 0): Table
+          cells are all TD | (17647, 0): Table has no TH cells | (17647, 0): Table
+          cells are all TD | (17628, 0): Table has no TH cells | (17628, 0): Table
+          cells are all TD | (17604, 0): Table has no TH cells | (17604, 0): Table
+          cells are all TD | (17438, 0): Table has no TH cells | (17438, 0): Table
+          cells are all TD | (16672, 0): Table has no TH cells | (16672, 0): Table
+          cells are all TD | (15379, 0): Table has no TH cells | (15379, 0): Table
+          cells are all TD | (16044, 0): Table has no TH cells | (16044, 0): Table
+          cells are all TD | (16004, 0): Table has no TH cells | (16004, 0): Table
+          cells are all TD | (15971, 0): Table has no TH cells | (15971, 0): Table
+          cells are all TD | (15939, 0): Table has no TH cells | (15939, 0): Table
+          cells are all TD | (15907, 0): Table has no TH cells | (15907, 0): Table
+          cells are all TD | (15870, 0): Table has no TH cells | (15870, 0): Table
+          cells are all TD | (15829, 0): Table has no TH cells | (15829, 0): Table
+          cells are all TD | (15797, 0): Table has no TH cells | (15797, 0): Table
+          cells are all TD | (15767, 0): Table has no TH cells | (15767, 0): Table
+          cells are all TD | (15405, 0): Table has no TH cells | (15405, 0): Table
+          cells are all TD | (15664, 0): Table has no TH cells | (15664, 0): Table
+          cells are all TD | (15629, 0): Table has no TH cells | (15629, 0): Table
+          cells are all TD | (15593, 0): Table has no TH cells | (15593, 0): Table
+          cells are all TD | (15561, 0): Table has no TH cells | (15561, 0): Table
+          cells are all TD | (15530, 0): Table has no TH cells | (15530, 0): Table
+          cells are all TD | (15494, 0): Table has no TH cells | (15494, 0): Table
+          cells are all TD | (15460, 0): Table has no TH cells | (15460, 0): Table
+          cells are all TD | (15425, 0): Table has no TH cells | (15425, 0): Table
+          cells are all TD | (14785, 0): Table has no TH cells | (14785, 0): Table
+          cells are all TD | (14648, 0): Table has no TH cells | (14648, 0): Table
+          cells are all TD | (14102, 0): Table has no TH cells | (14102, 0): Table
+          cells are all TD | (13723, 0): Table has no TH cells | (13723, 0): Table
+          cells are all TD | (13316, 0): Table has no TH cells | (13316, 0): Table
+          cells are all TD | (13318, 0): Table has no TH cells | (13318, 0): Table
+          cells are all TD | (13107, 0): Table has no TH cells | (13107, 0): Table
+          cells are all TD | (12974, 0): Table has no TH cells | (12974, 0): Table
+          cells are all TD | (12955, 0): Table has no TH cells | (12955, 0): Table
+          cells are all TD | (12265, 0): Table has no TH cells | (12265, 0): Table
+          cells are all TD | (12085, 0): Table has no TH cells | (12085, 0): Table
+          cells are all TD | (12036, 0): Table has no TH cells | (12036, 0): Table
+          cells are all TD | (12002, 0): Table has no TH cells | (12002, 0): Table
+          cells are all TD | (11972, 0): Table has no TH cells | (11972, 0): Table
+          cells are all TD | (11879, 0): Table has no TH cells | (11879, 0): Table
+          cells are all TD | (11885, 0): Table has no TH cells | (11885, 0): Table
+          cells are all TD | (11847, 0): Table has no TH cells | (11847, 0): Table
+          cells are all TD | (11815, 0): Table has no TH cells | (11815, 0): Table
+          cells are all TD | (11765, 0): Table has no TH cells | (11765, 0): Table
+          cells are all TD | (10957, 0): Table has no TH cells | (10957, 0): Table
+          cells are all TD | (10959, 0): Table has no TH cells | (10959, 0): Table
+          cells are all TD | (11642, 0): Table has no TH cells | (11642, 0): Table
+          cells are all TD | (11611, 0): Table has no TH cells | (11611, 0): Table
+          cells are all TD | (11580, 0): Table has no TH cells | (11580, 0): Table
+          cells are all TD | (11549, 0): Table has no TH cells | (11549, 0): Table
+          cells are all TD | (11515, 0): Table has no TH cells | (11515, 0): Table
+          cells are all TD | (11481, 0): Table has no TH cells | (11481, 0): Table
+          cells are all TD | (11445, 0): Table has no TH cells | (11445, 0): Table
+          cells are all TD | (11407, 0): Table has no TH cells | (11407, 0): Table
+          cells are all TD | (11369, 0): Table has no TH cells | (11369, 0): Table
+          cells are all TD | (11337, 0): Table has no TH cells | (11337, 0): Table
+          cells are all TD | (11302, 0): Table has no TH cells | (11302, 0): Table
+          cells are all TD | (11272, 0): Table has no TH cells | (11272, 0): Table
+          cells are all TD | (11241, 0): Table has no TH cells | (11241, 0): Table
+          cells are all TD | (10991, 0): Table has no TH cells | (10991, 0): Table
+          cells are all TD | (10993, 0): Table has no TH cells | (10993, 0): Table
+          cells are all TD | (11085, 0): Table has no TH cells | (11085, 0): Table
+          cells are all TD | (11033, 0): Table has no TH cells | (11033, 0): Table
+          cells are all TD | (11002, 0): Table has no TH cells | (11002, 0): Table
+          cells are all TD | (75762, 0): Table has no TH cells | (75762, 0): Table
+          cells are all TD | (46309, 0): Table has no TH cells | (46309, 0): Table
+          cells are all TD | (18908, 0): Table has no TH cells | (18908, 0): Table
+          cells are all TD | (9421, 0): Table has no TH cells | (9421, 0): Table cells
+          are all TD | (8917, 0): Table has no TH cells | (8917, 0): Table cells are
+          all TD | (7532, 0): Table has no TH cells | (7532, 0): Table cells are all
+          TD | (7038, 0): Table has no TH cells | (7038, 0): Table cells are all TD
+          | (6394, 0): Table has no TH cells | (6394, 0): Table cells are all TD |
+          (5978, 0): Table has no TH cells | (5978, 0): Table cells are all TD | (5660,
+          0): Table has no TH cells | (5660, 0): Table cells are all TD | (5271, 0):
+          Table has no TH cells | (5271, 0): Table cells are all TD | (2603, 0): Table
+          has no TH cells | (2603, 0): Table cells are all TD | (17964, 0): Table
+          has no TH cells | (17964, 0): Table cells are all TD'
+        IrregularTables: ''
+        fonts: 73
+        numTxtObjects: 35972
+      errors:
+      - 'fonts:/WOKQYB+HelveticaNeueLTStd-Bd, /DBHMIC+TimesLTStd-Roman, /XGYEEE+HelveticaNeueLTStd-It,
+        /DQGQUM+HelveticaNeueLTStd-Roman, /PFUTGT+UniversalStd-NewswithCommPi, /VZFHNX+HelveticaNeueLTStd-Roman,
+        /OULUQR+OCRAStd, /ZXFFRP+TimesLTStd-Bold, /JDHUQF+TimesNewRomanPS-ItalicMT,
+        /KHAMKL+Helvetica-Bold, /ZEFRUA+HelveticaNeueLTStd-It, /HXEROK+HelveticaNeueLTStd-Bd,
+        /RCAZYQ+TimesLTStd-Italic, /WUTEEG+HelveticaNeueLTStd-Bd, /IDRCNX+UniversalStd-NewswithCommPi,
+        /GWIHCR+HelveticaNeueLTStd-Roman, /YBNHAX+TimesLTStd-Bold, /MLVKRP+HelveticaNeueLTStd-It,
+        /RUCZYQ+TimesLTStd-Roman, /NWFCIY+Arial-BoldMT, /NJRBUT+HelveticaNeueLTStd-Bd,
+        /SOECAT+HelveticaNeueLTStd-Bd, /HVUCYJ+TimesLTStd-Italic, /SLBFMJ+TimesLTStd-Bold,
+        /UDNJWF+HelveticaNeueLTStd-Roman, /EFLMGL+TimesLTStd-Italic, /QDKUMX+HelveticaNeueLTStd-Bd,
+        /ZNLOEK+HelveticaNeueLTStd-Bd, /CXKUNP+HelveticaNeueLTStd-It, /RBZMGL+TimesNewRomanPSMT,
+        /GJMFAJ+Times-BoldItalic, /KTKVVZ+HelveticaNeueLTStd-Bd, /ORORTL+HelveticaNeueLTStd-Blk,
+        /NIDTCT+TimesLTStd-Roman, /XJSPOD+TimesLTStd-Bold, /PCYTFZ+HelveticaNeueLTStd-Bd,
+        /SONAMO+HelveticaNeueLTStd-BlkCn, /YSFGUH+HelveticaNeueLTStd-It, /JDHUQF+TimesNewRomanPS-BoldItalicMT,
+        /JDHUQF+HelveticaWorld-Bold, /GOHIOR+HelveticaNeueLTStd-Roman, /DHCOKS+TimesLTStd-Bold,
+        /GHANDG+Helvetica-Bold, /LBELGC+HelveticaNeueLTStd-Roman, /GJMFAK+HelveticaNeue-Bold,
+        /KHAMKK+Helvetica-Black, /JDHUQF+TimesNewRomanPSMT, /XIQOEZ+HelveticaNeueLTStd-BdIt,
+        /KKKZZE+HelveticaNeueLTStd-Roman, /XMIYPT+TimesLTStd-Roman, /QXVMIC+TimesLTStd-Bold,
+        /OXFMIR+TimesLTStd-Roman, /UZLCYJ+TimesLTStd-Roman, /XDRJEZ+TimesLTStd-Italic,
+        /BZZSSV+HelveticaNeueLTStd-Bd, /DNHIVH+HelveticaNeueLTStd-Bd, /ENEMIO+Helvetica-Black,
+        /JDHUQF+HelveticaWorld-BoldItalic, /ZJXQGA+UniversalStd-NewswithCommPi, /JDHUQF+HelveticaWorld-Italic,
+        /PONOBJ+Times-Bold, /GASDKG+HelveticaNeueLTStd-Bd, /SRKGVT+HelveticaNeueLTStd-It,
+        /KKNPNJ+HelveticaNeueLTStd-Roman, /GANQLB+TimesLTStd-Italic, /EGUAMQ+ArialMT,
+        /JDHUQF+TimesNewRomanPS-BoldMT, /LTYKSC+HelveticaNeueLTStd-BdIt, /OEQRTL+HelveticaNeueLTStd-BlkCn,
+        /HDPOAF+Universal-NewswithCommPi, /MVIBQZ+HelveticaNeueLTStd-BlkCn, /JDHUQF+HelveticaWorld-Regular,
+        /DOWABN+HelveticaNeueLTStd-Romanfigures-alt, headings-warn, tables-fail, '
+      analysed_at: '2026-12-30T21:54:54.062195+00:00'
+      profile_fingerprint: f5825e09c9c21c6604a9c170e0fd254437499d7665ab77d21a4047ab2fe0553f
   notes: What happens to the notes?
   link_text: nine hours and $150
   file_size_bytes: 4434643
