@@ -57,7 +57,7 @@
       --color-btn-sec-hover:#e8f0fe;
       --color-card-bg:      #fff;
       --color-border:       #dee2e6;
-      --color-muted:        #6c757d;
+      --color-muted:        #5c636a;
       --color-input-border: #ced4da;
       --color-input-bg:     #fff;
       --color-pass:         #198754;
@@ -83,7 +83,11 @@
       }
     }
 
+    /* Form controls and scrollbars follow the chosen theme, not the system one. */
+    [data-theme="light"] { color-scheme: light; }
+
     [data-theme="dark"] {
+      color-scheme: dark;
       --color-bg:           #0d1117;
       --color-fg:           #e6edf3;
       --color-link:         #4493f8;
@@ -477,7 +481,6 @@
 
       function applyTheme(theme) {
         root.setAttribute('data-theme', theme);
-        localStorage.setItem('theme', theme);
         if (theme === 'dark') {
           btn.textContent = '\u2600\uFE0F';
           btn.setAttribute('aria-label', 'Switch to light mode');
@@ -494,7 +497,10 @@
       applyTheme(stored === 'dark' || stored === 'light' ? stored : (prefersDark ? 'dark' : 'light'));
 
       btn.addEventListener('click', function () {
-        applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        applyTheme(next);
+        // Save only a choice the person made, so the page otherwise follows their system.
+        localStorage.setItem('theme', next);
       });
     })();
   </script>

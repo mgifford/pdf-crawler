@@ -132,6 +132,7 @@ patterns in `tests/`.
 | Analyse PDFs for Accessibility | `analyse.yml` | After a recognised scan crawl succeeds, or manual dispatch with the original `crawl_run_id` |
 | Deploy GitHub Pages | `pages.yml` | After analysis, or manual dispatch |
 | Rescue Abandoned Scans | `rescue_abandoned_scans.yml` | Manual dispatch (dry-run by default; scheduled trigger currently disabled) |
+| Site check | `site-check.yml` | Pull requests and pushes to `main` that change the home page, or manual dispatch |
 | Dispatch Actionable Scans | `dispatch_actionable_scans.yml` | Every 6 hours, or manual dispatch (dry-run by default) |
 
 ### Key workflow details
