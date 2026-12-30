@@ -4049,3 +4049,103 @@ def test_no_save_when_nothing_was_analysed(tmp_path, monkeypatch):
         tmp_path, monkeypatch, lambda *a: {"Accessible": True}, max_files=0
     )
     assert saves == []
+
+
+# ---------------------------------------------------------------------------
+# Large results, crashes and repeated failures
+# ---------------------------------------------------------------------------
+
+def _run_worker(monkeypatch, worker, timeout):
+    import pdf_analyser
+    monkeypatch.setattr(pdf_analyser, "_run_check_file_worker", worker)
+    return pdf_analyser._analyse_with_process_timeout("x.pdf", "a.com", timeout)
+
+
+def test_result_larger_than_the_pipe_buffer_is_not_a_timeout(monkeypatch):
+    """A child cannot exit until its result is read, so reading must come first."""
+    text = "x" * 1_000_000
+    result = _run_worker(
+        monkeypatch, lambda f, s, queue, *a: queue.put((True, {"Issues": text})), 20
+    )
+    assert result == {"Issues": text}
+
+
+def test_crashed_worker_is_reported_without_waiting_for_the_timeout(monkeypatch):
+    import os
+    import time
+    start = time.monotonic()
+    with pytest.raises(RuntimeError, match="without producing a result"):
+        _run_worker(monkeypatch, lambda *a: os._exit(3), 60)
+    assert time.monotonic() - start < 20
+
+
+def test_failed_file_gets_one_longer_retry_then_is_left(tmp_path, monkeypatch):
+    import pdf_analyser
+    from manifest import load_manifest, save_manifest
+
+    manifest_path = tmp_path / "manifest.yaml"
+    save_manifest([_pending_entry("https://a.com/slow.pdf", "a.com", tmp_path)], manifest_path)
+    limits = []
+
+    def always_slow(path, site, timeout, *args):
+        limits.append(timeout)
+        raise TimeoutError("too slow")
+
+    monkeypatch.setattr(pdf_analyser, "_analyse_with_process_timeout", always_slow)
+    for _ in range(4):
+        analyser_main(
+            manifest_path=str(manifest_path), crawled_dir=str(tmp_path),
+            keep_files=True, per_file_timeout=10,
+        )
+    assert limits == [10, 10 * pdf_analyser.RETRY_TIMEOUT_FACTOR]
+    record = load_manifest(manifest_path)[0]["analyses"]["original"]
+    assert (record["status"], record["attempts"]) == ("error", 2)
+
+
+def test_structure_tree_loops_and_deep_nesting_are_analysed():
+    """PDF/UA-1 7.1: a malformed structure tree must not stop the other checks."""
+    import pikepdf
+    from pdf_analyser import _check_figures_alt_text
+    from pdf_checks.structure import load_structure_items
+
+    pdf = pikepdf.new()
+    table = pdf.make_indirect(pikepdf.Dictionary(S=pikepdf.Name.Table))
+    figure = pdf.make_indirect(pikepdf.Dictionary(S=pikepdf.Name.Figure))
+    table.K = pikepdf.Array([figure, table])
+    pdf.Root.StructTreeRoot = pdf.make_indirect(
+        pikepdf.Dictionary(K=pikepdf.Array([table]))
+    )
+    items = load_structure_items(pdf)
+    assert [(i.type, i.depth) for i in items] == [("Table", 0), ("Figure", 1)]
+    missing = []
+    _check_figures_alt_text(table, missing)
+    assert len(missing) == 1
+
+    node = pdf.make_indirect(pikepdf.Dictionary(S=pikepdf.Name.P))
+    for _ in range(1500):
+        node = pdf.make_indirect(
+            pikepdf.Dictionary(S=pikepdf.Name.Div, K=pikepdf.Array([node]))
+        )
+    pdf.Root.StructTreeRoot.K = pikepdf.Array([node])
+    items = load_structure_items(pdf)
+    assert (len(items), items[-1].type, items[-1].depth) == (1501, "P", 1500)
+
+
+def test_structure_items_keep_document_order():
+    import pikepdf
+    from pdf_checks.structure import load_structure_items
+
+    pdf = pikepdf.new()
+
+    def element(name, *kids):
+        return pdf.make_indirect(
+            pikepdf.Dictionary(S=pikepdf.Name("/" + name), K=pikepdf.Array(kids))
+        )
+
+    pdf.Root.StructTreeRoot = pikepdf.Dictionary(
+        K=pikepdf.Array([element("Sect", element("H1", element("Span")), element("P")),
+                         element("H2")])
+    )
+    items = load_structure_items(pdf)
+    assert [i.type for i in items] == ["Sect", "H1", "Span", "P", "H2"]
+    assert items[2].ancestor_types == ["Sect", "H1"]

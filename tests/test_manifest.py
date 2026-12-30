@@ -557,3 +557,18 @@ def test_yaml_code_paths_repair_duplicate_anchors(yaml_manifest, tmp_path):
     loaded = yaml_manifest.load_manifest(path)
     assert [entry["copy"]["A"] for entry in loaded] == [1, 2]
     assert "&id001_dup1" in path.read_text(encoding="utf-8")
+
+
+def test_failed_attempts_are_counted_and_reset_by_a_new_scan(tmp_pdf):
+    url = "https://example.com/a.pdf"
+    entries, _ = upsert_entry([], url, tmp_pdf, "example.com")
+    assert manifest_module.failed_attempts(entries[0]) == 0
+    for expected in (1, 2):
+        mark_error(entries, url, ["failed"], error_kind="timeout")
+        assert manifest_module.failed_attempts(entries[0]) == expected
+
+    entries, needs_scan = upsert_entry(entries, url, tmp_pdf, "example.com")
+    assert needs_scan
+    assert manifest_module.failed_attempts(entries[0]) == 0
+    mark_error(entries, url, ["failed"])
+    assert manifest_module.failed_attempts(entries[0]) == 1

@@ -36,7 +36,13 @@ from pathlib import Path
 from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
 
 try:  # Works both when executed from scripts/ and when imported by tests.
-    from manifest import get_engine_analysis, load_manifest, pending_entries, save_manifest
+    from manifest import (
+        MAX_DOCUMENT_ATTEMPTS,
+        get_engine_analysis,
+        load_manifest,
+        pending_entries,
+        save_manifest,
+    )
     from report_coverage import (
         build_scan_coverage,
         render_coverage_comment,
@@ -45,6 +51,7 @@ try:  # Works both when executed from scripts/ and when imported by tests.
     from report_integrity import load_report_integrity, verify_report_integrity
 except ImportError:  # pragma: no cover - exercised only by package imports
     from scripts.manifest import (
+        MAX_DOCUMENT_ATTEMPTS,
         get_engine_analysis,
         load_manifest,
         pending_entries,
@@ -554,6 +561,7 @@ def count_work_progress(
     snapshot: Dict[str, Any],
     entries: Sequence[Dict[str, Any]],
     request: Dict[str, Any],
+    attempt: int = 0,
 ) -> Dict[str, int]:
     engine = request["crawler_version"]
     site = request["site"]
@@ -568,6 +576,7 @@ def count_work_progress(
         "pending": 0,
         "errors": 0,
         "retryable_errors": 0,
+        "exhausted_errors": 0,
         "terminal_exclusions": 0,
         "missing_from_manifest": 0,
         "missing_inputs": 0,
@@ -584,9 +593,13 @@ def count_work_progress(
             counts["completed"] += 1
         elif status == "error":
             counts["errors"] += 1
-            error_kind = get_engine_analysis(candidates[0], engine).get("error_kind")
-            if error_kind in TERMINAL_ERROR_KINDS:
+            analysis = get_engine_analysis(candidates[0], engine)
+            # Older records have no count; they were tried in every attempt.
+            tries = analysis.get("attempts") or attempt + 1
+            if analysis.get("error_kind") in TERMINAL_ERROR_KINDS:
                 counts["terminal_exclusions"] += 1
+            elif tries >= MAX_DOCUMENT_ATTEMPTS:
+                counts["exhausted_errors"] += 1
             else:
                 counts["retryable_errors"] += 1
         else:
@@ -847,8 +860,8 @@ def classify_scan(
     snapshot = validate_work_snapshot(snapshot, request)
     attempt = max(0, int(attempt))
     max_attempts = max(0, int(max_attempts))
-    counts = count_work_progress(snapshot, entries, request)
-    if crawled_dir is not None and count_work_progress(snapshot, entries, request)["pending"]:
+    counts = count_work_progress(snapshot, entries, request, attempt)
+    if crawled_dir is not None and counts["pending"]:
         counts["missing_inputs"] = count_missing_inputs(
             snapshot, entries, request, crawled_dir
         )
@@ -1004,6 +1017,30 @@ def classify_scan(
     if (
         counts["pending"] == 0
         and counts["retryable_errors"] == 0
+        and counts["exhausted_errors"] > 0
+    ):
+        message = (
+            f"{counts['completed']} of {total} PDF(s) were checked. "
+            f"{counts['exhausted_errors']} could not be checked after "
+            f"{MAX_DOCUMENT_ATTEMPTS} tries because the analysis timed out or "
+            "failed. These are limits of this tool, not accessibility failures, "
+            "and they will not be retried automatically. Check them manually."
+        )
+        if counts["terminal_exclusions"]:
+            message += (
+                f" Another {counts['terminal_exclusions']} record(s) are excluded "
+                "(unsupported or oversized files, or changed content)."
+            )
+        return _decision(
+            request,
+            outcome="incomplete",
+            reason="analysis_errors_remaining",
+            message=message,
+            **common,
+        )
+    if (
+        counts["pending"] == 0
+        and counts["retryable_errors"] == 0
         and counts["terminal_exclusions"] > 0
     ):
         return _decision(
@@ -1045,7 +1082,7 @@ def classify_scan(
     if attempt >= max_attempts:
         reason = (
             "analysis_errors_remaining"
-            if counts["retryable_errors"]
+            if counts["retryable_errors"] or counts["exhausted_errors"]
             else "retry_budget_exhausted"
         )
         remaining = counts["pending"] + counts["errors"]
@@ -1061,10 +1098,11 @@ def classify_scan(
                 "continuation attempt(s); no automatic retry is queued. The partial "
                 "report is not a completed scan."
             )
-        if counts["retryable_errors"]:
+        failed = counts["retryable_errors"] + counts["exhausted_errors"]
+        if failed:
             message += (
-                f" {counts['retryable_errors']} record(s) are recorded as retryable "
-                "analysis errors, not accessibility failures."
+                f" {failed} record(s) could not be analysed because of tool "
+                "errors, not accessibility failures."
             )
         if counts["terminal_exclusions"]:
             message += (
