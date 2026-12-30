@@ -154,6 +154,10 @@ patterns in `tests/`.
   times the time limit, then left as an analysis error
   (`MAX_DOCUMENT_ATTEMPTS`).  It does not restart the scan again, and the scan
   stays open as incomplete.  A new scan starts the count again.
+- **Unreadable files:** a file that cannot be read as a PDF is an
+  `unreadable_file` error, never an accessibility result.  `load_manifest`
+  corrects older entries that were saved as analysed.  `check_file` and
+  `analyse_files.py` still return `BrokenFile: true`.
 - **Deduplication:** `manifest.py` computes an MD5 hash for each discovered
   file.  Unchanged files are skipped on subsequent runs, keeping CI compute low.
 - **Auto-continue (`scan-partial`):** The crawl writes validated

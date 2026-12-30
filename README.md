@@ -197,7 +197,8 @@ the issue keeps the `scan-partial` label and stays open.  It becomes
 `scan-complete` and is closed only after every work item is analysed and the
 matching report has been published successfully.
 
-Non-PDF files, files over the analysis size limit, and records whose content
+Non-PDF files, files over the analysis size limit, files that cannot be read
+(damaged, password protected or not really PDFs), and records whose content
 changed after the frozen work inventory was captured are recorded as terminal
 exclusions with a machine-readable error kind.  They are not presented as
 accessibility failures and are not retried automatically; review them manually
@@ -600,7 +601,7 @@ to have been applied to this repository:
 | GitHub Copilot (GPT-4-class) | GitHub / OpenAI | Code suggestions, CI workflow improvements, PR support |
 | GPT-4-class models via Copilot Chat | GitHub / OpenAI | Content drafting, structural editing, documentation |
 | Claude (Anthropic) | Anthropic via GitHub Copilot Coding Agent | Automated issue resolution and code changes via the GitHub Copilot coding agent |
-| Claude Code | Anthropic | Diagnosing and fixing report bugs, and separating crawling and PDF analysis from publishing in the workflows, keeping publication retries from undoing other scans, reducing the time each scan needs, removing the unused scan queue workflow, letting scans that finish together all publish, adding home page metadata and icons, and fixing false timeouts and repeated retries, with tests, reviewed in pull requests |
+| Claude Code | Anthropic | Diagnosing and fixing report bugs, and separating crawling and PDF analysis from publishing in the workflows, keeping publication retries from undoing other scans, reducing the time each scan needs, removing the unused scan queue workflow, letting scans that finish together all publish, adding home page metadata and icons, fixing false timeouts and repeated retries, and reporting unreadable files as not checked, with tests, reviewed in pull requests |
 | DeepSeek Harness (deepseek-flash) | DeepSeek | Phase 0–3 lifecycle, recovery, reporting, tests and documentation |
 | OpenAI Codex (GPT-6 and GPT-6.1 Sol) | OpenAI | Investigating, fixing and testing dispatch after a worker lease expires |
 

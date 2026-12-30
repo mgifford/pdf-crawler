@@ -2467,3 +2467,23 @@ def test_pdf_metadata_cannot_end_the_embedded_data_block():
     start = html.index(">", html.index('id="report-data"')) + 1
     block = html[start:html.index("</script>", start)]
     assert json.loads(block)["files"][0]["report"]["Title"] == title
+
+
+def test_unreadable_file_is_an_error_not_an_issue(tmp_path):
+    from generate_report import _entries_for_reporting
+
+    error = {
+        "status": "error", "report": None, "error_kind": "unreadable_file",
+        "errors": ["Could not be checked: damaged"],
+    }
+    raw = {**_make_entry("https://a.com/bad.pdf", status="error"), "analyses": {"original": error}}
+    entries = _entries_for_reporting(
+        [raw, _make_entry("https://a.com/issue.pdf", accessible=False)]
+    )
+    stats = _summary_stats(entries)
+    assert (stats["analysed"], stats["issues_found"]) == (1, 1)
+    assert (stats["errored"], stats["broken"]) == (1, 1)
+    assert "Could not be checked: damaged" in generate_markdown(entries, stats)
+    rows = [line.split(",") for line in generate_csv(entries).splitlines()]
+    column = rows[0].index("broken")
+    assert [row[column] for row in rows[1:]] == ["True", "False"]

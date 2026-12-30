@@ -32,6 +32,9 @@ DEFAULT_MANIFEST_PATH = Path("reports") / "manifest.yaml"
 # A PDF that fails this many times in one scan is not tried again.
 MAX_DOCUMENT_ATTEMPTS = 2
 
+# Error kind for a file that cannot be read as a PDF, so was not checked.
+UNREADABLE_FILE = "unreadable_file"
+
 
 # The manifest is tens of megabytes, so use libyaml when PyYAML was built with it.
 _SafeLoader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
@@ -145,6 +148,41 @@ def _rewrite_duplicate_anchors(raw_yaml: str) -> tuple[str, bool]:
     return rewritten, changed
 
 
+def unreadable_errors(detail: str) -> List[str]:
+    """Return the error text for a file that could not be read as a PDF."""
+    return [
+        "Could not be checked: the file could not be read. It may be damaged, "
+        f"password protected or not a PDF. ({detail or 'no details'})"
+    ]
+
+
+def _correct_unreadable_results(entries: List[Dict[str, Any]]) -> None:
+    """Turn unreadable files that older versions saved as analysed into errors."""
+    for entry in entries:
+        analyses = entry.get("analyses")
+        records = list(analyses.values()) if isinstance(analyses, dict) else []
+        for record in [entry, *records]:
+            if not isinstance(record, dict) or record.get("status") != "analysed":
+                continue
+            if not (record.get("report") or {}).get("BrokenFile"):
+                continue
+            detail = "; ".join(str(error) for error in record.get("errors") or [])
+            record["status"] = "error"
+            record["report"] = None
+            record["errors"] = unreadable_errors(detail)
+            if record is not entry:
+                record["error_kind"] = UNREADABLE_FILE
+            elif not records:
+                entry["analyses"] = {
+                    "original": {
+                        "status": "error",
+                        "report": None,
+                        "errors": list(record["errors"]),
+                        "error_kind": UNREADABLE_FILE,
+                    }
+                }
+
+
 def load_manifest(manifest_path: str | Path = DEFAULT_MANIFEST_PATH) -> List[Dict[str, Any]]:
     """Return the list of manifest entries, or an empty list if no file exists."""
     path = Path(manifest_path)
@@ -163,7 +201,9 @@ def load_manifest(manifest_path: str | Path = DEFAULT_MANIFEST_PATH) -> List[Dic
         # Self-heal malformed manifests so crawl/analyse can continue.
         path.write_text(rewritten, encoding="utf-8")
         data = yaml.load(rewritten, Loader=_SafeLoader)
-    return data if isinstance(data, list) else []
+    entries = data if isinstance(data, list) else []
+    _correct_unreadable_results(entries)
+    return entries
 
 
 def save_manifest(
