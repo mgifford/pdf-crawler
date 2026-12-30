@@ -34,15 +34,15 @@
     "fingerprint": "ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9"
   },
   "status": "in_progress",
-  "revision": 11,
-  "attempt": 3,
-  "next_retry_at": "2026-12-30T20:36:10.456504+00:00",
+  "revision": 14,
+  "attempt": 4,
+  "next_retry_at": "2026-12-30T20:44:20.525323+00:00",
   "lease": {
-    "worker_run_id": "52835198544",
-    "attempt": 3,
-    "revision": 11,
-    "acquired_at": "2026-12-30T20:43:19.798702+00:00",
-    "expires_at": "2026-12-30T21:53:19.798702+00:00"
+    "worker_run_id": "52836508585",
+    "attempt": 4,
+    "revision": 14,
+    "acquired_at": "2026-12-30T20:48:39.591686+00:00",
+    "expires_at": "2026-12-30T21:58:39.591686+00:00"
   },
   "discovery": {
     "pages_crawled": 767,
@@ -84,7 +84,7 @@
           "cache_key": "sha256:f93a38bac997ed7bae412cdce924d12763b5afe4347a51cae9bfc6b1aeb97512|profile:ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9",
           "reused_from": null
         },
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-7af4cb78c9066f0ec39d63c6": {
@@ -106,7 +106,7 @@
           "cache_key": "sha256:1a37d8929ebc7f2ec9f2add847685da073a5c3aeeb4bf0b68ce3fb64f0e3193c|profile:ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9",
           "reused_from": null
         },
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-76bd68ff2854382e9722fc41": {
@@ -122,7 +122,7 @@
         "attempts": 0,
         "last_error_kind": null,
         "result": null,
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-1ef5c928d7d57f7080072657": {
@@ -144,7 +144,7 @@
           "cache_key": "sha256:4311e45b8749141160a40ad49394202301b86de63e70138c937c426410b20c3c|profile:ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9",
           "reused_from": null
         },
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-37291067e5ecbf14e24523dd": {
@@ -166,7 +166,7 @@
           "cache_key": "sha256:c995b5228cd10a537210d4db6178c75680f56bc777682957e0283e2e0b4ec1ac|profile:ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9",
           "reused_from": null
         },
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-10c4cb2df6ac0c4959006e68": {
@@ -188,7 +188,7 @@
           "cache_key": "sha256:a35bb596c299c494dbd2b22660768751653c29f16f1d3f1f41b254d45f150da3|profile:ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9",
           "reused_from": null
         },
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-1eaafa0f300ea1dacc7a5121": {
@@ -210,7 +210,7 @@
           "cache_key": "sha256:5e8eaccd111d49060f6aada188cb478025f81d613199cbdf883e027f6ff70915|profile:ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9",
           "reused_from": null
         },
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-d336870b673abc4890fdfaa5": {
@@ -232,7 +232,7 @@
           "cache_key": "sha256:dd5fc86d50000122f774292730648e2d95c5225dc75c59a0cccd78e55a97daac|profile:ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9",
           "reused_from": null
         },
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-b44db7ba96b44dfce19b9a4c": {
@@ -245,10 +245,10 @@
           "md5": "e3ff82cafddaef1fdc233900762bc1d0"
         },
         "state": "terminal_error",
-        "attempts": 4,
+        "attempts": 5,
         "last_error_kind": "timeout",
         "result": null,
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-1e534f4f74a7b0d0e6072d70": {
@@ -270,7 +270,7 @@
           "cache_key": "sha256:c5d917e8f2bb87c15d0cc45fa38d96608b2fef00ef0691ab45bc2ea20c6e9d1f|profile:ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9",
           "reused_from": null
         },
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-c134a8f3d24b3d1966cdc59f": {
@@ -292,7 +292,7 @@
           "cache_key": "sha256:1095682a2caf21d4f3229ea4cc7775fda8d22fc7f547199394821128b8a15ef9|profile:ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9",
           "reused_from": null
         },
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-430bfbcffdbadb2655928244": {
@@ -314,7 +314,7 @@
           "cache_key": "sha256:0b1b9b3e5adec63533dee559cf3c4ff43eeec57d5438db85e025bbf805618205|profile:ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9",
           "reused_from": null
         },
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-ac4ed48646eb329d7ad36031": {
@@ -336,7 +336,7 @@
           "cache_key": "sha256:4142b290c2af7367bbb0f3b4063cc062924a6dcfed8c1eb4de8994da8a6c927d|profile:ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9",
           "reused_from": null
         },
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-512516bb98e9ca7badaaa64f": {
@@ -358,7 +358,7 @@
           "cache_key": "sha256:6aeab0e026ce78ab40ed7e513a9bbdd6f6b79479c135e1e5bfd3982611b0cdd1|profile:ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9",
           "reused_from": null
         },
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-2f31b588401021ddfc9bee60": {
@@ -380,7 +380,7 @@
           "cache_key": "sha256:243eb03d3b0e5a78157120bfd5edef5d228aa41cede2f6bc02bf0af6633b0fc2|profile:ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9",
           "reused_from": null
         },
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-60c1afaef6de923b83d29805": {
@@ -402,7 +402,7 @@
           "cache_key": "sha256:dd5fc86d50000122f774292730648e2d95c5225dc75c59a0cccd78e55a97daac|profile:ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9",
           "reused_from": null
         },
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       },
       "doc-6bd2880c35971457e0ed3092": {
@@ -424,7 +424,7 @@
           "cache_key": "sha256:27d86f449333830eb51b45931fc9b791bf54b925b2573b4fdd7adecea282e91e|profile:ce447d082f79950f2eab54fafd4af681bed1f232ca323d32ef3ea3458cee13a9",
           "reused_from": null
         },
-        "updated_at": "2026-12-30T20:43:51.706415+00:00",
+        "updated_at": "2026-12-30T20:49:14.065214+00:00",
         "missing_from_manifest": false
       }
     }
@@ -436,5 +436,5 @@
   "terminal_reason": null,
   "last_reason": "missing_input",
   "created_at": "2026-12-30T20:04:17.050948+00:00",
-  "updated_at": "2026-12-30T20:43:51.706415+00:00"
+  "updated_at": "2026-12-30T20:49:14.065214+00:00"
 }
