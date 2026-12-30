@@ -1,11 +1,11 @@
 [
   {
-    "date": "2026-12-30T20:30:42.073706+00:00",
+    "date": "2026-12-30T20:35:49.863925+00:00",
     "site": "princegeorge.ca",
     "crawl_url": "https://www.princegeorge.ca/",
-    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52831722403",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52834325144",
     "issue_url": "https://github.com/mgifford/pdf-crawler/issues/328",
-    "archive_file": "2026-12-30_20-30-42-073_princegeorge.ca.html",
+    "archive_file": "2026-12-30_20-35-49-863_princegeorge.ca.html",
     "total": 351,
     "analysed": 349,
     "accessible": 6,
