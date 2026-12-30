@@ -1,73 +1,73 @@
 {
   "schema_version": 1,
   "report_id": "issue-328-crawl-52824791475",
-  "generated_at": "2026-12-30T20:35:49.863925+00:00",
+  "generated_at": "2026-12-30T20:44:04.144260+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 69766267,
-      "sha256": "551b27142756cfda3abaea2dd15c6fed0446f633f5154f98672768d55bc3320c"
+      "size_bytes": 69766268,
+      "sha256": "f309fcfa487cc7fdd1dc51dcd9b88a25647a777ab999b30bbb32f86c19ea85b0"
     },
     {
-      "path": "docs/reports/2026-12-30_20-35-49-863_princegeorge.ca.html",
-      "size_bytes": 6251547,
-      "sha256": "279df8c82374c9e02d3f4d856248f4b54e96f0b8974a5c74ecbf2cf8944244a7"
+      "path": "docs/reports/2026-12-30_20-44-04-144_princegeorge.ca.html",
+      "size_bytes": 6251548,
+      "sha256": "ae05f211499f218684a7b9715eb0457b5e5989eeaf62432163bf3b8016201245"
     },
     {
-      "path": "docs/reports/2026-12-30_20-35-49-863_princegeorge.ca/20261230-203549-princegeorge.ca_bundle.zip",
-      "size_bytes": 1098728,
-      "sha256": "946e67bbe69d6173ca0eeccb04f502931d53e025425425a17574206b75b7c84d"
+      "path": "docs/reports/2026-12-30_20-44-04-144_princegeorge.ca/20261230-204404-princegeorge.ca_bundle.zip",
+      "size_bytes": 1098732,
+      "sha256": "b273a4dc1b7bc0ffa7db90ae745b39d553354450c2e6b0ec20d68b20b781decf"
     },
     {
-      "path": "docs/reports/2026-12-30_20-35-49-863_princegeorge.ca/20261230-203549-princegeorge.ca_crawled_urls.csv",
+      "path": "docs/reports/2026-12-30_20-44-04-144_princegeorge.ca/20261230-204404-princegeorge.ca_crawled_urls.csv",
       "size_bytes": 121967,
       "sha256": "e6cb6c383007136bc85f39a9e3ee54bb2e10f40fc2983444bba752a12bf1db5b"
     },
     {
-      "path": "docs/reports/2026-12-30_20-35-49-863_princegeorge.ca/20261230-203549-princegeorge.ca_manifest.yaml",
+      "path": "docs/reports/2026-12-30_20-44-04-144_princegeorge.ca/20261230-204404-princegeorge.ca_manifest.yaml",
       "size_bytes": 6004281,
       "sha256": "b3554e73250020f9cbb98a4c8457c2b56f076d6237d827823b5e0f3cf854bfbf"
     },
     {
-      "path": "docs/reports/2026-12-30_20-35-49-863_princegeorge.ca/20261230-203549-princegeorge.ca_report.csv",
+      "path": "docs/reports/2026-12-30_20-44-04-144_princegeorge.ca/20261230-204404-princegeorge.ca_report.csv",
       "size_bytes": 161009,
       "sha256": "701284f080152aea166f04dd7cc24bec061b0448d7a4997bf598ad5747170c41"
     },
     {
-      "path": "docs/reports/2026-12-30_20-35-49-863_princegeorge.ca/20261230-203549-princegeorge.ca_report.json",
-      "size_bytes": 6177083,
-      "sha256": "e30939fa2af462c7d09eb6587c2204c45b16f6573d5ce4ff073dc6c217368e7b"
+      "path": "docs/reports/2026-12-30_20-44-04-144_princegeorge.ca/20261230-204404-princegeorge.ca_report.json",
+      "size_bytes": 6177084,
+      "sha256": "c7619069a43a1e13fe43b451f132f3d1448174c389a0f0a94934408dd324059e"
     },
     {
-      "path": "docs/reports/2026-12-30_20-35-49-863_princegeorge.ca/20261230-203549-princegeorge.ca_report_structured.json",
-      "size_bytes": 3997838,
-      "sha256": "6266c3d811713bfd246add2f4de99eab6a5dff654d9ab6306c7015d2b279cdb6"
+      "path": "docs/reports/2026-12-30_20-44-04-144_princegeorge.ca/20261230-204404-princegeorge.ca_report_structured.json",
+      "size_bytes": 3997839,
+      "sha256": "a63e9c5dc35224431533e72f5cb6fcd583b369fbf53b19728f1f4f6b6732e252"
     },
     {
-      "path": "docs/reports/2026-12-30_20-35-49-863_princegeorge.ca/crawled_urls.csv",
+      "path": "docs/reports/2026-12-30_20-44-04-144_princegeorge.ca/crawled_urls.csv",
       "size_bytes": 120862,
       "sha256": "fd94d46c8ba0d3ed4e97cfc942a15a4a8e70f0952bbe87397c2b77d73e05be4c"
     },
     {
-      "path": "docs/reports/2026-12-30_20-35-49-863_princegeorge.ca/manifest.yaml",
+      "path": "docs/reports/2026-12-30_20-44-04-144_princegeorge.ca/manifest.yaml",
       "size_bytes": 6004281,
       "sha256": "b3554e73250020f9cbb98a4c8457c2b56f076d6237d827823b5e0f3cf854bfbf"
     },
     {
-      "path": "docs/reports/2026-12-30_20-35-49-863_princegeorge.ca/report.csv",
+      "path": "docs/reports/2026-12-30_20-44-04-144_princegeorge.ca/report.csv",
       "size_bytes": 161009,
       "sha256": "701284f080152aea166f04dd7cc24bec061b0448d7a4997bf598ad5747170c41"
     },
     {
-      "path": "docs/reports/2026-12-30_20-35-49-863_princegeorge.ca/report.json",
-      "size_bytes": 6177083,
-      "sha256": "e30939fa2af462c7d09eb6587c2204c45b16f6573d5ce4ff073dc6c217368e7b"
+      "path": "docs/reports/2026-12-30_20-44-04-144_princegeorge.ca/report.json",
+      "size_bytes": 6177084,
+      "sha256": "c7619069a43a1e13fe43b451f132f3d1448174c389a0f0a94934408dd324059e"
     },
     {
-      "path": "docs/reports/2026-12-30_20-35-49-863_princegeorge.ca/report_structured.json",
-      "size_bytes": 3997838,
-      "sha256": "6266c3d811713bfd246add2f4de99eab6a5dff654d9ab6306c7015d2b279cdb6"
+      "path": "docs/reports/2026-12-30_20-44-04-144_princegeorge.ca/report_structured.json",
+      "size_bytes": 3997839,
+      "sha256": "a63e9c5dc35224431533e72f5cb6fcd583b369fbf53b19728f1f4f6b6732e252"
     },
     {
       "path": "reports/report.csv",
@@ -76,20 +76,20 @@
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 69597920,
-      "sha256": "b23a1205897077d6bf15cd9db36a959f02a12136b00b5786d71bea3b2cb5ded1"
+      "size_bytes": 69597921,
+      "sha256": "ac9becc2d5b0642b61dccabf94d7071b73f60f679d1cd65d956ae4e1365e41c8"
     },
     {
       "path": "reports/report.md",
       "size_bytes": 6143856,
-      "sha256": "3855f5383c3767003c90bab7b1c1697cb1b3cd229bdf9335817da137194889d6"
+      "sha256": "9fdf9531398f7ccc25f4074b6bfecd346c5c764ee7ca1eba3ea872ac104b4827"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 87404303,
-      "sha256": "90890dba14283ea10addcc5ce1dc03adfb9c62d48e64f0dd58bc0250e1812545"
+      "size_bytes": 87404304,
+      "sha256": "bb840309ed3e58d61028753cffcfe2ad0dddacf5bfd4b44c0e70a01a483f1353"
     }
   ],
   "file_count": 17,
-  "total_bytes": 284043795
+  "total_bytes": 284043807
 }
