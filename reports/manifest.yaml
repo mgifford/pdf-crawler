@@ -289443,19 +289443,16 @@
   filename: ADA-Standards.pdf
   site: access-board.gov
   crawled_at: '2026-03-20T16:07:25.773613+00:00'
-  status: error
+  status: pending
   report: null
-  errors:
-  - Analysis exceeded 120s per-file limit
+  errors: []
   file_size_bytes: 3953645
   analyses:
     original:
-      status: error
+      status: pending
       report: null
-      errors:
-      - Analysis exceeded 120s per-file limit
-      analysed_at: '2026-12-29T17:47:43.847051+00:00'
-      error_kind: timeout
+      errors: []
+      analysed_at: null
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
   link_text: ADA-Standards.pdf
 - url: https://www.access-board.gov/files/ada/ADA-Standards_ES.pdf
@@ -303292,19 +303289,16 @@
   filename: dw-visual-detection.pdf
   site: access-board.gov
   crawled_at: '2026-03-20T16:07:26.007286+00:00'
-  status: error
+  status: pending
   report: null
-  errors:
-  - Analysis exceeded 120s per-file limit
+  errors: []
   file_size_bytes: 1101921
   analyses:
     original:
-      status: error
+      status: pending
       report: null
-      errors:
-      - Analysis exceeded 120s per-file limit
-      analysed_at: '2026-12-29T17:49:53.433960+00:00'
-      error_kind: timeout
+      errors: []
+      analysed_at: null
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
   link_text: dw-visual-detection.pdf
 - url: https://www.access-board.gov/files/vehicles/guides/e-commuter-rail.pdf
@@ -319930,19 +319924,16 @@
   filename: usab-av-forum-2021-03-10.pdf
   site: access-board.gov
   crawled_at: '2026-03-20T16:07:26.439778+00:00'
-  status: error
+  status: pending
   report: null
-  errors:
-  - maximum recursion depth exceeded
+  errors: []
   file_size_bytes: 4455440
   analyses:
     original:
-      status: error
+      status: pending
       report: null
-      errors:
-      - maximum recursion depth exceeded
-      analysed_at: '2026-12-29T17:50:04.043207+00:00'
-      error_kind: analysis_exception
+      errors: []
+      analysed_at: null
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
   link_text: usab-av-forum-2021-03-10.pdf
 - url: https://www.access-board.gov/files/presentations/usab-av-forum-2021-03-24.pdf
@@ -319950,19 +319941,16 @@
   filename: usab-av-forum-2021-03-24.pdf
   site: access-board.gov
   crawled_at: '2026-03-20T16:07:26.451378+00:00'
-  status: error
+  status: pending
   report: null
-  errors:
-  - maximum recursion depth exceeded
+  errors: []
   file_size_bytes: 6374384
   analyses:
     original:
-      status: error
+      status: pending
       report: null
-      errors:
-      - maximum recursion depth exceeded
-      analysed_at: '2026-12-29T17:50:04.394258+00:00'
-      error_kind: analysis_exception
+      errors: []
+      analysed_at: null
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
   link_text: usab-av-forum-2021-03-24.pdf
 - url: https://www.access-board.gov/files/presentations/usab-av-forum-2021-04-07.pdf
@@ -1438778,184 +1438766,21 @@
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
   link_text: about-us-fact-sheet-2023.pdf
 - url: https://www.monmouthhumanservices.org/
-  md5: c1a6e09e2bd4bb652bfdb42da0dd4ce6
-  file_hash: 68940ceb3ca57c816d15ad0390d7661ada3193d767c6c16373db3bff1275b7bb
-  file_size_bytes: 78892
+  md5: 50292179441fe59bcfb78b5cd8986b89
+  file_hash: 176d1400de2ece8470363aab755fd3ee4763483a4ca7ffa768593e016a0eaf01
+  file_size_bytes: 79260
   filename: doc-c1238c92.pdf
   site: access-board.gov
-  crawled_at: '2026-12-29T16:46:50.525282+00:00'
-  status: analysed
-  report:
-    Site: access-board.gov
-    File: doc-c1238c92.pdf
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    ImageAltTextTest: null
-    TaggedContentTest: null
-    UntaggedContentCount: null
-    UntaggedContentSummary: null
-    UntaggedWhitespaceContentCount: null
-    UntaggedWhitespaceContentSummary: null
-    FormsTest: null
-    FormFieldCount: null
-    FormFieldSummary: null
-    FieldsWithoutDescription: null
-    TaggedFormFieldsTest: null
-    TaggedFormFieldIssues: null
-    AnnotationsFound: null
-    AnnotationCount: null
-    AnnotationSubtypeCounts: null
-    LinkAnnotationCount: null
-    WidgetAnnotationCount: null
-    TaggedAnnotationsTest: null
-    TaggedAnnotationIssues: null
-    AnnotationSummary: null
-    LinkStructureCount: null
-    ExternalLinkAnnotationCount: null
-    InternalLinkAnnotationCount: null
-    AnnotationPagesWithLinks: null
-    HidesAnnotationTest: null
-    HidesAnnotationIssues: null
-    NestedAltTextTest: null
-    NestedAltTextIssues: null
-    HeadingsTest: null
-    HeadingCount: null
-    HeadingSequence: null
-    HeadingIssues: null
-    ListsTest: null
-    ListCount: null
-    InvalidListItemParents: null
-    InvalidListChildren: null
-    MalformedListNodes: null
-    TablesTest: null
-    TableCount: null
-    InvalidTRParents: null
-    InvalidCellParents: null
-    TablesWithoutHeaders: null
-    IrregularTables: null
-    FiguresAltTextTest: null
-    FiguresAltTextIssues: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Title: null
-    Author: null
-    Subject: null
-    Keywords: null
-    Description: null
-    Pages: null
-    Words: null
-    Images: null
-    fonts: null
-    numTxtObjects: null
-  errors:
-  - 'PdfError: crawled_files/access-board.gov/doc-c1238c92.pdf: unable to find trailer
-    dictionary while recovering damaged file'
+  crawled_at: '2026-12-30T10:19:09.217220+00:00'
+  status: pending
+  report: null
+  errors: []
   analyses:
     original:
-      status: analysed
-      report:
-        Site: access-board.gov
-        File: doc-c1238c92.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        ImageAltTextTest: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        FormsTest: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        Form: null
-        xfa: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Title: null
-        Author: null
-        Subject: null
-        Keywords: null
-        Description: null
-        Pages: null
-        Words: null
-        Images: null
-        fonts: null
-        numTxtObjects: null
-      errors:
-      - 'PdfError: crawled_files/access-board.gov/doc-c1238c92.pdf: unable to find
-        trailer dictionary while recovering damaged file'
-      analysed_at: '2026-12-29T17:09:40.269909+00:00'
-      profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
   link_text: http://monmouthhumanservices.org/Acrobat/ADA_GUIDELINES.PDF
 - url: https://www.access-board.gov/files/usab-aap-fy2025.pdf
   md5: 49625c73e3ec080f39ff7056e525f683
