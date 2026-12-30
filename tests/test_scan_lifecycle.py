@@ -1104,3 +1104,74 @@ def test_github_client_raises_after_bounded_transient_failures():
         client.request("GET", "/example")
     assert exc.value.status == 503
     assert slept == [1, 2]
+
+
+def test_pdfs_that_used_every_attempt_are_not_retried_again(tmp_path):
+    request = _request()
+    entries = [
+        _entry("https://example.test/ok.pdf", analyses={"original": _analysed_engine()}),
+        _entry("https://example.test/slow.pdf", analyses={"original": _error_engine()}),
+    ]
+    snapshot = _work_snapshot([entry["url"] for entry in entries], request, tmp_path)
+
+    first_try = _decision_for(entries, request, snapshot, attempt=0, exhausted_errors=0)
+    assert first_try["should_dispatch"] is True
+
+    decision = _decision_for(entries, request, snapshot, attempt=1, exhausted_errors=1)
+    assert decision["outcome"] == "incomplete"
+    assert decision["reason"] == "document_attempts_exhausted"
+    assert decision["should_dispatch"] is False
+    assert decision["should_close"] is False
+    assert "not accessibility failures" in decision["message"]
+
+
+@pytest.mark.parametrize("other", [_pending_engine(), _error_engine()])
+def test_remaining_work_still_continues_beside_an_exhausted_pdf(tmp_path, other):
+    request = _request()
+    entries = [
+        _entry("https://example.test/slow.pdf", analyses={"original": _error_engine()}),
+        _entry("https://example.test/next.pdf", analyses={"original": other}),
+    ]
+    snapshot = _work_snapshot([entry["url"] for entry in entries], request, tmp_path)
+    decision = _decision_for(entries, request, snapshot, attempt=1, exhausted_errors=1)
+    assert decision["should_dispatch"] is True
+
+
+def test_blocked_site_with_only_leftover_pdfs_fails_once_without_retrying(tmp_path):
+    request = _request()
+    entries = [
+        _entry("https://example.test/old.pdf", analyses={"original": _error_engine()}),
+        _entry("https://example.test/older.pdf", analyses={"original": _pending_engine()}),
+    ]
+    snapshot = _snapshot(
+        entries, request, tmp_path, pages_crawled=0, spot_check={"seed_status": 403}
+    )
+    decision = _decision_for(entries, request, snapshot, attempt=0)
+    assert decision["outcome"] == "failed"
+    assert decision["reason"] == "discovery_unreachable"
+    assert decision["should_dispatch"] is False
+    assert "HTTP 403" in decision["message"]
+    assert "2 PDF(s) listed by earlier scans" in decision["message"]
+
+    entries[0]["analyses"]["original"] = _analysed_engine()
+    assert _decision_for(entries, request, snapshot, attempt=0)["outcome"] != "failed"
+
+
+def test_exhausted_errors_are_read_only_from_this_scans_state(tmp_path):
+    path = tmp_path / "state.json"
+    count = lifecycle._count_exhausted_errors  # pylint: disable=protected-access
+    assert count(str(path), "scan-1") == 0
+    path.write_text(
+        json.dumps({
+            "scan_id": "scan-1",
+            "work": {"items": {
+                "a": {"state": "terminal_error"},
+                "b": {"state": "retryable_error"},
+                "c": {"state": "completed"},
+            }},
+        }),
+        encoding="utf-8",
+    )
+    assert count(str(path), "scan-1") == 1
+    with pytest.raises(lifecycle.LifecycleError):
+        count(str(path), "scan-2")

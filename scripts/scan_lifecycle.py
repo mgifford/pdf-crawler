@@ -841,8 +841,12 @@ def classify_scan(
     publication_ok: bool = True,
     artifact_available: bool = True,
     crawled_dir: str | Path | None = None,
+    exhausted_errors: int = 0,
 ) -> Dict[str, Any]:
-    """Return the lifecycle outcome from verified facts, never global totals."""
+    """Return the lifecycle outcome from verified facts, never global totals.
+
+    *exhausted_errors* is how many PDFs have used up their own attempts.
+    """
     request = validate_request(request)
     snapshot = validate_work_snapshot(snapshot, request)
     attempt = max(0, int(attempt))
@@ -935,6 +939,25 @@ def classify_scan(
             **common,
         )
 
+    if (
+        counts["completed"] == 0
+        and _discovery_is_unreachable(snapshot)
+        and not (snapshot.get("discovery") or {}).get("pdfs_without_pages")
+    ):
+        # Only PDFs left over from earlier scans are listed, and the site cannot
+        # be reached to download them again.
+        return _decision(
+            request,
+            outcome="failed",
+            reason="discovery_unreachable",
+            message=(
+                f"{_discovery_failure_message(snapshot)} {total} PDF(s) listed by "
+                "earlier scans could not be checked. This is not an accessibility "
+                "result."
+            ),
+            **common,
+        )
+
     if not artifact_available:
         return _decision(
             request,
@@ -1019,6 +1042,20 @@ def classify_scan(
             ),
             **common,
         )
+    if counts["pending"] == 0 and 0 < counts["retryable_errors"] <= exhausted_errors:
+        return _decision(
+            request,
+            outcome="incomplete",
+            reason="document_attempts_exhausted",
+            message=(
+                f"{counts['completed']} of {total} work item(s) completed. "
+                f"{counts['retryable_errors']} PDF(s) failed every attempt, so they "
+                "will not be retried automatically. These are analysis errors, not "
+                "accessibility failures. Review them manually or start a fresh "
+                "request."
+            ),
+            **common,
+        )
     if counts["missing_inputs"]:
         if attempt < max_attempts:
             return _decision(
@@ -1098,6 +1135,17 @@ def classify_scan(
     )
 
 
+def _count_exhausted_errors(state_file: Optional[str], scan_id: str) -> int:
+    """Count PDFs that durable state says have no attempts left."""
+    if not state_file or not Path(state_file).is_file():
+        return 0
+    state = _read_json(state_file)
+    if not isinstance(state, dict) or state.get("scan_id") != scan_id:
+        raise LifecycleError("scan state does not belong to this scan")
+    items = (state.get("work") or {}).get("items") or {}
+    return sum(item.get("state") == "terminal_error" for item in items.values())
+
+
 def classify_command(args: argparse.Namespace) -> int:
     request = validate_request(_read_json(args.request))
     snapshot = validate_work_snapshot(_read_json(args.work), request)
@@ -1134,6 +1182,9 @@ def classify_command(args: argparse.Namespace) -> int:
         publication_ok=publication_ok,
         artifact_available=artifact_available,
         crawled_dir=args.crawled_dir,
+        exhausted_errors=_count_exhausted_errors(
+            args.state_file, scan_id_for_request(request)
+        ),
     )
     if args.output:
         _write_json(args.output, decision)
@@ -1642,6 +1693,7 @@ def build_parser() -> argparse.ArgumentParser:
     classify.add_argument("--manifest", required=True)
     classify.add_argument("--report", default=None)
     classify.add_argument("--crawled-dir", default=None)
+    classify.add_argument("--state-file", default=None, help="Durable state for this scan")
     classify.add_argument("--attempt", default="0")
     classify.add_argument("--max-attempts", default=str(MAX_CONTINUE_ATTEMPTS))
     classify.add_argument("--publication-status", choices=("success", "pending"), required=True)
