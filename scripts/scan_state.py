@@ -32,7 +32,7 @@ from typing import Any, Dict, List, Optional, Sequence
 from urllib.parse import urlsplit, urlunsplit
 
 try:
-    from manifest import get_engine_analysis, load_manifest
+    from manifest import MAX_DOCUMENT_ATTEMPTS, get_engine_analysis, load_manifest
     from scan_lifecycle import (
         TERMINAL_ERROR_KINDS,
         request_fingerprint,
@@ -41,7 +41,11 @@ try:
         validate_work_snapshot,
     )
 except ImportError:  # pragma: no cover - package imports
-    from scripts.manifest import get_engine_analysis, load_manifest
+    from scripts.manifest import (
+        MAX_DOCUMENT_ATTEMPTS,
+        get_engine_analysis,
+        load_manifest,
+    )
     from scripts.scan_lifecycle import (
         TERMINAL_ERROR_KINDS,
         request_fingerprint,
@@ -54,8 +58,6 @@ except ImportError:  # pragma: no cover - package imports
 STATE_SCHEMA_VERSION = 1
 DEFAULT_STATE_DIR = Path("reports/scan-state")
 DEFAULT_LEASE_MINUTES = 70
-# A file that keeps failing stops consuming whole scan retry budgets.
-MAX_DOCUMENT_ATTEMPTS = 2
 
 ITEM_STATES = (
     "pending",

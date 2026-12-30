@@ -147,7 +147,13 @@ patterns in `tests/`.
   them as untrusted data.
 - **Timeout handling:** `pdf_analyser.py` uses `multiprocessing.Process` with a
   fork context for per-file analysis timeouts.  `SIGALRM` was removed because
-  it cannot interrupt C-extension calls in pdfminer/pikepdf.
+  it cannot interrupt C-extension calls in pdfminer/pikepdf.  The parent must
+  read the child's result before joining it, or results over about 64 KB block
+  and look like timeouts.
+- **Failed PDFs:** a PDF that times out or fails is tried once more, with three
+  times the time limit, then left as an analysis error
+  (`MAX_DOCUMENT_ATTEMPTS`).  It does not restart the scan again, and the scan
+  stays open as incomplete.  A new scan starts the count again.
 - **Deduplication:** `manifest.py` computes an MD5 hash for each discovered
   file.  Unchanged files are skipped on subsequent runs, keeping CI compute low.
 - **Auto-continue (`scan-partial`):** The crawl writes validated

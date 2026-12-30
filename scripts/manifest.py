@@ -29,6 +29,9 @@ import yaml
 
 DEFAULT_MANIFEST_PATH = Path("reports") / "manifest.yaml"
 
+# A PDF that fails this many times in one scan is not tried again.
+MAX_DOCUMENT_ATTEMPTS = 2
+
 
 # The manifest is tens of megabytes, so use libyaml when PyYAML was built with it.
 _SafeLoader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
@@ -336,6 +339,9 @@ def upsert_entry(
                     engine_data["report"] = None
                     engine_data["errors"] = []
                     engine_data["analysed_at"] = None
+                    # A new scan may use a newer checker, so allow new attempts.
+                    engine_data.pop("attempts", None)
+                    engine_data.pop("error_kind", None)
                     entry["status"] = "pending"
                     entry["report"] = None
                     entry["errors"] = []
@@ -403,6 +409,7 @@ def mark_error(
             analyses = entry.setdefault("analyses", {})
             engine_record: Dict[str, Any] = {
                 "status": "error",
+                "attempts": failed_attempts(entry, crawler_version) + 1,
                 "report": None,
                 "errors": errors,
                 "analysed_at": datetime.now(timezone.utc).isoformat(),
@@ -414,6 +421,14 @@ def mark_error(
             analyses[crawler_version] = engine_record
             return entries
     return entries
+
+
+def failed_attempts(entry: Dict[str, Any], crawler_version: str = "original") -> int:
+    """Return how many times this file's analysis has failed in this scan."""
+    engine_data = get_engine_analysis(entry, crawler_version)
+    if engine_data.get("status") != "error":
+        return 0
+    return int(engine_data.get("attempts") or 0)
 
 
 def pending_entries(

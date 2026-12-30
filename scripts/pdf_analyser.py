@@ -37,6 +37,7 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
+from queue import Empty
 from typing import Any, Dict, List, Optional, Tuple
 
 import pytz
@@ -52,6 +53,8 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).parent))
 from manifest import (
+    MAX_DOCUMENT_ATTEMPTS,
+    failed_attempts,
     load_manifest,
     save_manifest,
     mark_analysed,
@@ -75,6 +78,9 @@ DEADLINE_DATE_STR = "2018-09-23T00:00:00+02:00"
 
 # Longest time main() holds finished results before saving them to the manifest.
 SAVE_INTERVAL_SECONDS = 120
+
+# A file that failed before gets this many times the normal time limit.
+RETRY_TIMEOUT_FACTOR = 3
 
 # Path where main() writes the stale entry count after each run, so that the
 # calling workflow can check it without parsing stdout.
@@ -241,6 +247,15 @@ def _run_check_file_worker(
         queue.put((False, str(exc)))
 
 
+def _stop_process(proc: multiprocessing.Process) -> None:
+    """Terminate *proc*, killing it if it does not stop promptly."""
+    proc.terminate()
+    proc.join(3)
+    if proc.is_alive():
+        proc.kill()
+        proc.join()
+
+
 def _analyse_with_process_timeout(
     filename: str,
     site: str,
@@ -277,22 +292,27 @@ def _analyse_with_process_timeout(
         daemon=True,
     )
     proc.start()
-    proc.join(timeout)
 
+    # Read the result before joining: a child cannot exit until a result larger
+    # than the pipe buffer (about 64 KB) has been read.
+    deadline = time.monotonic() + timeout
+    outcome = None
+    while outcome is None:
+        running = proc.is_alive()
+        try:
+            outcome = queue.get(timeout=0.5)
+        except Empty as exc:
+            if not running:
+                raise RuntimeError(
+                    f"Analysis subprocess exited (code {proc.exitcode}) without producing a result"
+                ) from exc
+            if time.monotonic() >= deadline:
+                _stop_process(proc)
+                raise TimeoutError(f"Analysis exceeded {timeout}s per-file limit") from exc
+    proc.join(3)
     if proc.is_alive():
-        proc.terminate()
-        proc.join(3)
-        if proc.is_alive():
-            proc.kill()
-            proc.join()
-        raise TimeoutError(f"Analysis exceeded {timeout}s per-file limit")
-
-    try:
-        ok, payload = queue.get_nowait()
-    except Exception as exc:
-        raise RuntimeError(
-            f"Analysis subprocess exited (code {proc.exitcode}) without producing a result"
-        ) from exc
+        _stop_process(proc)
+    ok, payload = outcome
 
     if ok:
         return payload
@@ -423,7 +443,9 @@ def _count_images(pdf: Pdf) -> int:
     return total
 
 
-def _check_figures_alt_text(struct_elem, missing: list, _depth: int = 0) -> None:
+def _check_figures_alt_text(
+    struct_elem, missing: list, _depth: int = 0, _seen: Optional[set] = None
+) -> None:
     """Recursively walk the PDF structure tree and collect Figure elements missing /Alt.
 
     PDF/UA (ISO 14289-1) clause 7.3 / Matterhorn Protocol checkpoint 09-001
@@ -437,10 +459,17 @@ def _check_figures_alt_text(struct_elem, missing: list, _depth: int = 0) -> None
             description of a Figure element that is missing its /Alt attribute.
         _depth: Internal recursion guard — stops at 200 levels to prevent
             infinite loops on pathological or cyclic structure trees.
+        _seen: Object IDs already visited, so an element that is linked more
+            than once (or from its own descendants) is counted once.
     """
     if _depth > 200:
         return
+    _seen = set() if _seen is None else _seen
     try:
+        if struct_elem.is_indirect:
+            if struct_elem.objgen in _seen:
+                return
+            _seen.add(struct_elem.objgen)
         elem_type = str(struct_elem.get("/S", ""))
         if elem_type in ("/Figure", "Figure"):
             alt = struct_elem.get("/Alt")
@@ -456,9 +485,9 @@ def _check_figures_alt_text(struct_elem, missing: list, _depth: int = 0) -> None
         if isinstance(kids, pikepdf.Array):
             for kid in kids:
                 if isinstance(kid, pikepdf.Dictionary):
-                    _check_figures_alt_text(kid, missing, _depth + 1)
+                    _check_figures_alt_text(kid, missing, _depth + 1, _seen)
         elif isinstance(kids, pikepdf.Dictionary):
-            _check_figures_alt_text(kids, missing, _depth + 1)
+            _check_figures_alt_text(kids, missing, _depth + 1, _seen)
     except Exception:
         pass
 
@@ -889,14 +918,15 @@ def check_file(
         struct_tree = pdf.Root.get("/StructTreeRoot")
         if struct_tree is not None and result.get("TaggedTest") == "Pass":
             missing_alt: list = []
+            seen: set = set()
             kids = struct_tree.get("/K")
             if kids is not None:
                 if isinstance(kids, pikepdf.Array):
                     for kid in kids:
                         if isinstance(kid, pikepdf.Dictionary):
-                            _check_figures_alt_text(kid, missing_alt)
+                            _check_figures_alt_text(kid, missing_alt, _seen=seen)
                 elif isinstance(kids, pikepdf.Dictionary):
-                    _check_figures_alt_text(kids, missing_alt)
+                    _check_figures_alt_text(kids, missing_alt, _seen=seen)
             if missing_alt:
                 result["ImageAltTextTest"] = "Fail"
                 result["FiguresAltTextTest"] = "Fail"
@@ -1016,7 +1046,11 @@ def main(
     )["fingerprint"]
 
     entries = load_manifest(manifest_path)
-    pending = pending_entries(entries, crawler_version=crawler_version)
+    pending = [
+        entry
+        for entry in pending_entries(entries, crawler_version=crawler_version)
+        if failed_attempts(entry, crawler_version) < MAX_DOCUMENT_ATTEMPTS
+    ]
 
     if site_filter:
         pending = [e for e in pending if e.get("site") == site_filter]
@@ -1197,10 +1231,13 @@ def main(
             print(f"  Checking: {url}")
             print(f"    File: {local_path}  [{file_size_mb:.2f} MB]")
             t_start = time.monotonic()
+            file_timeout = per_file_timeout
+            if failed_attempts(entry, crawler_version):
+                file_timeout *= RETRY_TIMEOUT_FACTOR
 
             try:
                 report = _analyse_with_process_timeout(
-                    str(local_path), site, per_file_timeout, run_verapdf_check, crawler_version
+                    str(local_path), site, file_timeout, run_verapdf_check, crawler_version
                 )
 
                 # Classify the document type from URL, filename, and anchor text.

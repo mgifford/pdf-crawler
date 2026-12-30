@@ -309,40 +309,45 @@ def build_structure_item(
 def walk_structure_tree(
     node: Any,
     role_map: dict[str, str],
-    depth: int = 0,
-    parent_type: str | None = None,
-    ancestor_types: list[str] | None = None,
-    page_ref: str | None = None,
+    seen: set[tuple[int, int]] | None = None,
 ) -> list[StructureItem]:
+    """Return *node* and its descendants in document order.
+
+    Some PDFs link a structure element back to one of its own ancestors.  Each
+    indirect element is visited once, using a stack instead of recursion, so
+    neither loops nor very deep trees stop the analysis.
+    """
     results: list[StructureItem] = []
+    seen = set() if seen is None else seen
+    # Each entry: element, depth, parent type, ancestor types, inherited page.
+    stack: list[tuple[Any, int, str | None, list[str], str | None]] = [
+        (node, 0, None, [], None)
+    ]
 
-    item = build_structure_item(
-        node,
-        role_map,
-        depth,
-        parent_type=parent_type,
-        ancestor_types=ancestor_types,
-        page_ref=page_ref,
-    )
+    while stack:
+        current, depth, parent_type, ancestor_types, page_ref = stack.pop()
+        object_id = getattr(current, "objgen", (0, 0))
+        if object_id != (0, 0):
+            if object_id in seen:
+                continue
+            seen.add(object_id)
 
-    if item is None:
-        return results
+        item = build_structure_item(
+            current,
+            role_map,
+            depth,
+            parent_type=parent_type,
+            ancestor_types=ancestor_types,
+            page_ref=page_ref,
+        )
+        if item is None:
+            continue
+        results.append(item)
 
-    results.append(item)
-
-    next_ancestors = [*(ancestor_types or []), item.normalized_type or ""]
-    next_page_ref = item.page_ref
-
-    for child in iter_structure_elements(node):
-        results.extend(
-            walk_structure_tree(
-                child,
-                role_map,
-                depth + 1,
-                parent_type=item.normalized_type,
-                ancestor_types=next_ancestors,
-                page_ref=next_page_ref,
-            )
+        next_ancestors = [*ancestor_types, item.normalized_type or ""]
+        stack.extend(
+            (child, depth + 1, item.normalized_type, next_ancestors, item.page_ref)
+            for child in reversed(iter_structure_elements(current))
         )
 
     return results
@@ -355,6 +360,7 @@ def load_structure_items(pdf: pikepdf.Pdf) -> list[StructureItem]:
 
     role_map = extract_role_map(pdf)
     items: list[StructureItem] = []
+    seen: set[tuple[int, int]] = set()
 
     top_level = as_kids(obj_get(struct_tree_root, "/K"))
     for node in top_level:
@@ -364,6 +370,6 @@ def load_structure_items(pdf: pikepdf.Pdf) -> list[StructureItem]:
         except Exception:
             pass
 
-        items.extend(walk_structure_tree(node, role_map, depth=0))
+        items.extend(walk_structure_tree(node, role_map, seen))
 
     return items

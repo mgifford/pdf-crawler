@@ -1104,3 +1104,41 @@ def test_github_client_raises_after_bounded_transient_failures():
         client.request("GET", "/example")
     assert exc.value.status == 503
     assert slept == [1, 2]
+
+
+def _classify_errors(tmp_path, attempts, attempt, extra=()):
+    error = _error_engine("too slow", error_kind="timeout")
+    if attempts:
+        error["attempts"] = attempts
+    request = _request()
+    entries = [
+        _entry("https://example.test/slow.pdf", analyses={"original": error}), *extra
+    ]
+    snapshot = _snapshot(entries, request, tmp_path)
+    return lifecycle.classify_scan(
+        request, snapshot, entries, attempt=attempt, max_attempts=5, report_valid=True
+    )
+
+
+@pytest.mark.parametrize("attempts,attempt", [(1, 0), (1, 3), (None, 0)])
+def test_failed_pdf_is_retried_once(tmp_path, attempts, attempt):
+    decision = _classify_errors(tmp_path, attempts, attempt)
+    assert decision["should_dispatch"] is True
+    assert decision["counts"]["retryable_errors"] == 1
+
+
+@pytest.mark.parametrize("attempts,attempt", [(2, 1), (2, 0), (None, 1)])
+def test_pdf_that_failed_twice_does_not_restart_the_scan(tmp_path, attempts, attempt):
+    decision = _classify_errors(tmp_path, attempts, attempt)
+    assert decision["outcome"] == "incomplete"
+    assert decision["should_dispatch"] is False
+    assert decision["should_close"] is False
+    assert decision["counts"]["exhausted_errors"] == 1
+    assert "could not be checked" in decision["message"]
+    assert "not accessibility failures" in decision["message"]
+
+
+def test_failed_pdf_does_not_stop_the_remaining_work(tmp_path):
+    waiting = _entry("https://example.test/next.pdf", analyses={"original": _pending_engine()})
+    decision = _classify_errors(tmp_path, 2, 1, extra=[waiting])
+    assert decision["should_dispatch"] is True
