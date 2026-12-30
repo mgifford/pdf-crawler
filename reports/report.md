@@ -1,21 +1,21 @@
 # PDF Accessibility Scan Report
 
-Generated: 2026-12-30T10:24:27.731524+00:00
+Generated: 2026-12-30T20:15:06.346638+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
-| URLs crawled | 123 |
-| Total files tracked | 33751 |
-| Analysed | 7592 |
-| Pending analysis | 20521 |
-| Errors during analysis | 5638 |
+| URLs crawled | 767 |
+| Total files tracked | 33759 |
+| Analysed | 7573 |
+| Pending analysis | 20520 |
+| Errors during analysis | 5666 |
 | Accessible | 2210 |
-| Issues found | 5382 |
-| Totally inaccessible subset | 328 |
-| Broken / unreadable | 33 |
-| Exempt (pre-2018) | 1726 |
+| Issues found | 5363 |
+| Totally inaccessible subset | 331 |
+| Unreadable (included in errors) | 33 |
+| Exempt (pre-2018) | 1728 |
 
 ## Files per Site
 
@@ -81,7 +81,7 @@ Generated: 2026-12-30T10:24:27.731524+00:00
 | pa.gov | 736 |
 | pca.state.mn.us | 211 |
 | ppboces.org | 34 |
-| princegeorge.ca | 343 |
+| princegeorge.ca | 351 |
 | products.gci-ga.com | 137 |
 | projects.accesscomputing.uw.edu | 3 |
 | pstcc.edu | 11 |
@@ -1549,9 +1549,7 @@ Generated: 2026-12-30T10:24:27.731524+00:00
 | [cycle_ii_rate_review_grants_funding_opportunity_announcement.pdf](https://www.cms.gov/cciio/resources/funding-opportunities/downloads/cycle_ii_rate_review_grants_funding_opportunity_announcement.pdf) | cms.gov | 2011-08-22 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | — | — | — | — | — | — | — | — | ✅ Pass | 55 | — | — | — |
 | [detailed-explanation-non-coverage-instructions-eff-jan-2025.pdf](https://www.cms.gov/files/document/detailed-explanation-non-coverage-instructions-eff-jan-2025.pdf) | cms.gov | 2024-12-09 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | — | — |
 | [document-5-csr-reconciliation-attestation-form-a-benefit-year-2019-or-2018.pdf](https://www.cms.gov/cciio/resources/regulations-and-guidance/downloads/document-5-csr-reconciliation-attestation-form-a-benefit-year-2019-or-2018.pdf) | cms.gov | 2020-03-31 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | — | — |
-| [document-5-csr-reconciliation-attestation-form-a-benefit-year-2020-or-2019.pdf](https://www.cms.gov/cciio/resources/regulations-and-guidance/downloads/document-5-csr-reconciliation-attestation-form-a-benefit-year-2020-or-2019.pdf) | cms.gov | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
 | [document-6-csr-reconciliation-attestation-form-b-benefit-year-2019-or-2018.pdf](https://www.cms.gov/cciio/resources/regulations-and-guidance/downloads/document-6-csr-reconciliation-attestation-form-b-benefit-year-2019-or-2018.pdf) | cms.gov | 2020-04-01 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 3 | — | — | — |
-| [document-6-csr-reconciliation-attestation-form-b-benefit-year-2020-or-2019.pdf](https://www.cms.gov/cciio/resources/regulations-and-guidance/downloads/document-6-csr-reconciliation-attestation-form-b-benefit-year-2020-or-2019.pdf) | cms.gov | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
 | [early_innovator_grants.pdf](https://www.cms.gov/cciio/resources/funding-opportunities/downloads/early_innovator_grants.pdf) | cms.gov | 2011-01-14 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ✅ Pass | 41 | — | — | — |
 | [eaw-grant-fact-sheet.pdf](https://www.cms.gov/files/document/eaw-grant-fact-sheet.pdf) | cms.gov | 2024-09-20 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 3 | — | — | — |
 | [eaw-grant-pre-application-call-slides.pdf](https://www.cms.gov/files/document/eaw-grant-pre-application-call-slides.pdf) | cms.gov | 2024-07-03 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 16 | — | — | — |
@@ -2075,7 +2073,6 @@ Generated: 2026-12-30T10:24:27.731524+00:00
 | [cross-connections-brochures-industrial.pdf](https://www.calgary.ca/content/dam/www/uep/water/documents/water-documents/cross-connections-brochures-industrial.pdf) | calgary.ca | 2010-11-18 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ✅ Pass | 2 | — | — | — |
 | [cross-connections-brochures-residential.pdf](https://www.calgary.ca/content/dam/www/uep/water/documents/water-documents/cross-connections-brochures-residential.pdf) | calgary.ca | 2010-11-18 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ✅ Pass | 2 | — | — | — |
 | [cycling-strategy-engagement-process.pdf](https://www.calgary.ca/content/dam/www/transportation/tp/documents/transportation-solutions/cycling/cycling-strategy-engagement-process.pdf) | calgary.ca | 2011-03-29 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ✅ Pass | 1 | — | — | — |
-| [december-2009-offleash-dog-report-bylaw.pdf](https://www.calgary.ca/content/dam/www/programs-services/public-and-personal-safety/bylaws/bylaw-by-topics/public-behaviour-and-spaces/december-2009-offleash-dog-report-bylaw.pdf) | calgary.ca | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
 | [dp-extension.pdf](https://www.calgary.ca/content/dam/www/pda/pd/documents/carls/development-permit/dp-extension.pdf) | calgary.ca | 2017-08-24 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | — | — |
 | [dutch-elm-disease-trees.pdf](https://www.calgary.ca/content/dam/www/programs-services/parks-recreation/parks/common-pests/dutch-elm-disease-trees.pdf) | calgary.ca | 2014-04-08 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ✅ Pass | 2 | — | — | — |
 | [e1982-industrial-permit-application.pdf](https://www.calgary.ca/content/dam/www/uep/wrs/documents/wrs-documents/e1982-industrial-permit-application.pdf) | calgary.ca | 2025-09-19 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | — | — |
@@ -5132,8 +5129,6 @@ Generated: 2026-12-30T10:24:27.731524+00:00
 | [Mtn+BOCES+Nondiscrimination+and+Title+IX+Staff+Training+Slides+9-5-25.pptx.pdf](https://www.mtnboces.org/files/2dc5cbd84/Mtn+BOCES+Nondiscrimination+and+Title+IX+Staff+Training+Slides+9-5-25.pptx.pdf) | mtnboces.org | 2025-09-05 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 18 | — | 1888 | 38 |
 | [SWAP+TA+-+2023-24+English.pdf](https://www.mtnboces.org/files/033aad9f8/SWAP+TA+-+2023-24+English.pdf) | mtnboces.org | 2023-11-14 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | 663 | 5 |
 | [SWAP+TA+-+2023-24+Spanish.pdf](https://www.mtnboces.org/files/fa8b8cf01/SWAP+TA+-+2023-24+Spanish.pdf) | mtnboces.org | 2023-11-14 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | 811 | 5 |
-| [archived-0.pdf](https://www.mtnboces.org/files/c9a8a4e0-3704-470d-8288-be6df485c4e0/archived) | mtnboces.org | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
-| [archived.pdf](https://www.mtnboces.org/files/cfe934f1-6500-4c2b-9ab1-a82d30e9d15a/archived) | mtnboces.org | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
 | [05-ESY-Guidance-Document-012020.pdf](https://www.ppboces.org/DocumentCenter/View/2748/05-ESY-Guidance-Document-012020) | ppboces.org | 2020-01-14 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | 765 | 1 |
 | [07-Guidance-Document-IEP-Amendment-012020.pdf](https://www.ppboces.org/DocumentCenter/View/2750/07-Guidance-Document-IEP-Amendment-012020) | ppboces.org | 2016-02-29 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ✅ Pass | 3 | — | 144 | 1 |
 | [08-Guidance-Document-on-EL-Students-012020.pdf](https://www.ppboces.org/DocumentCenter/View/2751/08-Guidance-Document-on-EL-Students-012020) | ppboces.org | 2020-01-14 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 3 | — | 1158 | 4 |
@@ -5942,14 +5937,6 @@ Generated: 2026-12-30T10:24:27.731524+00:00
 | [W4_2021.pdf](https://www.middletowncityschools.com/media/user/resources/W4_2021.pdf) | middletowncityschools.com | 2020-12-31 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 4 | — | 3722 | 1 |
 | [_Middletown%20DPIA%20and%20Student%20Wellness%20and%20Success%20Plan%20FY%2024-FY%2026%20.pdf](https://www.middletowncityschools.com/media/user/resources/_Middletown%20DPIA%20and%20Student%20Wellness%20and%20Success%20Plan%20FY%2024-FY%2026%20.pdf) | middletowncityschools.com | — | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 447 | 0 |
 | [sBHC%20cheat%20sheet%20(1).pdf](https://www.middletowncityschools.com/media/user/resources/sBHC%20cheat%20sheet%20(1).pdf) | middletowncityschools.com | 2023-08-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 112 | 1 |
-| [2025%20CareerForce_Jobseeker%20brochure_ES-ACC.pdf](https://careerforce.mn.gov/sites/default/files/2025-06/2025%20CareerForce_Jobseeker%20brochure_ES-ACC.pdf) | careerforce.mn.gov | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
-| [CareerForce%20Job%20Seeker%20Brochure%202025-acc.pdf](https://careerforce.mn.gov/sites/default/files/2025-06/CareerForce%20Job%20Seeker%20Brochure%202025-acc.pdf) | careerforce.mn.gov | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
-| [CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025-acc.pdf](https://careerforce.mn.gov/sites/default/files/2025-06/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025-acc.pdf) | careerforce.mn.gov | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
-| [CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025_ES-ACC.pdf](https://careerforce.mn.gov/sites/default/files/2025-06/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025_ES-ACC.pdf) | careerforce.mn.gov | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
-| [GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person%20flyer%20with%20QR%20code-6-2025-ACC.pdf](https://careerforce.mn.gov/sites/default/files/2025-06/GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person%20flyer%20with%20QR%20code-6-2025-ACC.pdf) | careerforce.mn.gov | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
-| [SOM_R351_CareerForce%20Job%20Seeker%20Brochure%202025-acc_Somali.pdf](https://careerforce.mn.gov/sites/default/files/2025-07/SOM_R351_CareerForce%20Job%20Seeker%20Brochure%202025-acc_Somali.pdf) | careerforce.mn.gov | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
-| [SOM_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_Somali.pdf](https://careerforce.mn.gov/sites/default/files/2025-07/SOM_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_Somali.pdf) | careerforce.mn.gov | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
-| [SPA_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_SPANISH.pdf](https://careerforce.mn.gov/sites/default/files/2025-07/SPA_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_SPANISH.pdf) | careerforce.mn.gov | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
 | [11649_GlencoeReport_021920.pdf](http://www.dot.state.mn.us/d8/projects/hwy212hwy22glencoe/documents/11649_GlencoeReport_021920.pdf) | dot.state.mn.us | 2020-02-21 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 29 | — | 7643 | 37 |
 | [2110.pdf](https://www.dot.state.mn.us/materials/manuals/laboratory/2110.pdf) | dot.state.mn.us | 2020-06-22 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 234 | 0 |
 | [62003011_20230727_CTS_WG%20Agendav3.pdf](http://www.dot.state.mn.us/sustainability/documents/62003011_20230727_CTS_WG%20Agendav3.pdf) | dot.state.mn.us | 2023-07-28 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | 196 | 1 |
@@ -6011,45 +5998,32 @@ Generated: 2026-12-30T10:24:27.731524+00:00
 | [Recruitment-Guidelines-FAQs_2024.pdf](https://www.pstcc.edu/media/pstccedu/site-assets/pdfs/Recruitment-Guidelines-FAQs_2024.pdf) | pstcc.edu | 2025-03-10 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 3 | — | 1462 | 0 |
 | [Student-Awards-Program-Spring-2025.pdf](https://www.pstcc.edu/media/pstccedu/site-assets/pdfs/Student-Awards-Program-Spring-2025.pdf) | pstcc.edu | 2025-04-16 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 7 | — | 918 | 1 |
 | [TLC-LEARNING-CONFERENCE-2026.pdf](https://www.pstcc.edu/media/pstccedu/site-assets/pdfs/calendar/TLC-LEARNING-CONFERENCE-2026.pdf) | pstcc.edu | 2026-03-12 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 56 | — | 14831 | 44 |
-| [1-2025-Judge-Wallaces-Office-Office-Procedures.pdf](https://www.circuit19.org/wp-content/uploads/2025/06/1-2025-Judge-Wallaces-Office-Office-Procedures.pdf) | circuit19.org | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
 | [2015-06-Amended.pdf](https://www.circuit19.org/wp-content/uploads/2024/11/2015-06-Amended.pdf) | circuit19.org | 2018-10-08 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 8 | — | 2135 | 1 |
 | [2021-05.pdf](https://www.circuit19.org/wp-content/uploads/2024/11/2021-05.pdf) | circuit19.org | 2021-04-23 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 8 | — | 1961 | 1 |
 | [2023-03.pdf](https://www.circuit19.org/wp-content/uploads/2024/11/2023-03.pdf) | circuit19.org | 2023-07-17 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | 414 | 1 |
-| [2025-2026-CAC-New-Application.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/2025-2026-CAC-New-Application.pdf) | circuit19.org | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
-| [2025-2026-CAC-Renewal-Application.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/2025-2026-CAC-Renewal-Application.pdf) | circuit19.org | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
 | [2025-4-County-Weekend-FAPS-SWAPS.pdf](https://www.circuit19.org/wp-content/uploads/2025/06/2025-4-County-Weekend-FAPS-SWAPS.pdf) | circuit19.org | 2025-06-17 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 5 | — | 506 | 0 |
 | [2026-DR-Judicial-Practices-and-Procedures-1.pdf](https://www.circuit19.org/wp-content/uploads/2026/02/2026-DR-Judicial-Practices-and-Procedures-1.pdf) | circuit19.org | 2026-02-24 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 18 | — | 6479 | 0 |
 | [ADA-Compliant-language-for-Summons.pdf](https://www.circuit19.org/wp-content/uploads/2025/01/ADA-Compliant-language-for-Summons.pdf) | circuit19.org | 2024-12-31 | — | — | — | — | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 0 | 0 |
 | [COP-Form-Without-Attorney.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/COP-Form-Without-Attorney.pdf) | circuit19.org | 2023-05-19 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 3 | — | 1194 | 0 |
-| [CSHO-EXHIBIT-LIST-FORM.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/CSHO-EXHIBIT-LIST-FORM.pdf) | circuit19.org | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
-| [CSHO-EXHIBIT-POLICY.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/CSHO-EXHIBIT-POLICY.pdf) | circuit19.org | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
-| [Civil-Order-of-Referral-Magistrate-Lewis-2025.pdf](https://www.circuit19.org/wp-content/uploads/2025/08/Civil-Order-of-Referral-Magistrate-Lewis-2025.pdf) | circuit19.org | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
 | [Closing-a-Formal-Administration-Checklist-Discharge-RW.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/Closing-a-Formal-Administration-Checklist-Discharge-RW.pdf) | circuit19.org | 2025-01-06 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | 339 | 3 |
 | [Complaint-Form-Draft-v.2.1.pdf](https://www.circuit19.org/wp-content/uploads/2024/12/Complaint-Form-Draft-v.2.1.pdf) | circuit19.org | 2018-09-28 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 165 | 0 |
 | [Disposition-of-Personal-Property-Checklist-RW.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/Disposition-of-Personal-Property-Checklist-RW.pdf) | circuit19.org | 2025-01-06 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 225 | 1 |
 | [EXHIBIT-POLICY-REVISED-9-10-2024.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/EXHIBIT-POLICY-REVISED-9-10-2024.pdf) | circuit19.org | 2024-09-10 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | 466 | 0 |
 | [Exhibit-procedure.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/Exhibit-procedure.pdf) | circuit19.org | 2024-10-28 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | 507 | 0 |
-| [Grievance-Complaint-Form-2011.pdf](https://www.circuit19.org/wp-content/uploads/2025/03/Grievance-Complaint-Form-2011.pdf) | circuit19.org | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
-| [Grievance-Procedure-2011.pdf](https://www.circuit19.org/wp-content/uploads/2025/03/Grievance-Procedure-2011.pdf) | circuit19.org | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
 | [Guardianship-Annual-Audit-Checklist_0.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/Guardianship-Annual-Audit-Checklist_0.pdf) | circuit19.org | 2005-09-23 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ✅ Pass | 1 | — | 221 | 0 |
 | [Guardianship-Annual-Plan-Form_0.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/Guardianship-Annual-Plan-Form_0.pdf) | circuit19.org | 2016-03-22 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 13 | — | 1998 | 0 |
 | [Guardianship-Petition-for-Order-Authorizing-Payment-to-Attorney_0.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/Guardianship-Petition-for-Order-Authorizing-Payment-to-Attorney_0.pdf) | circuit19.org | 2014-04-04 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | 400 | 0 |
 | [Guardianship-Simplified-Accounting-Form_0.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/Guardianship-Simplified-Accounting-Form_0.pdf) | circuit19.org | 2014-04-04 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 3 | — | 474 | 0 |
 | [IDO-and-Instructions-Fillable-Form-12.996a-10.21.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/IDO-and-Instructions-Fillable-Form-12.996a-10.21.pdf) | circuit19.org | 2022-01-05 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 8 | — | 3018 | 0 |
 | [IWO-Fillable-Form-12.996-expires-08.31.2026.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/IWO-Fillable-Form-12.996-expires-08.31.2026.pdf) | circuit19.org | 2023-10-06 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 4 | — | 1552 | 0 |
-| [Judges-Printable-List-Updated-3-11-2026.pdf](https://www.circuit19.org/wp-content/uploads/2026/03/Judges-Printable-List-Updated-3-11-2026.pdf) | circuit19.org | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
 | [July-2026.pdf](https://www.circuit19.org/wp-content/uploads/2026/03/July-2026.pdf) | circuit19.org | 2026-03-12 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 269 | 0 |
 | [March-2026.pdf](https://www.circuit19.org/wp-content/uploads/2026/01/March-2026.pdf) | circuit19.org | 2026-01-26 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 240 | 0 |
 | [ORDER-DETERMINING-INCAPACITY_0.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/ORDER-DETERMINING-INCAPACITY_0.pdf) | circuit19.org | 2025-02-10 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 2 | — | 569 | 0 |
-| [ST.pdf](https://www.circuit19.org/wp-content/uploads/2026/01/ST.pdf) | circuit19.org | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
 | [State-Application.pdf](https://www.circuit19.org/wp-content/uploads/2024/12/State-Application.pdf) | circuit19.org | 2021-08-20 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 6 | — | 2791 | 0 |
-| [Title-II-ADA-REQUEST-FORM.pdf](https://www.circuit19.org/wp-content/uploads/2025/03/Title-II-ADA-REQUEST-FORM.pdf) | circuit19.org | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
 | [Verified-Checklist-for-Adoption-by-Stepparent-Fillable.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/Verified-Checklist-for-Adoption-by-Stepparent-Fillable.pdf) | circuit19.org | 2025-01-28 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 4 | — | 563 | 0 |
 | [Verified-Checklist-for-Paternity-Fillable_0.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/Verified-Checklist-for-Paternity-Fillable_0.pdf) | circuit19.org | 2025-02-14 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 3 | — | 498 | 0 |
 | [Verified-Checklist-for-Support-Unconnected-with-Dissolution-Fillable_1.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/Verified-Checklist-for-Support-Unconnected-with-Dissolution-Fillable_1.pdf) | circuit19.org | 2025-02-14 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 3 | — | 514 | 0 |
-| [Zoom-Behavior-1.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/Zoom-Behavior-1.pdf) | circuit19.org | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
 | [Zoom-Flyer-Judge-White-IRC-WP.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/Zoom-Flyer-Judge-White-IRC-WP.pdf) | circuit19.org | 2025-01-16 | — | — | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | — | — | — | — | — | — | — | — | ❌ Fail | 1 | — | 181 | 1 |
-| [Zoom-Link-2024-09-25.pdf](https://www.circuit19.org/wp-content/uploads/2025/04/Zoom-Link-2024-09-25.pdf) | circuit19.org | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | — | — | — |
 | [-0506vaccreimburs033006.pdf](https://www.cms.gov/medicare/prevention/immunizations/downloads/-0506vaccreimburs033006.pdf) | cms.gov | 2006-03-30 | 2006 | 312e | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 3 | — | 397 | 0 |
 | [-marx_redesign_and_modernization_handbook.pdf](https://www.cms.gov/research-statistics-data-and-systems/cms-information-technology/mapdhelpdesk/downloads/-marx_redesign_and_modernization_handbook.pdf) | cms.gov | 2011-04-13 | MARx RM Plan Handbook | CMS | MARx Sytem Requirement | Handbook, Redesign, Modernization | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | 71 | — | 17876 | 2 |
 | [-pdp_enrollmentguidance%20exhibits_sep082006.pdf](https://www.cms.gov/medicare/prescription-drug-coverage/prescriptiondrugcovcontra/downloads/-pdp_enrollmentguidance%20exhibits_sep082006.pdf) | cms.gov | 2006-09-12 | Medicare Managed Care Manual | CMS | Chapter 2 - Medicare + Choice Enrollment and Disenrollment | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 139 | — | 46873 | 181 |
@@ -6681,7 +6655,6 @@ Organisation | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ 
 | [access-to-and-disclosure-of-identifying-information-BDM406.pdf](https://www.govt.nz/assets/Documents/Family-and-whanau/access-to-and-disclosure-of-identifying-information-BDM406.pdf) | govt.nz | 2025-06-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 4 | 168.1 KB | 952 | 2 |
 | [application-for-new-zealand-citizenship-by-descent-and-passport-child.pdf](https://www.govt.nz/assets/Documents/Passports-citizenship-and-identity/application-for-new-zealand-citizenship-by-descent-and-passport-child.pdf) | govt.nz | 2026-03-31 | DRG001 Application for New Zealand citizenship by descent and passport (Child) | Department of Internal Affairs – Te Tari Taiwhenua | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | 21 | 472.2 KB | 5316 | 2 |
 | [breastfeeding-in-the-workplace-guide-for-employers.pdf](https://www.employment.govt.nz/assets/uploads/documents/pay-and-hours/breastfeeding-in-the-workplace-guide-for-employers.pdf) | govt.nz | 2016-06-17 | Breastfeeding in the workplace | Employment New Zealand | Ministry of Business, Innovation and Employment | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | NotApplicable | ✅ Pass | 8 | 370.4 KB | 3638 | 9 |
-| [10.1177_1090198120922942.pdf](https://pmc.ncbi.nlm.nih.gov/articles/PMC7301291/pdf/10.1177_1090198120922942.pdf) | lib.pstcc.edu *(ext: pmc.ncbi.nlm.nih.gov)* | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | 1.8 KB | — | — |
 | [184368.pdf](https://cdn.thomasnet.com/ccp/10076910/184368.pdf) | lib.pstcc.edu *(ext: cdn.thomasnet.com)* | 2014-04-02 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 3 | 752.0 KB | 680 | 5 |
 | [Analyzing_Primary_Sources.pdf](https://www.loc.gov/static/programs/teachers/getting-started-with-primary-sources/documents/Analyzing_Primary_Sources.pdf) | lib.pstcc.edu *(ext: loc.gov)* | 2012-11-14 | Teacher's Guide: Analyzing Primary Sources | Teacher Resources - Library of Congress | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | 1 | 48.6 KB | 360 | 1 |
 | [Getting-Started.pdf](https://storycorpsorg-staging.s3.amazonaws.com/uploads/Getting-Started.pdf) | lib.pstcc.edu *(ext: storycorpsorg-staging.s3.amazonaws.com)* | 2017-09-18 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | NotApplicable | NotApplicable | ✅ Pass | 1 | 687.2 KB | 379 | 3 |
@@ -6695,7 +6668,6 @@ Organisation | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ 
 | [W346-G.pdf](https://uthort.tennessee.edu/wp-content/uploads/sites/228/2023/11/W346-G.pdf) | lib.pstcc.edu *(ext: uthort.tennessee.edu)* | 2016-10-28 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | NotApplicable | ❌ Fail | ✅ Pass | 8 | 7.7 MB | 3996 | 5 |
 | [asme_codes_and_standards-examples_of_use_for_mechanical_engineering_students.pdf](https://www.asme.org/wwwasmeorg/media/resourcefiles/aboutasme/who%20we%20are/standards_and_certification/asme_codes_and_standards-examples_of_use_for_mechanical_engineering_students.pdf) | lib.pstcc.edu *(ext: asme.org)* | 2021-08-23 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | NotApplicable | ❌ Fail | ❌ Fail | 34 | 6.2 MB | 9849 | 38 |
 | [circ61.pdf](https://copyright.gov/circs/circ61.pdf) | lib.pstcc.edu *(ext: copyright.gov)* | 2021-02-25 | Circular 61 Copyright Registration of Computer Programs | United States Copyright Office | {'Copyright', 'copyright education', 'registration', 'computer programs'} | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 8 | 108.8 KB | 3276 | 0 |
-| [gbaa114.pdf](https://pmc.ncbi.nlm.nih.gov/articles/PMC7454923/pdf/gbaa114.pdf) | lib.pstcc.edu *(ext: pmc.ncbi.nlm.nih.gov)* | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | 1.8 KB | — | — |
 | [principles.pdf](https://www.ala.org/sites/default/files/acrl/content/publications/whitepapers/principles.pdf) | lib.pstcc.edu *(ext: ala.org)* | 2000-07-14 | principles | dmueller | principles | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 1 | 54.0 KB | 518 | 0 |
 | [10-185_HCBO_2025.pdf](https://www.va.gov/HEALTHBENEFITS/resources/publications/10-185_HCBO_2025.pdf) | va.gov | 2025-09-05 | 2025 Health Care Benefits Overview 1st Edition | Department of Veterans Affairs; Veterans Health Administration; Member Services | U.S. Department of Veterans Affairs; Veterans Affairs; Healthcare; health care; Veterans Benefits; Veterans Overview; VA; Healthcare Overview; Affordable Care Act; ACA; Financial assessment; veterans health; VA health; telehealth; VA copays; Veterans Administration; Veteran travel; veterans insurance; CHAMPVA; VA questions; apply for VA; VA benefits; home care; hospice | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 52 | 2.7 MB | 17095 | 12 |
 | [10-185_HCBO_2026.pdf](https://www.va.gov/HEALTHBENEFITS/resources/publications/10-185_HCBO_2026.pdf) | va.gov | 2026-05-15 | Health Care Benefits Overview Vol 1 2026 | Department of Veterans Affairs; Veterans Health Administration; Member Services | {'Affordable Care Act', 'VA copays', 'ACA', 'Financial assessment', 'CHAMPVA', 'U.S. Department of Veterans Affairs', 'Veterans Benefits', 'VA health', 'Veteran travel', 'Healthcare Overview', 'VA questions', 'Healthcare', 'VA benefits', 'veterans insurance', 'apply for VA', 'Veterans Overview', 'VA', 'veterans health', 'Veterans Administration', 'telehealth', 'Veterans Affairs', 'hospice', 'home care', 'health care'} | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 48 | 3.0 MB | 12873 | 22 |
@@ -6779,7 +6751,6 @@ Organisation | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ 
 | [Traveller-factsheet-English.pdf](https://www.travellerdeclaration.govt.nz/assets/pdfs/Traveller-factsheet-English.pdf) | govt.nz | 2023-07-11 | Traveller factsheet - English | {'New Zealand Traveller Declaration'} | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 2 | 258.6 KB | 643 | 0 |
 | [building-code-handbook-3rd-edition-amendment-13.pdf](https://www.building.govt.nz/assets/Uploads/building-code-compliance/handbooks/building-code-handbook/building-code-handbook-3rd-edition-amendment-13.pdf) | govt.nz | 2014-03-05 | Building Code Handbook | Third edition | Amendment 13 | {'Ministry of Business, Innovation and Employment'} | New Zealand Building Code | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 226 | 1.6 MB | 89904 | 0 |
 | [Noel-Ebook-Colmar-by-French-Moments.pdf](https://mon-grand-est.fr/wp-content/uploads/2020/12/Noel-Ebook-Colmar-by-French-Moments.pdf) | mon-grand-est.fr | 2020-12-18 | Noël Ebook Colmar | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 32 | 9.7 MB | 2207 | 53 |
-| [doc-73423665.pdf](https://www.visitmonaco.com) | mon-grand-est.fr *(ext: visitmonaco.com)* | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | 199.3 KB | — | — |
 | [40d69f4ec2f9651beb365b14040b4955.pdf](https://irishimmigration.ie/40d69f4ec2f9651beb365b14040b4955.pdf) | irishimmigration.ie | 2020-12-21 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 71 | 642.4 KB | 15412 | 2 |
 | [AAP-FAQs.pdf](https://irishimmigration.ie/AAP-FAQs.pdf) | irishimmigration.ie | 2022-02-22 | — | Sean S. Thompson | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ❌ Fail | 10 | 547.4 KB | 2630 | 10 |
 | [AWS-Entertainment-Training-Material.pdf](https://irishimmigration.ie/AWS-Entertainment-Training-Material.pdf) | irishimmigration.ie | 2023-10-23 | Department of Business Enterprise & Innovation | Deirdre Langton | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 51 | 1.5 MB | 2995 | 94 |
@@ -6911,7 +6882,6 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 | [1720_2006-A5-bijlage-II-TG-2021-gecom.pdf](https://depot03.archiefweb.eu/archives/archiefweb/20220908150428/http://www.rotterdam.nl/apps/rotterdam.nl/wonen-leven/leidingenbureau/1720_2006-A5-bijlage-II-TG-2021-gecom.pdf) | rotterdam.nl *(ext: depot03.archiefweb.eu)* | 2021-12-06 | Toolkit kabels & leidingen en bomen | gemeente Rotterdam | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | NotApplicable | ✅ Pass | ❌ Fail | 30 | 1.1 MB | 3498 | 25 |
 | [2153.pdf](https://www.rotterdam.nl/media/2153) | rotterdam.nl | 2023-04-06 | Verklaring van inwoning | Gemeente Rotterdam | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 2 | 86.9 KB | 213 | 0 |
 | [2242.pdf](https://www.rotterdam.nl/media/2242) | rotterdam.nl | 2024-07-17 | Studietoeslag | Gemeente Rotterdam | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 4 | 104.4 KB | 506 | 0 |
-| [23034_Raadsinformatiebrief-Isolatieaanpak_TOEG5968.pdf](https://www.duurzaam010.nl/content/uploads/2023/05/23034_Raadsinformatiebrief-Isolatieaanpak_TOEG5968.pdf) | rotterdam.nl *(ext: duurzaam010.nl)* | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | 293 B | — | — |
 | [2485.pdf](https://www.rotterdam.nl/media/2485) | rotterdam.nl | 2023-02-21 | Departure from the Netherlands | Municipality of Rotterdam | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | 3 | 106.2 KB | 341 | 0 |
 | [250526%20KAR%202025%20V7A.pdf](https://www.dcmr.nl/sites/default/files/2025-05/250526%20KAR%202025%20V7A.pdf) | rotterdam.nl *(ext: dcmr.nl)* | 2025-05-26 | Rapport | Koldo Verheij | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | Warn | ❌ Fail | 28 | 575.5 KB | 9325 | 6 |
 | [2817.pdf](https://www.rotterdam.nl/media/2817) | rotterdam.nl | 2024-01-30 | huisregels en toegankelijkheidsposter | — | {'Toegankelijkheid'} | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ❌ Fail | 1 | 182.0 KB | 165 | 0 |
@@ -7208,7 +7178,6 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 | [organic_dairying-frequently_asked_questions_december_2018.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2020-11/organic_dairying-frequently_asked_questions_december_2018.pdf) | librariesireland.ie | 2018-10-25 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | NotApplicable | NotApplicable | ❌ Fail | 6 | 1.9 MB | 2212 | 6 |
 | [press-reader-online-how-to-guide-for-libraries.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2020-03/press-reader-online-how-to-guide-for-libraries.pdf) | librariesireland.ie | 2020-03-31 | PowerPoint Presentation | Becky Stabik | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 186.0 KB | 144 | 8 |
 | [transparent-language-online-how-to-guide-for-libraries.pdf](https://www.librariesireland.ie/sites/default/files/media/file-uploads/2020-03/transparent-language-online-how-to-guide-for-libraries.pdf) | librariesireland.ie | 2016-06-15 | — | — | — | — | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 11 | 3.5 MB | 0 | 11 |
-| [2026-27_CWF_applicant_guidance.pdf](https://www.walthamforest.gov.uk/sites/default/files/2026-08/2026-27_CWF_applicant_guidance.pdf) | walthamforest.gov.uk | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | 1.9 KB | — | — |
 | [HealthandSafetyPolicy.pdf](https://thehub-beta.walthamforest.gov.uk/sites/default/files/2019-03/HealthandSafetyPolicy.pdf) | walthamforest.gov.uk | 2019-02-11 | 00206B403183190211151225 | — | — | — | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 18 | 6.1 MB | 0 | 18 |
 | [Summer_2023_Childcare_Sufficiency_Assessment_(CSA).pdf](https://thehub-beta.walthamforest.gov.uk/sites/default/files/2024-04/Summer_2023_Childcare_Sufficiency_Assessment_(CSA).pdf) | walthamforest.gov.uk | 2024-04-12 | — | Eve McLoughlin | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | Warn | ❌ Fail | 49 | 1.7 MB | 14896 | 17 |
 | [17694.pdf](https://www.fdlp.gov/file-download/download/public/17694) | lib.hoover.mcdaniel.edu *(ext: fdlp.gov)* | 2019-05-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 12 | 1.5 MB | 5518 | 12 |
@@ -7227,7 +7196,6 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 | [Quick_Tips_for_ASA_Style.pdf](https://www.asanet.org/wp-content/uploads/savvy/documents/teaching/pdfs/Quick_Tips_for_ASA_Style.pdf) | lib.hoover.mcdaniel.edu *(ext: asanet.org)* | 2013-04-11 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | Warn | NotApplicable | NotApplicable | ✅ Pass | 2 | 163.0 KB | 1006 | 1 |
 | [Signed%20Reading%20Fluency%20Rubric.pdf](http://www.idahotc.com/Portals/45/Signed%20Reading%20Fluency%20Rubric.pdf) | lib.hoover.mcdaniel.edu *(ext: idahotc.com)* | 2014-03-17 | Visual Fluency Screener for Signing Deaf Children | Susan Easterbrooks | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | NotApplicable | ✅ Pass | 4 | 425.2 KB | 436 | 2 |
 | [SnapshotontheHill.pdf](https://hoover.mcdaniel.edu/archives/SnapshotontheHill.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2022-08-15 | Printable Archive Postcards | Hoover Library | — | DAFJbiW_VSk,BACsqJEU75Q | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 2 | 5.8 MB | 0 | 2 |
-| [Tips%20on%20Improving%20Occupational%20Wellness.pdf](https://www.utoledo.edu/offices/rocketwellness/docs/Tips%20on%20Improving%20Occupational%20Wellness.pdf) | lib.hoover.mcdaniel.edu *(ext: utoledo.edu)* | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | 66.4 KB | — | — |
 | [Worksheet_Alternatives%20Literature%20Searching.pdf](https://www.nal.usda.gov/sites/default/files/page-files/Worksheet_Alternatives%20Literature%20Searching.pdf) | lib.hoover.mcdaniel.edu *(ext: nal.usda.gov)* | 2022-01-19 | Literature Search for Alternatives Worksheet | USDA. Animal Welfare Information Center (AWIC) | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 9 | 274.8 KB | 2022 | 0 |
 | [YB1893.pdf](https://hoover.mcdaniel.edu/archives/Yearbooks/YB1893.pdf) | lib.hoover.mcdaniel.edu *(ext: hoover.mcdaniel.edu)* | 2018-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 182 | 14.2 MB | 36859 | 182 |
 | [aahx-help-documentation.pdf](https://infoweb.newsbank.com/apps/news/sites/default/files/assets/aahx-help-documentation.pdf) | lib.hoover.mcdaniel.edu *(ext: infoweb.newsbank.com)* | 2024-05-06 | — | Jen Witkowski | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 44 | 4.2 MB | 6090 | 132 |
@@ -7463,6 +7431,7 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 | [1708.pdf](https://www.princegeorge.ca/media/1708) | princegeorge.ca | 2010-12-08 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ✅ Pass | 34 | 11.1 MB | 10830 | 84 |
 | [1709.pdf](https://www.princegeorge.ca/media/1709) | princegeorge.ca | 2006-12-18 | Microsoft Word - Ospika South Neighbourhood Plan - Final Draft - September  2006.doc | mboudreau | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 41 | 14.0 MB | 12345 | 19 |
 | [171.pdf](https://www.princegeorge.ca/media/171) | princegeorge.ca | 2021-05-04 | Microsoft Word - PGDOCS-#584801-v1-Purchase_Order_Terms_and_Conditions | rborgia | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 9 | 878.5 KB | 5859 | 45 |
+| [1710.pdf](https://www.princegeorge.ca/media/1710) | princegeorge.ca | 2007-09-05 | EXECUTIVE SUMMARY | JessicaR | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 86 | 1.7 MB | 30449 | 110 |
 | [1711.pdf](https://www.princegeorge.ca/media/1711) | princegeorge.ca | 2007-09-25 | — | — | — | — | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 12 | 9.7 MB | 0 | 12 |
 | [1712.pdf](https://www.princegeorge.ca/media/1712) | princegeorge.ca | 2007-09-25 | Microsoft Word - University Heights Environmental Overview Assessment May 15.doc | eobryan | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 159 | 14.0 MB | 29848 | 118 |
 | [1713.pdf](https://www.princegeorge.ca/media/1713) | princegeorge.ca | 2009-09-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 63 | 34.0 MB | 11336 | 63 |
@@ -7558,6 +7527,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 | [3597.pdf](https://www.princegeorge.ca/media/3597) | princegeorge.ca | 2024-05-24 | AM IAMP Template | Brittney Dawney | LGASA Sustainable AM initiative | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | 38 | 768.8 KB | 10479 | 45 |
 | [3604.pdf](https://www.princegeorge.ca/media/3604) | princegeorge.ca | 2024-05-28 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | 9 | 296.0 KB | 2879 | 1 |
 | [3673.pdf](https://www.princegeorge.ca/media/3673) | princegeorge.ca | 2024-06-19 | KMBT_C364e-20150220160005 | — | — | — | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 67 | 24.1 MB | 0 | 619 |
+| [3674.pdf](https://www.princegeorge.ca/media/3674) | princegeorge.ca | 2024-06-20 | Microsoft Word - Phase 1 Final May 09_test.doc | mm | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 308 | 27.9 MB | 101468 | 628 |
+| [3675.pdf](https://www.princegeorge.ca/media/3675) | princegeorge.ca | 2024-06-19 | — | — | — | — | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 91 | 12.6 MB | 0 | 91 |
 | [3676.pdf](https://www.princegeorge.ca/media/3676) | princegeorge.ca | 2024-06-19 | — | picketts | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | 19 | 682.7 KB | 6613 | 4 |
 | [3691.pdf](https://www.princegeorge.ca/media/3691) | princegeorge.ca | 2024-06-04 | eSCRIBE Minutes | Connelly, Maureen | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | ❌ Fail | ❌ Fail | 11 | 244.9 KB | 2991 | 1 |
 | [3844.pdf](https://www.princegeorge.ca/media/3844) | princegeorge.ca | 2024-09-06 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 1.0 MB | 197 | 1 |
@@ -7596,6 +7567,7 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 | [4829.pdf](https://www.princegeorge.ca/media/4829) | princegeorge.ca | 2025-11-07 | Enterprise Report | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 14 | 227.5 KB | 5188 | 32 |
 | [4871.pdf](https://www.princegeorge.ca/media/4871) | princegeorge.ca | 2025-12-04 | — | Cote, Steven | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | 5 | 266.1 KB | 1027 | 28 |
 | [5076.pdf](https://www.princegeorge.ca/media/5076) | princegeorge.ca | 2026-02-27 | eSCRIBE Minutes | Connelly, Maureen | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ❌ Fail | 12 | 221.9 KB | 3035 | 1 |
+| [5253.pdf](https://www.princegeorge.ca/media/5253) | princegeorge.ca | 2026-05-04 | PowerPoint Presentation | Upson, Sandra | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 109 | 7.6 MB | 6783 | 2510 |
 | [5254.pdf](https://www.princegeorge.ca/media/5254) | princegeorge.ca | 2026-05-04 | PowerPoint Presentation | Nelson, Ellisha | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ❌ Fail | 41 | 2.7 MB | 9823 | 650 |
 | [5255.pdf](https://www.princegeorge.ca/media/5255) | princegeorge.ca | 2026-05-04 | — | McConkey, Robyn | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 80 | 23.9 MB | 2536 | 82 |
 | [5259.pdf](https://www.princegeorge.ca/media/5259) | princegeorge.ca | 2026-02-02 | — | molly@wildfireplanning.com | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | Warn | ❌ Fail | 122 | 11.0 MB | 17310 | 196 |
@@ -7643,6 +7615,7 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 | [Financial%20Plan%20-%202021-2025.pdf](https://www.princegeorge.ca/sites/default/files/2022-06/Financial%20Plan%20-%202021-2025.pdf) | princegeorge.ca | 2021-08-27 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | ❌ Fail | ❌ Fail | 261 | 16.3 MB | 37982 | 172 |
 | [Financial%20Plan%20-%202022-2026.pdf](https://www.princegeorge.ca/sites/default/files/2022-06/Financial%20Plan%20-%202022-2026.pdf) | princegeorge.ca | 2022-01-07 | 2022-2026 Provisional Financial Plans.indd | jcave | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 263 | 16.3 MB | 52751 | 113 |
 | [Financial%20Plan%202024.pdf](https://www.princegeorge.ca/sites/default/files/2024-02/Financial%20Plan%202024.pdf) | princegeorge.ca | 2024-01-16 | 2024-2028 Provisional Financial Plans v1.indd | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 274 | 13.4 MB | 57665 | 254 |
+| [Individual%20Park%20Scorecards%202017.pdf](https://www.princegeorge.ca/sites/default/files/2026-05/Individual%20Park%20Scorecards%202017.pdf) | princegeorge.ca | 2026-05-04 | PowerPoint Presentation | Upson, Sandra | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 109 | 7.6 MB | 6783 | 2510 |
 | [LGCAP%202023_Survey%20Submission_Prince%20George.pdf](https://www.princegeorge.ca/sites/default/files/2025-01/LGCAP%202023_Survey%20Submission_Prince%20George.pdf) | princegeorge.ca | 2024-07-30 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 16 | 200.5 KB | 4598 | 1 |
 | [Lots_and_Parkades_Display.pdf](https://pgmapinfo.princegeorge.ca/maps/Lots_and_Parkades_Display.pdf) | princegeorge.ca | 2021-03-11 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 1.2 MB | 141 | 6 |
 | [Memorandum%20of%20Understanding%20on%20Communication%20and%20Cooperation%20-%20June%2021%2C%202024.pdf](https://www.princegeorge.ca/sites/default/files/2024-06/Memorandum%20of%20Understanding%20on%20Communication%20and%20Cooperation%20-%20June%2021%2C%202024.pdf) | princegeorge.ca | 2024-06-21 | Adobe Photoshop PDF | — | — | — | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 8.0 MB | 0 | 1 |
@@ -7678,6 +7651,7 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 | [Water%20Conservation%20Plan%202016.pdf](https://www.princegeorge.ca/sites/default/files/2022-06/Water%20Conservation%20Plan%202016.pdf) | princegeorge.ca | 2016-08-23 | — | Byrne, Andrea | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ❌ Fail | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | 41 | 747.1 KB | 15887 | 2 |
 | [Water%20Master%20Plan%202014%20-%20Water%20Service%20Network%20Plan%202014%20Full%20Document.pdf](https://www.princegeorge.ca/sites/default/files/2023-06/Water%20Master%20Plan%202014%20-%20Water%20Service%20Network%20Plan%202014%20Full%20Document.pdf) | princegeorge.ca | 2023-06-26 | Microsoft Word - D-17460.00 Final CL | vcamb0 | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 219 | 36.1 MB | — | 3713 |
 | [calls_to_action_english2.pdf](https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/indigenous-people/aboriginal-peoples-documents/calls_to_action_english2.pdf) | princegeorge.ca *(ext: www2.gov.bc.ca)* | 2015-05-29 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 20 | 298.6 KB | 6148 | 2 |
+| [data.pdf](https://gishub.princegeorge.ca/portal/sharing/rest/content/items/d9230da51e9f46cb9b59f651e4ff744c/data) | princegeorge.ca | 2026-12-27 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 3.8 MB | 1479 | 1 |
 | [dtn_trans_report.pdf](https://www.princegeorge.ca/sites/default/files/2023-01/dtn_trans_report.pdf) | princegeorge.ca | 2007-12-12 | Microsoft Word - PG Downtown Transportation Plan Draft FINAL REPORT_12_07.doc | vaser0 | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 283 | 7.7 MB | 62584 | 890 |
 | [posmp_fulldocument.pdf](https://www.princegeorge.ca/sites/default/files/2023-06/posmp_fulldocument.pdf) | princegeorge.ca | 2008-09-12 | untitled | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 114 | 12.6 MB | 38939 | 291 |
 | [rhf-bc-grants-program-press-release-final-remediated.pdf](https://www.rickhansen.com/sites/default/files/press-release/2023-03/rhf-bc-grants-program-press-release-final-remediated.pdf?fbclid=IwAR2_eOUYo_yQfoXggtxTWHvPZ-3BrEZy4M8usO7Djnt297f7Y_bEvNrS6J8) | princegeorge.ca *(ext: rickhansen.com)* | 2023-03-08 | Eight B.C. Municipalities Awarded with Funding to Advance Accessibility | — | Eight B.C. Municipalities Awarded with Funding to Advance Accessibility | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | ❌ Fail | 3 | 91.7 KB | 651 | 3 |
@@ -7706,11 +7680,18 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 | [PLAW-107publ347.pdf](https://www.govinfo.gov/content/pkg/PLAW-107publ347/pdf/PLAW-107publ347.pdf) | access-board.gov *(ext: govinfo.gov)* | 2026-01-04 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 72 | 304.2 KB | 31454 | 0 |
 | [USCODE-2015-title5-partI-chap5-subchapII-sec552a.pdf](https://www.govinfo.gov/content/pkg/USCODE-2015-title5/pdf/USCODE-2015-title5-partI-chap5-subchapII-sec552a.pdf) | access-board.gov *(ext: govinfo.gov)* | 2026-09-09 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 13 | 202.1 KB | 13688 | 0 |
 | [about-us-fact-sheet-2023.pdf](https://www.access-board.gov/files/about-us-fact-sheet-2023.pdf) | access-board.gov | 2023-09-06 | — | Phillip Johnson | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 2 | 315.6 KB | 540 | 2 |
-| [doc-c1238c92.pdf](https://www.monmouthhumanservices.org/) | access-board.gov *(ext: monmouthhumanservices.org)* | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | ❌ Fail | None | 77.4 KB | — | — |
 | [usab-aap-fy2025.pdf](https://www.access-board.gov/files/usab-aap-fy2025.pdf) | access-board.gov | 2026-04-22 | Affirmative Action Plan for the Recruitment, Hiring, Advancement, and Retention of Persons with Disabilities | EEOC Report Team - Redesigned by Nelson Rodriguez v1 | {None} | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | Warn | ❌ Fail | ❌ Fail | 16 | 75.5 KB | 5127 | 0 |
 | [usab-cbj-fy2027.pdf](https://www.access-board.gov/files/usab-cbj-fy2027.pdf) | access-board.gov | 2026-03-19 | FY 2027 - Budget Justification & Agency Performance Plan | Jeff Sargent | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | Warn | ❌ Fail | 55 | 495.9 KB | 21004 | 1 |
 | [usab-par-fy2026.pdf](https://www.access-board.gov/files/usab-par-fy2026.pdf) | access-board.gov | 2026-11-13 | — | Benjamin M. Sandy | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | Warn | ❌ Fail | 48 | 952.1 KB | 19897 | 15 |
 | [usab-pregnancy-childbirth-policy.pdf](https://www.access-board.gov/files/usab-pregnancy-childbirth-policy.pdf) | access-board.gov | 2026-11-13 | — | Earlene Sesker | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | 3 | 349.4 KB | 784 | 1 |
+| [2021%20Municipal%20Roadways%20Load%20Restrictions.pdf](https://www.princegeorge.ca/sites/default/files/2022-05/2021%20Municipal%20Roadways%20Load%20Restrictions.pdf) | princegeorge.ca | 2017-03-24 | V:\00_Transportation\Load Restrictions Map\E4890 Load Restriction Rev 2015 11 X 17 (1) | jlitzen | — | — | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | 1 | 853.1 KB | 0 | 0 |
+| [4209.pdf](https://www.princegeorge.ca/media/4209) | princegeorge.ca | 2025-02-25 | 3657e094db462a31d123af7d595515d1 | Kelly Tiffany | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 23 | 669.3 KB | 7413 | 34 |
+| [Application%20Checklist.pdf](https://www.princegeorge.ca/sites/default/files/2026-09/Application%20Checklist.pdf) | princegeorge.ca | 2026-09-23 | Microsoft Word - 26120 Firefighter Application Checklist | Young, Stefanie (HR) | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 43.6 KB | 288 | 1 |
+| [BC_Housing_-_Poster_1.pdf](https://hdp-ca-prod-app-pg-getinvolved-files.s3.ca-central-1.amazonaws.com/2817/1700/2764/BC_Housing_-_Poster_1.pdf) | princegeorge.ca *(ext: hdp-ca-prod-app-pg-getinvolved-files.s3.ca-central-1.amazonaws.com)* | 2024-05-24 | BC Housing - Poster 1 | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 644.3 KB | 344 | 1 |
+| [BL9607_9608_9609_9610_9611_Notice.pdf](https://www.princegeorge.ca/sites/default/files/2026-04/BL9607_9608_9609_9610_9611_Notice.pdf) | princegeorge.ca | 2026-04-24 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ✅ Pass | Warn | ✅ Pass | ✅ Pass | ❌ Fail | 2 | 144.5 KB | 1374 | 4 |
+| [IAFF%20Collective%20Agreement%202016-2019%20searchable.pdf](https://www.princegeorge.ca/sites/default/files/2023-01/IAFF%20Collective%20Agreement%202016-2019%20searchable.pdf) | princegeorge.ca | 2025-10-24 | SKM_C45825091908530 | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 68 | 3.3 MB | 21080 | 397 |
+| [Notice%20of%20Civil%20Claim%20-%20filed%20November%2014%202024.pdf](https://www.princegeorge.ca/sites/default/files/2024-11/Notice%20of%20Civil%20Claim%20-%20filed%20November%2014%202024.pdf) | princegeorge.ca | 2024-11-15 | SCopier Mai24111416360 | — | — | — | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 7 | 270.5 KB | 0 | 69 |
+| [Notice_-_2023_Budget_Public_Participation_2023-01-30.pdf](https://www.princegeorge.ca/sites/default/files/2023-01/Notice_-_2023_Budget_Public_Participation_2023-01-30.pdf) | princegeorge.ca | 2023-01-24 | Microsoft Word - PGDOCS-#656336-v1-Notice_-_2023_Budget_Public_Participation_2023-01-30 | csikobe | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 82.0 KB | 455 | 5 |
 
 ## Files with Errors or Notes
 
@@ -31021,14 +31002,14 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### document-5-csr-reconciliation-attestation-form-a-benefit-year-2020-or-2019.pdf
 
 - **URL**: https://www.cms.gov/cciio/resources/regulations-and-guidance/downloads/document-5-csr-reconciliation-attestation-form-a-benefit-year-2020-or-2019.pdf
-- **Status**: analysed
-- PdfError: crawled_files/cms.gov/document-5-csr-reconciliation-attestation-form-a-benefit-year-2020-or-2019.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/cms.gov/document-5-csr-reconciliation-attestation-form-a-benefit-year-2020-or-2019.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### document-6-csr-reconciliation-attestation-form-b-benefit-year-2020-or-2019.pdf
 
 - **URL**: https://www.cms.gov/cciio/resources/regulations-and-guidance/downloads/document-6-csr-reconciliation-attestation-form-b-benefit-year-2020-or-2019.pdf
-- **Status**: analysed
-- PdfError: crawled_files/cms.gov/document-6-csr-reconciliation-attestation-form-b-benefit-year-2020-or-2019.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/cms.gov/document-6-csr-reconciliation-attestation-form-b-benefit-year-2020-or-2019.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### early_innovator_grants.pdf
 
@@ -32737,8 +32718,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### december-2009-offleash-dog-report-bylaw.pdf
 
 - **URL**: https://www.calgary.ca/content/dam/www/programs-services/public-and-personal-safety/bylaws/bylaw-by-topics/public-behaviour-and-spaces/december-2009-offleash-dog-report-bylaw.pdf
-- **Status**: analysed
-- PdfError: crawled_files/calgary.ca/december-2009-offleash-dog-report-bylaw.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/calgary.ca/december-2009-offleash-dog-report-bylaw.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### dutch-elm-disease-trees.pdf
 
@@ -59293,14 +59274,14 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### archived-0.pdf
 
 - **URL**: https://www.mtnboces.org/files/c9a8a4e0-3704-470d-8288-be6df485c4e0/archived
-- **Status**: analysed
-- PdfError: crawled_files/mtnboces.org/archived-0.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/mtnboces.org/archived-0.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### archived.pdf
 
 - **URL**: https://www.mtnboces.org/files/cfe934f1-6500-4c2b-9ab1-a82d30e9d15a/archived
-- **Status**: analysed
-- PdfError: crawled_files/mtnboces.org/archived.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/mtnboces.org/archived.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### 05-ESY-Guidance-Document-012020.pdf
 
@@ -63241,50 +63222,50 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### 2025%20CareerForce_Jobseeker%20brochure_ES-ACC.pdf
 
 - **URL**: https://careerforce.mn.gov/sites/default/files/2025-06/2025%20CareerForce_Jobseeker%20brochure_ES-ACC.pdf
-- **Status**: analysed
-- PdfError: crawled_files/careerforce.mn.gov/2025%20CareerForce_Jobseeker%20brochure_ES-ACC.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/2025%20CareerForce_Jobseeker%20brochure_ES-ACC.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### CareerForce%20Job%20Seeker%20Brochure%202025-acc.pdf
 
 - **URL**: https://careerforce.mn.gov/sites/default/files/2025-06/CareerForce%20Job%20Seeker%20Brochure%202025-acc.pdf
-- **Status**: analysed
-- PdfError: crawled_files/careerforce.mn.gov/CareerForce%20Job%20Seeker%20Brochure%202025-acc.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/CareerForce%20Job%20Seeker%20Brochure%202025-acc.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025-acc.pdf
 
 - **URL**: https://careerforce.mn.gov/sites/default/files/2025-06/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025-acc.pdf
-- **Status**: analysed
-- PdfError: crawled_files/careerforce.mn.gov/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025-acc.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025-acc.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025_ES-ACC.pdf
 
 - **URL**: https://careerforce.mn.gov/sites/default/files/2025-06/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025_ES-ACC.pdf
-- **Status**: analysed
-- PdfError: crawled_files/careerforce.mn.gov/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025_ES-ACC.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025_ES-ACC.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person%20flyer%20with%20QR%20code-6-2025-ACC.pdf
 
 - **URL**: https://careerforce.mn.gov/sites/default/files/2025-06/GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person%20flyer%20with%20QR%20code-6-2025-ACC.pdf
-- **Status**: analysed
-- PdfError: crawled_files/careerforce.mn.gov/GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person%20flyer%20with%20QR%20code-6-2025-ACC.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person%20flyer%20with%20QR%20code-6-2025-ACC.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### SOM_R351_CareerForce%20Job%20Seeker%20Brochure%202025-acc_Somali.pdf
 
 - **URL**: https://careerforce.mn.gov/sites/default/files/2025-07/SOM_R351_CareerForce%20Job%20Seeker%20Brochure%202025-acc_Somali.pdf
-- **Status**: analysed
-- PdfError: crawled_files/careerforce.mn.gov/SOM_R351_CareerForce%20Job%20Seeker%20Brochure%202025-acc_Somali.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/SOM_R351_CareerForce%20Job%20Seeker%20Brochure%202025-acc_Somali.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### SOM_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_Somali.pdf
 
 - **URL**: https://careerforce.mn.gov/sites/default/files/2025-07/SOM_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_Somali.pdf
-- **Status**: analysed
-- PdfError: crawled_files/careerforce.mn.gov/SOM_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_Somali.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/SOM_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_Somali.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### SPA_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_SPANISH.pdf
 
 - **URL**: https://careerforce.mn.gov/sites/default/files/2025-07/SPA_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_SPANISH.pdf
-- **Status**: analysed
-- PdfError: crawled_files/careerforce.mn.gov/SPA_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_SPANISH.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/SPA_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_SPANISH.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### 2110.pdf
 
@@ -63547,8 +63528,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### 1-2025-Judge-Wallaces-Office-Office-Procedures.pdf
 
 - **URL**: https://www.circuit19.org/wp-content/uploads/2025/06/1-2025-Judge-Wallaces-Office-Office-Procedures.pdf
-- **Status**: analysed
-- PdfError: crawled_files/circuit19.org/1-2025-Judge-Wallaces-Office-Office-Procedures.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/circuit19.org/1-2025-Judge-Wallaces-Office-Office-Procedures.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### 2015-06-Amended.pdf
 
@@ -63571,14 +63552,14 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### 2025-2026-CAC-New-Application.pdf
 
 - **URL**: https://www.circuit19.org/wp-content/uploads/2025/04/2025-2026-CAC-New-Application.pdf
-- **Status**: analysed
-- PdfError: crawled_files/circuit19.org/2025-2026-CAC-New-Application.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/circuit19.org/2025-2026-CAC-New-Application.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### 2025-2026-CAC-Renewal-Application.pdf
 
 - **URL**: https://www.circuit19.org/wp-content/uploads/2025/04/2025-2026-CAC-Renewal-Application.pdf
-- **Status**: analysed
-- PdfError: crawled_files/circuit19.org/2025-2026-CAC-Renewal-Application.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/circuit19.org/2025-2026-CAC-Renewal-Application.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### 2025-4-County-Weekend-FAPS-SWAPS.pdf
 
@@ -63607,20 +63588,20 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### CSHO-EXHIBIT-LIST-FORM.pdf
 
 - **URL**: https://www.circuit19.org/wp-content/uploads/2025/04/CSHO-EXHIBIT-LIST-FORM.pdf
-- **Status**: analysed
-- PdfError: crawled_files/circuit19.org/CSHO-EXHIBIT-LIST-FORM.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/circuit19.org/CSHO-EXHIBIT-LIST-FORM.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### CSHO-EXHIBIT-POLICY.pdf
 
 - **URL**: https://www.circuit19.org/wp-content/uploads/2025/04/CSHO-EXHIBIT-POLICY.pdf
-- **Status**: analysed
-- PdfError: crawled_files/circuit19.org/CSHO-EXHIBIT-POLICY.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/circuit19.org/CSHO-EXHIBIT-POLICY.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### Civil-Order-of-Referral-Magistrate-Lewis-2025.pdf
 
 - **URL**: https://www.circuit19.org/wp-content/uploads/2025/08/Civil-Order-of-Referral-Magistrate-Lewis-2025.pdf
-- **Status**: analysed
-- PdfError: crawled_files/circuit19.org/Civil-Order-of-Referral-Magistrate-Lewis-2025.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/circuit19.org/Civil-Order-of-Referral-Magistrate-Lewis-2025.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### Closing-a-Formal-Administration-Checklist-Discharge-RW.pdf
 
@@ -63655,14 +63636,14 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### Grievance-Complaint-Form-2011.pdf
 
 - **URL**: https://www.circuit19.org/wp-content/uploads/2025/03/Grievance-Complaint-Form-2011.pdf
-- **Status**: analysed
-- PdfError: crawled_files/circuit19.org/Grievance-Complaint-Form-2011.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/circuit19.org/Grievance-Complaint-Form-2011.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### Grievance-Procedure-2011.pdf
 
 - **URL**: https://www.circuit19.org/wp-content/uploads/2025/03/Grievance-Procedure-2011.pdf
-- **Status**: analysed
-- PdfError: crawled_files/circuit19.org/Grievance-Procedure-2011.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/circuit19.org/Grievance-Procedure-2011.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### Guardianship-Annual-Audit-Checklist_0.pdf
 
@@ -63691,8 +63672,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### Judges-Printable-List-Updated-3-11-2026.pdf
 
 - **URL**: https://www.circuit19.org/wp-content/uploads/2026/03/Judges-Printable-List-Updated-3-11-2026.pdf
-- **Status**: analysed
-- PdfError: crawled_files/circuit19.org/Judges-Printable-List-Updated-3-11-2026.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/circuit19.org/Judges-Printable-List-Updated-3-11-2026.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### July-2026.pdf
 
@@ -63715,8 +63696,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### ST.pdf
 
 - **URL**: https://www.circuit19.org/wp-content/uploads/2026/01/ST.pdf
-- **Status**: analysed
-- PdfError: crawled_files/circuit19.org/ST.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/circuit19.org/ST.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### State-Application.pdf
 
@@ -63727,8 +63708,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### Title-II-ADA-REQUEST-FORM.pdf
 
 - **URL**: https://www.circuit19.org/wp-content/uploads/2025/03/Title-II-ADA-REQUEST-FORM.pdf
-- **Status**: analysed
-- PdfError: crawled_files/circuit19.org/Title-II-ADA-REQUEST-FORM.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/circuit19.org/Title-II-ADA-REQUEST-FORM.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### Verified-Checklist-for-Adoption-by-Stepparent-Fillable.pdf
 
@@ -63745,14 +63726,14 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### Zoom-Behavior-1.pdf
 
 - **URL**: https://www.circuit19.org/wp-content/uploads/2025/04/Zoom-Behavior-1.pdf
-- **Status**: analysed
-- PdfError: crawled_files/circuit19.org/Zoom-Behavior-1.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/circuit19.org/Zoom-Behavior-1.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### Zoom-Link-2024-09-25.pdf
 
 - **URL**: https://www.circuit19.org/wp-content/uploads/2025/04/Zoom-Link-2024-09-25.pdf
-- **Status**: analysed
-- PdfError: crawled_files/circuit19.org/Zoom-Link-2024-09-25.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/circuit19.org/Zoom-Link-2024-09-25.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### -0506vaccreimburs033006.pdf
 
@@ -66703,8 +66684,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### 10.1177_1090198120922942.pdf
 
 - **URL**: https://pmc.ncbi.nlm.nih.gov/articles/PMC7301291/pdf/10.1177_1090198120922942.pdf
-- **Status**: analysed
-- PdfError: crawled_files/lib.pstcc.edu/10.1177_1090198120922942.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/lib.pstcc.edu/10.1177_1090198120922942.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### 184368.pdf
 
@@ -66787,8 +66768,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### gbaa114.pdf
 
 - **URL**: https://pmc.ncbi.nlm.nih.gov/articles/PMC7454923/pdf/gbaa114.pdf
-- **Status**: analysed
-- PdfError: crawled_files/lib.pstcc.edu/gbaa114.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/lib.pstcc.edu/gbaa114.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### principles.pdf
 
@@ -67993,8 +67974,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### doc-73423665.pdf
 
 - **URL**: https://www.visitmonaco.com
-- **Status**: analysed
-- PdfError: crawled_files/mon-grand-est.fr/doc-73423665.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/mon-grand-est.fr/doc-73423665.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### 40d69f4ec2f9651beb365b14040b4955.pdf
 
@@ -68701,8 +68682,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### 23034_Raadsinformatiebrief-Isolatieaanpak_TOEG5968.pdf
 
 - **URL**: https://www.duurzaam010.nl/content/uploads/2023/05/23034_Raadsinformatiebrief-Isolatieaanpak_TOEG5968.pdf
-- **Status**: analysed
-- PdfError: crawled_files/rotterdam.nl/23034_Raadsinformatiebrief-Isolatieaanpak_TOEG5968.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/rotterdam.nl/23034_Raadsinformatiebrief-Isolatieaanpak_TOEG5968.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### 2485.pdf
 
@@ -71719,8 +71700,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### 2026-27_CWF_applicant_guidance.pdf
 
 - **URL**: https://www.walthamforest.gov.uk/sites/default/files/2026-08/2026-27_CWF_applicant_guidance.pdf
-- **Status**: analysed
-- PdfError: crawled_files/walthamforest.gov.uk/2026-27_CWF_applicant_guidance.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/walthamforest.gov.uk/2026-27_CWF_applicant_guidance.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### HealthandSafetyPolicy.pdf
 
@@ -71827,8 +71808,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### Tips%20on%20Improving%20Occupational%20Wellness.pdf
 
 - **URL**: https://www.utoledo.edu/offices/rocketwellness/docs/Tips%20on%20Improving%20Occupational%20Wellness.pdf
-- **Status**: analysed
-- PdfError: crawled_files/lib.hoover.mcdaniel.edu/Tips%20on%20Improving%20Occupational%20Wellness.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/lib.hoover.mcdaniel.edu/Tips%20on%20Improving%20Occupational%20Wellness.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### Worksheet_Alternatives%20Literature%20Searching.pdf
 
@@ -73237,8 +73218,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### 1710.pdf
 
 - **URL**: https://www.princegeorge.ca/media/1710
-- **Status**: error
-- Analysis exceeded 120s per-file limit
+- **Status**: analysed
+- title, tagged, lang, annotations-untagged, 
 
 ### 1711.pdf
 
@@ -73819,14 +73800,14 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### 3674.pdf
 
 - **URL**: https://www.princegeorge.ca/media/3674
-- **Status**: error
-- Analysis exceeded 120s per-file limit
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
 
 ### 3675.pdf
 
 - **URL**: https://www.princegeorge.ca/media/3675
-- **Status**: error
-- Analysis exceeded 120s per-file limit
+- **Status**: analysed
+- title, tagged, lang, 
 
 ### 3676.pdf
 
@@ -74059,8 +74040,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### 5253.pdf
 
 - **URL**: https://www.princegeorge.ca/media/5253
-- **Status**: error
-- Analysis exceeded 120s per-file limit
+- **Status**: analysed
+- title, lang, figures missing alt text (count=3271), headings-none, 
 
 ### 5254.pdf
 
@@ -74341,8 +74322,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### Individual%20Park%20Scorecards%202017.pdf
 
 - **URL**: https://www.princegeorge.ca/sites/default/files/2026-05/Individual%20Park%20Scorecards%202017.pdf
-- **Status**: error
-- Analysis exceeded 120s per-file limit
+- **Status**: analysed
+- title, lang, figures missing alt text (count=3271), headings-none, 
 
 ### LGCAP%202023_Survey%20Submission_Prince%20George.pdf
 
@@ -74554,6 +74535,12 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 - **Status**: analysed
 - title, tagged, lang, 
 
+### data.pdf
+
+- **URL**: https://gishub.princegeorge.ca/portal/sharing/rest/content/items/d9230da51e9f46cb9b59f651e4ff744c/data
+- **Status**: analysed
+- title, tagged, lang, 
+
 ### dtn_trans_report.pdf
 
 - **URL**: https://www.princegeorge.ca/sites/default/files/2023-01/dtn_trans_report.pdf
@@ -74713,8 +74700,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### doc-c1238c92.pdf
 
 - **URL**: https://www.monmouthhumanservices.org/
-- **Status**: analysed
-- PdfError: crawled_files/access-board.gov/doc-c1238c92.pdf: unable to find trailer dictionary while recovering damaged file
+- **Status**: error
+- Could not be checked: the file could not be read. It may be damaged, password protected or not a PDF. (PdfError: crawled_files/access-board.gov/doc-c1238c92.pdf: unable to find trailer dictionary while recovering damaged file)
 
 ### usab-aap-fy2025.pdf
 
@@ -74739,3 +74726,51 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 - **URL**: https://www.access-board.gov/files/usab-pregnancy-childbirth-policy.pdf
 - **Status**: analysed
 - title, forms-tagging-fail, 
+
+### 2021%20Municipal%20Roadways%20Load%20Restrictions.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2022-05/2021%20Municipal%20Roadways%20Load%20Restrictions.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### 4209.pdf
+
+- **URL**: https://www.princegeorge.ca/media/4209
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### Application%20Checklist.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-09/Application%20Checklist.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### BC_Housing_-_Poster_1.pdf
+
+- **URL**: https://hdp-ca-prod-app-pg-getinvolved-files.s3.ca-central-1.amazonaws.com/2817/1700/2764/BC_Housing_-_Poster_1.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### BL9607_9608_9609_9610_9611_Notice.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-04/BL9607_9608_9609_9610_9611_Notice.pdf
+- **Status**: analysed
+- title, headings-none, 
+
+### IAFF%20Collective%20Agreement%202016-2019%20searchable.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2023-01/IAFF%20Collective%20Agreement%202016-2019%20searchable.pdf
+- **Status**: analysed
+- title, tagged, lang, no bookmarks and more than 20 pages, 
+
+### Notice%20of%20Civil%20Claim%20-%20filed%20November%2014%202024.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2024-11/Notice%20of%20Civil%20Claim%20-%20filed%20November%2014%202024.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### Notice_-_2023_Budget_Public_Participation_2023-01-30.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2023-01/Notice_-_2023_Budget_Public_Participation_2023-01-30.pdf
+- **Status**: analysed
+- title, tagged, lang, 
