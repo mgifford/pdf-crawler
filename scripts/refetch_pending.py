@@ -6,6 +6,9 @@ refetch is sequential, respects robots.txt for the declared user agent, caps
 response size, uses a timeout and delay, verifies the original content hashes,
 and refuses to substitute changed bytes into an existing result.  New bytes
 are recorded as an explicit content observation for a fresh crawl instead.
+
+A file that robots.txt does not allow is recorded in the manifest as an error,
+because trying it again in the same scan would give the same answer.
 """
 
 # The filename safety check is intentionally explicit.
@@ -28,6 +31,7 @@ from urllib.request import Request, urlopen
 from urllib.robotparser import RobotFileParser
 
 try:
+    from manifest import ROBOTS_DISALLOWED, load_manifest, mark_error, save_manifest
     from scan_lifecycle import LifecycleError, site_for_url
     from scan_state import (
         LeaseConflict,
@@ -38,6 +42,12 @@ try:
         validate_state,
     )
 except ImportError:  # pragma: no cover - package imports
+    from scripts.manifest import (
+        ROBOTS_DISALLOWED,
+        load_manifest,
+        mark_error,
+        save_manifest,
+    )
     from scripts.scan_lifecycle import LifecycleError, site_for_url
     from scripts.scan_state import (
         LeaseConflict,
@@ -166,7 +176,7 @@ def _robots_allowed(
     if parser is None:
         return False, "robots_unavailable"
     try:
-        return bool(parser.can_fetch(USER_AGENT, url)), "robots_disallowed"
+        return bool(parser.can_fetch(USER_AGENT, url)), ROBOTS_DISALLOWED
     except Exception:  # noqa: BLE001
         return False, "robots_unavailable"
 
@@ -340,6 +350,33 @@ def refetch_missing_inputs(
     }
 
 
+def record_robots_blocks(
+    manifest_path: str | Path, state: Dict[str, Any], results: Sequence[Dict[str, Any]]
+) -> int:
+    """Mark files blocked by robots.txt as errors, and return how many there are."""
+    blocked = [r["url"] for r in results if r.get("reason") == ROBOTS_DISALLOWED]
+    if not blocked:
+        return 0
+    entries = load_manifest(manifest_path)
+    site = state["scope"]["site"]
+    # mark_error() updates the entries in place.
+    site_entries = [entry for entry in entries if entry.get("site") == site]
+    for url in blocked:
+        mark_error(
+            site_entries,
+            url,
+            [
+                "Could not be checked: the robots.txt file for this address does "
+                "not allow the crawler to download it."
+            ],
+            crawler_version=state["profile"]["engine"],
+            error_kind=ROBOTS_DISALLOWED,
+            profile_fingerprint=state["profile"]["fingerprint"],
+        )
+    save_manifest(entries, manifest_path)
+    return len(blocked)
+
+
 def _write_report(path: Optional[str], payload: Dict[str, Any]) -> None:
     if not path:
         return
@@ -364,6 +401,9 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--state-dir", default="reports/scan-state")
     parser.add_argument("--scan-id", required=True)
     parser.add_argument("--crawled-dir", default="crawled_files")
+    parser.add_argument(
+        "--manifest", default=None, help="Record files blocked by robots.txt here"
+    )
     parser.add_argument("--limit", type=int, default=None)
     parser.add_argument("--timeout", type=int, default=DEFAULT_TIMEOUT_SECONDS)
     parser.add_argument("--delay-seconds", type=float, default=DEFAULT_DELAY_SECONDS)
@@ -402,6 +442,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 now=args.now,
             )
             save_state(state, args.state_dir)
+        if args.manifest:
+            blocked = record_robots_blocks(args.manifest, state, summary["results"])
+            print(f"Blocked by robots.txt, not retried: {blocked}")
         summary["state_revision"] = state["revision"]
         _write_report(args.report, summary)
         _github_outputs(

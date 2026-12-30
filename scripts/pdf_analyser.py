@@ -54,8 +54,10 @@ import sys
 sys.path.insert(0, str(Path(__file__).parent))
 from manifest import (
     MAX_DOCUMENT_ATTEMPTS,
+    ROBOTS_DISALLOWED,
     UNREADABLE_FILE,
     failed_attempts,
+    get_engine_analysis,
     load_manifest,
     save_manifest,
     mark_analysed,
@@ -1138,6 +1140,11 @@ def main(
 
             # A file waiting for deletion has been used, so treat it as gone.
             if local_path in analysed_files or not local_path.exists():
+                analysis = get_engine_analysis(entry, crawler_version)
+                if analysis.get("error_kind") == ROBOTS_DISALLOWED:
+                    print(f"  SKIP (blocked by robots.txt): {url}")
+                    skipped_count += 1
+                    continue
                 crawled_dt = _parse_crawled_at(crawled_at)
                 age_str = ""
                 if crawled_dt:
@@ -1361,7 +1368,7 @@ def main(
         f"Unreadable: {broken_count}, "
         f"Errors: {error_count}, "
         f"File not found: {file_not_found_count} (stale: {stale_count}), "
-        f"Skipped (non-PDF or too large): {skipped_count}."
+        f"Skipped (non-PDF, too large or blocked): {skipped_count}."
     )
     if file_not_found_count > 0:
         entry_word = "entry" if file_not_found_count == 1 else "entries"

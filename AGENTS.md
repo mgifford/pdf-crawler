@@ -190,7 +190,8 @@ patterns in `tests/`.
   global result/cache inventory, not the queue of record.
 - **Recovery paths:** Missing pending PDFs are refetched only from the frozen
   work list with robots.txt, timeout/size/delay controls, and content-hash
-  verification. Compatible results are reused across URLs/sites only when
+  verification. A PDF that robots.txt does not allow becomes a
+  `robots_disallowed` error and is not retried in that scan. Compatible results are reused across URLs/sites only when
   hash and engine/veraPDF/rules profile fingerprints match. The scheduled
   `6 - Dispatch Actionable Scans` workflow is a manual-dry-run-by-default
   fallback to completion-triggered continuation.

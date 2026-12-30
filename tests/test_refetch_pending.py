@@ -335,3 +335,98 @@ def test_refetch_cli_records_explicit_content_observation_and_revision(tmp_path)
     ).hexdigest()
     assert "revision=" in github_output.read_text(encoding="utf-8")
     assert updated["revision"] == report["state_revision"]
+
+
+def test_robots_block_is_recorded_once_and_does_not_restart_the_scan(
+    tmp_path, monkeypatch
+):
+    """A blocked PDF is reported as not checked, while other files are restored."""
+    import analysis_handoff
+    import manifest
+    import pdf_analyser
+
+    blocked, allowed = "https://blocked.test/a.pdf", "https://example.test/b.pdf"
+    contents = {blocked: b"%PDF-1.4 first fixture", allowed: b"%PDF-1.4 second fixture"}
+    entries = []
+    for url, data in contents.items():
+        path = tmp_path / url.rsplit("/", 1)[-1]
+        path.write_bytes(data)
+        entries.append(manifest.build_entry(url, path, SITE))
+    # The same address found by another site's scan must not change.
+    entries.insert(0, {**entries[0], "site": "other.test", "analyses": {}})
+    manifest_path = tmp_path / "manifest.yaml"
+    manifest.save_manifest(entries, manifest_path)
+
+    request = _request()
+    work = lifecycle.build_work_snapshot(request, entries)
+    state = scan_state.create_scan_state(request, work)
+    leased = scan_state.acquire_lease(state, "worker-1", 0)
+    state_dir = tmp_path / "state"
+    scan_state.save_state(leased, state_dir)
+    web = FakeWeb({
+        **_robots_map(),
+        "https://blocked.test/robots.txt": ROBOTS_DENY,
+        blocked: contents[blocked],
+        allowed: contents[allowed],
+    })
+    monkeypatch.setattr(refetch_pending, "urlopen", web)
+    crawled = tmp_path / "crawled"
+    assert refetch_pending.main([
+        "--state-dir", str(state_dir), "--scan-id", state["scan_id"],
+        "--crawled-dir", str(crawled), "--manifest", str(manifest_path),
+        "--worker-run-id", "worker-1", "--attempt", "0", "--delay-seconds", "0",
+    ]) == 0
+    assert blocked not in web.requested
+    assert (crawled / SITE / "b.pdf").is_file()
+
+    # The analyser leaves the block in place and checks the restored file.
+    monkeypatch.setattr(
+        pdf_analyser, "_analyse_with_process_timeout", lambda *a: {"Accessible": True}
+    )
+    monkeypatch.chdir(tmp_path)
+    pdf_analyser.main(str(manifest_path), str(crawled), site_filter=SITE)
+    saved = manifest.load_manifest(manifest_path)
+    assert saved[0]["analyses"] == {}
+    record = saved[1]["analyses"]["original"]
+    assert (record["status"], record["error_kind"]) == ("error", "robots_disallowed")
+    assert record["attempts"] == 1
+    assert "robots.txt" in record["errors"][0]
+
+    # The block reaches the publishing job through the handoff.
+    for name, value in (("request.json", request), ("work.json", work)):
+        (tmp_path / name).write_text(json.dumps(value), encoding="utf-8")
+    assert analysis_handoff.main([
+        "export", "--manifest", str(manifest_path), "--request", str(tmp_path / "request.json"),
+        "--work", str(tmp_path / "work.json"), "--crawled-dir", str(crawled),
+        "--handoff-dir", str(tmp_path / "handoff"),
+    ]) == 0
+    merged = lifecycle.merge_engine_results(
+        entries, manifest.load_manifest(tmp_path / "handoff" / "manifest.yaml"), work, request
+    )
+    decision = lifecycle.classify_scan(
+        request, work, merged, attempt=0, report_valid=True, crawled_dir=crawled
+    )
+    assert (decision["outcome"], decision["reason"]) == ("incomplete", "terminal_exclusions")
+    assert decision["should_dispatch"] is False
+    assert "robots.txt" in decision["message"]
+
+    synced = scan_state.sync_progress(leased, merged, worker_run_id="worker-1", attempt=0)
+    assert synced["work"]["counts"]["excluded"] == 1
+    # A later scan checks robots.txt again, because the entry is still unfinished.
+    later = lifecycle.build_work_snapshot(_request(crawl_run_id="1002"), merged)
+    assert [item["url"] for item in later["items"]] == [blocked]
+
+
+def test_unavailable_robots_file_is_still_retried(tmp_path):
+    state = _state(tmp_path)
+
+    def unavailable(request, timeout=30):
+        raise HTTPError(request.full_url, 503, "Unavailable", {}, None)
+
+    summary = refetch_pending.refetch_missing_inputs(
+        state, tmp_path / "crawled", delay_seconds=0, opener=unavailable
+    )
+    assert summary["results"][0]["reason"] == "robots_unavailable"
+    missing = tmp_path / "missing.yaml"
+    assert refetch_pending.record_robots_blocks(missing, state, summary["results"]) == 0
+    assert not missing.exists()

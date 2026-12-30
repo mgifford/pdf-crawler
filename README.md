@@ -198,7 +198,8 @@ the issue keeps the `scan-partial` label and stays open.  It becomes
 matching report has been published successfully.
 
 Non-PDF files, files over the analysis size limit, files that cannot be read
-(damaged, password protected or not really PDFs), and records whose content
+(damaged, password protected or not really PDFs), missing files that robots.txt
+does not allow the crawler to download again, and records whose content
 changed after the frozen work inventory was captured are recorded as terminal
 exclusions with a machine-readable error kind.  They are not presented as
 accessibility failures and are not retried automatically; review them manually
@@ -257,7 +258,8 @@ URLs from the frozen inventory.  It is sequential, bounded by the batch limit,
 checks robots.txt, enforces timeout and 200 MB size limits, rejects HTML error
 pages, and verifies the original content hashes.  Changed bytes are recorded as
 an explicit content observation and are not substituted into an old result; a
-fresh crawl is needed.
+fresh crawl is needed.  A PDF that robots.txt does not allow is recorded as not
+checked and is not tried again in that scan.
 
 Compatible results can be reused across URLs/sites when the content hash and
 the checker profile match.  The profile fingerprint covers engine (original /
@@ -601,7 +603,7 @@ to have been applied to this repository:
 | GitHub Copilot (GPT-4-class) | GitHub / OpenAI | Code suggestions, CI workflow improvements, PR support |
 | GPT-4-class models via Copilot Chat | GitHub / OpenAI | Content drafting, structural editing, documentation |
 | Claude (Anthropic) | Anthropic via GitHub Copilot Coding Agent | Automated issue resolution and code changes via the GitHub Copilot coding agent |
-| Claude Code | Anthropic | Diagnosing and fixing report bugs, and separating crawling and PDF analysis from publishing in the workflows, keeping publication retries from undoing other scans, reducing the time each scan needs, removing the unused scan queue workflow, letting scans that finish together all publish, adding home page metadata and icons, fixing false timeouts and repeated retries, replacing the monthly accessibility scan with a pull request check, and reporting unreadable files as not checked, with tests, reviewed in pull requests |
+| Claude Code | Anthropic | Diagnosing and fixing report bugs, and separating crawling and PDF analysis from publishing in the workflows, keeping publication retries from undoing other scans, reducing the time each scan needs, removing the unused scan queue workflow, letting scans that finish together all publish, adding home page metadata and icons, fixing false timeouts and repeated retries, replacing the monthly accessibility scan with a pull request check, reporting unreadable files as not checked, and not retrying files blocked by robots.txt, with tests, reviewed in pull requests |
 | DeepSeek Harness (deepseek-flash) | DeepSeek | Phase 0–3 lifecycle, recovery, reporting, tests and documentation |
 | OpenAI Codex (GPT-6 and GPT-6.1 Sol) | OpenAI | Investigating, fixing and testing dispatch after a worker lease expires |
 

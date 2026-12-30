@@ -474,6 +474,7 @@ jobs:
             --state-dir reports/scan-state \
             --scan-id "${{ steps.meta.outputs.scan_id }}" \
             --crawled-dir crawled_files \
+            --manifest reports/manifest.yaml \
             --limit "$LIMIT" \
             --timeout 30 \
             --delay-seconds 1 \

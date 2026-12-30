@@ -35,6 +35,9 @@ MAX_DOCUMENT_ATTEMPTS = 2
 # Error kind for a file that cannot be read as a PDF, so was not checked.
 UNREADABLE_FILE = "unreadable_file"
 
+# Error kind for a file that robots.txt does not allow the crawler to download.
+ROBOTS_DISALLOWED = "robots_disallowed"
+
 
 # The manifest is tens of megabytes, so use libyaml when PyYAML was built with it.
 _SafeLoader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)

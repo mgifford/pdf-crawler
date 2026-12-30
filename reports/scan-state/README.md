@@ -54,6 +54,8 @@ and `content_changed_at`; it never silently applies an old result to new bytes.
   request-delay, and 200 MB response caps, rejects HTML error pages, and
   verifies the original SHA-256/MD5. Changed bytes become explicit content
   observations and a fresh crawl is required instead of substituting them.
+  With `--manifest`, PDFs that robots.txt does not allow become
+  `robots_disallowed` errors, which exclude them from further attempts.
 - `python scripts/reuse_cache.py ...` reuses a result across URLs/sites only
   when content hash and the complete checker profile match. New analysis
   records include `profile_fingerprint`; legacy records without one are not

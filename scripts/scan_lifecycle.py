@@ -38,6 +38,7 @@ from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
 try:  # Works both when executed from scripts/ and when imported by tests.
     from manifest import (
         MAX_DOCUMENT_ATTEMPTS,
+        ROBOTS_DISALLOWED,
         UNREADABLE_FILE,
         get_engine_analysis,
         load_manifest,
@@ -53,6 +54,7 @@ try:  # Works both when executed from scripts/ and when imported by tests.
 except ImportError:  # pragma: no cover - exercised only by package imports
     from scripts.manifest import (
         MAX_DOCUMENT_ATTEMPTS,
+        ROBOTS_DISALLOWED,
         UNREADABLE_FILE,
         get_engine_analysis,
         load_manifest,
@@ -95,7 +97,13 @@ OUTCOME_LABELS: Dict[str, str] = {
 }
 
 TERMINAL_ERROR_KINDS = frozenset(
-    {"unsupported_file_type", "oversized_file", "content_changed", UNREADABLE_FILE}
+    {
+        "unsupported_file_type",
+        "oversized_file",
+        "content_changed",
+        UNREADABLE_FILE,
+        ROBOTS_DISALLOWED,
+    }
 )
 
 LABEL_DEFINITIONS: Dict[str, Dict[str, str]] = {
@@ -1050,7 +1058,8 @@ def classify_scan(
         if counts["terminal_exclusions"]:
             message += (
                 f" Another {counts['terminal_exclusions']} record(s) are excluded "
-                "(unsupported, oversized or unreadable files, or changed content)."
+                "(unsupported, oversized or unreadable files, files blocked "
+                "by robots.txt, or changed content)."
             )
         return _decision(
             request,
@@ -1071,7 +1080,7 @@ def classify_scan(
             message=(
                 f"{counts['terminal_exclusions']} record(s) are excluded from "
                 "automated analysis (unsupported file type, over the size "
-                "limit, could not be read, or content changed since the frozen inventory). They "
+                "limit, could not be read, blocked by robots.txt, or content changed since the frozen inventory). They "
                 "are not accessibility failures and will not be retried "
                 "automatically. Review them manually or start a fresh request."
             ),
@@ -1128,8 +1137,8 @@ def classify_scan(
         if counts["terminal_exclusions"]:
             message += (
                 f" {counts['terminal_exclusions']} record(s) are terminal "
-                "exclusions (unsupported, oversized or unreadable files, or "
-                "changed content)."
+                "exclusions (unsupported, oversized or unreadable files, files "
+                "blocked by robots.txt, or changed content)."
             )
         message += " Submit a fresh scan request when ready."
         return _decision(
