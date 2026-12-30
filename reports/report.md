@@ -1,6 +1,6 @@
 # PDF Accessibility Scan Report
 
-Generated: 2026-12-30T20:15:06.346638+00:00
+Generated: 2026-12-30T20:30:42.073706+00:00
 
 ## Summary
 
@@ -8,11 +8,11 @@ Generated: 2026-12-30T20:15:06.346638+00:00
 |--------|-------|
 | URLs crawled | 767 |
 | Total files tracked | 33759 |
-| Analysed | 7573 |
+| Analysed | 7574 |
 | Pending analysis | 20520 |
-| Errors during analysis | 5666 |
+| Errors during analysis | 5665 |
 | Accessible | 2210 |
-| Issues found | 5363 |
+| Issues found | 5364 |
 | Totally inaccessible subset | 331 |
 | Unreadable (included in errors) | 33 |
 | Exempt (pre-2018) | 1728 |
@@ -7454,6 +7454,7 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 | [192.pdf](https://www.princegeorge.ca/media/192) | princegeorge.ca | 2020-01-17 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 8 | 5.0 MB | 920 | 7 |
 | [193.pdf](https://www.princegeorge.ca/media/193) | princegeorge.ca | 2021-03-15 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | 76 | 1.2 MB | 13904 | 81 |
 | [199.pdf](https://www.princegeorge.ca/media/199) | princegeorge.ca | 2021-03-23 | — | — | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 6 | 1.6 MB | 1061 | 7 |
+| [2015_Sanitary_Sewer_Services_Master_Plan%20Consolidated.pdf](https://www.princegeorge.ca/sites/default/files/2023-06/2015_Sanitary_Sewer_Services_Master_Plan%20Consolidated.pdf) | princegeorge.ca | 2023-06-23 | Sanitary Sewer Master Plan | AECOM, Taylor Briggs; Taylor | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 329 | 58.0 MB | 63352 | 922 |
 | [2020-2025%20Economic%20Development%20Strategy%20Full.pdf](https://www.princegeorge.ca/sites/default/files/2022-06/2020-2025%20Economic%20Development%20Strategy%20Full.pdf) | princegeorge.ca | 2021-03-15 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | 76 | 1.2 MB | 13904 | 81 |
 | [2022%20Election%20-%20Determination%20of%20Official%20Election%20Results.pdf](https://www.princegeorge.ca/sites/default/files/2023-01/2022%20Election%20-%20Determination%20of%20Official%20Election%20Results.pdf) | princegeorge.ca | 2022-11-02 | SKM_C360i22101909420 | kmbstech | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 1 | 279.5 KB | 963 | 5 |
 | [2022-2024%20Strategic%20Plan.pdf](https://www.princegeorge.ca/sites/default/files/2022-06/2022-2024%20Strategic%20Plan.pdf) | princegeorge.ca | 2022-01-18 | — | — | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 12 | 7.7 MB | 918 | 40 |
@@ -73356,8 +73357,8 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 ### 2015_Sanitary_Sewer_Services_Master_Plan%20Consolidated.pdf
 
 - **URL**: https://www.princegeorge.ca/sites/default/files/2023-06/2015_Sanitary_Sewer_Services_Master_Plan%20Consolidated.pdf
-- **Status**: error
-- Analysis exceeded 120s per-file limit
+- **Status**: analysed
+- title, tagged, annotations-untagged, 
 
 ### 2020-2025%20Economic%20Development%20Strategy%20Full.pdf
 
@@ -74101,7 +74102,7 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 
 - **URL**: https://www.princegeorge.ca/media/5323
 - **Status**: error
-- Analysis exceeded 120s per-file limit
+- Analysis exceeded 360s per-file limit
 
 ### 5934.pdf
 
