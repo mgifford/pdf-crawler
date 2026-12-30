@@ -1124,6 +1124,15 @@ def test_check_file_no_verapdf_key_without_flag(tmp_path):
     assert "veraPDF" not in result
 
 
+def _write_blank_pdf(path):
+    """Write a PDF that opens, so main() stores its report."""
+    import pikepdf
+
+    pdf = pikepdf.new()
+    pdf.add_blank_page()
+    pdf.save(path)
+
+
 def test_main_verapdf_flag_off_by_default(tmp_path):
     """main() without run_verapdf must not add 'veraPDF' key to the manifest."""
     from manifest import save_manifest, load_manifest, build_entry
@@ -1131,7 +1140,7 @@ def test_main_verapdf_flag_off_by_default(tmp_path):
 
     p = tmp_path / "a.com" / "doc.pdf"
     p.parent.mkdir(parents=True)
-    p.write_bytes(b"%PDF-1.4 fake")
+    _write_blank_pdf(p)
 
     manifest_path = tmp_path / "manifest.yaml"
     save_manifest([build_entry("https://a.com/doc.pdf", p, "a.com")], manifest_path)
@@ -1175,7 +1184,7 @@ def test_main_verapdf_flag_stores_result(tmp_path, monkeypatch):
 
     p = tmp_path / "a.com" / "doc.pdf"
     p.parent.mkdir(parents=True)
-    p.write_bytes(b"%PDF-1.4 fake")
+    _write_blank_pdf(p)
 
     manifest_path = tmp_path / "manifest.yaml"
     save_manifest([build_entry("https://a.com/doc.pdf", p, "a.com")], manifest_path)
@@ -1207,7 +1216,7 @@ def test_main_verapdf_prints_status(tmp_path, monkeypatch, capsys):
 
     p = tmp_path / "a.com" / "x.pdf"
     p.parent.mkdir(parents=True)
-    p.write_bytes(b"%PDF-1.4 fake")
+    _write_blank_pdf(p)
 
     manifest_path = tmp_path / "manifest.yaml"
     save_manifest([build_entry("https://a.com/x.pdf", p, "a.com")], manifest_path)
@@ -1809,7 +1818,7 @@ def test_main_verapdf_prints_error_in_result(tmp_path, monkeypatch, capsys):
 
     p = tmp_path / "a.com" / "broken.pdf"
     p.parent.mkdir(parents=True)
-    p.write_bytes(b"%PDF-1.4 fake")
+    _write_blank_pdf(p)
 
     manifest_path = tmp_path / "manifest.yaml"
     save_manifest([build_entry("https://a.com/broken.pdf", p, "a.com")], manifest_path)
@@ -2340,7 +2349,7 @@ def test_main_verapdf_compliant_prints_pass(tmp_path, monkeypatch, capsys):
 
     p = tmp_path / "a.com" / "compliant.pdf"
     p.parent.mkdir(parents=True)
-    p.write_bytes(b"%PDF-1.4 fake")
+    _write_blank_pdf(p)
 
     manifest_path = tmp_path / "manifest.yaml"
     save_manifest([build_entry("https://a.com/compliant.pdf", p, "a.com")], manifest_path)
@@ -2367,7 +2376,7 @@ def test_main_verapdf_not_available_prints_message(tmp_path, monkeypatch, capsys
 
     p = tmp_path / "a.com" / "nopath.pdf"
     p.parent.mkdir(parents=True)
-    p.write_bytes(b"%PDF-1.4 fake")
+    _write_blank_pdf(p)
 
     manifest_path = tmp_path / "manifest.yaml"
     save_manifest([build_entry("https://a.com/nopath.pdf", p, "a.com")], manifest_path)
@@ -4149,3 +4158,29 @@ def test_structure_items_keep_document_order():
     items = load_structure_items(pdf)
     assert [i.type for i in items] == ["Sect", "H1", "Span", "P", "H2"]
     assert items[2].ancestor_types == ["Sect", "H1"]
+
+
+@pytest.mark.parametrize("password", [None, "secret"])
+def test_unreadable_file_is_not_an_accessibility_result(tmp_path, password):
+    import pikepdf
+    from manifest import load_manifest, save_manifest
+
+    path = tmp_path / "a.com" / "page.pdf"
+    path.parent.mkdir()
+    if password:
+        pdf = pikepdf.new()
+        pdf.add_blank_page()
+        pdf.save(path, encryption=pikepdf.Encryption(user=password, owner=password))
+    else:
+        path.write_bytes(b"<html>Not really a PDF</html>")
+    manifest_path = tmp_path / "manifest.yaml"
+    save_manifest([build_entry("https://a.com/page.pdf", path, "a.com")], manifest_path)
+    analyser_main(manifest_path=str(manifest_path), crawled_dir=str(tmp_path))
+
+    entry = load_manifest(manifest_path)[0]
+    record = entry["analyses"]["original"]
+    assert (entry["status"], record["status"]) == ("error", "error")
+    assert record["error_kind"] == "unreadable_file"
+    assert record["report"] is None
+    assert "Could not be checked" in record["errors"][0]
+    assert not path.exists()

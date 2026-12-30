@@ -1162,3 +1162,21 @@ def test_failed_pdf_does_not_stop_the_remaining_work(tmp_path):
     waiting = _entry("https://example.test/next.pdf", analyses={"original": _pending_engine()})
     decision = _classify_errors(tmp_path, 2, 1, extra=[waiting])
     assert decision["should_dispatch"] is True
+
+
+def test_unreadable_file_is_excluded_and_not_retried(tmp_path):
+    entries = [
+        _entry("https://example.test/good.pdf", analyses={"original": _analysed_engine()}),
+        _entry("https://example.test/bad.pdf", analyses={
+            "original": _error_engine("damaged", error_kind="unreadable_file")
+        }),
+    ]
+    request = _request()
+    snapshot = _work_snapshot([entry["url"] for entry in entries], request, tmp_path)
+    decision = lifecycle.classify_scan(
+        request, snapshot, entries, attempt=0, max_attempts=5, report_valid=True
+    )
+    assert (decision["outcome"], decision["reason"]) == ("incomplete", "terminal_exclusions")
+    assert decision["should_dispatch"] is False
+    assert decision["counts"]["completed"] == 1
+    assert "could not be read" in decision["message"]

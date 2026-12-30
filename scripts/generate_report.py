@@ -27,7 +27,12 @@ from typing import Any, Dict, List, Optional
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 sys.path.insert(0, str(Path(__file__).parent))
-from manifest import get_engine_analysis, load_manifest, save_manifest
+from manifest import (
+    UNREADABLE_FILE,
+    get_engine_analysis,
+    load_manifest,
+    save_manifest,
+)
 from report_coverage import build_scan_coverage
 from report_integrity import write_report_integrity
 from structured_report import build_json_report
@@ -67,6 +72,7 @@ def _entry_for_engine(entry: Dict[str, Any], engine: str) -> Dict[str, Any]:
         "errors": errors or [],
         "engine": engine,
         "engine_status": status,
+        "error_kind": engine_data.get("error_kind"),
     }
 
 
@@ -322,8 +328,8 @@ def _summary_stats(entries: List[Dict[str, Any]]) -> Dict[str, Any]:
     )
     broken = sum(
         1
-        for e in analysed
-        if e.get("report") and e["report"].get("BrokenFile") is True
+        for e in errored
+        if e.get("error_kind") == UNREADABLE_FILE
     )
     exempt = sum(
         1
@@ -379,7 +385,7 @@ def _md_summary(stats: Dict[str, Any]) -> str:
         f"| Accessible | {stats['accessible']} |",
         f"| Issues found | {stats['issues_found']} |",
         f"| Totally inaccessible subset | {stats['totally_inaccessible']} |",
-        f"| Broken / unreadable | {stats['broken']} |",
+        f"| Unreadable (included in errors) | {stats['broken']} |",
         f"| Exempt (pre-2018) | {stats['exempt']} |",
         "",
     ]
@@ -586,7 +592,7 @@ def generate_csv(
                 "description": r.get("Description", ""),
                 "accessible": r.get("Accessible", ""),
                 "totally_inaccessible": r.get("TotallyInaccessible", ""),
-                "broken": r.get("BrokenFile", ""),
+                "broken": e.get("error_kind") == UNREADABLE_FILE or r.get("BrokenFile", ""),
                 "tagged": r.get("TaggedTest", ""),
                 "empty_text": r.get("EmptyTextTest", ""),
                 "protected": r.get("ProtectedTest", ""),
@@ -1741,7 +1747,7 @@ _HTML_TEMPLATE = """\
           keywords: r.Keywords || '',
           accessible: r.Accessible == null ? '' : r.Accessible,
           totally_inaccessible: r.TotallyInaccessible == null ? '' : r.TotallyInaccessible,
-          broken: r.BrokenFile == null ? '' : r.BrokenFile,
+          broken: file.error_kind === 'unreadable_file' ? true : (r.BrokenFile == null ? '' : r.BrokenFile),
           title: r.TitleTest || '',
           language: r.LanguageTest || '',
           bookmarks: r.BookmarksTest || '',

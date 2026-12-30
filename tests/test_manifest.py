@@ -572,3 +572,33 @@ def test_failed_attempts_are_counted_and_reset_by_a_new_scan(tmp_pdf):
     assert manifest_module.failed_attempts(entries[0]) == 0
     mark_error(entries, url, ["failed"])
     assert manifest_module.failed_attempts(entries[0]) == 1
+
+
+def test_unreadable_files_saved_as_analysed_are_corrected_on_load(tmp_path):
+    def entry(name, broken):
+        report = {"BrokenFile": broken, "Accessible": None if broken else False}
+        result = {"status": "analysed", "report": report, "errors": ["detail"]}
+        return {
+            "url": f"https://example.com/{name}.pdf", "site": "example.com", **result,
+            "analyses": {"original": dict(result), "bloom": {"status": "pending"}},
+        }
+
+    path = tmp_path / "manifest.yaml"
+    save_manifest([entry("damaged", True), entry("normal", False)], path)
+    damaged, normal = load_manifest(path)
+    record = damaged["analyses"]["original"]
+    assert (damaged["status"], damaged["report"]) == ("error", None)
+    assert (record["status"], record["report"]) == ("error", None)
+    assert record["error_kind"] == "unreadable_file"
+    assert "detail" in record["errors"][0]
+    assert damaged["analyses"]["bloom"] == {"status": "pending"}
+    assert normal == entry("normal", False)
+
+    save_manifest([damaged, normal], path)
+    assert load_manifest(path) == [damaged, normal]
+
+    legacy = entry("legacy", True)
+    del legacy["analyses"]
+    save_manifest([legacy], path)
+    record = load_manifest(path)[0]["analyses"]["original"]
+    assert (record["status"], record["error_kind"]) == ("error", "unreadable_file")

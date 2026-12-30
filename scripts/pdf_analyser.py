@@ -54,12 +54,14 @@ import sys
 sys.path.insert(0, str(Path(__file__).parent))
 from manifest import (
     MAX_DOCUMENT_ATTEMPTS,
+    UNREADABLE_FILE,
     failed_attempts,
     load_manifest,
     save_manifest,
     mark_analysed,
     mark_error,
     pending_entries,
+    unreadable_errors,
 )
 from scan_state import profile_for_analysis
 from pdf_checks.structure import load_structure_items
@@ -1239,6 +1241,21 @@ def main(
                 report = _analyse_with_process_timeout(
                     str(local_path), site, file_timeout, run_verapdf_check, crawler_version
                 )
+                if report.get("BrokenFile"):
+                    # The checks could not finish, so this is not an accessibility result.
+                    entries = mark_error(
+                        entries,
+                        url,
+                        unreadable_errors(report.get("_log", "")),
+                        crawler_version=crawler_version,
+                        error_kind=UNREADABLE_FILE,
+                        profile_fingerprint=profile_fingerprint,
+                    )
+                    print("    → could not be checked: unreadable file")
+                    broken_count += 1
+                    files_analysed_count += 1
+                    checkpoint(local_path)
+                    continue
 
                 # Classify the document type from URL, filename, and anchor text.
                 # This mirrors the approach of Code for America's asap_pdf project
@@ -1296,10 +1313,7 @@ def main(
                     print(f"    {vp_str}")
                 print(f"    Elapsed: {elapsed:.1f}s")
 
-                if report.get("BrokenFile"):
-                    status = "broken file"
-                    broken_count += 1
-                elif report.get("Accessible"):
+                if report.get("Accessible"):
                     status = "accessible"
                     accessible_count += 1
                 else:
@@ -1344,7 +1358,7 @@ def main(
         f"Analysis pass finished. "
         f"Accessible: {accessible_count}, "
         f"Issues found: {issues_count}, "
-        f"Broken: {broken_count}, "
+        f"Unreadable: {broken_count}, "
         f"Errors: {error_count}, "
         f"File not found: {file_not_found_count} (stale: {stale_count}), "
         f"Skipped (non-PDF or too large): {skipped_count}."
