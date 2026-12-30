@@ -200,6 +200,7 @@ def test_analyse_refetches_missing_inputs_before_analysis():
     assert "scripts/refetch_pending.py" in refetch["run"]
     assert "steps.state_lease.outputs.revision" in refetch["run"]
     assert "--report scan-meta/refetch_report.json" in refetch["run"]
+    assert "--manifest reports/manifest.yaml" in refetch["run"]
     assert "--limit \"$LIMIT\"" in refetch["run"]
     names = [step.get("name") for step in _workflow()["jobs"]["analyse"]["steps"]]
     assert names.index("Validate frozen scan work list") < names.index("Refetch missing pending inputs")

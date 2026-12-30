@@ -293,8 +293,8 @@ def _error_class(analysis: Dict[str, Any]) -> str:
         return "unsupported_file_type"
     if kind == "oversized_file":
         return "oversized_file"
-    if kind == "unreadable_file":
-        return "unreadable_file"
+    if kind in {"unreadable_file", "robots_disallowed"}:
+        return kind
     if kind == "timeout":
         return "timeout"
     text = " ".join(str(error) for error in (analysis.get("errors") or [])).lower()

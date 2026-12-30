@@ -88,3 +88,13 @@ def test_malformed_records_are_refused(crawl, name, value, capsys):
     (crawl / "crawled_files" / SITE / name).write_text(json.dumps(value), encoding="utf-8")
     assert _run("check", crawl) == 2
     assert name in capsys.readouterr().err
+
+
+def test_links_left_out_by_robots_txt_reach_the_publishing_job(crawl, capsys):
+    listed = crawl / "crawled_files" / SITE / "_robots_blocked.json"
+    listed.write_text(json.dumps([f"https://{SITE}/private/"]), encoding="utf-8")
+    assert _run("export", crawl) == 0
+    assert _run("check", crawl) == 0
+    listed.write_text(json.dumps(["javascript:alert(1)"]), encoding="utf-8")
+    assert _run("check", crawl) == 2
+    assert "_robots_blocked.json" in capsys.readouterr().err

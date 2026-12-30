@@ -617,6 +617,48 @@ def test_completed_scan_mentions_blocked_pages(tmp_path):
     assert "blocked 3 page(s)" in decision["message"]
 
 
+def _record_robots_blocks(tmp_path: Path, urls: List[str]) -> None:
+    site_dir = tmp_path / "crawled" / SITE
+    site_dir.mkdir(parents=True, exist_ok=True)
+    (site_dir / "_robots_blocked.json").write_text(json.dumps(urls), encoding="utf-8")
+
+
+def test_site_that_disallows_the_crawler_fails_with_the_reason(tmp_path):
+    request = _request()
+    _record_robots_blocks(tmp_path, ["https://example.test/"])
+    for spot in ({"seed_status": 403, "robots_blocked": True}, {"seed_status": 200}):
+        snapshot = _snapshot([], request, tmp_path, pages_crawled=0, spot_check=spot)
+        decision = lifecycle.classify_scan(request, snapshot, [])
+        assert decision["outcome"] == "failed"
+        assert decision["should_dispatch"] is False
+        assert "robots.txt does not allow the crawler" in decision["message"]
+
+
+def test_disallowed_pdfs_prevent_a_zero_pdf_completion(tmp_path):
+    request = _request()
+    _record_robots_blocks(tmp_path, ["https://example.test/A.PDF?v=1"])
+    snapshot = _snapshot([], request, tmp_path, pages_crawled=3)
+    decision = lifecycle.classify_scan(request, snapshot, [])
+    assert decision["outcome"] == "failed"
+    assert decision["reason"] == "discovery_robots_disallowed"
+    assert "found 1 PDF(s)" in decision["message"]
+
+
+@pytest.mark.parametrize("urls", [[], ["https://example.test/a.pdf"]])
+def test_completed_scan_mentions_links_robots_txt_left_out(tmp_path, urls):
+    """A disallowed page, such as site search, does not stop a scan completing."""
+    request = _request()
+    _record_robots_blocks(tmp_path, ["https://example.test/search"])
+    snapshot = _work_snapshot(urls, request, tmp_path)
+    entries = [
+        _entry(url, analyses={request["crawler_version"]: _analysed_engine()})
+        for url in urls
+    ]
+    decision = lifecycle.classify_scan(request, snapshot, entries)
+    assert decision["outcome"] == "complete"
+    assert "robots.txt does not allow 1 link(s)" in decision["message"]
+
+
 def test_zero_discovery_without_page_metadata_is_not_completion(tmp_path):
     request = _request()
     snapshot = _snapshot([], request, tmp_path, pages_crawled=None)

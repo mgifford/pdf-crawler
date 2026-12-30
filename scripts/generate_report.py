@@ -755,7 +755,7 @@ def generate_issue_comment(
 
                 if robots_blocked:
                     blocked_agents = ", ".join(f"`{a}`" for a in robots_disallows)
-                    lines.append(f"> - 🔴 **robots.txt**: crawl disallowed for {blocked_agents} — the site's robots.txt explicitly blocks automated crawlers.")
+                    lines.append(f"> - 🔴 **robots.txt**: crawl disallowed for {blocked_agents} — the site's robots.txt does not allow this crawler, so its pages were not opened.")
                 else:
                     lines.append("> - 🟢 **robots.txt**: no crawler block detected.")
 

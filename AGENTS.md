@@ -46,6 +46,7 @@ pdf-crawler/
 │   ├── report.md                 # Regenerated on each run
 │   └── report.json               # Regenerated on each run
 ├── scripts/
+│   ├── robots.py                 # Shared robots.txt rules for every download
 │   ├── pdf_spider.py             # Scrapy spider – downloads PDF files
 │   ├── crawl.py                  # Crawl wrapper + manifest update
 │   ├── manifest.py               # YAML manifest management (MD5 dedup)
@@ -140,6 +141,11 @@ patterns in `tests/`.
 - **Crawl limits:** default `max_pages=2500` (URLs visited), default
   `max_pdfs=200` (PDFs analysed).  Both are saved to `scan-meta/` for the
   analysis workflow to read.
+- **robots.txt:** the spider, the sitemap and search fallbacks and the refetch
+  step all follow robots.txt, matched against the name `pdf-crawler`
+  (`scripts/robots.py`).  Links left out are listed in `_robots_blocked.json`
+  and counted in the scan's discovery record.  A scan that found only PDFs it
+  may not download is failed, not a zero-PDF result.
 - **Job separation:** the `crawl` job in `crawl.yml` visits untrusted websites
   and the `analyse` job in `analyse.yml` opens untrusted PDFs.  Both must stay
   read-only.  The `publish` job in each workflow can write, so it must never
@@ -190,7 +196,8 @@ patterns in `tests/`.
   global result/cache inventory, not the queue of record.
 - **Recovery paths:** Missing pending PDFs are refetched only from the frozen
   work list with robots.txt, timeout/size/delay controls, and content-hash
-  verification. Compatible results are reused across URLs/sites only when
+  verification. A PDF that robots.txt does not allow becomes a
+  `robots_disallowed` error and is not retried in that scan. Compatible results are reused across URLs/sites only when
   hash and engine/veraPDF/rules profile fingerprints match. The scheduled
   `6 - Dispatch Actionable Scans` workflow is a manual-dry-run-by-default
   fallback to completion-triggered continuation.

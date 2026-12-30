@@ -12,6 +12,9 @@ for example, government sites often serve PDFs from a dedicated asset CDN
 different hostname (www.gov.uk).  Scrapy's built-in OffsiteMiddleware is
 disabled so that these cross-domain download requests are not dropped; instead
 the spider enforces same-domain page crawling explicitly.
+
+Pages and PDFs that a site's robots.txt does not allow are not requested.  They
+are listed in _robots_blocked.json so reports can say what was left out.
 """
 
 import hashlib
@@ -22,7 +25,10 @@ import urllib.parse
 import re
 import os
 import itertools
+from scrapy.exceptions import IgnoreRequest
 from scrapy.http import Request
+
+from robots import ROBOTS_USER_AGENT, record_blocked
 
 # Pool of modern browser User-Agent strings to rotate across requests.
 # Rotating across different browsers (Chrome, Firefox, Edge, Safari) and
@@ -91,6 +97,11 @@ class PdfA11ySpider(scrapy.Spider):
     name = "pdf_a11y_crawler"
     custom_settings = {
         "DOWNLOAD_DELAY": 1,
+        # Follow robots.txt on every host, including those that only serve
+        # PDFs.  Rules are matched against the project's own name, not the
+        # browser User-Agent sent with each request.
+        "ROBOTSTXT_OBEY": True,
+        "ROBOTSTXT_USER_AGENT": ROBOTS_USER_AGENT,
         # Randomize the actual delay to between 0.5× and 1.5× the base
         # DOWNLOAD_DELAY so consecutive requests do not arrive at a perfectly
         # uniform cadence.  This reduces the likelihood of triggering
@@ -142,6 +153,8 @@ class PdfA11ySpider(scrapy.Spider):
         self._crawled_pages: list = []
         # Track pages where the site returned a bot-protection page instead.
         self._blocked_pages: list = []
+        # Track the site's links that robots.txt does not allow.
+        self._robots_blocked: list = []
         # Accumulate filename→referer mappings (the page that linked to each
         # downloadable file).  Keyed by save_dir like _url_maps.
         self._referer_maps: dict = {}
@@ -190,6 +203,14 @@ class PdfA11ySpider(scrapy.Spider):
     def handle_error(self, failure):
         """Log request failures (connection errors, DNS failures, etc.)."""
         url = failure.request.url
+        # HttpError is a subclass of IgnoreRequest, so compare the exact type.
+        if type(failure.value) is IgnoreRequest:  # pylint: disable=unidiomatic-typecheck
+            print(f"  Not allowed by robots.txt: {url}", flush=True)
+            # Off-site links without a file extension are only a guess at a
+            # PDF, so they are not reported as missing from the scan.
+            if not failure.request.meta.get("no_follow"):
+                self._robots_blocked.append(url)
+            return
         self.logger.error("Request failed for %s: %s", url, failure.value)
         print(f"  ERROR: {url}: {failure.value}", flush=True)
 
@@ -341,7 +362,7 @@ class PdfA11ySpider(scrapy.Spider):
             candidate = f"{basename}-{next(counter)}{ext}"
         return candidate
 
-    def closed(self, reason):  # pylint: disable=unused-argument
+    def closed(self, reason):
         """Write accumulated filename→URL maps to disk when the spider finishes.
 
         Persisting the maps in a single write per directory avoids any
@@ -380,3 +401,7 @@ class PdfA11ySpider(scrapy.Spider):
             blocked_path = os.path.join(pages_save_dir, "_blocked_pages.json")
             with open(blocked_path, "w", encoding="utf-8") as fh:
                 json.dump(self._blocked_pages, fh, indent=2, ensure_ascii=False)
+        if reason == "robotstxt_denied":
+            # Scrapy can stop here before it reports the refused starting page.
+            self._robots_blocked.extend(self.start_urls)
+        record_blocked(pages_save_dir, self._robots_blocked)
