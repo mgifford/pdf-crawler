@@ -92718,34 +92718,21 @@
   filename: document-5-csr-reconciliation-attestation-form-a-benefit-year-2020-or-2019.pdf
   site: cms.gov
   crawled_at: '2026-03-11T00:05:08.153178+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/cms.gov/document-5-csr-reconciliation-attestation-form-a-benefit-year-2020-or-2019.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/cms.gov/document-5-csr-reconciliation-attestation-form-a-benefit-year-2020-or-2019.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/cms.gov/document-5-csr-reconciliation-attestation-form-a-benefit-year-2020-or-2019.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.cms.gov/cciio/resources/regulations-and-guidance/downloads/document-6-csr-reconciliation-attestation-form-b-benefit-year-2019-or-2018.pdf
   md5: a692780ffcfef90e262a271d8012c8ce
   filename: document-6-csr-reconciliation-attestation-form-b-benefit-year-2019-or-2018.pdf
@@ -92782,34 +92769,21 @@
   filename: document-6-csr-reconciliation-attestation-form-b-benefit-year-2020-or-2019.pdf
   site: cms.gov
   crawled_at: '2026-03-11T00:05:08.154571+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/cms.gov/document-6-csr-reconciliation-attestation-form-b-benefit-year-2020-or-2019.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/cms.gov/document-6-csr-reconciliation-attestation-form-b-benefit-year-2020-or-2019.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/cms.gov/document-6-csr-reconciliation-attestation-form-b-benefit-year-2020-or-2019.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.cms.gov/cciio/resources/funding-opportunities/downloads/early_innovator_grants.pdf
   md5: 77a9a93580d2175aefd6d4546283b686
   filename: early_innovator_grants.pdf
@@ -111784,34 +111758,21 @@
   filename: december-2009-offleash-dog-report-bylaw.pdf
   site: calgary.ca
   crawled_at: '2026-03-11T16:22:43.881725+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/calgary.ca/december-2009-offleash-dog-report-bylaw.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/calgary.ca/december-2009-offleash-dog-report-bylaw.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/calgary.ca/december-2009-offleash-dog-report-bylaw.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.calgary.ca/content/dam/www/pda/pd/documents/carls/development-permit/dp-extension.pdf
   md5: 669dfdac1e5d0e5695002166cedb695b
   filename: dp-extension.pdf
@@ -364403,71 +364364,41 @@
   filename: archived-0.pdf
   site: mtnboces.org
   crawled_at: '2026-03-30T14:03:31.226153+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/mtnboces.org/archived-0.pdf: unable to find trailer dictionary
-    while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/mtnboces.org/archived-0.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/mtnboces.org/archived-0.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.mtnboces.org/files/cfe934f1-6500-4c2b-9ab1-a82d30e9d15a/archived
   md5: f7a56cd23ba8685aff4ed15b3fc8d55a
   filename: archived.pdf
   site: mtnboces.org
   crawled_at: '2026-03-30T14:03:31.227619+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/mtnboces.org/archived.pdf: unable to find trailer dictionary
-    while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/mtnboces.org/archived.pdf: unable
+    to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/mtnboces.org/archived.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.ppboces.org/DocumentCenter/View/2748/05-ESY-Guidance-Document-012020
   md5: c1a8c7b25e76fe00efce7b23a5f54d29
   filename: 05-ESY-Guidance-Document-012020.pdf
@@ -398826,281 +398757,161 @@
   filename: 2025%20CareerForce_Jobseeker%20brochure_ES-ACC.pdf
   site: careerforce.mn.gov
   crawled_at: '2026-04-01T13:01:09.911301+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/careerforce.mn.gov/2025%20CareerForce_Jobseeker%20brochure_ES-ACC.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/2025%20CareerForce_Jobseeker%20brochure_ES-ACC.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/2025%20CareerForce_Jobseeker%20brochure_ES-ACC.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://careerforce.mn.gov/sites/default/files/2025-06/CareerForce%20Job%20Seeker%20Brochure%202025-acc.pdf
   md5: 3ac09426b316180774984015ce2fa260
   filename: CareerForce%20Job%20Seeker%20Brochure%202025-acc.pdf
   site: careerforce.mn.gov
   crawled_at: '2026-04-01T13:01:09.914432+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/careerforce.mn.gov/CareerForce%20Job%20Seeker%20Brochure%202025-acc.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/CareerForce%20Job%20Seeker%20Brochure%202025-acc.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/CareerForce%20Job%20Seeker%20Brochure%202025-acc.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://careerforce.mn.gov/sites/default/files/2025-06/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025-acc.pdf
   md5: 929fd1f7ef65f6a453b6f2f48c22d4db
   filename: CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025-acc.pdf
   site: careerforce.mn.gov
   crawled_at: '2026-04-01T13:01:09.916234+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/careerforce.mn.gov/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025-acc.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025-acc.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025-acc.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://careerforce.mn.gov/sites/default/files/2025-06/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025_ES-ACC.pdf
   md5: d081aa2dfd878bdeb64db087dc2fdc50
   filename: CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025_ES-ACC.pdf
   site: careerforce.mn.gov
   crawled_at: '2026-04-01T13:01:09.917530+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/careerforce.mn.gov/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025_ES-ACC.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025_ES-ACC.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/CareerForce%20Job%20Seeker%20Guide%20to%20Programs%20and%20Services%202025_ES-ACC.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://careerforce.mn.gov/sites/default/files/2025-06/GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person%20flyer%20with%20QR%20code-6-2025-ACC.pdf
   md5: c14406fc36b7a0e83ba4b6eba7297def
   filename: GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person%20flyer%20with%20QR%20code-6-2025-ACC.pdf
   site: careerforce.mn.gov
   crawled_at: '2026-04-01T13:01:09.918832+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/careerforce.mn.gov/GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person%20flyer%20with%20QR%20code-6-2025-ACC.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person%20flyer%20with%20QR%20code-6-2025-ACC.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person%20flyer%20with%20QR%20code-6-2025-ACC.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://careerforce.mn.gov/sites/default/files/2025-07/SOM_R351_CareerForce%20Job%20Seeker%20Brochure%202025-acc_Somali.pdf
   md5: e87f16318f58a82861e72f186e8c064f
   filename: SOM_R351_CareerForce%20Job%20Seeker%20Brochure%202025-acc_Somali.pdf
   site: careerforce.mn.gov
   crawled_at: '2026-04-01T13:01:09.921430+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/careerforce.mn.gov/SOM_R351_CareerForce%20Job%20Seeker%20Brochure%202025-acc_Somali.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/SOM_R351_CareerForce%20Job%20Seeker%20Brochure%202025-acc_Somali.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/SOM_R351_CareerForce%20Job%20Seeker%20Brochure%202025-acc_Somali.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://careerforce.mn.gov/sites/default/files/2025-07/SOM_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_Somali.pdf
   md5: 9a3706a8b05408d2b8332bb8e4f35ff5
   filename: SOM_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_Somali.pdf
   site: careerforce.mn.gov
   crawled_at: '2026-04-01T13:01:09.922736+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/careerforce.mn.gov/SOM_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_Somali.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/SOM_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_Somali.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/SOM_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_Somali.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://careerforce.mn.gov/sites/default/files/2025-07/SPA_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_SPANISH.pdf
   md5: df552c938db5436b2857456e4e2e5fa5
   filename: SPA_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_SPANISH.pdf
   site: careerforce.mn.gov
   crawled_at: '2026-04-01T13:01:09.924014+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/careerforce.mn.gov/SPA_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_SPANISH.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/SPA_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_SPANISH.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/careerforce.mn.gov/SPA_R351_GENERIC_Help%20online%20on%20the%20phone%20or%20in%20person_SPANISH.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: http://www.dot.state.mn.us/d8/projects/hwy212hwy22glencoe/documents/11649_GlencoeReport_021920.pdf
   md5: fc470a1553d5758ceabecd5580902c85
   filename: 11649_GlencoeReport_021920.pdf
@@ -401914,36 +401725,21 @@
   filename: 1-2025-Judge-Wallaces-Office-Office-Procedures.pdf
   site: circuit19.org
   crawled_at: '2026-04-05T00:05:40.494476+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/circuit19.org/1-2025-Judge-Wallaces-Office-Office-Procedures.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/circuit19.org/1-2025-Judge-Wallaces-Office-Office-Procedures.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/circuit19.org/1-2025-Judge-Wallaces-Office-Office-Procedures.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.circuit19.org/wp-content/uploads/2024/11/2015-06-Amended.pdf
   md5: b209d8de51d130c1bb9a3341cc573da7
   filename: 2015-06-Amended.pdf
@@ -402051,71 +401847,41 @@
   filename: 2025-2026-CAC-New-Application.pdf
   site: circuit19.org
   crawled_at: '2026-04-05T00:05:40.501111+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/circuit19.org/2025-2026-CAC-New-Application.pdf: unable
-    to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/circuit19.org/2025-2026-CAC-New-Application.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/circuit19.org/2025-2026-CAC-New-Application.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.circuit19.org/wp-content/uploads/2025/04/2025-2026-CAC-Renewal-Application.pdf
   md5: cd2cca45866dd9bb204bf306510f526d
   filename: 2025-2026-CAC-Renewal-Application.pdf
   site: circuit19.org
   crawled_at: '2026-04-05T00:05:40.502548+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/circuit19.org/2025-2026-CAC-Renewal-Application.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/circuit19.org/2025-2026-CAC-Renewal-Application.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/circuit19.org/2025-2026-CAC-Renewal-Application.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.circuit19.org/wp-content/uploads/2025/06/2025-4-County-Weekend-FAPS-SWAPS.pdf
   md5: 294ec33cf08f729eded6af49c49f1073
   filename: 2025-4-County-Weekend-FAPS-SWAPS.pdf
@@ -402257,106 +402023,61 @@
   filename: CSHO-EXHIBIT-LIST-FORM.pdf
   site: circuit19.org
   crawled_at: '2026-04-05T00:05:40.510808+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/circuit19.org/CSHO-EXHIBIT-LIST-FORM.pdf: unable to find
-    trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/circuit19.org/CSHO-EXHIBIT-LIST-FORM.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/circuit19.org/CSHO-EXHIBIT-LIST-FORM.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.circuit19.org/wp-content/uploads/2025/04/CSHO-EXHIBIT-POLICY.pdf
   md5: 2d2eff2d9bc626c148e947211f0d0a81
   filename: CSHO-EXHIBIT-POLICY.pdf
   site: circuit19.org
   crawled_at: '2026-04-05T00:05:40.512191+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/circuit19.org/CSHO-EXHIBIT-POLICY.pdf: unable to find
-    trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/circuit19.org/CSHO-EXHIBIT-POLICY.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/circuit19.org/CSHO-EXHIBIT-POLICY.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.circuit19.org/wp-content/uploads/2025/08/Civil-Order-of-Referral-Magistrate-Lewis-2025.pdf
   md5: 1b1efe3e349c8c60a1428ad5206e4280
   filename: Civil-Order-of-Referral-Magistrate-Lewis-2025.pdf
   site: circuit19.org
   crawled_at: '2026-04-05T00:05:40.513553+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/circuit19.org/Civil-Order-of-Referral-Magistrate-Lewis-2025.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/circuit19.org/Civil-Order-of-Referral-Magistrate-Lewis-2025.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/circuit19.org/Civil-Order-of-Referral-Magistrate-Lewis-2025.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.circuit19.org/wp-content/uploads/2025/04/Closing-a-Formal-Administration-Checklist-Discharge-RW.pdf
   md5: bdb07f3e4e72f6be160cb1011e441269
   filename: Closing-a-Formal-Administration-Checklist-Discharge-RW.pdf
@@ -402532,71 +402253,41 @@
   filename: Grievance-Complaint-Form-2011.pdf
   site: circuit19.org
   crawled_at: '2026-04-05T00:05:40.524527+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/circuit19.org/Grievance-Complaint-Form-2011.pdf: unable
-    to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/circuit19.org/Grievance-Complaint-Form-2011.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/circuit19.org/Grievance-Complaint-Form-2011.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.circuit19.org/wp-content/uploads/2025/03/Grievance-Procedure-2011.pdf
   md5: ab10c768f125ad967abd32433202b3b1
   filename: Grievance-Procedure-2011.pdf
   site: circuit19.org
   crawled_at: '2026-04-05T00:05:40.525884+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/circuit19.org/Grievance-Procedure-2011.pdf: unable to
-    find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/circuit19.org/Grievance-Procedure-2011.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/circuit19.org/Grievance-Procedure-2011.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.circuit19.org/wp-content/uploads/2025/04/Guardianship-Annual-Audit-Checklist_0.pdf
   md5: a6fea22282e03c3df948e1ac70bf90d4
   filename: Guardianship-Annual-Audit-Checklist_0.pdf
@@ -402804,36 +402495,21 @@
   filename: Judges-Printable-List-Updated-3-11-2026.pdf
   site: circuit19.org
   crawled_at: '2026-04-05T00:05:40.540009+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/circuit19.org/Judges-Printable-List-Updated-3-11-2026.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/circuit19.org/Judges-Printable-List-Updated-3-11-2026.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/circuit19.org/Judges-Printable-List-Updated-3-11-2026.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.circuit19.org/wp-content/uploads/2026/03/July-2026.pdf
   md5: f37429540e9ad9bcc63d959603fdaf8f
   filename: July-2026.pdf
@@ -402941,36 +402617,21 @@
   filename: ST.pdf
   site: circuit19.org
   crawled_at: '2026-04-05T00:05:40.546140+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/circuit19.org/ST.pdf: unable to find trailer dictionary
-    while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/circuit19.org/ST.pdf: unable
+    to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/circuit19.org/ST.pdf: unable
+        to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.circuit19.org/wp-content/uploads/2024/12/State-Application.pdf
   md5: e023168349e4833d85f9543b732e909c
   filename: State-Application.pdf
@@ -403010,36 +402671,21 @@
   filename: Title-II-ADA-REQUEST-FORM.pdf
   site: circuit19.org
   crawled_at: '2026-04-05T00:05:40.550489+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/circuit19.org/Title-II-ADA-REQUEST-FORM.pdf: unable to
-    find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/circuit19.org/Title-II-ADA-REQUEST-FORM.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/circuit19.org/Title-II-ADA-REQUEST-FORM.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.circuit19.org/wp-content/uploads/2025/04/Verified-Checklist-for-Adoption-by-Stepparent-Fillable.pdf
   md5: c29ca38bf52d88a8d5ef0822eea8fff5
   filename: Verified-Checklist-for-Adoption-by-Stepparent-Fillable.pdf
@@ -403146,36 +402792,21 @@
   filename: Zoom-Behavior-1.pdf
   site: circuit19.org
   crawled_at: '2026-04-05T00:05:40.562412+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/circuit19.org/Zoom-Behavior-1.pdf: unable to find trailer
-    dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/circuit19.org/Zoom-Behavior-1.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/circuit19.org/Zoom-Behavior-1.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.circuit19.org/wp-content/uploads/2025/04/Zoom-Flyer-Judge-White-IRC-WP.pdf
   md5: c294ead6c84db6e68c08f222dd20023c
   filename: Zoom-Flyer-Judge-White-IRC-WP.pdf
@@ -403214,36 +402845,21 @@
   filename: Zoom-Link-2024-09-25.pdf
   site: circuit19.org
   crawled_at: '2026-04-05T00:05:40.566898+00:00'
-  status: analysed
-  report:
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Words: null
-    Images: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/circuit19.org/Zoom-Link-2024-09-25.pdf: unable to find
-    trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/circuit19.org/Zoom-Link-2024-09-25.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
+  analyses:
+    original:
+      status: error
+      report: null
+      errors:
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/circuit19.org/Zoom-Link-2024-09-25.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
+      error_kind: unreadable_file
 - url: https://www.lsohc.mn.gov/materials/26_Mtg/(R)LSOHC%202026%20Calendar
   md5: 91968092a9213a07259981bca261d1f8
   filename: (R)LSOHC%202026%20Calendar.pdf
@@ -490668,89 +490284,12 @@
   filename: 47870.pdf
   site: energy.gov
   crawled_at: '2026-07-15T15:24:46.105070+00:00'
-  status: analysed
-  report:
-    Site: energy.gov
-    File: 47870.pdf
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    StructTreeRootPresent: null
-    MarkedAsTagged: null
-    TaggedContentTest: null
-    UntaggedContentCount: null
-    UntaggedContentSummary: null
-    UntaggedWhitespaceContentCount: null
-    UntaggedWhitespaceContentSummary: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Form: null
-    xfa: null
-    FormFieldCount: null
-    FormFieldSummary: null
-    FormsTest: null
-    FieldsWithoutDescription: null
-    TaggedFormFieldsTest: null
-    TaggedFormFieldIssues: null
-    AnnotationsFound: null
-    AnnotationCount: null
-    AnnotationSubtypeCounts: null
-    LinkAnnotationCount: null
-    WidgetAnnotationCount: null
-    TaggedAnnotationsTest: null
-    TaggedAnnotationIssues: null
-    AnnotationSummary: null
-    LinkStructureCount: null
-    ExternalLinkAnnotationCount: null
-    InternalLinkAnnotationCount: null
-    AnnotationPagesWithLinks: null
-    HidesAnnotationTest: null
-    HidesAnnotationIssues: null
-    ImageObjectsFound: null
-    PagesWithImages: null
-    FiguresFound: null
-    FiguresWithAlt: null
-    FiguresWithEmptyAlt: null
-    FiguresWithActualTextOnly: null
-    FiguresWithoutAlt: null
-    FiguresAltTextTest: null
-    FiguresAltTextIssues: null
-    NestedAltTextTest: null
-    NestedAltTextIssues: null
-    HeadingsTest: null
-    HeadingCount: null
-    HeadingSequence: null
-    HeadingIssues: null
-    ListsTest: null
-    ListCount: null
-    InvalidListItemParents: null
-    InvalidListChildren: null
-    MalformedListNodes: null
-    TablesTest: null
-    TableCount: null
-    InvalidTRParents: null
-    InvalidCellParents: null
-    TablesWithoutHeaders: null
-    IrregularTables: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/energy.gov/47870.pdf: unable to find trailer dictionary
-    while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/energy.gov/47870.pdf: unable
+    to find trailer dictionary while recovering damaged file)'
   analyses:
     original:
       status: pending
@@ -490758,90 +490297,14 @@
       errors: []
       analysed_at: null
     bloom:
-      status: analysed
-      report:
-        Site: energy.gov
-        File: 47870.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        StructTreeRootPresent: null
-        MarkedAsTagged: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Pages: null
-        Form: null
-        xfa: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FormsTest: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        ImageObjectsFound: null
-        PagesWithImages: null
-        FiguresFound: null
-        FiguresWithAlt: null
-        FiguresWithEmptyAlt: null
-        FiguresWithActualTextOnly: null
-        FiguresWithoutAlt: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
+      status: error
+      report: null
       errors:
-      - 'PdfError: crawled_files/energy.gov/47870.pdf: unable to find trailer dictionary
-        while recovering damaged file'
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/energy.gov/47870.pdf: unable
+        to find trailer dictionary while recovering damaged file)'
       analysed_at: '2026-07-15T15:50:01.592905+00:00'
+      error_kind: unreadable_file
   link_text: 'Main Street Net-Zero Energy Buildings: The Zero Energy Method in Concept
     and Practice (PDF)'
   file_size_bytes: 46520
@@ -490851,89 +490314,12 @@
   filename: 51387.pdf
   site: energy.gov
   crawled_at: '2026-07-15T15:24:46.106605+00:00'
-  status: analysed
-  report:
-    Site: energy.gov
-    File: 51387.pdf
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    StructTreeRootPresent: null
-    MarkedAsTagged: null
-    TaggedContentTest: null
-    UntaggedContentCount: null
-    UntaggedContentSummary: null
-    UntaggedWhitespaceContentCount: null
-    UntaggedWhitespaceContentSummary: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Form: null
-    xfa: null
-    FormFieldCount: null
-    FormFieldSummary: null
-    FormsTest: null
-    FieldsWithoutDescription: null
-    TaggedFormFieldsTest: null
-    TaggedFormFieldIssues: null
-    AnnotationsFound: null
-    AnnotationCount: null
-    AnnotationSubtypeCounts: null
-    LinkAnnotationCount: null
-    WidgetAnnotationCount: null
-    TaggedAnnotationsTest: null
-    TaggedAnnotationIssues: null
-    AnnotationSummary: null
-    LinkStructureCount: null
-    ExternalLinkAnnotationCount: null
-    InternalLinkAnnotationCount: null
-    AnnotationPagesWithLinks: null
-    HidesAnnotationTest: null
-    HidesAnnotationIssues: null
-    ImageObjectsFound: null
-    PagesWithImages: null
-    FiguresFound: null
-    FiguresWithAlt: null
-    FiguresWithEmptyAlt: null
-    FiguresWithActualTextOnly: null
-    FiguresWithoutAlt: null
-    FiguresAltTextTest: null
-    FiguresAltTextIssues: null
-    NestedAltTextTest: null
-    NestedAltTextIssues: null
-    HeadingsTest: null
-    HeadingCount: null
-    HeadingSequence: null
-    HeadingIssues: null
-    ListsTest: null
-    ListCount: null
-    InvalidListItemParents: null
-    InvalidListChildren: null
-    MalformedListNodes: null
-    TablesTest: null
-    TableCount: null
-    InvalidTRParents: null
-    InvalidCellParents: null
-    TablesWithoutHeaders: null
-    IrregularTables: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/energy.gov/51387.pdf: unable to find trailer dictionary
-    while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/energy.gov/51387.pdf: unable
+    to find trailer dictionary while recovering damaged file)'
   analyses:
     original:
       status: pending
@@ -490941,90 +490327,14 @@
       errors: []
       analysed_at: null
     bloom:
-      status: analysed
-      report:
-        Site: energy.gov
-        File: 51387.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        StructTreeRootPresent: null
-        MarkedAsTagged: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Pages: null
-        Form: null
-        xfa: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FormsTest: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        ImageObjectsFound: null
-        PagesWithImages: null
-        FiguresFound: null
-        FiguresWithAlt: null
-        FiguresWithEmptyAlt: null
-        FiguresWithActualTextOnly: null
-        FiguresWithoutAlt: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
+      status: error
+      report: null
       errors:
-      - 'PdfError: crawled_files/energy.gov/51387.pdf: unable to find trailer dictionary
-        while recovering damaged file'
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/energy.gov/51387.pdf: unable
+        to find trailer dictionary while recovering damaged file)'
       analysed_at: '2026-07-15T15:50:27.407750+00:00'
+      error_kind: unreadable_file
   link_text: The Design and Building Process for the Research Support Facility (PDF)
   file_size_bytes: 47692
 - url: https://docs.nlr.gov/docs/fy20osti/70207.pdf
@@ -491169,89 +490479,12 @@
   filename: 78495.pdf
   site: energy.gov
   crawled_at: '2026-07-15T15:24:46.182926+00:00'
-  status: analysed
-  report:
-    Site: energy.gov
-    File: 78495.pdf
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    StructTreeRootPresent: null
-    MarkedAsTagged: null
-    TaggedContentTest: null
-    UntaggedContentCount: null
-    UntaggedContentSummary: null
-    UntaggedWhitespaceContentCount: null
-    UntaggedWhitespaceContentSummary: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Form: null
-    xfa: null
-    FormFieldCount: null
-    FormFieldSummary: null
-    FormsTest: null
-    FieldsWithoutDescription: null
-    TaggedFormFieldsTest: null
-    TaggedFormFieldIssues: null
-    AnnotationsFound: null
-    AnnotationCount: null
-    AnnotationSubtypeCounts: null
-    LinkAnnotationCount: null
-    WidgetAnnotationCount: null
-    TaggedAnnotationsTest: null
-    TaggedAnnotationIssues: null
-    AnnotationSummary: null
-    LinkStructureCount: null
-    ExternalLinkAnnotationCount: null
-    InternalLinkAnnotationCount: null
-    AnnotationPagesWithLinks: null
-    HidesAnnotationTest: null
-    HidesAnnotationIssues: null
-    ImageObjectsFound: null
-    PagesWithImages: null
-    FiguresFound: null
-    FiguresWithAlt: null
-    FiguresWithEmptyAlt: null
-    FiguresWithActualTextOnly: null
-    FiguresWithoutAlt: null
-    FiguresAltTextTest: null
-    FiguresAltTextIssues: null
-    NestedAltTextTest: null
-    NestedAltTextIssues: null
-    HeadingsTest: null
-    HeadingCount: null
-    HeadingSequence: null
-    HeadingIssues: null
-    ListsTest: null
-    ListCount: null
-    InvalidListItemParents: null
-    InvalidListChildren: null
-    MalformedListNodes: null
-    TablesTest: null
-    TableCount: null
-    InvalidTRParents: null
-    InvalidCellParents: null
-    TablesWithoutHeaders: null
-    IrregularTables: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/energy.gov/78495.pdf: unable to find trailer dictionary
-    while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/energy.gov/78495.pdf: unable
+    to find trailer dictionary while recovering damaged file)'
   analyses:
     original:
       status: pending
@@ -491259,90 +490492,14 @@
       errors: []
       analysed_at: null
     bloom:
-      status: analysed
-      report:
-        Site: energy.gov
-        File: 78495.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        StructTreeRootPresent: null
-        MarkedAsTagged: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Pages: null
-        Form: null
-        xfa: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FormsTest: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        ImageObjectsFound: null
-        PagesWithImages: null
-        FiguresFound: null
-        FiguresWithAlt: null
-        FiguresWithEmptyAlt: null
-        FiguresWithActualTextOnly: null
-        FiguresWithoutAlt: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
+      status: error
+      report: null
       errors:
-      - 'PdfError: crawled_files/energy.gov/78495.pdf: unable to find trailer dictionary
-        while recovering damaged file'
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/energy.gov/78495.pdf: unable
+        to find trailer dictionary while recovering damaged file)'
       analysed_at: '2026-07-15T15:53:03.489136+00:00'
+      error_kind: unreadable_file
   link_text: A Guide to Energy Master Planning of High-Performance Districts and Communities
   file_size_bytes: 44932
 - url: https://www1.eere.energy.gov/buildings/pdfs/80170.pdf
@@ -721439,177 +720596,22 @@
   filename: 10.1177_1090198120922942.pdf
   site: lib.pstcc.edu
   crawled_at: '2026-07-09T20:45:44.899440+00:00'
-  status: analysed
-  report:
-    Site: lib.pstcc.edu
-    File: 10.1177_1090198120922942.pdf
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    ImageAltTextTest: null
-    TaggedContentTest: null
-    UntaggedContentCount: null
-    UntaggedContentSummary: null
-    UntaggedWhitespaceContentCount: null
-    UntaggedWhitespaceContentSummary: null
-    FormsTest: null
-    FormFieldCount: null
-    FormFieldSummary: null
-    FieldsWithoutDescription: null
-    TaggedFormFieldsTest: null
-    TaggedFormFieldIssues: null
-    AnnotationsFound: null
-    AnnotationCount: null
-    AnnotationSubtypeCounts: null
-    LinkAnnotationCount: null
-    WidgetAnnotationCount: null
-    TaggedAnnotationsTest: null
-    TaggedAnnotationIssues: null
-    AnnotationSummary: null
-    LinkStructureCount: null
-    ExternalLinkAnnotationCount: null
-    InternalLinkAnnotationCount: null
-    AnnotationPagesWithLinks: null
-    HidesAnnotationTest: null
-    HidesAnnotationIssues: null
-    NestedAltTextTest: null
-    NestedAltTextIssues: null
-    HeadingsTest: null
-    HeadingCount: null
-    HeadingSequence: null
-    HeadingIssues: null
-    ListsTest: null
-    ListCount: null
-    InvalidListItemParents: null
-    InvalidListChildren: null
-    MalformedListNodes: null
-    TablesTest: null
-    TableCount: null
-    InvalidTRParents: null
-    InvalidCellParents: null
-    TablesWithoutHeaders: null
-    IrregularTables: null
-    FiguresAltTextTest: null
-    FiguresAltTextIssues: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Title: null
-    Author: null
-    Subject: null
-    Keywords: null
-    Description: null
-    Pages: null
-    Words: null
-    Images: null
-    fonts: null
-    numTxtObjects: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/lib.pstcc.edu/10.1177_1090198120922942.pdf: unable to
-    find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/lib.pstcc.edu/10.1177_1090198120922942.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
   analyses:
     original:
-      status: analysed
-      report:
-        Site: lib.pstcc.edu
-        File: 10.1177_1090198120922942.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        ImageAltTextTest: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        FormsTest: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        Form: null
-        xfa: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Title: null
-        Author: null
-        Subject: null
-        Keywords: null
-        Description: null
-        Pages: null
-        Words: null
-        Images: null
-        fonts: null
-        numTxtObjects: null
+      status: error
+      report: null
       errors:
-      - 'PdfError: crawled_files/lib.pstcc.edu/10.1177_1090198120922942.pdf: unable
-        to find trailer dictionary while recovering damaged file'
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/lib.pstcc.edu/10.1177_1090198120922942.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
       analysed_at: '2026-07-09T20:48:20.170289+00:00'
+      error_kind: unreadable_file
   link_text: 'Racial Capitalism: A Fundamental Cause of Novel Coronavirus (COVID-19)
     Pandemic Inequities in the United States This link opens in a new window'
 - url: https://cdn.thomasnet.com/ccp/10076910/184368.pdf
@@ -724334,177 +723336,22 @@
   filename: gbaa114.pdf
   site: lib.pstcc.edu
   crawled_at: '2026-07-09T20:45:45.035175+00:00'
-  status: analysed
-  report:
-    Site: lib.pstcc.edu
-    File: gbaa114.pdf
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    ImageAltTextTest: null
-    TaggedContentTest: null
-    UntaggedContentCount: null
-    UntaggedContentSummary: null
-    UntaggedWhitespaceContentCount: null
-    UntaggedWhitespaceContentSummary: null
-    FormsTest: null
-    FormFieldCount: null
-    FormFieldSummary: null
-    FieldsWithoutDescription: null
-    TaggedFormFieldsTest: null
-    TaggedFormFieldIssues: null
-    AnnotationsFound: null
-    AnnotationCount: null
-    AnnotationSubtypeCounts: null
-    LinkAnnotationCount: null
-    WidgetAnnotationCount: null
-    TaggedAnnotationsTest: null
-    TaggedAnnotationIssues: null
-    AnnotationSummary: null
-    LinkStructureCount: null
-    ExternalLinkAnnotationCount: null
-    InternalLinkAnnotationCount: null
-    AnnotationPagesWithLinks: null
-    HidesAnnotationTest: null
-    HidesAnnotationIssues: null
-    NestedAltTextTest: null
-    NestedAltTextIssues: null
-    HeadingsTest: null
-    HeadingCount: null
-    HeadingSequence: null
-    HeadingIssues: null
-    ListsTest: null
-    ListCount: null
-    InvalidListItemParents: null
-    InvalidListChildren: null
-    MalformedListNodes: null
-    TablesTest: null
-    TableCount: null
-    InvalidTRParents: null
-    InvalidCellParents: null
-    TablesWithoutHeaders: null
-    IrregularTables: null
-    FiguresAltTextTest: null
-    FiguresAltTextIssues: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Title: null
-    Author: null
-    Subject: null
-    Keywords: null
-    Description: null
-    Pages: null
-    Words: null
-    Images: null
-    fonts: null
-    numTxtObjects: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/lib.pstcc.edu/gbaa114.pdf: unable to find trailer dictionary
-    while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/lib.pstcc.edu/gbaa114.pdf: unable
+    to find trailer dictionary while recovering damaged file)'
   analyses:
     original:
-      status: analysed
-      report:
-        Site: lib.pstcc.edu
-        File: gbaa114.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        ImageAltTextTest: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        FormsTest: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        Form: null
-        xfa: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Title: null
-        Author: null
-        Subject: null
-        Keywords: null
-        Description: null
-        Pages: null
-        Words: null
-        Images: null
-        fonts: null
-        numTxtObjects: null
+      status: error
+      report: null
       errors:
-      - 'PdfError: crawled_files/lib.pstcc.edu/gbaa114.pdf: unable to find trailer
-        dictionary while recovering damaged file'
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/lib.pstcc.edu/gbaa114.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
       analysed_at: '2026-07-09T20:52:13.115757+00:00'
+      error_kind: unreadable_file
   link_text: 'The Color of COVID-19: Structural Racism and the Disproportionate Impact
     of the Pandemic on Older Black and Latinx Adults This link opens in a new window'
 - url: https://www.ala.org/sites/default/files/acrl/content/publications/whitepapers/principles.pdf
@@ -811400,177 +810247,22 @@
   filename: doc-73423665.pdf
   site: mon-grand-est.fr
   crawled_at: '2026-07-15T07:09:41.949950+00:00'
-  status: analysed
-  report:
-    Site: mon-grand-est.fr
-    File: doc-73423665.pdf
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    ImageAltTextTest: null
-    TaggedContentTest: null
-    UntaggedContentCount: null
-    UntaggedContentSummary: null
-    UntaggedWhitespaceContentCount: null
-    UntaggedWhitespaceContentSummary: null
-    FormsTest: null
-    FormFieldCount: null
-    FormFieldSummary: null
-    FieldsWithoutDescription: null
-    TaggedFormFieldsTest: null
-    TaggedFormFieldIssues: null
-    AnnotationsFound: null
-    AnnotationCount: null
-    AnnotationSubtypeCounts: null
-    LinkAnnotationCount: null
-    WidgetAnnotationCount: null
-    TaggedAnnotationsTest: null
-    TaggedAnnotationIssues: null
-    AnnotationSummary: null
-    LinkStructureCount: null
-    ExternalLinkAnnotationCount: null
-    InternalLinkAnnotationCount: null
-    AnnotationPagesWithLinks: null
-    HidesAnnotationTest: null
-    HidesAnnotationIssues: null
-    NestedAltTextTest: null
-    NestedAltTextIssues: null
-    HeadingsTest: null
-    HeadingCount: null
-    HeadingSequence: null
-    HeadingIssues: null
-    ListsTest: null
-    ListCount: null
-    InvalidListItemParents: null
-    InvalidListChildren: null
-    MalformedListNodes: null
-    TablesTest: null
-    TableCount: null
-    InvalidTRParents: null
-    InvalidCellParents: null
-    TablesWithoutHeaders: null
-    IrregularTables: null
-    FiguresAltTextTest: null
-    FiguresAltTextIssues: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Title: null
-    Author: null
-    Subject: null
-    Keywords: null
-    Description: null
-    Pages: null
-    Words: null
-    Images: null
-    fonts: null
-    numTxtObjects: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/mon-grand-est.fr/doc-73423665.pdf: unable to find trailer
-    dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/mon-grand-est.fr/doc-73423665.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
   analyses:
     original:
-      status: analysed
-      report:
-        Site: mon-grand-est.fr
-        File: doc-73423665.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        ImageAltTextTest: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        FormsTest: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        Form: null
-        xfa: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Title: null
-        Author: null
-        Subject: null
-        Keywords: null
-        Description: null
-        Pages: null
-        Words: null
-        Images: null
-        fonts: null
-        numTxtObjects: null
+      status: error
+      report: null
       errors:
-      - 'PdfError: crawled_files/mon-grand-est.fr/doc-73423665.pdf: unable to find
-        trailer dictionary while recovering damaged file'
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/mon-grand-est.fr/doc-73423665.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
       analysed_at: '2026-07-15T07:13:41.381330+00:00'
+      error_kind: unreadable_file
   link_text: le plan de ville gratuit de Monaco
 - url: https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/dvspubsforms/bdl/bdl-form/dl-5.pdf
   md5: ceec85f2c900e707f45fca6e132d7fbf
@@ -870578,177 +869270,22 @@
   filename: 23034_Raadsinformatiebrief-Isolatieaanpak_TOEG5968.pdf
   site: rotterdam.nl
   crawled_at: '2026-09-25T20:24:07.344000+00:00'
-  status: analysed
-  report:
-    Site: rotterdam.nl
-    File: 23034_Raadsinformatiebrief-Isolatieaanpak_TOEG5968.pdf
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    ImageAltTextTest: null
-    TaggedContentTest: null
-    UntaggedContentCount: null
-    UntaggedContentSummary: null
-    UntaggedWhitespaceContentCount: null
-    UntaggedWhitespaceContentSummary: null
-    FormsTest: null
-    FormFieldCount: null
-    FormFieldSummary: null
-    FieldsWithoutDescription: null
-    TaggedFormFieldsTest: null
-    TaggedFormFieldIssues: null
-    AnnotationsFound: null
-    AnnotationCount: null
-    AnnotationSubtypeCounts: null
-    LinkAnnotationCount: null
-    WidgetAnnotationCount: null
-    TaggedAnnotationsTest: null
-    TaggedAnnotationIssues: null
-    AnnotationSummary: null
-    LinkStructureCount: null
-    ExternalLinkAnnotationCount: null
-    InternalLinkAnnotationCount: null
-    AnnotationPagesWithLinks: null
-    HidesAnnotationTest: null
-    HidesAnnotationIssues: null
-    NestedAltTextTest: null
-    NestedAltTextIssues: null
-    HeadingsTest: null
-    HeadingCount: null
-    HeadingSequence: null
-    HeadingIssues: null
-    ListsTest: null
-    ListCount: null
-    InvalidListItemParents: null
-    InvalidListChildren: null
-    MalformedListNodes: null
-    TablesTest: null
-    TableCount: null
-    InvalidTRParents: null
-    InvalidCellParents: null
-    TablesWithoutHeaders: null
-    IrregularTables: null
-    FiguresAltTextTest: null
-    FiguresAltTextIssues: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Title: null
-    Author: null
-    Subject: null
-    Keywords: null
-    Description: null
-    Pages: null
-    Words: null
-    Images: null
-    fonts: null
-    numTxtObjects: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/rotterdam.nl/23034_Raadsinformatiebrief-Isolatieaanpak_TOEG5968.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/rotterdam.nl/23034_Raadsinformatiebrief-Isolatieaanpak_TOEG5968.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
   analyses:
     original:
-      status: analysed
-      report:
-        Site: rotterdam.nl
-        File: 23034_Raadsinformatiebrief-Isolatieaanpak_TOEG5968.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        ImageAltTextTest: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        FormsTest: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        Form: null
-        xfa: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Title: null
-        Author: null
-        Subject: null
-        Keywords: null
-        Description: null
-        Pages: null
-        Words: null
-        Images: null
-        fonts: null
-        numTxtObjects: null
+      status: error
+      report: null
       errors:
-      - 'PdfError: crawled_files/rotterdam.nl/23034_Raadsinformatiebrief-Isolatieaanpak_TOEG5968.pdf:
-        unable to find trailer dictionary while recovering damaged file'
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/rotterdam.nl/23034_Raadsinformatiebrief-Isolatieaanpak_TOEG5968.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
       analysed_at: '2026-09-25T20:32:45.763258+00:00'
+      error_kind: unreadable_file
   link_text: Actieplan isolatie woningen en toekomstbestendige VvE's [pdf]. Link opent
     een externe pagina in een nieuw browsertabblad.
 - url: https://www.rotterdam.nl/media/2485
@@ -974953,92 +973490,15 @@
   errors: []
   analyses:
     bloom:
-      status: analysed
-      report:
-        Site: librariesireland.ie
-        File: effective_interview_skills.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        StructTreeRootPresent: null
-        MarkedAsTagged: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Pages: null
-        Form: null
-        xfa: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FormsTest: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        ImageObjectsFound: null
-        PagesWithImages: null
-        FiguresFound: null
-        FiguresWithAlt: null
-        FiguresWithEmptyAlt: null
-        FiguresWithActualTextOnly: null
-        FiguresWithoutAlt: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
-        DocCategory: Job
+      status: error
+      report: null
       errors:
-      - 'PdfError: crawled_files/librariesireland.ie/effective_interview_skills.pdf:
-        unable to find trailer dictionary while recovering damaged file'
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/librariesireland.ie/effective_interview_skills.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
       analysed_at: '2026-12-29T05:46:30.036492+00:00'
       profile_fingerprint: d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d
+      error_kind: unreadable_file
   notes: Libraries Ireland
   link_text: Effective interview skills with Career Portal
 - url: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2023-06/fai-wwc-school-activity-book.pdf
@@ -978779,91 +977239,14 @@
     previous run.'
   analyses:
     original:
-      status: analysed
-      report:
-        Site: walthamforest.gov.uk
-        File: 2026-27_CWF_applicant_guidance.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        ImageAltTextTest: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        FormsTest: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        Form: null
-        xfa: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Title: null
-        Author: null
-        Subject: null
-        Keywords: null
-        Description: null
-        Pages: null
-        Words: null
-        Images: null
-        fonts: null
-        numTxtObjects: null
+      status: error
+      report: null
       errors:
-      - 'PdfError: crawled_files/walthamforest.gov.uk/2026-27_CWF_applicant_guidance.pdf:
-        unable to find trailer dictionary while recovering damaged file'
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/walthamforest.gov.uk/2026-27_CWF_applicant_guidance.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
       analysed_at: '2026-10-22T14:15:24.569474+00:00'
+      error_kind: unreadable_file
     bloom:
       status: error
       report: null
@@ -982440,89 +980823,12 @@
   filename: 2005oct-AASL-actionresearch.pdf
   site: lib.hoover.mcdaniel.edu
   crawled_at: '2026-12-05T17:38:23.639699+00:00'
-  status: analysed
-  report:
-    Site: lib.hoover.mcdaniel.edu
-    File: 2005oct-AASL-actionresearch.pdf
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    StructTreeRootPresent: null
-    MarkedAsTagged: null
-    TaggedContentTest: null
-    UntaggedContentCount: null
-    UntaggedContentSummary: null
-    UntaggedWhitespaceContentCount: null
-    UntaggedWhitespaceContentSummary: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Form: null
-    xfa: null
-    FormFieldCount: null
-    FormFieldSummary: null
-    FormsTest: null
-    FieldsWithoutDescription: null
-    TaggedFormFieldsTest: null
-    TaggedFormFieldIssues: null
-    AnnotationsFound: null
-    AnnotationCount: null
-    AnnotationSubtypeCounts: null
-    LinkAnnotationCount: null
-    WidgetAnnotationCount: null
-    TaggedAnnotationsTest: null
-    TaggedAnnotationIssues: null
-    AnnotationSummary: null
-    LinkStructureCount: null
-    ExternalLinkAnnotationCount: null
-    InternalLinkAnnotationCount: null
-    AnnotationPagesWithLinks: null
-    HidesAnnotationTest: null
-    HidesAnnotationIssues: null
-    ImageObjectsFound: null
-    PagesWithImages: null
-    FiguresFound: null
-    FiguresWithAlt: null
-    FiguresWithEmptyAlt: null
-    FiguresWithActualTextOnly: null
-    FiguresWithoutAlt: null
-    FiguresAltTextTest: null
-    FiguresAltTextIssues: null
-    NestedAltTextTest: null
-    NestedAltTextIssues: null
-    HeadingsTest: null
-    HeadingCount: null
-    HeadingSequence: null
-    HeadingIssues: null
-    ListsTest: null
-    ListCount: null
-    InvalidListItemParents: null
-    InvalidListChildren: null
-    MalformedListNodes: null
-    TablesTest: null
-    TableCount: null
-    InvalidTRParents: null
-    InvalidCellParents: null
-    TablesWithoutHeaders: null
-    IrregularTables: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/lib.hoover.mcdaniel.edu/2005oct-AASL-actionresearch.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/lib.hoover.mcdaniel.edu/2005oct-AASL-actionresearch.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
   analyses:
     original:
       status: pending
@@ -982530,90 +980836,14 @@
       errors: []
       analysed_at: null
     bloom:
-      status: analysed
-      report:
-        Site: lib.hoover.mcdaniel.edu
-        File: 2005oct-AASL-actionresearch.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        StructTreeRootPresent: null
-        MarkedAsTagged: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Pages: null
-        Form: null
-        xfa: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FormsTest: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        ImageObjectsFound: null
-        PagesWithImages: null
-        FiguresFound: null
-        FiguresWithAlt: null
-        FiguresWithEmptyAlt: null
-        FiguresWithActualTextOnly: null
-        FiguresWithoutAlt: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
+      status: error
+      report: null
       errors:
-      - 'PdfError: crawled_files/lib.hoover.mcdaniel.edu/2005oct-AASL-actionresearch.pdf:
-        unable to find trailer dictionary while recovering damaged file'
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/lib.hoover.mcdaniel.edu/2005oct-AASL-actionresearch.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
       analysed_at: '2026-12-05T17:50:43.223584+00:00'
+      error_kind: unreadable_file
   link_text: Implementing and Promoting Library Programs Through Action Research
   notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://hoover.mcdaniel.edu/archives/BAWHill.pdf
@@ -989800,261 +988030,31 @@
   filename: Tips%20on%20Improving%20Occupational%20Wellness.pdf
   site: lib.hoover.mcdaniel.edu
   crawled_at: '2026-11-06T14:29:05.693944+00:00'
-  status: analysed
-  report:
-    Site: lib.hoover.mcdaniel.edu
-    File: Tips%20on%20Improving%20Occupational%20Wellness.pdf
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    StructTreeRootPresent: null
-    MarkedAsTagged: null
-    TaggedContentTest: null
-    UntaggedContentCount: null
-    UntaggedContentSummary: null
-    UntaggedWhitespaceContentCount: null
-    UntaggedWhitespaceContentSummary: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Pages: null
-    Form: null
-    xfa: null
-    FormFieldCount: null
-    FormFieldSummary: null
-    FormsTest: null
-    FieldsWithoutDescription: null
-    TaggedFormFieldsTest: null
-    TaggedFormFieldIssues: null
-    AnnotationsFound: null
-    AnnotationCount: null
-    AnnotationSubtypeCounts: null
-    LinkAnnotationCount: null
-    WidgetAnnotationCount: null
-    TaggedAnnotationsTest: null
-    TaggedAnnotationIssues: null
-    AnnotationSummary: null
-    LinkStructureCount: null
-    ExternalLinkAnnotationCount: null
-    InternalLinkAnnotationCount: null
-    AnnotationPagesWithLinks: null
-    HidesAnnotationTest: null
-    HidesAnnotationIssues: null
-    ImageObjectsFound: null
-    PagesWithImages: null
-    FiguresFound: null
-    FiguresWithAlt: null
-    FiguresWithEmptyAlt: null
-    FiguresWithActualTextOnly: null
-    FiguresWithoutAlt: null
-    FiguresAltTextTest: null
-    FiguresAltTextIssues: null
-    NestedAltTextTest: null
-    NestedAltTextIssues: null
-    HeadingsTest: null
-    HeadingCount: null
-    HeadingSequence: null
-    HeadingIssues: null
-    ListsTest: null
-    ListCount: null
-    InvalidListItemParents: null
-    InvalidListChildren: null
-    MalformedListNodes: null
-    TablesTest: null
-    TableCount: null
-    InvalidTRParents: null
-    InvalidCellParents: null
-    TablesWithoutHeaders: null
-    IrregularTables: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/lib.hoover.mcdaniel.edu/Tips%20on%20Improving%20Occupational%20Wellness.pdf:
-    unable to find trailer dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/lib.hoover.mcdaniel.edu/Tips%20on%20Improving%20Occupational%20Wellness.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
   analyses:
     original:
-      status: analysed
-      report:
-        Site: lib.hoover.mcdaniel.edu
-        File: Tips%20on%20Improving%20Occupational%20Wellness.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        ImageAltTextTest: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        FormsTest: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        Form: null
-        xfa: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Title: null
-        Author: null
-        Subject: null
-        Keywords: null
-        Description: null
-        Pages: null
-        Words: null
-        Images: null
-        fonts: null
-        numTxtObjects: null
+      status: error
+      report: null
       errors:
-      - 'PdfError: crawled_files/lib.hoover.mcdaniel.edu/Tips%20on%20Improving%20Occupational%20Wellness.pdf:
-        unable to find trailer dictionary while recovering damaged file'
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/lib.hoover.mcdaniel.edu/Tips%20on%20Improving%20Occupational%20Wellness.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
       analysed_at: '2026-11-06T14:44:17.466109+00:00'
+      error_kind: unreadable_file
     bloom:
-      status: analysed
-      report:
-        Site: lib.hoover.mcdaniel.edu
-        File: Tips%20on%20Improving%20Occupational%20Wellness.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        StructTreeRootPresent: null
-        MarkedAsTagged: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Pages: null
-        Form: null
-        xfa: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FormsTest: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        ImageObjectsFound: null
-        PagesWithImages: null
-        FiguresFound: null
-        FiguresWithAlt: null
-        FiguresWithEmptyAlt: null
-        FiguresWithActualTextOnly: null
-        FiguresWithoutAlt: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
+      status: error
+      report: null
       errors:
-      - 'PdfError: crawled_files/lib.hoover.mcdaniel.edu/Tips%20on%20Improving%20Occupational%20Wellness.pdf:
-        unable to find trailer dictionary while recovering damaged file'
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/lib.hoover.mcdaniel.edu/Tips%20on%20Improving%20Occupational%20Wellness.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
       analysed_at: '2026-11-06T17:14:34.459462+00:00'
+      error_kind: unreadable_file
   link_text: Tips on Improving Occupational Wellness This link opens in a new window
   notes: 'Full site scan — re-scan for a before/after comparison with #305'
 - url: https://www.nal.usda.gov/sites/default/files/page-files/Worksheet_Alternatives%20Literature%20Searching.pdf
@@ -1371330,18 +1369330,15 @@
   filename: 1710.pdf
   site: princegeorge.ca
   crawled_at: '2026-12-25T19:11:50.403531+00:00'
-  status: error
+  status: pending
   report: null
-  errors:
-  - Analysis exceeded 120s per-file limit
+  errors: []
   analyses:
     original:
-      status: error
+      status: pending
       report: null
-      errors:
-      - Analysis exceeded 120s per-file limit
-      analysed_at: '2026-12-29T16:29:09.501844+00:00'
-      error_kind: timeout
+      errors: []
+      analysed_at: null
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
 - url: https://www.princegeorge.ca/media/1711
   md5: 6738b8e734cf99b6804b02c84df096d9
@@ -1376143,18 +1374140,15 @@
   filename: 2015_Sanitary_Sewer_Services_Master_Plan%20Consolidated.pdf
   site: princegeorge.ca
   crawled_at: '2026-12-25T19:11:50.970965+00:00'
-  status: error
+  status: pending
   report: null
-  errors:
-  - Analysis exceeded 120s per-file limit
+  errors: []
   analyses:
     original:
-      status: error
+      status: pending
       report: null
-      errors:
-      - Analysis exceeded 120s per-file limit
-      analysed_at: '2026-12-29T16:31:17.456517+00:00'
-      error_kind: timeout
+      errors: []
+      analysed_at: null
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
   link_text: Sanitary Sewer Services Master Plan (2017)
 - url: https://www.princegeorge.ca/sites/default/files/2022-06/2020-2025%20Economic%20Development%20Strategy%20Full.pdf
@@ -1397910,18 +1395904,15 @@
   filename: 3674.pdf
   site: princegeorge.ca
   crawled_at: '2026-12-25T19:11:51.978699+00:00'
-  status: error
+  status: pending
   report: null
-  errors:
-  - Analysis exceeded 120s per-file limit
+  errors: []
   analyses:
     original:
-      status: error
+      status: pending
       report: null
-      errors:
-      - Analysis exceeded 120s per-file limit
-      analysed_at: '2026-12-29T16:33:58.964177+00:00'
-      error_kind: timeout
+      errors: []
+      analysed_at: null
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
 - url: https://www.princegeorge.ca/media/3675
   md5: babcf2d8c363807e7f5fd098b379439f
@@ -1397930,18 +1395921,15 @@
   filename: 3675.pdf
   site: princegeorge.ca
   crawled_at: '2026-12-25T19:11:52.013174+00:00'
-  status: error
+  status: pending
   report: null
-  errors:
-  - Analysis exceeded 120s per-file limit
+  errors: []
   analyses:
     original:
-      status: error
+      status: pending
       report: null
-      errors:
-      - Analysis exceeded 120s per-file limit
-      analysed_at: '2026-12-29T16:36:07.650602+00:00'
-      error_kind: timeout
+      errors: []
+      analysed_at: null
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
 - url: https://www.princegeorge.ca/media/3676
   md5: 42ffb73365d77cb167cf1b6be49ff97d
@@ -1406878,18 +1404866,15 @@
   filename: 5253.pdf
   site: princegeorge.ca
   crawled_at: '2026-12-25T19:11:52.558445+00:00'
-  status: error
+  status: pending
   report: null
-  errors:
-  - Analysis exceeded 120s per-file limit
+  errors: []
   analyses:
     original:
-      status: error
+      status: pending
       report: null
-      errors:
-      - Analysis exceeded 120s per-file limit
-      analysed_at: '2026-12-29T16:38:16.809254+00:00'
-      error_kind: timeout
+      errors: []
+      analysed_at: null
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
 - url: https://www.princegeorge.ca/media/5254
   md5: d5357e04320d1829b1c94b193d66620f
@@ -1409615,18 +1407600,15 @@
   filename: 5323.pdf
   site: princegeorge.ca
   crawled_at: '2026-12-25T19:11:52.810542+00:00'
-  status: error
+  status: pending
   report: null
-  errors:
-  - Analysis exceeded 120s per-file limit
+  errors: []
   analyses:
     original:
-      status: error
+      status: pending
       report: null
-      errors:
-      - Analysis exceeded 120s per-file limit
-      analysed_at: '2026-12-29T16:40:25.825610+00:00'
-      error_kind: timeout
+      errors: []
+      analysed_at: null
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
 - url: https://www.princegeorge.ca/media/5934
   md5: b9cf4de722c6f0ad9370b5c26f4fd7e6
@@ -1420575,18 +1418557,15 @@
   filename: Individual%20Park%20Scorecards%202017.pdf
   site: princegeorge.ca
   crawled_at: '2026-12-25T19:11:53.553129+00:00'
-  status: error
+  status: pending
   report: null
-  errors:
-  - Analysis exceeded 120s per-file limit
+  errors: []
   analyses:
     original:
-      status: error
+      status: pending
       report: null
-      errors:
-      - Analysis exceeded 120s per-file limit
-      analysed_at: '2026-12-29T16:54:59.539265+00:00'
-      error_kind: timeout
+      errors: []
+      analysed_at: null
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
   link_text: Individual Park Scorecards
 - url: https://www.princegeorge.ca/sites/default/files/2025-01/LGCAP%202023_Survey%20Submission_Prince%20George.pdf
@@ -1424648,7 +1422627,7 @@
       - 'headings-none, tables-warn, '
       analysed_at: '2026-12-29T16:43:20.620686+00:00'
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
-  link_text: City Snow and Ice Control Policy
+  link_text: Council's 2019 Snow and Ice Control Policy
 - url: https://www.princegeorge.ca/sites/default/files/2026-05/Parks%20Strategy%20Community%20Engagement%202017.pdf
   md5: 954e7d455f38ead159d6a2f09ec97371
   file_hash: c859eaa458d6e7a24f3af22fdf86094d16990fdb116be260bd5187b57b4346cf
@@ -1430504,12 +1428483,12 @@
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
   link_text: Truth and Reconciliation Commission of Canada’s Call to Actions
 - url: https://gishub.princegeorge.ca/portal/sharing/rest/content/items/d9230da51e9f46cb9b59f651e4ff744c/data
-  md5: 9b07fb626c96178d3bf4c177ed0fda11
-  file_hash: 8794a195306182372d29a70c43198884ff78c4db8a8314c07d953421a9e69601
-  file_size_bytes: 3998395
+  md5: 0a74d00a27ce217f959ff6edec31e6af
+  file_hash: f93a38bac997ed7bae412cdce924d12763b5afe4347a51cae9bfc6b1aeb97512
+  file_size_bytes: 3997264
   filename: data.pdf
   site: princegeorge.ca
-  crawled_at: '2026-12-25T19:11:53.930534+00:00'
+  crawled_at: '2026-12-30T20:03:43.952388+00:00'
   status: pending
   report: null
   errors: []
@@ -1436361,91 +1434340,15 @@
   errors: []
   analyses:
     bloom:
-      status: analysed
-      report:
-        Site: librariesireland.ie
-        File: Seminar%201%20Creating%20a%20Reading%20School%20-%20Joseph%20Kelly.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        StructTreeRootPresent: null
-        MarkedAsTagged: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Pages: null
-        Form: null
-        xfa: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FormsTest: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        ImageObjectsFound: null
-        PagesWithImages: null
-        FiguresFound: null
-        FiguresWithAlt: null
-        FiguresWithEmptyAlt: null
-        FiguresWithActualTextOnly: null
-        FiguresWithoutAlt: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
+      status: error
+      report: null
       errors:
-      - 'PdfError: crawled_files/librariesireland.ie/Seminar%201%20Creating%20a%20Reading%20School%20-%20Joseph%20Kelly.pdf:
-        unable to find trailer dictionary while recovering damaged file'
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/librariesireland.ie/Seminar%201%20Creating%20a%20Reading%20School%20-%20Joseph%20Kelly.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
       analysed_at: '2026-12-29T06:15:07.761788+00:00'
       profile_fingerprint: d661cde02562da9d9618b31c866618d21aa0adcf6ec584afde3a05f31843400d
+      error_kind: unreadable_file
   notes: Libraries Ireland
   link_text: Joseph Kelly - Creating a Reading School pdf
 - url: https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/St-Brigid-Junior-English-text.pdf
@@ -1443456,178 +1441359,23 @@
   filename: doc-c1238c92.pdf
   site: access-board.gov
   crawled_at: '2026-12-30T10:19:09.217220+00:00'
-  status: analysed
-  report:
-    Site: access-board.gov
-    File: doc-c1238c92.pdf
-    Accessible: null
-    TotallyInaccessible: false
-    BrokenFile: true
-    TaggedTest: null
-    EmptyTextTest: null
-    ProtectedTest: null
-    TitleTest: null
-    LanguageTest: null
-    BookmarksTest: null
-    ImageAltTextTest: null
-    TaggedContentTest: null
-    UntaggedContentCount: null
-    UntaggedContentSummary: null
-    UntaggedWhitespaceContentCount: null
-    UntaggedWhitespaceContentSummary: null
-    FormsTest: null
-    FormFieldCount: null
-    FormFieldSummary: null
-    FieldsWithoutDescription: null
-    TaggedFormFieldsTest: null
-    TaggedFormFieldIssues: null
-    AnnotationsFound: null
-    AnnotationCount: null
-    AnnotationSubtypeCounts: null
-    LinkAnnotationCount: null
-    WidgetAnnotationCount: null
-    TaggedAnnotationsTest: null
-    TaggedAnnotationIssues: null
-    AnnotationSummary: null
-    LinkStructureCount: null
-    ExternalLinkAnnotationCount: null
-    InternalLinkAnnotationCount: null
-    AnnotationPagesWithLinks: null
-    HidesAnnotationTest: null
-    HidesAnnotationIssues: null
-    NestedAltTextTest: null
-    NestedAltTextIssues: null
-    HeadingsTest: null
-    HeadingCount: null
-    HeadingSequence: null
-    HeadingIssues: null
-    ListsTest: null
-    ListCount: null
-    InvalidListItemParents: null
-    InvalidListChildren: null
-    MalformedListNodes: null
-    TablesTest: null
-    TableCount: null
-    InvalidTRParents: null
-    InvalidCellParents: null
-    TablesWithoutHeaders: null
-    IrregularTables: null
-    FiguresAltTextTest: null
-    FiguresAltTextIssues: null
-    Exempt: false
-    Date: null
-    hasTitle: null
-    hasDisplayDocTitle: null
-    hasLang: null
-    InvalidLang: null
-    Form: null
-    xfa: null
-    hasBookmarks: null
-    hasXmp: null
-    PDFVersion: null
-    Creator: null
-    Producer: null
-    Title: null
-    Author: null
-    Subject: null
-    Keywords: null
-    Description: null
-    Pages: null
-    Words: null
-    Images: null
-    fonts: null
-    numTxtObjects: null
+  status: error
+  report: null
   errors:
-  - 'PdfError: crawled_files/access-board.gov/doc-c1238c92.pdf: unable to find trailer
-    dictionary while recovering damaged file'
+  - 'Could not be checked: the file could not be read. It may be damaged, password
+    protected or not a PDF. (PdfError: crawled_files/access-board.gov/doc-c1238c92.pdf:
+    unable to find trailer dictionary while recovering damaged file)'
   analyses:
     original:
-      status: analysed
-      report:
-        Site: access-board.gov
-        File: doc-c1238c92.pdf
-        Accessible: null
-        TotallyInaccessible: false
-        BrokenFile: true
-        TaggedTest: null
-        EmptyTextTest: null
-        ProtectedTest: null
-        TitleTest: null
-        LanguageTest: null
-        BookmarksTest: null
-        ImageAltTextTest: null
-        TaggedContentTest: null
-        UntaggedContentCount: null
-        UntaggedContentSummary: null
-        UntaggedWhitespaceContentCount: null
-        UntaggedWhitespaceContentSummary: null
-        FormsTest: null
-        FormFieldCount: null
-        FormFieldSummary: null
-        FieldsWithoutDescription: null
-        TaggedFormFieldsTest: null
-        TaggedFormFieldIssues: null
-        AnnotationsFound: null
-        AnnotationCount: null
-        AnnotationSubtypeCounts: null
-        LinkAnnotationCount: null
-        WidgetAnnotationCount: null
-        TaggedAnnotationsTest: null
-        TaggedAnnotationIssues: null
-        AnnotationSummary: null
-        LinkStructureCount: null
-        ExternalLinkAnnotationCount: null
-        InternalLinkAnnotationCount: null
-        AnnotationPagesWithLinks: null
-        HidesAnnotationTest: null
-        HidesAnnotationIssues: null
-        NestedAltTextTest: null
-        NestedAltTextIssues: null
-        HeadingsTest: null
-        HeadingCount: null
-        HeadingSequence: null
-        HeadingIssues: null
-        ListsTest: null
-        ListCount: null
-        InvalidListItemParents: null
-        InvalidListChildren: null
-        MalformedListNodes: null
-        TablesTest: null
-        TableCount: null
-        InvalidTRParents: null
-        InvalidCellParents: null
-        TablesWithoutHeaders: null
-        IrregularTables: null
-        FiguresAltTextTest: null
-        FiguresAltTextIssues: null
-        Exempt: false
-        Date: null
-        hasTitle: null
-        hasDisplayDocTitle: null
-        hasLang: null
-        InvalidLang: null
-        Form: null
-        xfa: null
-        hasBookmarks: null
-        hasXmp: null
-        PDFVersion: null
-        Creator: null
-        Producer: null
-        Title: null
-        Author: null
-        Subject: null
-        Keywords: null
-        Description: null
-        Pages: null
-        Words: null
-        Images: null
-        fonts: null
-        numTxtObjects: null
+      status: error
+      report: null
       errors:
-      - 'PdfError: crawled_files/access-board.gov/doc-c1238c92.pdf: unable to find
-        trailer dictionary while recovering damaged file'
+      - 'Could not be checked: the file could not be read. It may be damaged, password
+        protected or not a PDF. (PdfError: crawled_files/access-board.gov/doc-c1238c92.pdf:
+        unable to find trailer dictionary while recovering damaged file)'
       analysed_at: '2026-12-30T10:21:56.900079+00:00'
       profile_fingerprint: 63078b6334ffd3902079ba1ccad220aa373ddd9881367cdd8581c92e714270a6
+      error_kind: unreadable_file
   link_text: http://monmouthhumanservices.org/Acrobat/ADA_GUIDELINES.PDF
 - url: https://www.access-board.gov/files/usab-aap-fy2025.pdf
   md5: 49625c73e3ec080f39ff7056e525f683
@@ -1445502,3 +1443250,139 @@
       analysed_at: '2026-12-29T17:09:48.948379+00:00'
       profile_fingerprint: be374c408a967311f7e47954a42bc62910cd478b4bd5a9c07dcc0a4356e0d081
   link_text: usab-pregnancy-childbirth-policy.pdf
+- url: https://www.princegeorge.ca/sites/default/files/2022-05/2021%20Municipal%20Roadways%20Load%20Restrictions.pdf
+  md5: ac02577a285c735402b7e1208fd871a6
+  file_hash: c5d917e8f2bb87c15d0cc45fa38d96608b2fef00ef0691ab45bc2ea20c6e9d1f
+  file_size_bytes: 873533
+  filename: 2021%20Municipal%20Roadways%20Load%20Restrictions.pdf
+  site: princegeorge.ca
+  crawled_at: '2026-12-30T20:03:41.734483+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: Download the 2025 Municipal Roadways Load Restrictions map (reference
+    only) [PDF]
+- url: https://www.princegeorge.ca/media/4209
+  md5: fe3ac26210caa733341067db7becd2fc
+  file_hash: 5e8eaccd111d49060f6aada188cb478025f81d613199cbdf883e027f6ff70915
+  file_size_bytes: 685332
+  filename: 4209.pdf
+  site: princegeorge.ca
+  crawled_at: '2026-12-30T20:03:42.626364+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+- url: https://www.princegeorge.ca/sites/default/files/2026-09/Application%20Checklist.pdf
+  md5: b0fbd54651cd4ac883d57af578fa9812
+  file_hash: 27d86f449333830eb51b45931fc9b791bf54b925b2573b4fdd7adecea282e91e
+  file_size_bytes: 44669
+  filename: Application%20Checklist.pdf
+  site: princegeorge.ca
+  crawled_at: '2026-12-30T20:03:43.334819+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: application checklist
+- url: https://hdp-ca-prod-app-pg-getinvolved-files.s3.ca-central-1.amazonaws.com/2817/1700/2764/BC_Housing_-_Poster_1.pdf
+  md5: 63ec3f53403976b1f9b28702bcf2a9ee
+  file_hash: 1a37d8929ebc7f2ec9f2add847685da073a5c3aeeb4bf0b68ce3fb64f0e3193c
+  file_size_bytes: 659798
+  filename: BC_Housing_-_Poster_1.pdf
+  site: princegeorge.ca
+  crawled_at: '2026-12-30T20:03:43.375746+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: here
+- url: https://www.princegeorge.ca/sites/default/files/2026-04/BL9607_9608_9609_9610_9611_Notice.pdf
+  md5: bd3b0184fc74e70b9d94f26baff09062
+  file_hash: 243eb03d3b0e5a78157120bfd5edef5d228aa41cede2f6bc02bf0af6633b0fc2
+  file_size_bytes: 147970
+  filename: BL9607_9608_9609_9610_9611_Notice.pdf
+  site: princegeorge.ca
+  crawled_at: '2026-12-30T20:03:43.393158+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: View the Public Notice
+- url: https://www.princegeorge.ca/sites/default/files/2023-01/IAFF%20Collective%20Agreement%202016-2019%20searchable.pdf
+  md5: 82bc0049f1ff4a81f9affd2d2012dd6f
+  file_hash: 1095682a2caf21d4f3229ea4cc7775fda8d22fc7f547199394821128b8a15ef9
+  file_size_bytes: 3485463
+  filename: IAFF%20Collective%20Agreement%202016-2019%20searchable.pdf
+  site: princegeorge.ca
+  crawled_at: '2026-12-30T20:03:43.631106+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: Download the IAFF Local 1372 Collective Agreement [PDF]
+- url: https://www.princegeorge.ca/sites/default/files/2024-11/Notice%20of%20Civil%20Claim%20-%20filed%20November%2014%202024.pdf
+  md5: 3b3a9df105cf79fa52d744b85f6bf37d
+  file_hash: 6aeab0e026ce78ab40ed7e513a9bbdd6f6b79479c135e1e5bfd3982611b0cdd1
+  file_size_bytes: 277037
+  filename: Notice%20of%20Civil%20Claim%20-%20filed%20November%2014%202024.pdf
+  site: princegeorge.ca
+  crawled_at: '2026-12-30T20:03:43.719552+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: Notice of Civil Claim
+- url: https://www.princegeorge.ca/sites/default/files/2023-01/Notice_-_2023_Budget_Public_Participation_2023-01-30.pdf
+  md5: 79e0536e5a39cc8d6f2321d9a63f8284
+  file_hash: 0b1b9b3e5adec63533dee559cf3c4ff43eeec57d5438db85e025bbf805618205
+  file_size_bytes: 83928
+  filename: Notice_-_2023_Budget_Public_Participation_2023-01-30.pdf
+  site: princegeorge.ca
+  crawled_at: '2026-12-30T20:03:43.728036+00:00'
+  status: pending
+  report: null
+  errors: []
+  analyses:
+    original:
+      status: pending
+      report: null
+      errors: []
+      analysed_at: null
+  link_text: Notice
