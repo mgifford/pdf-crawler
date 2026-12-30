@@ -787,7 +787,6 @@ jobs:
             --work scan-meta/work_items.json \
             --manifest reports/manifest.yaml \
             --report reports/report.json \
-            --state-file "reports/scan-state/${{ steps.meta.outputs.scan_id }}.json" \
             --crawled-dir crawled_files \
             --attempt "$ATTEMPT" \
             --max-attempts 5 \
@@ -863,7 +862,6 @@ jobs:
             --work scan-meta/work_items.json \
             --manifest reports/manifest.yaml \
             --report reports/report.json \
-            --state-file "reports/scan-state/${{ steps.meta.outputs.scan_id }}.json" \
             --crawled-dir crawled_files \
             --attempt "$ATTEMPT" \
             --max-attempts 5 \
@@ -1217,7 +1215,6 @@ jobs:
               --work scan-meta/work_items.json \
               --manifest reports/manifest.yaml \
               --report reports/report.json \
-              --state-file "reports/scan-state/${{ steps.retry_meta.outputs.scan_id }}.json" \
               --attempt "$ATTEMPT" \
               --max-attempts 5 \
               --publication-status success \
@@ -1286,7 +1283,6 @@ jobs:
             --work scan-meta/work_items.json \
             --manifest reports/manifest.yaml \
             --report reports/report.json \
-            --state-file "reports/scan-state/${{ steps.retry_meta.outputs.scan_id }}.json" \
             --attempt "$ATTEMPT" \
             --max-attempts 5 \
             --publication-status "$PUBLICATION_STATUS" \

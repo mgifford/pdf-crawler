@@ -325,7 +325,7 @@ remains in the downloadable report instead of being appended to every batch.
 |-------|-------|-------|-------|
 | queued / in progress | `scan-queued`, `scan-in-progress` | open | wait for the active worker |
 | retry scheduled | `scan-partial` | open | automatic continuation with the original crawl inputs |
-| incomplete | `scan-partial` | open | review the remaining counts; a PDF that fails twice is not retried again, so check it by hand or submit a fresh request |
+| incomplete | `scan-partial` | open | review the remaining counts; submit a fresh request after the retry budget |
 | publication pending | `scan-publication-pending` | open | retry publication from the saved report artifact |
 | failed | `scan-failed` | open | follow the cause in the status comment (blocked, not found, temporary error or no connection); failed scans are not retried automatically |
 | cancelled | `scan-cancelled` | open | start a fresh scan when ready |
@@ -600,7 +600,7 @@ to have been applied to this repository:
 | GitHub Copilot (GPT-4-class) | GitHub / OpenAI | Code suggestions, CI workflow improvements, PR support |
 | GPT-4-class models via Copilot Chat | GitHub / OpenAI | Content drafting, structural editing, documentation |
 | Claude (Anthropic) | Anthropic via GitHub Copilot Coding Agent | Automated issue resolution and code changes via the GitHub Copilot coding agent |
-| Claude Code | Anthropic | Diagnosing and fixing report bugs, and separating crawling and PDF analysis from publishing in the workflows, keeping publication retries from undoing other scans, reducing the time each scan needs, removing the unused scan queue workflow, stopping retries that cannot succeed, letting scans that finish together all publish, and adding home page metadata and icons, with tests, reviewed in pull requests |
+| Claude Code | Anthropic | Diagnosing and fixing report bugs, and separating crawling and PDF analysis from publishing in the workflows, keeping publication retries from undoing other scans, reducing the time each scan needs, removing the unused scan queue workflow, letting scans that finish together all publish, and adding home page metadata and icons, with tests, reviewed in pull requests |
 | DeepSeek Harness (deepseek-flash) | DeepSeek | Phase 0–3 lifecycle, recovery, reporting, tests and documentation |
 | OpenAI Codex (GPT-6 and GPT-6.1 Sol) | OpenAI | Investigating, fixing and testing dispatch after a worker lease expires |
 

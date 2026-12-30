@@ -383,10 +383,3 @@ def test_cancellation_notice_covers_both_jobs():
 def test_publish_jobs_check_out_only_the_latest_commit():
     for job in ("publish", "publish_retry"):
         assert _steps(job)["Checkout repository"]["with"]["fetch-depth"] == 1
-
-
-def test_every_lifecycle_decision_reads_the_scans_own_attempt_counts():
-    text = _workflow_text()
-    assert text.count("scan_lifecycle.py classify") == 4
-    assert text.count('--state-file "reports/scan-state/${{ steps.meta.outputs.scan_id }}.json"') == 2
-    assert text.count('--state-file "reports/scan-state/${{ steps.retry_meta.outputs.scan_id }}.json"') == 2
