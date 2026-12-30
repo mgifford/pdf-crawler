@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "scan_id": "issue-140-crawl-52727320294",
+  "issue_number": 140,
+  "crawl_run_id": "52727320294",
+  "request": {
+    "schema_version": 1,
+    "crawl_run_id": "52727320294",
+    "issue_number": 140,
+    "crawl_url": "https://www.access-board.gov/",
+    "site": "access-board.gov",
+    "max_pages": 500,
+    "max_pdfs": 100,
+    "run_verapdf": false,
+    "crawler_version": "original",
+    "scan_language": "en",
+    "notes": "",
+    "source": "crawl.yml"
+  },
+  "request_fingerprint": "6470548355ad556b9006905523545d70dbe4f5ece38b70fdc5776b60b726a007",
+  "scope": {
+    "seed_url": "https://www.access-board.gov/",
+    "site": "access-board.gov",
+    "crawler": "original"
+  },
+  "limits": {
+    "max_discovery_pages": 500,
+    "batch_pdf_limit": 100
+  },
+  "profile": {
+    "engine": "original",
+    "run_verapdf": false,
+    "rules_sha256": "2875432cdf28f6a48f4db1b242ec9e3206213d6c3c073ae346af9599a1658e7b",
+    "fingerprint": "63078b6334ffd3902079ba1ccad220aa373ddd9881367cdd8581c92e714270a6"
+  },
+  "status": "in_progress",
+  "revision": 2,
+  "attempt": 0,
+  "next_retry_at": null,
+  "lease": {
+    "worker_run_id": "52729606663",
+    "attempt": 0,
+    "revision": 2,
+    "acquired_at": "2026-12-30T10:23:35.453925+00:00",
+    "expires_at": "2026-12-30T11:33:35.453925+00:00"
+  },
+  "discovery": {
+    "pages_crawled": 123,
+    "status": "pages_visited",
+    "spot_check": null,
+    "finished": true,
+    "coverage_limitations": []
+  },
+  "work": {
+    "total": 5,
+    "counts": {
+      "total": 5,
+      "pending": 0,
+      "running": 0,
+      "completed": 5,
+      "retryable_errors": 0,
+      "terminal_errors": 0,
+      "excluded": 0,
+      "reused": 0,
+      "missing_from_manifest": 0
+    },
+    "items": {
+      "doc-3eeb370ad8bed952b7984cc0": {
+        "document_id": "doc-3eeb370ad8bed952b7984cc0",
+        "url": "https://www.access-board.gov/files/ada/ADA-Standards.pdf",
+        "filename": "ADA-Standards.pdf",
+        "crawled_at": "2026-03-20T16:07:25.773613+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "bb662396c1520755d87d77502740cc62"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "63078b6334ffd3902079ba1ccad220aa373ddd9881367cdd8581c92e714270a6",
+          "analysed_at": "2026-12-30T10:21:52.466665+00:00",
+          "cache_key": "md5:bb662396c1520755d87d77502740cc62|profile:63078b6334ffd3902079ba1ccad220aa373ddd9881367cdd8581c92e714270a6",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-30T10:24:13.464646+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-a37631476d254bacd87ec455": {
+        "document_id": "doc-a37631476d254bacd87ec455",
+        "url": "https://www.access-board.gov/files/presentations/usab-av-forum-2021-03-10.pdf",
+        "filename": "usab-av-forum-2021-03-10.pdf",
+        "crawled_at": "2026-03-20T16:07:26.439778+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "4d7269480355234757f1d505cfc70f85"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "63078b6334ffd3902079ba1ccad220aa373ddd9881367cdd8581c92e714270a6",
+          "analysed_at": "2026-12-30T10:21:56.354395+00:00",
+          "cache_key": "md5:4d7269480355234757f1d505cfc70f85|profile:63078b6334ffd3902079ba1ccad220aa373ddd9881367cdd8581c92e714270a6",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-30T10:24:13.464646+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-9d7f4b7a38a6a4ef7f726a8d": {
+        "document_id": "doc-9d7f4b7a38a6a4ef7f726a8d",
+        "url": "https://www.access-board.gov/files/presentations/usab-av-forum-2021-03-24.pdf",
+        "filename": "usab-av-forum-2021-03-24.pdf",
+        "crawled_at": "2026-03-20T16:07:26.451378+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "d4ce1dc61d73d7ce8347d91d7965b344"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "63078b6334ffd3902079ba1ccad220aa373ddd9881367cdd8581c92e714270a6",
+          "analysed_at": "2026-12-30T10:21:56.869626+00:00",
+          "cache_key": "md5:d4ce1dc61d73d7ce8347d91d7965b344|profile:63078b6334ffd3902079ba1ccad220aa373ddd9881367cdd8581c92e714270a6",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-30T10:24:13.464646+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-81ca46a365d04d9957ae3475": {
+        "document_id": "doc-81ca46a365d04d9957ae3475",
+        "url": "https://www.access-board.gov/files/research/dw-visual-detection.pdf",
+        "filename": "dw-visual-detection.pdf",
+        "crawled_at": "2026-03-20T16:07:26.007286+00:00",
+        "content": {
+          "sha256": null,
+          "md5": "7f65365d73a57f2aff819297cd2e6bbe"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "63078b6334ffd3902079ba1ccad220aa373ddd9881367cdd8581c92e714270a6",
+          "analysed_at": "2026-12-30T10:21:55.894061+00:00",
+          "cache_key": "md5:7f65365d73a57f2aff819297cd2e6bbe|profile:63078b6334ffd3902079ba1ccad220aa373ddd9881367cdd8581c92e714270a6",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-30T10:24:13.464646+00:00",
+        "missing_from_manifest": false
+      },
+      "doc-2f653de7731243ec962b341f": {
+        "document_id": "doc-2f653de7731243ec962b341f",
+        "url": "https://www.monmouthhumanservices.org/",
+        "filename": "doc-c1238c92.pdf",
+        "crawled_at": "2026-12-30T10:19:09.217220+00:00",
+        "content": {
+          "sha256": "176d1400de2ece8470363aab755fd3ee4763483a4ca7ffa768593e016a0eaf01",
+          "md5": "50292179441fe59bcfb78b5cd8986b89"
+        },
+        "state": "completed",
+        "attempts": 1,
+        "last_error_kind": null,
+        "result": {
+          "status": "analysed",
+          "profile_fingerprint": "63078b6334ffd3902079ba1ccad220aa373ddd9881367cdd8581c92e714270a6",
+          "analysed_at": "2026-12-30T10:21:56.900079+00:00",
+          "cache_key": "sha256:176d1400de2ece8470363aab755fd3ee4763483a4ca7ffa768593e016a0eaf01|profile:63078b6334ffd3902079ba1ccad220aa373ddd9881367cdd8581c92e714270a6",
+          "reused_from": null
+        },
+        "updated_at": "2026-12-30T10:24:13.464646+00:00",
+        "missing_from_manifest": false
+      }
+    }
+  },
+  "publication": {
+    "status": "pending",
+    "report_id": null
+  },
+  "terminal_reason": null,
+  "last_reason": null,
+  "created_at": "2026-12-30T10:19:41.824744+00:00",
+  "updated_at": "2026-12-30T10:24:13.464646+00:00"
+}
