@@ -100,6 +100,64 @@ work-list coverage, file size and SHA-256 integrity. A complete lifecycle
 result also needs successful publication and a report that belongs to that
 request. Unknown or mismatched evidence must fail closed.
 
+## Lessons from December 2026
+
+These come from work on scan time ([#337](https://github.com/mgifford/pdf-crawler/issues/337)),
+publishing, retries and robots.txt.
+
+### 13. Check that a timeout is real
+
+Some PDFs that “timed out” had finished. The parent process waited for the
+child to exit before reading its result, and a result over about 64 KB blocked
+the child. Read the result first, then join. Longer limits and more retries
+would only have hidden this
+([#345](https://github.com/mgifford/pdf-crawler/pull/345)).
+
+### 14. Retry only what can change
+
+Each retry runs a full analysis and publish. In one `princegeorge.ca` scan, the
+last four of six runs, about 25 minutes, had only one PDF left, and robots.txt
+did not allow it. Give permanent causes their own error kind, and limit the
+attempts for the rest
+([#349](https://github.com/mgifford/pdf-crawler/pull/349)). Other permanent
+download failures, such as a deleted PDF, are still retried.
+
+### 15. “Could not check” is not a result
+
+Files that could not be opened as PDFs had been counted as analysed. They are now
+errors, and older entries are corrected when the manifest is loaded
+([#348](https://github.com/mgifford/pdf-crawler/pull/348)). In the same way, a
+scan that was not allowed to download any PDFs is failed, not a site with none.
+
+### 16. Merge results, not generated files
+
+Every scan rewrites the same report files, so scans that finish together
+conflict. Git cannot combine generated files usefully. Merge this scan's results
+into the latest manifest and rebuild the reports
+([#341](https://github.com/mgifford/pdf-crawler/pull/341)). A retry must restore
+only its own scan's state, or it undoes newer results from other scans.
+
+### 17. A rule must cover every way in
+
+The step that downloaded missing PDFs followed robots.txt, but the spider and the
+sitemap and search fallbacks did not. Framework defaults were part of the cause:
+Scrapy's `ROBOTSTXT_OBEY` is off unless a project sets it. Search for every place
+that makes a request, and share one implementation (`scripts/robots.py`).
+
+### 18. Measure the effect before changing scope
+
+Checking the 33,759 PDFs in the manifest against current robots.txt files took
+under two minutes. It showed that 1,224, on 17 of 84 sites, are no longer
+allowed. Totals from before and after a change like this are not comparable, so
+say so in the pull request and the documentation.
+
+### 19. Test with the real tool and real data
+
+A test that ran Scrapy against a small local site found that a disallowed
+starting page was not being recorded, which mocked tests had missed. Running
+against the real manifest and saved scan state found older entries that new test
+data did not include.
+
 ## Future checklist
 
 - [ ] Name the scan identity and the request-specific work list.
@@ -110,6 +168,9 @@ request. Unknown or mismatched evidence must fail closed.
 - [ ] Check retention, privacy and temporary storage before downloading data.
 - [ ] Verify the report identity and integrity before closing an issue.
 - [ ] Close an issue only for its own verified outcome, and record the reason.
+- [ ] Decide whether each new kind of error can succeed on a retry.
+- [ ] Apply access rules, such as robots.txt, to every place that downloads.
+- [ ] Try the change against the real manifest or a small local site.
 - [ ] Avoid automated closing keywords and issue reopen as generic controls.
 
 ## Open thread
