@@ -948,6 +948,25 @@ def classify_scan(
             **common,
         )
 
+    if (
+        counts["completed"] == 0
+        and _discovery_is_unreachable(snapshot)
+        and not (snapshot.get("discovery") or {}).get("pdfs_without_pages")
+    ):
+        # Only PDFs left over from earlier scans are listed, and the site cannot
+        # be reached to download them again.
+        return _decision(
+            request,
+            outcome="failed",
+            reason="discovery_unreachable",
+            message=(
+                f"{_discovery_failure_message(snapshot)} {total} PDF(s) listed by "
+                "earlier scans could not be checked. This is not an accessibility "
+                "result."
+            ),
+            **common,
+        )
+
     if not artifact_available:
         return _decision(
             request,

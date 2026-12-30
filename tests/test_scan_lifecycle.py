@@ -586,6 +586,26 @@ def test_blocked_pages_prevent_a_zero_pdf_completion(tmp_path, pages_crawled):
     assert f"40 of {40 + pages_crawled} page(s)" in decision["message"]
 
 
+def test_blocked_site_with_only_leftover_pdfs_fails_once_without_retrying(tmp_path):
+    request = _request()
+    entries = [
+        _entry("https://example.test/old.pdf", analyses={"original": _error_engine()}),
+        _entry("https://example.test/older.pdf", analyses={"original": _pending_engine()}),
+    ]
+    snapshot = _snapshot(
+        entries, request, tmp_path, pages_crawled=0, spot_check={"seed_status": 403}
+    )
+    decision = _decision_for(entries, request, snapshot, attempt=0)
+    assert decision["outcome"] == "failed"
+    assert decision["reason"] == "discovery_unreachable"
+    assert decision["should_dispatch"] is False
+    assert "HTTP 403" in decision["message"]
+    assert "2 PDF(s) listed by earlier scans" in decision["message"]
+
+    entries[0]["analyses"]["original"] = _analysed_engine()
+    assert _decision_for(entries, request, snapshot, attempt=0)["outcome"] != "failed"
+
+
 def test_completed_scan_mentions_blocked_pages(tmp_path):
     request = _request()
     _record_blocked_pages(tmp_path, 3)
