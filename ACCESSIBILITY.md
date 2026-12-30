@@ -226,7 +226,7 @@ guide.
 | `crawl.yml` | Issue opened / workflow_dispatch | Crawls a target site for PDF files |
 | `analyse.yml` | After crawl succeeds / workflow_dispatch | WCAG / PDF/UA accessibility of each PDF |
 | `pages.yml` | Push to `docs/**` / workflow_dispatch | Deploys the GitHub Pages form |
-| `a11y-scan.yml` | Monthly + workflow_dispatch | Automated accessibility scan of `docs/index.html` via pa11y-ci |
+| `site-check.yml` | Pull requests and pushes to `main` that change the home page / workflow_dispatch | axe check of `docs/index.html` in light and dark mode |
 | `rescue_abandoned_scans.yml` | Daily at 06:00 UTC / workflow_dispatch | Detects and cleans up stalled scan issues |
 
 ### 10.3 Workflow Design Rules
@@ -246,48 +246,42 @@ file in this repository:
 - **Minimal permissions:** Each workflow declares only the GitHub token permissions
   it actually uses (`contents: write`, `issues: write`, `pages: write`, etc.).
 
-### 10.4 Scheduled Accessibility Scan (`a11y-scan.yml`)
+### 10.4 Site Check (`site-check.yml`)
 
-A monthly, low-footprint workflow checks `docs/index.html` for WCAG violations
-using [pa11y](https://github.com/pa11y/pa11y) via a static file scan.  It follows
-the **zero alert-fatigue** pattern from the CI/CD Best Practices guide:
+Pull requests that change the home page, `docs/index.html`, run the
+[shared site check](https://github.com/mgifford/tune-my-repos/tree/main/.github/actions/site-check)
+from `tune-my-repos`. It opens the page in Chrome in light and dark mode and fails
+on problems the live site does not already have:
 
-```yaml
-- name: Check for existing open accessibility issues
-  run: |
-    COUNT=$(gh issue list --label "accessibility" --state open --json number \
-              --jq '. | length')
-    echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+- axe failures for WCAG 2.2 A and AA rules
+- JavaScript errors, missing files and broken internal links
 
-- name: Run pa11y accessibility scan
-  if: steps.check.outputs.count == '0'
-  ...
-```
+It also lists undecided axe results and sideways scrolling at 320 CSS pixels for a
+person to review.
 
-If any open issues labelled `accessibility` already exist, the scan step is
-skipped.  When the scan finds new violations, a GitHub Issue is automatically
-opened with the `accessibility` label so they can be triaged and fixed.
+It runs axe only, on each page as it first loads. It does not test keyboard use, focus,
+screen readers, forced colours or content that appears after an action, so those still
+need a person. A pass does not show WCAG conformance.
+
+The generated pages, `report.html` and `reports.html`, are not checked here.
+They have known contrast failures that need fixing in `scripts/generate_report.py`.
 
 ### 10.5 Local Accessibility Testing
 
-Contributors can run pa11y locally before pushing:
+With Node.js and Chrome installed, contributors can run the same check:
 
 ```bash
-npm install -g pa11y
-pa11y --standard WCAG2AA file:docs/index.html
-```
-
-For richer reporting (JSON output suitable for AI analysis):
-
-```bash
-pa11y --standard WCAG2AA --reporter json file:docs/index.html
+git clone https://github.com/mgifford/tune-my-repos.git ../tune-my-repos
+npm ci --prefix ../tune-my-repos/.github/actions/site-check
+CHROME_PATH="$(command -v google-chrome)" GITHUB_REPOSITORY=mgifford/pdf-crawler \
+  SITE_DIR=docs PAGES="/" node ../tune-my-repos/.github/actions/site-check/site-check.cjs
 ```
 
 ### 10.6 Recommended Tools
 
 | Tool | Purpose | When to use |
 |---|---|---|
-| [pa11y](https://github.com/pa11y/pa11y) | WCAG automated scan | Scheduled CI checks, local pre-push checks |
+| [Shared site check](https://github.com/mgifford/tune-my-repos/tree/main/.github/actions/site-check) | axe, broken links and missing files | Pull requests, local pre-push checks |
 | [Lighthouse CI](https://github.com/GoogleChrome/lighthouse-ci) | Performance + accessibility auditing | Manual deep-audits of the live Pages URL |
 | [axe-core](https://github.com/dequelabs/axe-core) | In-browser rule engine | Playwright/Puppeteer end-to-end test suites |
 | [AccessLint](https://github.com/accesslint) | PR inline comments | Secondary review gate during code review |

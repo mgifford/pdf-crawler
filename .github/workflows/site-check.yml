@@ -1,0 +1,57 @@
+name: Site check
+
+# Checks the home page (docs/index.html) with axe in light and dark mode before a
+# change is merged. The report pages are generated and very large, so they are
+# not checked out or tested here.
+
+on:
+  pull_request:
+    paths:
+      - "docs/index.html"
+      - "docs/favicon.ico"
+      - "docs/favicon.svg"
+      - "docs/apple-touch-icon.png"
+      - ".github/workflows/site-check.yml"
+  push:
+    branches: [main]
+    paths:
+      - "docs/index.html"
+      - "docs/favicon.ico"
+      - "docs/favicon.svg"
+      - "docs/apple-touch-icon.png"
+      - ".github/workflows/site-check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  site-check:
+    name: Site check
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /docs/index.html
+            /docs/favicon.ico
+            /docs/favicon.svg
+            /docs/apple-touch-icon.png
+
+      - name: Check the site
+        uses: mgifford/tune-my-repos/.github/actions/site-check@493c074b1216f657f92da3d1567ecab147f392b2
+        with:
+          site-dir: ./docs
+          pages: |
+            /
+          ignore-paths: |
+            /report.html
+            /reports.html
