@@ -1,6 +1,6 @@
 # PDF Accessibility Scan Report
 
-Generated: 2026-12-31T12:11:26.014587+00:00
+Generated: 2026-12-31T12:17:25.252175+00:00
 
 ## Summary
 
@@ -8,12 +8,12 @@ Generated: 2026-12-31T12:11:26.014587+00:00
 |--------|-------|
 | URLs crawled | 1265 |
 | Total files tracked | 34383 |
-| Analysed | 8171 |
-| Pending analysis | 20546 |
+| Analysed | 8198 |
+| Pending analysis | 20519 |
 | Errors during analysis | 5666 |
-| Accessible | 2297 |
-| Issues found | 5874 |
-| Totally inaccessible subset | 332 |
+| Accessible | 2301 |
+| Issues found | 5897 |
+| Totally inaccessible subset | 333 |
 | Unreadable (included in errors) | 33 |
 | Exempt (pre-2018) | 1730 |
 
@@ -8290,6 +8290,33 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 | [VP100701_Development_Variance_Permit_0.pdf](https://www.princegeorge.ca/sites/default/files/2025-06/VP100701_Development_Variance_Permit_0.pdf) | princegeorge.ca | 2025-06-27 | Permit | Kali.Holahan@princegeorge.ca | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 965.0 KB | 272 | 42 |
 | [VP100701_PHN_0.pdf](https://www.princegeorge.ca/sites/default/files/2025-06/VP100701_PHN_0.pdf) | princegeorge.ca | 2025-06-27 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | NotApplicable | ❌ Fail | 2 | 182.8 KB | 288 | 17 |
 | [VP100706_Development_Variance_Permit.pdf](https://www.princegeorge.ca/sites/default/files/2025-10/VP100706_Development_Variance_Permit.pdf) | princegeorge.ca | 2025-10-16 | Permit | Kali.Holahan@princegeorge.ca | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | ✅ Pass | ❌ Fail | 2 | 885.1 KB | 362 | 12 |
+| [VP100706_PHN.pdf](https://www.princegeorge.ca/sites/default/files/2025-10/VP100706_PHN.pdf) | princegeorge.ca | 2025-10-16 | Microsoft Word - PGDOCS-#784219-v1-VP100706_PHN | Ribas, Renata | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 2 | 301.6 KB | 336 | 5 |
+| [VP100707_Development_Variance_Permit_0.pdf](https://www.princegeorge.ca/sites/default/files/2026-03/VP100707_Development_Variance_Permit_0.pdf) | princegeorge.ca | 2026-03-10 | Permit | Kali.Holahan@princegeorge.ca | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | ✅ Pass | ❌ Fail | 3 | 932.4 KB | 401 | 12 |
+| [VP100707_PHN.pdf](https://www.princegeorge.ca/sites/default/files/2026-03/VP100707_PHN.pdf) | princegeorge.ca | 2026-03-06 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | Warn | ❌ Fail | 2 | 182.1 KB | 362 | 5 |
+| [VP100709_Development_Variance_Permit.pdf](https://www.princegeorge.ca/sites/default/files/2026-06/VP100709_Development_Variance_Permit.pdf) | princegeorge.ca | 2026-06-17 | Permit | Kali.Holahan@princegeorge.ca | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | ✅ Pass | ❌ Fail | 2 | 1.0 MB | 322 | 12 |
+| [VP100709_Notice.pdf](https://www.princegeorge.ca/sites/default/files/2026-06/VP100709_Notice.pdf) | princegeorge.ca | 2026-06-17 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | Warn | ❌ Fail | 2 | 163.4 KB | 345 | 5 |
+| [VP100711_Development_Variance_Permit.pdf](https://www.princegeorge.ca/sites/default/files/2026-01/VP100711_Development_Variance_Permit.pdf) | princegeorge.ca | 2026-01-17 | Permit | Kali.Holahan@princegeorge.ca | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | NotApplicable | NotApplicable | ❌ Fail | 2 | 896.3 KB | 333 | 12 |
+| [VP100713_Development_Variance_Permit.pdf](https://www.princegeorge.ca/sites/default/files/2026-03/VP100713_Development_Variance_Permit.pdf) | princegeorge.ca | 2026-03-10 | Permit | Kali.Holahan@princegeorge.ca | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | ✅ Pass | ❌ Fail | 3 | 915.6 KB | 392 | 12 |
+| [VP100716_Development_Permit_Variance_0.pdf](https://www.princegeorge.ca/sites/default/files/2026-04/VP100716_Development_Permit_Variance_0.pdf) | princegeorge.ca | 2026-04-13 | Permit | Kali.Holahan@princegeorge.ca | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | ✅ Pass | ❌ Fail | 2 | 906.0 KB | 315 | 12 |
+| [VP100716_Notice_FB.pdf](https://www.princegeorge.ca/sites/default/files/2026-04/VP100716_Notice_FB.pdf) | princegeorge.ca | 2026-04-07 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | Warn | ❌ Fail | 2 | 181.1 KB | 315 | 5 |
+| [VP100721_Development_Variance_Permit.pdf](https://www.princegeorge.ca/sites/default/files/2026-05/VP100721_Development_Variance_Permit.pdf) | princegeorge.ca | 2026-05-20 | Permit | Kali.Holahan@princegeorge.ca | — | — | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | ✅ Pass | ✅ Pass | ❌ Fail | 1 | 120.9 KB | 263 | 11 |
+| [VP100721_Notice.pdf](https://www.princegeorge.ca/sites/default/files/2026-05/VP100721_Notice.pdf) | princegeorge.ca | 2026-05-20 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | Warn | ❌ Fail | 2 | 161.2 KB | 337 | 5 |
+| [VP2026-02.pdf](https://www.princegeorge.ca/sites/default/files/2026-07/VP2026-02.pdf) | princegeorge.ca | 2026-07-06 | Microsoft Word - PGDOCS-#813302-v1-2026_TU2026-02_Temporary_Use_Permit | Ribas, Renata | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 2 | 1.3 MB | 359 | 12 |
+| [VP2026-12_Notice.pdf](https://www.princegeorge.ca/sites/default/files/2026-07/VP2026-12_Notice.pdf) | princegeorge.ca | 2026-07-30 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | Warn | ❌ Fail | 2 | 216.1 KB | 320 | 5 |
+| [VP2026-13%20Development%20Variance%20Permit.pdf](https://www.princegeorge.ca/sites/default/files/2026-08/VP2026-13%20Development%20Variance%20Permit.pdf) | princegeorge.ca | 2026-08-14 | — | Ribas, Renata | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 2 | 1.1 MB | 392 | 12 |
+| [VP2026-13_Notice.pdf](https://www.princegeorge.ca/sites/default/files/2026-08/VP2026-13_Notice.pdf) | princegeorge.ca | 2026-08-31 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | Warn | ❌ Fail | 2 | 233.4 KB | 343 | 5 |
+| [VP2026-14_Notice.pdf](https://www.princegeorge.ca/sites/default/files/2026-06/VP2026-14_Notice.pdf) | princegeorge.ca | 2026-06-17 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | Warn | ❌ Fail | 2 | 191.5 KB | 327 | 5 |
+| [VP2026-19%20-%20Notice.pdf](https://www.princegeorge.ca/sites/default/files/2026-09/VP2026-19%20-%20Notice.pdf) | princegeorge.ca | 2026-09-03 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | Warn | ❌ Fail | 2 | 219.4 KB | 362 | 5 |
+| [VP2026-23%20-%20Notice.pdf](https://www.princegeorge.ca/sites/default/files/2026-09/VP2026-23%20-%20Notice.pdf) | princegeorge.ca | 2026-09-16 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | Warn | ❌ Fail | 2 | 156.0 KB | 332 | 5 |
+| [VP2026-23%20-%20Permit.pdf](https://www.princegeorge.ca/sites/default/files/2026-09/VP2026-23%20-%20Permit.pdf) | princegeorge.ca | 2026-09-16 | Microsoft Word - 2026 VP2026-23 Development_Variance_Permit | Ribas, Renata | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 2 | 1.1 MB | 313 | 13 |
+| [VP2026-24_Notice_1.pdf](https://www.princegeorge.ca/sites/default/files/2026-11/VP2026-24_Notice_1.pdf) | princegeorge.ca | 2026-11-12 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | Warn | ❌ Fail | 2 | 237.2 KB | 323 | 5 |
+| [VP2026-29%20Development%20Variance%20Permit.pdf](https://www.princegeorge.ca/sites/default/files/2026-08/VP2026-29%20Development%20Variance%20Permit.pdf) | princegeorge.ca | 2026-08-25 | Permit | Kali.Holahan@princegeorge.ca | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | Warn | ✅ Pass | ✅ Pass | ❌ Fail | 2 | 1.8 MB | 348 | 12 |
+| [VP2026-29_Notice.pdf](https://www.princegeorge.ca/sites/default/files/2026-08/VP2026-29_Notice.pdf) | princegeorge.ca | 2026-08-25 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | Warn | ❌ Fail | 2 | 192.2 KB | 337 | 5 |
+| [VP2026-33_Notice.pdf](https://www.princegeorge.ca/sites/default/files/2026-11/VP2026-33_Notice.pdf) | princegeorge.ca | 2026-11-12 | — | Jackson, Leslie | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | ✅ Pass | ❌ Fail | Warn | ✅ Pass | Warn | ❌ Fail | 2 | 243.3 KB | 323 | 5 |
+| [Voting_Summary_-_Regular_Council_Meeting_2022-12-05.pdf](https://www.princegeorge.ca/sites/default/files/2022-12/Voting_Summary_-_Regular_Council_Meeting_2022-12-05.pdf) | princegeorge.ca | 2022-12-13 | — | Woods, Rob | — | — | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | NotApplicable | NotApplicable | NotApplicable | ✅ Pass | Warn | NotApplicable | ❌ Fail | ❌ Fail | 8 | 118.9 KB | 3019 | 0 |
+| [Welcome%20to%20the%20Canfor%20Leisure%20Pool%20%281%29.pdf](https://www.princegeorge.ca/sites/default/files/2025-12/Welcome%20to%20the%20Canfor%20Leisure%20Pool%20%281%29.pdf) | princegeorge.ca | 2025-12-31 | Welcome to the Canfor Leisure Pool | Communications PG | — | DAG8YCvOVU0,BAEy1BOhwxo,0 | ❌ Fail | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 2 | 1.2 MB | 0 | 2 |
+| [v2-BL9387_Original.pdf](https://www.princegeorge.ca/sites/default/files/2023-05/v2-BL9387_Original.pdf) | princegeorge.ca | 2023-05-01 | Microsoft Word - PGDOCS-#662154-v2-BL9387_Original | elishaleclair | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 3 | 925.4 KB | 673 | 1 |
+| [v2-VP100637_PHN.pdf](https://www.princegeorge.ca/sites/default/files/2023-03/v2-VP100637_PHN.pdf) | princegeorge.ca | 2023-03-30 | Microsoft Word - PGDOCS-#663941-v2-VP100637_PHN | csikobe | — | — | ❌ Fail | ❌ Fail | ✅ Pass | ✅ Pass | ❌ Fail | ❌ Fail | ✅ Pass | ❌ Fail | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | NotApplicable | ❌ Fail | 2 | 588.0 KB | 571 | 8 |
 
 ## Files with Errors or Notes
 
@@ -78954,3 +78981,165 @@ Annual Report | VT Office for Equity & Accessibility | {'Office for Equity & Acc
 - **URL**: https://www.princegeorge.ca/sites/default/files/2025-10/VP100706_Development_Variance_Permit.pdf
 - **Status**: analysed
 - headings-none, 
+
+### VP100706_PHN.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2025-10/VP100706_PHN.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### VP100707_Development_Variance_Permit_0.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-03/VP100707_Development_Variance_Permit_0.pdf
+- **Status**: analysed
+- headings-none, 
+
+### VP100707_PHN.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-03/VP100707_PHN.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=3), headings-none, tables-warn, 
+
+### VP100709_Development_Variance_Permit.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-06/VP100709_Development_Variance_Permit.pdf
+- **Status**: analysed
+- headings-none, 
+
+### VP100709_Notice.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-06/VP100709_Notice.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=2), headings-none, tables-warn, 
+
+### VP100711_Development_Variance_Permit.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-01/VP100711_Development_Variance_Permit.pdf
+- **Status**: analysed
+- lang, figures missing alt text (count=2), headings-none, 
+
+### VP100713_Development_Variance_Permit.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-03/VP100713_Development_Variance_Permit.pdf
+- **Status**: analysed
+- figures missing alt text (count=2), headings-none, 
+
+### VP100716_Development_Permit_Variance_0.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-04/VP100716_Development_Permit_Variance_0.pdf
+- **Status**: analysed
+- headings-none, 
+
+### VP100716_Notice_FB.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-04/VP100716_Notice_FB.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=2), headings-none, tables-warn, 
+
+### VP100721_Development_Variance_Permit.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-05/VP100721_Development_Variance_Permit.pdf
+- **Status**: analysed
+- headings-none, 
+
+### VP100721_Notice.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-05/VP100721_Notice.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=2), headings-none, tables-warn, 
+
+### VP2026-02.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-07/VP2026-02.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### VP2026-12_Notice.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-07/VP2026-12_Notice.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=2), headings-none, tables-warn, 
+
+### VP2026-13%20Development%20Variance%20Permit.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-08/VP2026-13%20Development%20Variance%20Permit.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### VP2026-13_Notice.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-08/VP2026-13_Notice.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=2), headings-none, tables-warn, 
+
+### VP2026-14_Notice.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-06/VP2026-14_Notice.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=2), headings-none, tables-warn, 
+
+### VP2026-19%20-%20Notice.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-09/VP2026-19%20-%20Notice.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=2), headings-none, tables-warn, 
+
+### VP2026-23%20-%20Notice.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-09/VP2026-23%20-%20Notice.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=2), headings-none, tables-warn, 
+
+### VP2026-23%20-%20Permit.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-09/VP2026-23%20-%20Permit.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### VP2026-24_Notice_1.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-11/VP2026-24_Notice_1.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=2), headings-none, tables-warn, 
+
+### VP2026-29%20Development%20Variance%20Permit.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-08/VP2026-29%20Development%20Variance%20Permit.pdf
+- **Status**: analysed
+- figures missing alt text (count=4), headings-none, 
+
+### VP2026-29_Notice.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-08/VP2026-29_Notice.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=2), headings-none, tables-warn, 
+
+### VP2026-33_Notice.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2026-11/VP2026-33_Notice.pdf
+- **Status**: analysed
+- title, figures missing alt text (count=2), headings-none, tables-warn, 
+
+### Voting_Summary_-_Regular_Council_Meeting_2022-12-05.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2022-12/Voting_Summary_-_Regular_Council_Meeting_2022-12-05.pdf
+- **Status**: analysed
+- title, headings-none, tables-fail, 
+
+### Welcome%20to%20the%20Canfor%20Leisure%20Pool%20%281%29.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2025-12/Welcome%20to%20the%20Canfor%20Leisure%20Pool%20%281%29.pdf
+- **Status**: analysed
+- tagged, 
+
+### v2-BL9387_Original.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2023-05/v2-BL9387_Original.pdf
+- **Status**: analysed
+- title, tagged, lang, 
+
+### v2-VP100637_PHN.pdf
+
+- **URL**: https://www.princegeorge.ca/sites/default/files/2023-03/v2-VP100637_PHN.pdf
+- **Status**: analysed
+- title, tagged, lang, 
