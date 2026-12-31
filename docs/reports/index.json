@@ -1,14 +1,14 @@
 [
   {
-    "date": "2026-12-31T11:59:55.689694+00:00",
+    "date": "2026-12-31T12:11:26.014587+00:00",
     "site": "princegeorge.ca",
     "crawl_url": "https://www.princegeorge.ca/",
-    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52958230464",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52960860150",
     "issue_url": "https://github.com/mgifford/pdf-crawler/issues/328",
-    "archive_file": "2026-12-31_11-59-55-689_princegeorge.ca.html",
+    "archive_file": "2026-12-31_12-11-26-014_princegeorge.ca.html",
     "total": 975,
-    "analysed": 746,
-    "accessible": 76,
+    "analysed": 946,
+    "accessible": 93,
     "analysis_engines": [
       "original"
     ],
@@ -24,16 +24,16 @@
       "unique_content_identities": 623,
       "content_identity_unknown": 0,
       "planned_evaluations": 626,
-      "completed_evaluations": 397,
+      "completed_evaluations": 597,
       "reused_evaluations": 0,
-      "pending_evaluations": 226,
-      "retryable_errors": 1,
+      "pending_evaluations": 27,
+      "retryable_errors": 0,
       "terminal_errors": 1,
       "excluded_evaluations": 1,
       "missing_from_manifest": 0,
-      "evaluated": 397,
-      "not_evaluated": 229,
-      "coverage_ratio": 0.6342
+      "evaluated": 597,
+      "not_evaluated": 29,
+      "coverage_ratio": 0.9537
     }
   },
   {
