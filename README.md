@@ -152,9 +152,10 @@ in the reports.
 
 The site's `robots.txt` may not allow the crawler to open them (see above).
 
-PDFs hosted on a different domain from the one being crawled may not be
-discovered.  The spider follows links within the target domain; PDF links that
-point to an external domain are not followed in the current implementation.
+The crawler visits pages only on the target domain and its subdomains.  It
+downloads PDFs those pages link to on other domains, but it does not explore the
+other domains, so PDFs linked only from there are missed.  A scan can also stop
+early at its page or time limit.
 
 ---
 
@@ -626,7 +627,7 @@ to have been applied to this repository:
 | GitHub Copilot (GPT-4-class) | GitHub / OpenAI | Code suggestions, CI workflow improvements, PR support |
 | GPT-4-class models via Copilot Chat | GitHub / OpenAI | Content drafting, structural editing, documentation |
 | Claude (Anthropic) | Anthropic via GitHub Copilot Coding Agent | Automated issue resolution and code changes via the GitHub Copilot coding agent |
-| Claude Code | Anthropic | Diagnosing and fixing report bugs, and separating crawling and PDF analysis from publishing in the workflows, keeping publication retries from undoing other scans, reducing the time each scan needs, removing the unused scan queue workflow, letting scans that finish together all publish, adding home page metadata and icons, fixing false timeouts and repeated retries, replacing the monthly accessibility scan with a pull request check, reporting unreadable files as not checked, not retrying files blocked by robots.txt, and making the crawler follow robots.txt, with tests, reviewed in pull requests |
+| Claude Code | Anthropic | Diagnosing and fixing report bugs, and separating crawling and PDF analysis from publishing in the workflows, keeping publication retries from undoing other scans, reducing the time each scan needs, removing the unused scan queue workflow, letting scans that finish together all publish, adding home page metadata and icons, fixing false timeouts and repeated retries, replacing the monthly accessibility scan with a pull request check, reporting unreadable files as not checked, not retrying files blocked by robots.txt, making the crawler follow robots.txt, and recording lessons learned, with tests, reviewed in pull requests |
 | DeepSeek Harness (deepseek-flash) | DeepSeek | Phase 0–3 lifecycle, recovery, reporting, tests and documentation |
 | OpenAI Codex (GPT-6 and GPT-6.1 Sol) | OpenAI | Investigating, fixing and testing dispatch after a worker lease expires |
 
