@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-31T11:39:55.221504+00:00",
+    "site": "princegeorge.ca",
+    "crawl_url": "https://www.princegeorge.ca/",
+    "run_url": "https://github.com/mgifford/pdf-crawler/actions/runs/52956308290",
+    "issue_url": "https://github.com/mgifford/pdf-crawler/issues/328",
+    "archive_file": "2026-12-31_11-39-55-221_princegeorge.ca.html",
+    "total": 975,
+    "analysed": 548,
+    "accessible": 37,
+    "analysis_engines": [
+      "original"
+    ],
+    "verapdf": false,
+    "vp_checked_files": 0,
+    "vp_pass_files": 0,
+    "vp_fail_files": 0,
+    "vp_error_files": 0,
+    "scan_id": "issue-328-crawl-52948920318",
+    "schema_version": 2,
+    "coverage": {
+      "unique_pdf_urls": 626,
+      "unique_content_identities": 623,
+      "content_identity_unknown": 0,
+      "planned_evaluations": 626,
+      "completed_evaluations": 199,
+      "reused_evaluations": 0,
+      "pending_evaluations": 425,
+      "retryable_errors": 1,
+      "terminal_errors": 0,
+      "excluded_evaluations": 1,
+      "missing_from_manifest": 0,
+      "evaluated": 199,
+      "not_evaluated": 427,
+      "coverage_ratio": 0.3179
+    }
+  },
+  {
     "date": "2026-12-30T21:57:33.085693+00:00",
     "site": "usds.gov",
     "crawl_url": "https://www.usds.gov/",

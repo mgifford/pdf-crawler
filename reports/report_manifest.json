@@ -1,95 +1,95 @@
 {
   "schema_version": 1,
-  "report_id": "issue-262-crawl-52846788737",
-  "generated_at": "2026-12-30T21:57:33.085693+00:00",
+  "report_id": "issue-328-crawl-52948920318",
+  "generated_at": "2026-12-31T11:39:55.221504+00:00",
   "root": ".",
   "files": [
     {
       "path": "docs/report.html",
-      "size_bytes": 60079748,
-      "sha256": "a03785be2f1a1531be0626f7f7cf2f43a62643075d982077265b2e21c51c9950"
+      "size_bytes": 71829281,
+      "sha256": "c24bd7839e1414d2f77af2eca2e9a27dbef7dad0976ba03d69e407cd257fb6a3"
     },
     {
-      "path": "docs/reports/2026-12-30_21-57-33-085_usds.gov.html",
-      "size_bytes": 536721,
-      "sha256": "a066ada962e6f736edb554747dca483b84f12c57e8fc71eb3b6e7045cc8ee631"
+      "path": "docs/reports/2026-12-31_11-39-55-221_princegeorge.ca.html",
+      "size_bytes": 8206525,
+      "sha256": "483efc2aa93cf1e88f6471bd3dd807d9f2a5dde5769a02c5217ba5fa4c22854e"
     },
     {
-      "path": "docs/reports/2026-12-30_21-57-33-085_usds.gov/20261230-215733-usds.gov_bundle.zip",
-      "size_bytes": 104084,
-      "sha256": "add0c2481d3247f1a63e8d45a80ca6889730978c95e95d76d63b1515bd8e60e1"
+      "path": "docs/reports/2026-12-31_11-39-55-221_princegeorge.ca/20261231-113955-princegeorge.ca_bundle.zip",
+      "size_bytes": 1438097,
+      "sha256": "dbc52afeddd0e530dda75dd1bc768bf7a8baa55217d0271c3dcfd265ccba8e06"
     },
     {
-      "path": "docs/reports/2026-12-30_21-57-33-085_usds.gov/20261230-215733-usds.gov_crawled_urls.csv",
-      "size_bytes": 1968,
-      "sha256": "aa14025b42b6099b394c78ab17b1644c877cab43333e55b4812fc99db0aa6ec3"
+      "path": "docs/reports/2026-12-31_11-39-55-221_princegeorge.ca/20261231-113955-princegeorge.ca_crawled_urls.csv",
+      "size_bytes": 290321,
+      "sha256": "991bcc60a538e9db32257a7ed6010b350c939920895c0da1af60d07cd81cc8c4"
     },
     {
-      "path": "docs/reports/2026-12-30_21-57-33-085_usds.gov/20261230-215733-usds.gov_manifest.yaml",
-      "size_bytes": 349922,
-      "sha256": "e6bc0b99160f996def5d0a518f5bce9003c5c7003d7a2f787178a126c031d20b"
+      "path": "docs/reports/2026-12-31_11-39-55-221_princegeorge.ca/20261231-113955-princegeorge.ca_manifest.yaml",
+      "size_bytes": 7570270,
+      "sha256": "18be951a18501a0fc044064f93b951b50c493ce97c70bf849dfbee82cb161c78"
     },
     {
-      "path": "docs/reports/2026-12-30_21-57-33-085_usds.gov/20261230-215733-usds.gov_report.csv",
-      "size_bytes": 9025,
-      "sha256": "cd9fd3620b9333fd54a06794b262010b7517c9a6db2ea1a62a56973838f02b9e"
+      "path": "docs/reports/2026-12-31_11-39-55-221_princegeorge.ca/20261231-113955-princegeorge.ca_report.csv",
+      "size_bytes": 378281,
+      "sha256": "9d8fab84302fb8c1540355024a18bc89596c2da684a234102fe082c805ac4629"
     },
     {
-      "path": "docs/reports/2026-12-30_21-57-33-085_usds.gov/20261230-215733-usds.gov_report.json",
-      "size_bytes": 493158,
-      "sha256": "eedb160cc05c48c4edf47ec2d5ba3a87251cf6e6d54ff914b13187270b6d7b33"
+      "path": "docs/reports/2026-12-31_11-39-55-221_princegeorge.ca/20261231-113955-princegeorge.ca_report.json",
+      "size_bytes": 8132061,
+      "sha256": "2c48d1d247dc4ec625ef9d47b8b4553ee9a4fbe251f772b523124845930f6230"
     },
     {
-      "path": "docs/reports/2026-12-30_21-57-33-085_usds.gov/20261230-215733-usds.gov_report_structured.json",
-      "size_bytes": 128780,
-      "sha256": "3cb0b2932ef82717c8393d28cc4928cb5bb1bb3ae8db07362176c1e821d9e52f"
+      "path": "docs/reports/2026-12-31_11-39-55-221_princegeorge.ca/20261231-113955-princegeorge.ca_report_structured.json",
+      "size_bytes": 6289032,
+      "sha256": "6429ca68da20f1f843457d8e77972f92d4aa73d14666bca2b9d06a30ffb17db7"
     },
     {
-      "path": "docs/reports/2026-12-30_21-57-33-085_usds.gov/crawled_urls.csv",
-      "size_bytes": 1932,
-      "sha256": "70f700fe57018f7e1c975f10b055a77ef938f42fb7013f8a2d49c6ed2c05a10d"
+      "path": "docs/reports/2026-12-31_11-39-55-221_princegeorge.ca/crawled_urls.csv",
+      "size_bytes": 288096,
+      "sha256": "ce585e72e750db139e03860214edc3ee65530454e52a02777e8f653208f66561"
     },
     {
-      "path": "docs/reports/2026-12-30_21-57-33-085_usds.gov/manifest.yaml",
-      "size_bytes": 349922,
-      "sha256": "e6bc0b99160f996def5d0a518f5bce9003c5c7003d7a2f787178a126c031d20b"
+      "path": "docs/reports/2026-12-31_11-39-55-221_princegeorge.ca/manifest.yaml",
+      "size_bytes": 7570270,
+      "sha256": "18be951a18501a0fc044064f93b951b50c493ce97c70bf849dfbee82cb161c78"
     },
     {
-      "path": "docs/reports/2026-12-30_21-57-33-085_usds.gov/report.csv",
-      "size_bytes": 9025,
-      "sha256": "cd9fd3620b9333fd54a06794b262010b7517c9a6db2ea1a62a56973838f02b9e"
+      "path": "docs/reports/2026-12-31_11-39-55-221_princegeorge.ca/report.csv",
+      "size_bytes": 378281,
+      "sha256": "9d8fab84302fb8c1540355024a18bc89596c2da684a234102fe082c805ac4629"
     },
     {
-      "path": "docs/reports/2026-12-30_21-57-33-085_usds.gov/report.json",
-      "size_bytes": 493158,
-      "sha256": "eedb160cc05c48c4edf47ec2d5ba3a87251cf6e6d54ff914b13187270b6d7b33"
+      "path": "docs/reports/2026-12-31_11-39-55-221_princegeorge.ca/report.json",
+      "size_bytes": 8132061,
+      "sha256": "2c48d1d247dc4ec625ef9d47b8b4553ee9a4fbe251f772b523124845930f6230"
     },
     {
-      "path": "docs/reports/2026-12-30_21-57-33-085_usds.gov/report_structured.json",
-      "size_bytes": 128780,
-      "sha256": "3cb0b2932ef82717c8393d28cc4928cb5bb1bb3ae8db07362176c1e821d9e52f"
+      "path": "docs/reports/2026-12-31_11-39-55-221_princegeorge.ca/report_structured.json",
+      "size_bytes": 6289032,
+      "sha256": "6429ca68da20f1f843457d8e77972f92d4aa73d14666bca2b9d06a30ffb17db7"
     },
     {
       "path": "reports/report.csv",
-      "size_bytes": 9591587,
-      "sha256": "eaebfe56ec8e66d289619bb4241e1dfd2e456ce86e9c8e1918609d9e80787d7c"
+      "size_bytes": 11142011,
+      "sha256": "f4d84bd0c542e94a93f51d3dec9a533450742aa167838b9794fa8e7b5cc49e1d"
     },
     {
       "path": "reports/report.json",
-      "size_bytes": 59948006,
-      "sha256": "557bfad1020b6ab34b71b8aef2a83d3ee26831df9331be07333610bd9d58bee8"
+      "size_bytes": 71660934,
+      "sha256": "fad9f5490d6fb69f87f941454bf51f481c288be2eff89b3ef3bc7a6eb522e66f"
     },
     {
       "path": "reports/report.md",
-      "size_bytes": 2323947,
-      "sha256": "08b2cad961a5d63e8e142cb6a2e46e35b244ac7798dbcf6abba99be5b7079129"
+      "size_bytes": 6264876,
+      "sha256": "05c3d105dae7ac584ee61bfb61f66e1c4a5f59d5dd604f1f85760942442cc32f"
     },
     {
       "path": "reports/report_structured.json",
-      "size_bytes": 26869841,
-      "sha256": "719ab04fb0d7d7db55c3a9c4781f2b06e88ca927fafb56dc6663e8134cbe1689"
+      "size_bytes": 89695497,
+      "sha256": "fb16654a0deeec29f290df49145b5302ae6aa4a3ef9765c76378d88134ae45d4"
     }
   ],
   "file_count": 17,
-  "total_bytes": 161419604
+  "total_bytes": 305554926
 }
